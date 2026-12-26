@@ -1,0 +1,202 @@
+{
+  "item": {
+    "slug": "b1-phrasal-verbs-word-order",
+    "title": "Turn it off, look after him: phrasal verbs",
+    "level": "B1",
+    "focus_area": "phrasal-verbs",
+    "explanation_text": "A phrasal verb is a verb with a small word such as up, off, on, out or after. Together they have a new meaning: look means use your eyes, but look after means take care of.\n\nThere are three types to know. First, some have no object: “The car broke down.” “I grew up in Termez.” Second, some have an object that can go in the middle or at the end: “Turn off the TV” or “Turn the TV off.” But if the object is it, them, me, him, her or us, it must go in the middle: “Turn it off”, never “Turn off it”. Third, some never separate, even with a pronoun: “look after him”, “look for them”, “get on it”.\n\nHow do you know which type a verb is? A dictionary shows it: “turn sth off” can separate, but “look after sb” cannot. Learn the verb with it in the right place: turn it off, put it on, look for it.\n\nIn Russian, the small word is a prefix fixed to the verb (выключить), and in Uzbek there is one verb (o‘chirmoq). So learners forget the second part: “I grew in a small town” means something strange, as if you were a plant. Say “I grew up in a small town.”",
+    "contrast_text": "“Put on your coat” and “Put your coat on” are both right. With a pronoun, only “Put it on” is right.",
+    "common_error_pattern": "Putting a pronoun at the end (“turn off it”) or dropping the small word (“I pick my son from school”). Russian prefixes and Uzbek verbs keep the whole meaning in one word. In English, the small word carries half of it: pick him up.",
+    "tags": [
+      "B1",
+      "phrasal verbs",
+      "word order",
+      "pronouns"
+    ],
+    "examples": [
+      {
+        "bad": "The light is on. Turn off it.",
+        "good": "The light is on. Turn it off."
+      },
+      {
+        "bad": "I'm looking my glasses for.",
+        "good": "I'm looking for my glasses."
+      },
+      {
+        "bad": "He grew in a village.",
+        "good": "He grew up in a village."
+      },
+      {
+        "bad": "Can you look him after for an hour?",
+        "good": "Can you look after him for an hour?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 450
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Loud music",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I'm trying to sleep. Please turn the music ___. (down / up)",
+      "accepted_answers": [
+        "down"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Babysitting",
+      "instructions": "Choose the right word.",
+      "prompt_text": "My parents are out, so I need to look ___ my little brother until they come back. (up / for / after)",
+      "accepted_answers": [
+        "after"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the motorway",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Our car broke ___ on the motorway, and we waited two hours for help. (down / off / up)",
+      "accepted_answers": [
+        "down"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the bank",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Could you fill ___ this form, please? (on / in / at)",
+      "accepted_answers": [
+        "in"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Muddy shoes",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Your shoes are dirty. Please ___. (take off them / take them off)",
+      "accepted_answers": [
+        "take them off"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lost keys",
+      "instructions": "Choose the right words.",
+      "prompt_text": "I've lost my keys. Can you help me ___? (look them for / look for them)",
+      "accepted_answers": [
+        "look for them"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A strange word",
+      "instructions": "Write one word.",
+      "prompt_text": "I don't know this word. I'll look it ___ in a dictionary.",
+      "accepted_answers": [
+        "up"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Nobody is watching",
+      "instructions": "Find the mistake in the second sentence. Write both sentences.",
+      "prompt_text": "The TV is on. Can you turn off it?",
+      "accepted_answers": [
+        "The TV is on. Can you turn it off?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "My childhood",
+      "instructions": "One small word is missing. Write the whole sentence.",
+      "prompt_text": "She grew in a small village.",
+      "accepted_answers": [
+        "She grew up in a small village."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Nearly at the top",
+      "instructions": "One small word is missing. Write both sentences.",
+      "prompt_text": "Don't give! You're nearly there.",
+      "accepted_answers": [
+        "Don't give up! You're nearly there.",
+        "Don't give up! You are nearly there."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A bad night",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "up / me / woke / at four / a loud noise",
+      "accepted_answers": [
+        "A loud noise woke me up at four.",
+        "At four a loud noise woke me up."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Cold outside",
+      "instructions": "Write the sentence again. Use a pronoun in place of the words in CAPITAL LETTERS.",
+      "prompt_text": "Put on YOUR COAT.",
+      "accepted_answers": [
+        "Put it on."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A day with two children",
+      "instructions": "Write the sentence again. Use a pronoun in place of the words in CAPITAL LETTERS.",
+      "prompt_text": "We looked after THE CHILDREN all day.",
+      "accepted_answers": [
+        "We looked after them all day."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A late flight",
+      "instructions": "Your friend's plane lands at midnight. Offer to meet your friend by car. Start with “I'll” and use the phrasal verb in brackets.",
+      "prompt_text": "(pick up / you / at the airport)",
+      "accepted_answers": [
+        "I'll pick you up at the airport.",
+        "I'll pick you up at the airport at midnight.",
+        "I'll pick you up from the airport.",
+        "I'll pick you up from the airport at midnight.",
+        "I will pick you up at the airport.",
+        "I will pick you up at the airport at midnight.",
+        "I will pick you up from the airport.",
+        "I will pick you up from the airport at midnight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.phrasal-verbs"
+    }
+  ]
+}

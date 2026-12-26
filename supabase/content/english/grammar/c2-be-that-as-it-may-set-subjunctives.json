@@ -1,0 +1,182 @@
+{
+  "item": {
+    "title": "Be that as it may, come what may, far be it from me",
+    "explanation_text": "A small group of fixed expressions preserves an old use of the subjunctive. You cannot build new ones freely, but an educated reader meets them often and a precise writer can use one with effect.\n\nBe that as it may accepts or sets aside the previous point and moves on: “He says he forgot. Be that as it may, the fee is still due.” It equals a formal “even so”. Come what may means “whatever happens” and usually strengthens a promise: “We will be there, come what may.” Far be it from me to + verb politely denies that you have the right to do something, often just before you do it: “Far be it from me to criticise, but the soup is cold.” Suffice it to say (that), or simply suffice to say, announces that you will give only the essential point and hints at details left out. So be it accepts an unwelcome result.\n\nIf need be means “if it is necessary” and is neutral enough for conversation. As it were apologises for an unusual or figurative word: “She became, as it were, the memory of the firm.” Heaven forbid (that) expresses strong unwillingness to see something happen.\n\nThese phrases differ in tone. In a short email, be that as it may sounds stiff or even cold, and far be it from me is easily heard as irony. One in a page is plenty.",
+    "contrast_text": "“Be that as it may” reacts to something already said, so it needs a preceding statement. “Come what may” looks forward to unknown events. “If need be” names a condition. Compare: “We will walk, come what may” (nothing will stop us) and “We will walk, if need be” (only if we must).",
+    "common_error_pattern": "Learners who meet these phrases by ear modernise them: “being that as it may”, “come what will may”, “far it be from me”. Apart from small variants such as suffice to say, the wording is frozen. The Russian будь что будет corresponds to come what may, and будь по-вашему roughly to so be it.",
+    "tags": [
+      "c2",
+      "formulaic-subjunctive",
+      "set-phrases",
+      "register"
+    ],
+    "examples": [
+      {
+        "bad": "He is young. Being that as it may, he signed the contract.",
+        "good": "He is young. Be that as it may, he signed the contract."
+      },
+      {
+        "bad": "Far it be from me to interfere, but the pan is on fire.",
+        "good": "Far be it from me to interfere, but the pan is on fire."
+      },
+      {
+        "bad": "I’ll finish this race, be that as it may.",
+        "good": "I’ll finish this race, come what may."
+      },
+      {
+        "bad": "We can sleep in the car if need is.",
+        "good": "We can sleep in the car if need be."
+      }
+    ],
+    "slug": "c2-be-that-as-it-may-set-subjunctives",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 430,
+    "focus_area": "formulaic-subjunctive"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A promise to a friend",
+      "instructions": "Choose “come what may” or “be that as it may”.",
+      "prompt_text": "I’ll be at your graduation in July, ___.",
+      "accepted_answers": [
+        "come what may"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The fee is still due",
+      "instructions": "Choose “come what may” or “be that as it may”.",
+      "prompt_text": "You say that nobody showed you the notice. ___, the deposit cannot be returned.",
+      "accepted_answers": [
+        "be that as it may"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One word is missing",
+      "instructions": "Complete the fixed expression with one word.",
+      "prompt_text": "We can finish the painting by candlelight, if need ___.",
+      "accepted_answers": [
+        "be"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A polite denial",
+      "instructions": "Complete the fixed expression with three words.",
+      "prompt_text": "Far ___ me to give advice to a champion, but your left shoe is untied.",
+      "accepted_answers": [
+        "be it from"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Leaving out the details",
+      "instructions": "Complete the fixed expression with one word beginning with “s”.",
+      "prompt_text": "I won’t describe the whole evening. ___ it to say that the cake never reached the table.",
+      "accepted_answers": [
+        "suffice"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A phrase from memory",
+      "instructions": "One word in the fixed expression is wrong. Correct it.",
+      "prompt_text": "She became, as it was, the conscience of the orchestra.",
+      "accepted_answers": [
+        "She became, as it were, the conscience of the orchestra."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Accepting a hard result",
+      "instructions": "The fixed expression in the second sentence is in the wrong order. Correct it and write only that sentence.",
+      "prompt_text": "They want to leave the league. Be so it.",
+      "accepted_answers": [
+        "So be it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Even so, but colder",
+      "instructions": "Rewrite the second sentence, replacing “Even so” with a more formal fixed expression of five words that begins with “Be”. Write only the second sentence.",
+      "prompt_text": "The delay was not your fault. Even so, the contract sets a deadline.",
+      "accepted_answers": [
+        "Be that as it may, the contract sets a deadline."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Whatever happens",
+      "instructions": "Rewrite the sentence, replacing “whatever happens” with a fixed expression of three words.",
+      "prompt_text": "The bakery opens at six every morning, whatever happens.",
+      "accepted_answers": [
+        "The bakery opens at six every morning, come what may."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Only if we have to",
+      "instructions": "Rewrite the sentence, replacing “if it is necessary” with a fixed expression of three words.",
+      "prompt_text": "The team can share one microscope if it is necessary.",
+      "accepted_answers": [
+        "The team can share one microscope if need be."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A cautious critic",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "to judge, / looks upside down / from me / but the painting / Far be it",
+      "accepted_answers": [
+        "Far be it from me to judge, but the painting looks upside down."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A letter from an old lawyer",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “be that as it may”, “if need be” or “suffice it to say”, using each once and changing nothing else.",
+      "prompt_text": "I shall not list every fault in the lease; (…) that it runs to three pages. The owner tells me that he wrote it in a hurry. (…), he signed it. I can visit your office again (…), though a telephone call may be enough.",
+      "accepted_answers": [
+        "I shall not list every fault in the lease; suffice it to say that it runs to three pages. The owner tells me that he wrote it in a hurry. Be that as it may, he signed it. I can visit your office again if need be, though a telephone call may be enough."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Too old-fashioned for a text message",
+      "instructions": "Rewrite the message in a plain conversational style. Replace the three fixed expressions with “even so”, “if necessary” and “whatever happens”, choosing the right one for each place.",
+      "prompt_text": "I know you’re tired. Be that as it may, we have to pack tonight. I’ll do your bag as well if need be. We’re leaving at five, come what may.",
+      "accepted_answers": [
+        "I know you’re tired. Even so, we have to pack tonight. I’ll do your bag as well if necessary. We’re leaving at five, whatever happens."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.formulaic-subjunctive"
+    }
+  ]
+}

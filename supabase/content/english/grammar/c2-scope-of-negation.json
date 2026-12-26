@@ -1,0 +1,203 @@
+{
+  "item": {
+    "title": "Not all, not necessarily, not uncommon: what the negative covers",
+    "explanation_text": "A negative word affects a certain part of its sentence, called its scope. Small changes of position change what is denied.\n\n“All the windows are not open” is ambiguous: it may mean that none are open or that some are shut. Careful writers say “Not all the windows are open” or “None of the windows are open.” The same applies to every, both and always. “Both keys don’t work” is unclear; “Neither key works” and “Only one of the keys works” are not. Not necessarily and not always deny only the certainty: “Expensive tools are not necessarily better.”\n\nWith because, the reach of not needs care. “He didn’t resign because he was tired” may mean that he stayed, or that he resigned for another reason. Rewrite it: “He resigned, but not because he was tired.”\n\nAfter think, believe, expect and suppose, English normally moves the negative to the first verb: “I don’t think she knows” rather than “I think she doesn’t know”, which is possible but marked. With hope, it stays in place: “I hope she doesn’t know.”\n\nNot + a negative adjective is a cautious positive: “not uncommon” means fairly common, “not without risk” means that there is some risk. It is useful once and tiring when repeated. Notice finally cannot be overestimated and cannot be underestimated. The first says that something is extremely important; the second is logically the opposite, though many people use it carelessly.",
+    "contrast_text": "“She deliberately didn’t answer” means that her silence was a decision. “She didn’t answer deliberately” may mean that she answered by accident. “Not one of them answered” leaves no exceptions, while “not all of them answered” means that some did.",
+    "common_error_pattern": "Russian все не and Uzbek hammasi … emas can be read in two ways as well, so the ambiguity is carried over unnoticed. Double negatives are regular in both languages (никто не, hech kim … -madi) but not in standard English: “Nobody didn’t come” must be Nobody came.",
+    "tags": [
+      "c2",
+      "negation",
+      "scope",
+      "precision"
+    ],
+    "examples": [
+      {
+        "bad": "All my cousins don’t eat meat. (The writer means that some do.)",
+        "good": "Not all my cousins eat meat."
+      },
+      {
+        "bad": "Both answers aren’t correct. (The writer means zero correct answers.)",
+        "good": "Neither answer is correct."
+      },
+      {
+        "bad": "Nobody didn’t tell us about the strike.",
+        "good": "Nobody told us about the strike."
+      },
+      {
+        "bad": "I don’t hope it rains tomorrow.",
+        "good": "I hope it doesn’t rain tomorrow."
+      }
+    ],
+    "slug": "c2-scope-of-negation",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 550,
+    "focus_area": "negation-scope"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Some do, some don’t",
+      "instructions": "Choose “not all” or “none of”.",
+      "prompt_text": "___ the paintings are for sale: the three by the door belong to the owner’s daughter.",
+      "accepted_answers": [
+        "not all"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two keys, no luck",
+      "instructions": "Write one word that means “not the first and not the second”.",
+      "prompt_text": "I tried both keys, but ___ of them opened the cellar.",
+      "accepted_answers": [
+        "neither"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A cautious positive",
+      "instructions": "Choose “common” or “uncommon”. The writer wants to say that it happens fairly often.",
+      "prompt_text": "It is not ___ for guests at this hotel to stay all winter.",
+      "accepted_answers": [
+        "uncommon"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Too much praise is impossible",
+      "instructions": "Choose “overestimated” or “underestimated”. Think about the logic: the writer means that her influence was enormous.",
+      "prompt_text": "Her influence on young designers cannot be ___; every one of them began by copying her.",
+      "accepted_answers": [
+        "overestimated"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Certainty denied",
+      "instructions": "Complete the sentence with an adverb formed from “necessary”.",
+      "prompt_text": "A longer guarantee does not ___ mean a better machine.",
+      "accepted_answers": [
+        "necessarily"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two negatives",
+      "instructions": "The sentence should mean that zero people complained. Correct it by changing the verb phrase only.",
+      "prompt_text": "Nobody didn’t complain about the cold soup.",
+      "accepted_answers": [
+        "Nobody complained about the cold soup."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The place of not",
+      "instructions": "In this kind of sentence English normally puts the negative in the first clause. Move it to the verb “think” and make the other verb positive.",
+      "prompt_text": "I think this bridge isn’t safe for lorries.",
+      "accepted_answers": [
+        "I don’t think that this bridge is safe for lorries.",
+        "I don’t think this bridge is safe for lorries.",
+        "I do not think that this bridge is safe for lorries.",
+        "I do not think this bridge is safe for lorries."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Remove the ambiguity",
+      "instructions": "Some of the trains stop at the village and some do not. Rewrite the sentence so that this is the only possible meaning. Begin with “Not all”.",
+      "prompt_text": "All the trains don’t stop at the village.",
+      "accepted_answers": [
+        "Not all of the trains stop at the village.",
+        "Not all the trains stop at the village."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The reason, not the action",
+      "instructions": "The singer did leave the band. Rewrite the sentence so that only the reason is denied. Begin with “The singer left the band, but not”.",
+      "prompt_text": "The singer didn’t leave the band because of money.",
+      "accepted_answers": [
+        "The singer left the band, but not because of money."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Risk in formal English",
+      "instructions": "Rewrite the sentence with “not without” and the noun “risk”. Begin with “The crossing”.",
+      "prompt_text": "The crossing is somewhat risky.",
+      "accepted_answers": [
+        "The crossing is not without risk.",
+        "The crossing isn’t without risk.",
+        "The crossing is not without risks.",
+        "The crossing isn’t without risks.",
+        "The crossing is not without its risks.",
+        "The crossing isn’t without its risks.",
+        "The crossing is not without some risk.",
+        "The crossing isn’t without some risk."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Zero exceptions",
+      "instructions": "Make a sentence that allows no exceptions. Use all the tiles and begin with “Not one”.",
+      "prompt_text": "remembered / the visitors / of / Not one / the guide’s name",
+      "accepted_answers": [
+        "Not one of the visitors remembered the guide’s name."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A report on a survey",
+      "instructions": "Rewrite the whole passage. The facts are in brackets: use them to replace the unclear first words of each sentence with “None of the”, “Not all the” or “Neither”, then leave out the brackets. Make each verb positive.",
+      "prompt_text": "All the shops do not accept cards (some do). Both museums do not open on Mondays (zero open). All the kiosks do not sell stamps (zero sell them).",
+      "accepted_answers": [
+        "Not all the shops accept cards. Neither museum opens on Mondays. None of the kiosks sell stamps.",
+        "Not all the shops accept cards. Neither museum opens on Mondays. None of the kiosks sells stamps.",
+        "Not all the shops accept cards. Neither museum is open on Mondays. None of the kiosks sell stamps.",
+        "Not all the shops accept cards. Neither museum is open on Mondays. None of the kiosks sells stamps."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An honest product review",
+      "instructions": "Rewrite the passage, making three changes. Move the negative in the first sentence to “think”. Replace “fairly common” with “not uncommon”. Replace “is no guarantee of” with “does not guarantee”.",
+      "prompt_text": "I think these boots aren’t waterproof. Leaks are fairly common after a month. A high price is no guarantee of dry feet.",
+      "accepted_answers": [
+        "I don’t think that these boots are waterproof. Leaks are not uncommon after a month. A high price does not guarantee dry feet.",
+        "I don’t think that these boots are waterproof. Leaks are not uncommon after a month. A high price doesn’t guarantee dry feet.",
+        "I don’t think these boots are waterproof. Leaks are not uncommon after a month. A high price does not guarantee dry feet.",
+        "I don’t think these boots are waterproof. Leaks are not uncommon after a month. A high price doesn’t guarantee dry feet.",
+        "I do not think that these boots are waterproof. Leaks are not uncommon after a month. A high price does not guarantee dry feet.",
+        "I do not think that these boots are waterproof. Leaks are not uncommon after a month. A high price doesn’t guarantee dry feet.",
+        "I do not think these boots are waterproof. Leaks are not uncommon after a month. A high price does not guarantee dry feet.",
+        "I do not think these boots are waterproof. Leaks are not uncommon after a month. A high price doesn’t guarantee dry feet."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.negation-scope"
+    }
+  ]
+}

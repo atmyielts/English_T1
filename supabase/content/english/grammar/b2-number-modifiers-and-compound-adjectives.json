@@ -1,0 +1,199 @@
+{
+  "item": {
+    "title": "A ten-minute break and a well-known singer",
+    "explanation_text": "When a number and a noun stand together before another noun, they form one adjective, and adjectives in English have no plural. So a break that lasts ten minutes is a ten-minute break, a girl who is six years old is a six-year-old girl, and a building with nine floors is a nine-storey building. Writers join the parts with hyphens in front of the noun. After the verb, use the ordinary plural and no hyphen: “The break is ten minutes long”, “She is six years old.” As a noun, “a six-year-old” is also possible, with a plural: “a class of six-year-olds”.\n\nTime expressions have a second pattern with an apostrophe: “ten minutes’ rest”, “a week’s holiday”. It has no article for the plural, and it usually goes with uncountable nouns or nouns such as walk, delay and notice.\n\nThe words hundred, thousand and million stay singular after a number: “three hundred seats”. They take -s and of only when no exact number is given: “hundreds of seats”.\n\nOther compound adjectives use participles. Well-known, handmade and sun-dried have a past participle and a passive meaning; hard-working and time-saving have an -ing form and an active meaning. A third type ends in -ed and describes a feature: a blue-eyed cat, a long-sleeved shirt, an open-minded judge.",
+    "contrast_text": "“A two-hour film” and “two hours of film” measure different things: the first is one film with its length, the second is an amount of material. “A five-year-old bridge” gives the age of a bridge, while “a five-year plan” gives the length of a plan.",
+    "common_error_pattern": "Russian has one form before a noun and another after a number (десятиминутный, but десять минут), and in Uzbek the noun does not change after a number (o‘n daqiqa). Learners therefore mix the two English forms and add -s: “a ten-minutes break”, “a six-years-old girl”. The opposite slip is losing -s after the verb: “She is six year old.” Watch million too: two million, never “two millions people”.",
+    "tags": [
+      "b2",
+      "compound-adjectives",
+      "numbers",
+      "noun-modifiers"
+    ],
+    "examples": [
+      {
+        "bad": "We had a ten-minutes break.",
+        "good": "We had a ten-minute break."
+      },
+      {
+        "bad": "Her brother is seven-year-old.",
+        "good": "Her brother is seven years old."
+      },
+      {
+        "bad": "More than two millions people live there.",
+        "good": "More than two million people live there."
+      },
+      {
+        "bad": "He carried a twenty-kilos bag up the stairs.",
+        "good": "He carried a twenty-kilo bag up the stairs."
+      },
+      {
+        "bad": "She adopted a green-eye cat.",
+        "good": "She adopted a green-eyed cat."
+      }
+    ],
+    "slug": "b2-number-modifiers-and-compound-adjectives",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 520,
+    "focus_area": "compound-modifiers"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Between two lessons",
+      "instructions": "Complete the phrase with the words in brackets in the correct form.",
+      "prompt_text": "There is a ___ break after the second lesson. (fifteen, minute)",
+      "accepted_answers": [
+        "fifteen-minute",
+        "15-minute"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A tall order",
+      "instructions": "Complete the sentence with the words in brackets in the correct form.",
+      "prompt_text": "The crane is seventy ___ tall. (metre)",
+      "accepted_answers": [
+        "metres",
+        "meters"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Seats in the stadium",
+      "instructions": "Choose “thousand”, “thousands” or “thousands of”.",
+      "prompt_text": "The new arena has twelve ___ seats.",
+      "accepted_answers": [
+        "thousand"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Letters from listeners",
+      "instructions": "Choose “hundred”, “hundreds” or “hundreds of”.",
+      "prompt_text": "The radio station received ___ messages about the lost parrot.",
+      "accepted_answers": [
+        "hundreds of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A cat on a poster",
+      "instructions": "Complete the description with one compound adjective made from “long” and “tail”.",
+      "prompt_text": "Have you seen a ___ grey cat near the market?",
+      "accepted_answers": [
+        "long-tailed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Birthday boy",
+      "instructions": "One word is in the wrong form. Correct it and keep the other words.",
+      "prompt_text": "A nine-years-old boy won the spelling contest.",
+      "accepted_answers": [
+        "A nine-year-old boy won the spelling contest."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The age of a bridge",
+      "instructions": "One word is in the wrong form. Correct it and keep the other words.",
+      "prompt_text": "The wooden bridge is eighty year old.",
+      "accepted_answers": [
+        "The wooden bridge is eighty years old."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One adjective before the noun",
+      "instructions": "Rewrite the sentence. Begin with “She gave” and put the length of the speech before the noun “speech”.",
+      "prompt_text": "She gave a speech that lasted three minutes.",
+      "accepted_answers": [
+        "She gave a three-minute speech.",
+        "She gave a 3-minute speech."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A building in a new district",
+      "instructions": "Rewrite the sentence. Begin with “They live in” and put the number of floors before the noun. Use the word “storey” or “story”.",
+      "prompt_text": "They live in a building that has sixteen storeys.",
+      "accepted_answers": [
+        "They live in a sixteen-storey building.",
+        "They live in a sixteen-story building.",
+        "They live in a sixteen-storeyed building.",
+        "They live in a 16-storey building.",
+        "They live in a 16-story building.",
+        "They live in a 16-storeyed building."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Made by whom?",
+      "instructions": "Replace the words after “carpet” with one compound adjective that begins with “hand” and keeps the idea of weaving. Put it before the noun.",
+      "prompt_text": "We bought a carpet that was woven by hand.",
+      "accepted_answers": [
+        "We bought a hand-woven carpet.",
+        "We bought a handwoven carpet."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Notice before leaving",
+      "instructions": "Make one sentence from all the tiles. Look at the apostrophe.",
+      "prompt_text": "months’ / give / two / must / Tenants / notice",
+      "accepted_answers": [
+        "Tenants must give two months’ notice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An advert for a flat",
+      "instructions": "Rewrite the whole advert. Turn each description in brackets into one adjective made with a number and put it in the place of the brackets.",
+      "prompt_text": "A (with two rooms) flat is free from May. It is a (that takes five minutes) walk from the metro, and we ask for a (that lasts one year) contract.",
+      "accepted_answers": [
+        "A two-room flat is free from May. It is a five-minute walk from the metro, and we ask for a one-year contract.",
+        "A two-room flat is free from May. It’s a five-minute walk from the metro, and we ask for a one-year contract.",
+        "A two-roomed flat is free from May. It is a five-minute walk from the metro, and we ask for a one-year contract.",
+        "A two-roomed flat is free from May. It’s a five-minute walk from the metro, and we ask for a one-year contract."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A school newspaper",
+      "instructions": "Four words are in the wrong form. Rewrite the whole passage, correcting only those words.",
+      "prompt_text": "Two hundreds runners took part in the five-kilometres race. The winner, a sixteen-years-old girl, had trained for ten month.",
+      "accepted_answers": [
+        "Two hundred runners took part in the five-kilometre race. The winner, a sixteen-year-old girl, had trained for ten months.",
+        "Two hundred runners took part in the five-kilometer race. The winner, a sixteen-year-old girl, had trained for ten months."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.compound-modifiers"
+    }
+  ]
+}

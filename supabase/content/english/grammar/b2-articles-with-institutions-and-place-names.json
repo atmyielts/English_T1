@@ -1,0 +1,190 @@
+{
+  "item": {
+    "title": "Articles with places: at school, the Hilton, Lake Issyk-Kul",
+    "explanation_text": "Some buildings have a purpose, and English drops the article when somebody is there for that purpose. A pupil is at school; a parent who comes to fix a window is at the school. The same contrast works with prison, university, college and, in British English, hospital. American English says in the hospital for a patient too. Bed, home and work follow a similar pattern: go to bed, at home, at work. Office, bank, cinema and shop always need an article.\n\nNames of places fall into groups. Use no article with most countries, cities, streets, single mountains and single lakes: Kazakhstan, Lisbon, Navoi Street, Mount Elbrus, Lake Issyk-Kul. Use the with rivers, seas, oceans, deserts, mountain ranges and groups of islands: the Zarafshan, the Caspian Sea, the Kyzylkum Desert, the Alps, the Maldives. Countries whose names contain a common noun such as kingdom, states or republic also take the, and so do plural names: the United Kingdom, the Netherlands.\n\nHotels, theatres, museums and cinemas usually take the: the Hilton, the British Museum. Names that begin with a town normally have no article when they refer to its station, airport or university: Samarkand Station, Tashkent Airport, Oxford University. If the name has of, use the: the University of Oxford. Maps and official names contain exceptions, so check unfamiliar ones.",
+    "contrast_text": "“My brother is in prison” suggests that he is a prisoner. “My brother is in the prison” means that he is inside the building, perhaps as a visitor or an electrician.",
+    "common_error_pattern": "Because Uzbek and Russian names take no article, learners write “Caspian Sea” and “Netherlands” without the, or overcorrect with “the Lake Baikal” and “the Mount Everest”. The type of place decides: rivers, seas, deserts and ranges take the; single lakes and single mountains do not.",
+    "tags": [
+      "b2",
+      "articles",
+      "place-names",
+      "institutions"
+    ],
+    "examples": [
+      {
+        "bad": "We swam in the Lake Issyk-Kul in July.",
+        "good": "We swam in Lake Issyk-Kul in July."
+      },
+      {
+        "bad": "He crossed Kyzylkum Desert by motorbike.",
+        "good": "He crossed the Kyzylkum Desert by motorbike."
+      },
+      {
+        "bad": "The electrician was at school to repair the lights.",
+        "good": "The electrician was at the school to repair the lights."
+      },
+      {
+        "bad": "She studied law at University of Leeds.",
+        "good": "She studied law at the University of Leeds."
+      },
+      {
+        "bad": "I was too tired to read, so I went to the bed.",
+        "good": "I was too tired to read, so I went to bed."
+      }
+    ],
+    "slug": "b2-articles-with-institutions-and-place-names",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 450,
+    "focus_area": "articles-places-institutions"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Leaving for lessons",
+      "instructions": "Choose “school” or “the school”.",
+      "prompt_text": "Asal is only six, but she already walks to ___ with her older cousins every morning.",
+      "accepted_answers": [
+        "school"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The plumber’s visit",
+      "instructions": "Choose “university” or “the university”.",
+      "prompt_text": "A plumber spent all day at ___ because the pipes in the main building had burst.",
+      "accepted_answers": [
+        "the university"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Holiday photos",
+      "instructions": "Choose “Alps” or “the Alps”.",
+      "prompt_text": "They spent a week hiking in ___ and slept in mountain huts.",
+      "accepted_answers": [
+        "the Alps"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A cold swim",
+      "instructions": "Choose “Lake Baikal” or “the Lake Baikal”.",
+      "prompt_text": "The water in ___ was so clear that we could see the stones far below us.",
+      "accepted_answers": [
+        "Lake Baikal"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A job transfer",
+      "instructions": "Choose “Netherlands” or “the Netherlands”.",
+      "prompt_text": "My cousin’s company is moving her from Dubai to ___ in spring.",
+      "accepted_answers": [
+        "the Netherlands"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A river on the map",
+      "instructions": "One article is missing. Rewrite the sentence with it.",
+      "prompt_text": "Zarafshan flows past Samarkand and Navoi.",
+      "accepted_answers": [
+        "The Zarafshan flows past Samarkand and Navoi."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Meeting a cousin",
+      "instructions": "One article should not be there. Rewrite the sentence without it.",
+      "prompt_text": "I’ll meet you outside the Samarkand Station at nine.",
+      "accepted_answers": [
+        "I’ll meet you outside Samarkand Station at nine.",
+        "I will meet you outside Samarkand Station at nine."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A climbing plan",
+      "instructions": "One article should not be there and one is missing. Rewrite the sentence.",
+      "prompt_text": "Before they try the Mount Elbrus, they will train in Pamirs.",
+      "accepted_answers": [
+        "Before they try Mount Elbrus, they will train in the Pamirs.",
+        "Before they try Mount Elbrus, they’ll train in the Pamirs."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The other name of the university",
+      "instructions": "Rewrite the sentence with the form of the name that uses “of”. Keep all the other words.",
+      "prompt_text": "Her brother teaches physics at Oxford University.",
+      "accepted_answers": [
+        "Her brother teaches physics at the University of Oxford."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Why he is there",
+      "instructions": "Rewrite the second sentence of the message, putting “the college” or “college” in the place of “there”. The man is not a student. Write only that sentence.",
+      "prompt_text": "Farrukh repairs lifts. He is there until four today.",
+      "accepted_answers": [
+        "He is at the college until four today.",
+        "He’s at the college until four today."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Directions to a hotel",
+      "instructions": "Make one sentence from all the tiles. Begin with “The Grand Hotel”.",
+      "prompt_text": "Navoi Street / is on / near / The Grand Hotel / the opera house",
+      "accepted_answers": [
+        "The Grand Hotel is on Navoi Street near the opera house.",
+        "The Grand Hotel near the opera house is on Navoi Street."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A postcard",
+      "instructions": "Rewrite the whole passage, adding “the” in the three places where it is missing. Change nothing else.",
+      "prompt_text": "We flew over Caspian Sea at night. On Tuesday we saw British Museum, and tomorrow we leave United Kingdom for Lisbon.",
+      "accepted_answers": [
+        "We flew over the Caspian Sea at night. On Tuesday we saw the British Museum, and tomorrow we leave the United Kingdom for Lisbon."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A travel blog",
+      "instructions": "Rewrite the whole passage, removing “the” in the three places where it is wrong. Change nothing else.",
+      "prompt_text": "The bus dropped us at the Tashkent Airport before sunrise. By noon we were on the Istiklal Street in the Istanbul, looking for the cinema where our friends work.",
+      "accepted_answers": [
+        "The bus dropped us at Tashkent Airport before sunrise. By noon we were on Istiklal Street in Istanbul, looking for the cinema where our friends work."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-places-institutions"
+    }
+  ]
+}

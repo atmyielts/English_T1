@@ -1,0 +1,207 @@
+{
+  "item": {
+    "slug": "b1-reporting-statements",
+    "title": "She said she was busy: reporting what people say",
+    "level": "B1",
+    "focus_area": "reported-statements",
+    "explanation_text": "When you report someone's words later, the verb usually moves one step back in time. “I'm busy” becomes: She said she was busy. “I work here” becomes: He said he worked there. “I've finished” becomes: She said she had finished. The past simple also changes to had and a participle: “I lost my key” becomes: She said she had lost her key. “I'll call” and “I can help” become: He said he would call and he could help.\n\nThe other words change too, because you are now the speaker and it is a different time or place: I becomes he or she, my becomes his or her, here becomes there, and tomorrow becomes the next day.\n\nUse told with a person: “He told me that…” Use said without a person: “He said that…” You can leave out that after both.\n\nYou do not have to change the verb if the words are still true now: “She said she lives in Navoi.” But the change is never wrong, so it is the safe choice in a story or an exam.\n\nIn Russian and in Uzbek, the verb inside the report does not move back: “Он сказал, что он занят”, U “Bandman”, dedi. So learners say “He said that he is busy” about last week, and an English listener thinks he is busy at this moment.",
+    "contrast_text": "“She said she was tired” has no listener in it. “She told me she was tired” names the listener. Said me and told that are both wrong.",
+    "common_error_pattern": "Keeping the present verb for a past conversation (“Yesterday he said he is ill”), as Russian and Uzbek do, or mixing up the verbs (“She said me”). Move the verb one step back, and use told only when you name the listener.",
+    "tags": [
+      "B1",
+      "reported speech",
+      "say and tell",
+      "tenses"
+    ],
+    "examples": [
+      {
+        "bad": "He said me that he was ill.",
+        "good": "He told me that he was ill."
+      },
+      {
+        "bad": "She told that the bus was late.",
+        "good": "She said that the bus was late."
+      },
+      {
+        "bad": "Last week he said he will help me.",
+        "good": "Last week he said he would help me."
+      },
+      {
+        "bad": "Ali said, he can't come yesterday.",
+        "good": "Ali said he couldn't come yesterday."
+      }
+    ],
+    "status": "published",
+    "sort_order": 430
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A closed shop",
+      "instructions": "Choose the right word.",
+      "prompt_text": "She ___ me that the shop was closed. (said / told)",
+      "accepted_answers": [
+        "told"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A dinner guest",
+      "instructions": "Choose the right word.",
+      "prompt_text": "He ___ that he didn't eat meat. (said / told)",
+      "accepted_answers": [
+        "said"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After work",
+      "instructions": "Report the words. Move the verb one step back in time.",
+      "prompt_text": "“I'm tired.” → Yesterday he said he ___ tired.",
+      "accepted_answers": [
+        "was"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the pool",
+      "instructions": "Report the words. Move the verb one step back in time.",
+      "prompt_text": "“I can swim two kilometres.” → Nigora said she ___ swim two kilometres.",
+      "accepted_answers": [
+        "could"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Waiting for a call",
+      "instructions": "Report the words. Move the verb one step back in time.",
+      "prompt_text": "“We will call you.” → They said they ___ call me, but the phone never rang.",
+      "accepted_answers": [
+        "would",
+        "'d"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Whose key?",
+      "instructions": "Report the words. Write one word.",
+      "prompt_text": "“I've lost my key.” → Bek said he had lost ___ key.",
+      "accepted_answers": [
+        "his"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two weeks ago",
+      "instructions": "Report the words. Which time words do we use now?",
+      "prompt_text": "“I'm leaving tomorrow.” → Two weeks ago she said she was leaving the ___ day.",
+      "accepted_answers": [
+        "next",
+        "following"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Ill at home",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "She said me that she was ill.",
+      "accepted_answers": [
+        "She told me that she was ill.",
+        "She told me she was ill.",
+        "She said that she was ill.",
+        "She said she was ill.",
+        "She said to me that she was ill.",
+        "She said to me she was ill."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too busy",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "He told that he was busy.",
+      "accepted_answers": [
+        "He said that he was busy.",
+        "He said he was busy.",
+        "He told me that he was busy.",
+        "He told me he was busy.",
+        "He told us that he was busy.",
+        "He told us he was busy.",
+        "He told her that he was busy.",
+        "He told her he was busy.",
+        "He told him that he was busy.",
+        "He told him he was busy.",
+        "He told them that he was busy.",
+        "He told them he was busy."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "News from a friend",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "he / us / told / a new job / had / he",
+      "accepted_answers": [
+        "He told us he had a new job."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At a hotel",
+      "instructions": "Report what Olim said last year. Start with “Olim said”.",
+      "prompt_text": "“I work in a hotel.”",
+      "accepted_answers": [
+        "Olim said that he worked in a hotel.",
+        "Olim said he worked in a hotel."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No car",
+      "instructions": "Report what Sabina said to you last month. Start with “Sabina told”.",
+      "prompt_text": "“I don't have a car.”",
+      "accepted_answers": [
+        "Sabina told me that she didn't have a car.",
+        "Sabina told me that she did not have a car.",
+        "Sabina told me she didn't have a car.",
+        "Sabina told me she did not have a car."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "On the phone an hour ago",
+      "instructions": "Report what your friends said an hour ago. Start with “They said”.",
+      "prompt_text": "“We're waiting for the bus.”",
+      "accepted_answers": [
+        "They said that they were waiting for the bus.",
+        "They said that they were waiting for a bus.",
+        "They said they were waiting for the bus.",
+        "They said they were waiting for a bus."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reported-statements"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "item": {
+    "slug": "b1-too-heavy-to-lift",
+    "title": "Too heavy to lift, old enough to drive",
+    "level": "B1",
+    "focus_area": "too-and-enough-with-infinitive",
+    "explanation_text": "Too and enough often come with to and a verb, and then they explain a result. “The box is too heavy to lift” means it is so heavy that nobody can lift it. “She is old enough to drive” means she has the necessary age, so she can drive.\n\nLook at the order. Too goes before an adjective or adverb: too heavy, too slowly. Enough goes after an adjective or adverb: old enough, fast enough. But enough goes before a noun: enough money, enough chairs. Use for before a noun: enough time for a coffee.\n\nTo say who has the problem, use for and a person: “The box is too heavy for me to lift.” “There wasn't enough light for us to read.”\n\nDo not repeat the object at the end. “This tea is too hot to drink” is complete. “Too hot to drink it” is wrong, because this tea is already the thing you drink.\n\nToo does not mean very. “It's too nice!” sounds like a complaint.\n\nIn Russian, the pattern is “слишком тяжёлый, чтобы его поднять”, with a word for it, so Russian speakers add it in English. In Uzbek, yetarlicha comes before the adjective, so “enough old” feels natural. In English, the adjective comes first: old enough.",
+    "contrast_text": "“The water is very cold, but I'm going to swim” – I can still do it. “The water is too cold to swim in” – I can't do it.",
+    "common_error_pattern": "Repeating the object (“too hot to drink it”), as in Russian “чтобы его выпить”, or putting enough before an adjective (“enough old”), as with Uzbek yetarlicha. Say “too hot to drink” and “old enough”.",
+    "tags": [
+      "B1",
+      "too",
+      "enough",
+      "to + verb"
+    ],
+    "examples": [
+      {
+        "bad": "The bag is too heavy to carry it.",
+        "good": "The bag is too heavy to carry."
+      },
+      {
+        "bad": "He isn't enough tall to play.",
+        "good": "He isn't tall enough to play."
+      },
+      {
+        "bad": "We don't have money enough to eat out.",
+        "good": "We don't have enough money to eat out."
+      },
+      {
+        "bad": "The film is too long that I can't watch it.",
+        "good": "The film is too long for me to watch."
+      }
+    ],
+    "status": "published",
+    "sort_order": 480
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Learning to drive",
+      "instructions": "Choose the right words.",
+      "prompt_text": "She's only fourteen. She isn't ___ to drive. (enough old / old enough)",
+      "accepted_answers": [
+        "old enough"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A kitchen problem",
+      "instructions": "Choose the right words.",
+      "prompt_text": "There isn't ___ to make a cake. (flour enough / enough flour)",
+      "accepted_answers": [
+        "enough flour"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Hot coffee",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Wait a minute. This coffee is too hot ___. (to drink it / to drink)",
+      "accepted_answers": [
+        "to drink"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A hard question",
+      "instructions": "Choose the right word.",
+      "prompt_text": "The question was too difficult ___ the children to answer. (for / to)",
+      "accepted_answers": [
+        "for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Between lessons",
+      "instructions": "Choose the right word.",
+      "prompt_text": "We have ten minutes. Is that enough time ___ a coffee? (to / for)",
+      "accepted_answers": [
+        "for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the lake in May",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "Is the water warm enough ___ in? (swim)",
+      "accepted_answers": [
+        "to swim"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Up the stairs",
+      "instructions": "Write one word.",
+      "prompt_text": "The piano was ___ heavy for two people to carry, so we called two more.",
+      "accepted_answers": [
+        "too"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Salty soup",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "The soup is too salty to eat it.",
+      "accepted_answers": [
+        "The soup is too salty to eat."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The top shelf",
+      "instructions": "Two words are in the wrong order. Write the whole sentence correctly.",
+      "prompt_text": "I'm not enough tall to reach the top shelf.",
+      "accepted_answers": [
+        "I'm not tall enough to reach the top shelf.",
+        "I am not tall enough to reach the top shelf."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Camping",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "small / the tent / carry / is / to / enough",
+      "accepted_answers": [
+        "The tent is small enough to carry."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Before a speech",
+      "instructions": "Join the two sentences. Use too and to.",
+      "prompt_text": "I was very nervous. I couldn't eat.",
+      "accepted_answers": [
+        "I was too nervous to eat."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A fast runner",
+      "instructions": "Join the two sentences. Use enough and to.",
+      "prompt_text": "Akmal is very fast. He can win the race.",
+      "accepted_answers": [
+        "Akmal is fast enough to win the race."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A film for adults",
+      "instructions": "Join the two sentences. Use too, for and to.",
+      "prompt_text": "The film is very long. Small children can't watch it.",
+      "accepted_answers": [
+        "The film is too long for small children to watch."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.too-and-enough-with-infinitive"
+    }
+  ]
+}

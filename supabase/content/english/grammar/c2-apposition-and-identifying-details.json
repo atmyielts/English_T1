@@ -72,10 +72,14 @@
     {
       "drill_type": "fill",
       "title": "State the overnight headcount",
-      "instructions": "The overnight shift has exactly one producer. Fill the gap with a four-letter word beginning with s that means only one.",
+      "instructions": "The overnight shift has exactly one producer. Complete the description with one word that makes this headcount explicit.",
       "prompt_text": "Inez Cruz, the ___ overnight producer, signed off on the homepage.",
       "accepted_answers": [
-        "sole"
+        "sole",
+        "only",
+        "single",
+        "lone",
+        "one"
       ],
       "status": "published",
       "target_skill_key": "grammar.apposition-and-identification"
@@ -108,7 +112,8 @@
       "instructions": "Alex Kim and Suri Patel are the two exhibition designers. Only Suri rebuilt the diagram. Use a supplementary phrase beginning with “one of” after Suri Patel’s name. Keep the action unchanged and use the plural of exhibition designer.",
       "prompt_text": "Suri Patel, both exhibition designers, rebuilt the diagram.",
       "accepted_answers": [
-        "Suri Patel, one of the exhibition designers, rebuilt the diagram."
+        "Suri Patel, one of the exhibition designers, rebuilt the diagram.",
+        "Suri Patel, one of the two exhibition designers, rebuilt the diagram."
       ],
       "status": "published",
       "target_skill_key": "grammar.apposition-and-identification"

@@ -1,0 +1,210 @@
+{
+  "item": {
+    "slug": "a2-offers-with-will-and-shall",
+    "title": "I'll carry that: offers and promises",
+    "level": "A2",
+    "focus_area": "will-for-offers",
+    "explanation_text": "Use I'll when you decide to do something at the moment of speaking. This is how English speakers offer help: “That looks heavy. I'll carry it.” “There's no milk? I'll get some.”\n\nYou can also make an offer with a question: “Shall I open the window?” In American English, people more often say “Should I…?” or “Do you want me to…?”\n\nUse I'll and I won't for promises too: “I'll call you tonight.” “I won't tell anyone.” Won't is short for will not. After will, won't and shall, use the basic verb without to.\n\nDo not use I'll for a plan you already have. If you bought the tickets last week, say “I'm flying to Baku on Friday.”\n\nIn Uzbek, “Yordam beraman” has the same form as a sentence about every day. So learners say “I help you” when they want to offer help now. To an English speaker, “I help you” sounds like a general fact, not an offer. In Russian, the future is one word (помогу), so will is easy to forget as well. Say “I'll help you.”",
+    "contrast_text": "“I'll make dinner” is a decision made now. “I'm making dinner tonight” is a plan the family already knows about.",
+    "common_error_pattern": "Using the present simple to offer or promise (“I help you”, “I call you later”). Uzbek yordam beraman is both present and future, so nothing seems to be missing. In English, add will: “I'll help you”, “I'll call you later.”",
+    "tags": [
+      "A2",
+      "will",
+      "shall",
+      "offers",
+      "promises"
+    ],
+    "examples": [
+      {
+        "bad": "Wait, I open the door for you.",
+        "good": "Wait, I'll open the door for you."
+      },
+      {
+        "bad": "I promise I don't be late.",
+        "good": "I promise I won't be late."
+      },
+      {
+        "bad": "Shall I to call a taxi?",
+        "good": "Shall I call a taxi?"
+      },
+      {
+        "bad": "I will to help you.",
+        "good": "I will help you."
+      }
+    ],
+    "status": "published",
+    "sort_order": 470
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Heavy bag",
+      "instructions": "Choose the right words.",
+      "prompt_text": "That bag looks heavy. ___ it for you. (I'll carry / I carry)",
+      "accepted_answers": [
+        "I'll carry"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The phone is ringing",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Stay there. ___ answer the phone. (I'm / I'll)",
+      "accepted_answers": [
+        "I'll"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A hot room",
+      "instructions": "Choose the right word.",
+      "prompt_text": "It's hot in here. ___ I open the window? (Shall / Will / Do)",
+      "accepted_answers": [
+        "Shall"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A secret",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Don't worry, I ___ tell anyone. It's our secret. (don't / won't)",
+      "accepted_answers": [
+        "won't"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Tickets in the drawer",
+      "instructions": "Choose the right words.",
+      "prompt_text": "We bought our tickets in May. We ___ to Georgia on Friday. (are flying / will fly)",
+      "accepted_answers": [
+        "are flying"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No wallet",
+      "instructions": "Make an offer with will and the verb in brackets.",
+      "prompt_text": "You forgot your wallet? No problem. I ___ for your coffee. (pay)",
+      "accepted_answers": [
+        "'ll pay",
+        "will pay"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Sorry about today",
+      "instructions": "Make a promise with the words in brackets.",
+      "prompt_text": "I'm sorry I'm late. I promise I ___ late tomorrow. (not / be)",
+      "accepted_answers": [
+        "won't be",
+        "'ll not be",
+        "will not be"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A guest at home",
+      "instructions": "The speaker decides this now. Find the mistake and write both sentences correctly.",
+      "prompt_text": "Sit down. I make you some tea.",
+      "accepted_answers": [
+        "Sit down. I'll make you some tea.",
+        "Sit down. I will make you some tea."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "After the concert",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Shall I to call a taxi?",
+      "accepted_answers": [
+        "Shall I call a taxi?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A forgotten birthday",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I promise I don't forget your birthday again.",
+      "accepted_answers": [
+        "I promise I won't forget your birthday again.",
+        "I promise I will not forget your birthday again.",
+        "I promise I'll not forget your birthday again.",
+        "I promise I'll never forget your birthday again.",
+        "I promise I will never forget your birthday again."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A lift to the station",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "I / shall / you / the station / to / drive",
+      "accepted_answers": [
+        "Shall I drive you to the station?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Before a journey",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "I / you / when / home / call / get / I'll",
+      "accepted_answers": [
+        "I'll call you when I get home.",
+        "When I get home, I'll call you."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Grandmother's glasses",
+      "instructions": "Make an offer. Start with “Shall I” and use the words in brackets.",
+      "prompt_text": "Your grandmother can't find her glasses. (look for / them)",
+      "accepted_answers": [
+        "Shall I look for them?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A hard exercise",
+      "instructions": "Your classmate needs you. Make a short offer with will and only the words in brackets.",
+      "prompt_text": "Classmate: “I don't understand this exercise.” (I / help / you)",
+      "accepted_answers": [
+        "I'll help you.",
+        "I'll help you with it.",
+        "I'll help you with this exercise.",
+        "I'll help you with the exercise.",
+        "I will help you.",
+        "I will help you with it.",
+        "I will help you with this exercise.",
+        "I will help you with the exercise."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.will-for-offers"
+    }
+  ]
+}

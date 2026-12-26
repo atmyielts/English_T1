@@ -1,0 +1,196 @@
+{
+  "item": {
+    "slug": "a2-who-called-you",
+    "title": "Who called you? Who did you call?",
+    "level": "A2",
+    "focus_area": "subject-and-object-questions",
+    "explanation_text": "Look at two questions about one phone call. “Who called you?” asks about the person who made the call. “Who did you call?” asks about the person who got the call.\n\nWhen who, what, which or how many asks about the subject (the person or thing that does the action), do not use did. Put the past verb straight after: “Who broke the window?” “What happened?” “How many people came?”\n\nWhen the question asks about anything else, use did and the basic verb: “Who did you meet?” “What did she say?” “Where did they go?” “Why did he leave?”\n\nA quick test: try to answer with a full sentence. If your answer comes first in that sentence, the question has no did. “Who paid?” “Dilnoza paid.” If the answer comes after the verb, you need did: “What did Dilnoza buy?” “Dilnoza bought bread.”\n\nIn Russian (Кто? Кого?) and in Uzbek (Kim? Kimni?), the question word itself changes, so the verb does not have to. In everyday English, who stays the same. Did is the only signal, and leaving it out can turn the question round.",
+    "contrast_text": "“Who helped you?” – “My brother helped me.” “Who did you help?” – “I helped my brother.” The people change places.",
+    "common_error_pattern": "Adding did to a subject question (“What did happen?”), or leaving it out of an object question (“Who you called?”). Russian кто/кого and Uzbek kim/kimni show the difference in the question word. English shows it with did.",
+    "tags": [
+      "A2",
+      "past simple",
+      "questions",
+      "who and what"
+    ],
+    "examples": [
+      {
+        "bad": "Who did break this cup?",
+        "good": "Who broke this cup?"
+      },
+      {
+        "bad": "What did happened?",
+        "good": "What happened?"
+      },
+      {
+        "bad": "Who you met at the station?",
+        "good": "Who did you meet at the station?"
+      },
+      {
+        "bad": "Where did you found it?",
+        "good": "Where did you find it?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 430
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A ball on the carpet",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Who ___ the window? There is a ball on the carpet. (broke / did break)",
+      "accepted_answers": [
+        "broke"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "How was the party?",
+      "instructions": "Choose the right form.",
+      "prompt_text": "How many people ___ to your party? (did come / came)",
+      "accepted_answers": [
+        "came"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a car park",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Where ___ you park the car? (did / were)",
+      "accepted_answers": [
+        "did"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A great soup",
+      "instructions": "Write the past simple form of the verb in brackets.",
+      "prompt_text": "Who ___ this soup? It's delicious! (make)",
+      "accepted_answers": [
+        "made"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Water everywhere",
+      "instructions": "Write the past simple form of the verb in brackets.",
+      "prompt_text": "What ___? There's water all over the kitchen! (happen)",
+      "accepted_answers": [
+        "happened"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Wedding guests",
+      "instructions": "Make a past simple question with the words in brackets.",
+      "prompt_text": "Who ___ at the wedding? (you / meet)",
+      "accepted_answers": [
+        "did you meet"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Home late",
+      "instructions": "Make a past simple question with the words in brackets.",
+      "prompt_text": "What time ___ home last night? (you / get)",
+      "accepted_answers": [
+        "did you get"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "At the bus stop",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "What did happened at the bus stop?",
+      "accepted_answers": [
+        "What happened at the bus stop?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "At the gym",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Who you saw at the gym yesterday?",
+      "accepted_answers": [
+        "Who did you see at the gym yesterday?",
+        "Whom did you see at the gym yesterday?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "On the platform",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "When did the train left?",
+      "accepted_answers": [
+        "When did the train leave?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Nice jacket",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "buy / did / that / where / you / jacket",
+      "accepted_answers": [
+        "Where did you buy that jacket?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The winner",
+      "instructions": "Write a question. Ask about the words in CAPITAL LETTERS.",
+      "prompt_text": "MADINA won the chess final.",
+      "accepted_answers": [
+        "Who won the chess final?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The loser",
+      "instructions": "Write a question. Ask about the words in CAPITAL LETTERS.",
+      "prompt_text": "Madina beat HER TEACHER in the final.",
+      "accepted_answers": [
+        "Who did Madina beat in the final?",
+        "Whom did Madina beat in the final?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A short trip",
+      "instructions": "Your friend is back from a trip too soon. Ask for the reason. Use the words in brackets in the past.",
+      "prompt_text": "(you / come home / early)",
+      "accepted_answers": [
+        "Why did you come home early?",
+        "Why did you come home so early?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.subject-and-object-questions"
+    }
+  ]
+}

@@ -42,7 +42,8 @@
       "instructions": "Complete the scope qualifier beginning with the single word insofar. The review observed scheduled maintenance and reached a conclusion about that work.",
       "prompt_text": "The review's endorsement is justified ___ it concerns scheduled maintenance.",
       "accepted_answers": [
-        "insofar as"
+        "insofar as",
+        "in so far as"
       ],
       "status": "published",
       "target_skill_key": "grammar.scope-limiters-in-claims"
@@ -83,10 +84,12 @@
     {
       "drill_type": "fill",
       "title": "Exclude a class of records from publication",
-      "instructions": "Complete the two-word exception marker beginning with except and ending with where. Publication is the default and the clause identifies the cases excluded from it.",
+      "instructions": "Publication is the default, and the clause after the gap identifies the cases excluded from it. Complete the sentence with a linker of two words beginning with “except”.",
       "prompt_text": "The panel publishes its decisions ___ a decision identifies a protected witness.",
       "accepted_answers": [
-        "except where"
+        "except where",
+        "except when",
+        "except if"
       ],
       "status": "published",
       "target_skill_key": "grammar.scope-limiters-in-claims"
@@ -94,10 +97,18 @@
     {
       "drill_type": "error_correction",
       "title": "Correct a review's statement of scope",
-      "instructions": "The report evaluated initial response times alone. Replace provided that with a two-word scope qualifier whose first word is insofar. Keep the rest of the sentence unchanged.",
+      "instructions": "The report evaluated initial response times alone, and no requirement has to be met for its conclusion to hold. Replace the linker with one that states how far the conclusion reaches. Keep the rest of the sentence unchanged.",
       "prompt_text": "The report's conclusion about service quality is defensible provided that it addresses initial response times.",
       "accepted_answers": [
-        "The report's conclusion about service quality is defensible insofar as it addresses initial response times."
+        "The report's conclusion about service quality is defensible insofar as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible in so far as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible to the extent that it addresses initial response times.",
+        "The report's conclusion about service quality is defensible so far as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible as far as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible inasmuch as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible only insofar as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible only in so far as it addresses initial response times.",
+        "The report's conclusion about service quality is defensible only to the extent that it addresses initial response times."
       ],
       "status": "published",
       "target_skill_key": "grammar.scope-limiters-in-claims"

@@ -1,0 +1,218 @@
+{
+  "item": {
+    "slug": "b1-unless-and-in-case",
+    "title": "Unless it rains, in case it rains",
+    "level": "B1",
+    "focus_area": "unless-and-in-case",
+    "explanation_text": "Unless means if not: “Unless we leave now, we'll miss the train” is the same as “If we don't leave now, we'll miss the train.” The negative is already inside unless, so the verb after it is positive.\n\nIn case is about being ready. You do something first, because something else might happen later: “Take an umbrella in case it rains.” You take the umbrella now, and you do not know about the rain.\n\nCompare that with if: “Take an umbrella if it rains” means wait, look at the weather, and take it only when it is raining.\n\nAfter both unless and in case, use a present tense for the future, not will: “in case it rains”, “unless she calls”. For a story in the past, use the past: “I took a map in case I got lost.” In case of is different. It goes only with a noun, often on signs: “In case of fire, use the stairs.”\n\nDo not use unless in questions like “What will you do if he doesn't come?”\n\nRussian “если не” and Uzbek -masa both show the negative clearly, so learners add it again in English: “unless you don't hurry”. That has two negatives and says the opposite of what you want. For in case, Russian uses “на случай, если” and Uzbek has several phrases, so learners often choose if by mistake.",
+    "contrast_text": "“I'll buy bread in case Aunt Lola comes” – I buy it today, just to be safe. “I'll buy bread if Aunt Lola comes” – first she comes, then I go to the shop.",
+    "common_error_pattern": "Adding a second negative after unless (“unless you don't study”), because Russian если не and Uzbek -masa keep the negative visible. Unless already means if not. Also avoid will after unless and in case: “in case it rains”.",
+    "tags": [
+      "B1",
+      "unless",
+      "in case",
+      "conditionals"
+    ],
+    "examples": [
+      {
+        "bad": "You won't pass unless you don't study.",
+        "good": "You won't pass unless you study."
+      },
+      {
+        "bad": "Take some water in case you will get thirsty.",
+        "good": "Take some water in case you get thirsty."
+      },
+      {
+        "bad": "I'll phone you in case I hear any news.",
+        "good": "I'll phone you if I hear any news."
+      },
+      {
+        "bad": "If you hurry, we'll be late.",
+        "good": "Unless you hurry, we'll be late."
+      }
+    ],
+    "status": "published",
+    "sort_order": 460
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Time to go",
+      "instructions": "Choose the right word.",
+      "prompt_text": "We'll miss the train ___ we leave now. (if / unless)",
+      "accepted_answers": [
+        "unless"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A long bus ride",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Take a sandwich ___ you get hungry on the way. (unless / in case)",
+      "accepted_answers": [
+        "in case"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Waiting for news",
+      "instructions": "Choose the right words.",
+      "prompt_text": "The hospital hasn't called yet. I'll ring you ___ they do. (if / in case)",
+      "accepted_answers": [
+        "if"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the library",
+      "instructions": "Choose the right word.",
+      "prompt_text": "You can't borrow books here ___ you have a library card. (unless / if)",
+      "accepted_answers": [
+        "unless"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the exam",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Unless you ___ harder, you won't pass. (work / don't work)",
+      "accepted_answers": [
+        "work"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A strange city",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Take my number in case you ___ lost. (get / will get)",
+      "accepted_answers": [
+        "get"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An old battery",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "She always carries a charger in case her phone ___. (die)",
+      "accepted_answers": [
+        "dies"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Doctor's orders",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "You won't get better unless you don't rest.",
+      "accepted_answers": [
+        "You won't get better unless you rest.",
+        "You won't get better if you don't rest.",
+        "You won't get better if you do not rest.",
+        "You will not get better unless you rest.",
+        "You will not get better if you don't rest.",
+        "You will not get better if you do not rest.",
+        "You'll not get better unless you rest.",
+        "You'll not get better if you don't rest.",
+        "You'll not get better if you do not rest."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A dark kitchen",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "I keep a torch in the kitchen in case of the power goes off.",
+      "accepted_answers": [
+        "I keep a torch in the kitchen in case the power goes off."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Friday traffic",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Let's leave early in case there will be a lot of traffic.",
+      "accepted_answers": [
+        "Let's leave early in case there is a lot of traffic.",
+        "Let's leave early in case there's a lot of traffic."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Shhh!",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "wake / unless / the baby / don't / he / cries",
+      "accepted_answers": [
+        "Don't wake the baby unless he cries.",
+        "Unless he cries, don't wake the baby."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Hurry up!",
+      "instructions": "Say the same thing with unless.",
+      "prompt_text": "If you don't hurry, we'll be late.",
+      "accepted_answers": [
+        "Unless you hurry, we'll be late.",
+        "Unless you hurry, we will be late.",
+        "Unless you hurry up, we'll be late.",
+        "Unless you hurry up, we will be late.",
+        "We'll be late unless you hurry.",
+        "We'll be late unless you hurry up.",
+        "We will be late unless you hurry.",
+        "We will be late unless you hurry up."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Grey sky",
+      "instructions": "Join the two ideas with in case.",
+      "prompt_text": "I'm taking an umbrella. Maybe it will rain.",
+      "accepted_answers": [
+        "I'm taking an umbrella in case it rains.",
+        "I'm taking an umbrella in case it might rain.",
+        "I'm taking an umbrella in case of rain.",
+        "I am taking an umbrella in case it rains.",
+        "I am taking an umbrella in case it might rain.",
+        "I am taking an umbrella in case of rain."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Writing it down",
+      "instructions": "You have to buy six things and you often forget. Finish your sentence with in case and the words in brackets. Start with “I'll write a list”.",
+      "prompt_text": "(I / forget / something)",
+      "accepted_answers": [
+        "I'll write a list in case I forget something.",
+        "I'll write a list in case I might forget something.",
+        "I will write a list in case I forget something.",
+        "I will write a list in case I might forget something."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unless-and-in-case"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "item": {
+    "title": "So serious a problem, too good an offer, how big a difference",
+    "explanation_text": "An adjective normally follows the article: “a serious problem”. When so, as, too, how or that (meaning “to that degree”) modifies the adjective, the whole degree phrase moves in front of a/an: “so serious a problem”, “as good a reason as any”, “too small a sample”, “How big a difference does it make?”, “It isn’t that long a walk.” Such and what keep the article after them but leave the adjective in its usual place: “such a serious problem”, “what a strange idea”.\n\nThe pattern has a strict limit. It needs a singular countable noun with a/an. With plurals and uncountable nouns, so and as cannot be used this way: say “such serious problems” or “problems so serious that …”, and “such good advice”, never “so good advice”. For the same reason, too forces another structure with plurals: “The samples were too small”, not “too small samples”.\n\nSo and too are often followed by a clause or an infinitive: “so loud a noise that the birds rose”, “too good an offer to refuse”. Informal American English often inserts of (“too big of a deal”); avoid it in formal writing.\n\nIn style, “so serious a problem” is formal, while “such a serious problem” fits everywhere. How … a and too … a are neutral. After quite and rather, two orders are possible: “quite a long walk”; “a rather long walk” or “rather a long walk”.",
+    "contrast_text": "“It was such a cold night that the pipes froze” and “It was so cold a night that the pipes froze” mean the same thing; the second is literary. “The night was so cold that the pipes froze” is the simplest of the three.",
+    "common_error_pattern": "Russian такая серьёзная проблема and Uzbek shunday jiddiy muammo keep one order for all nouns, so learners write “a so serious problem” or “so beautiful flowers”. With an article, choose so serious a problem or such a serious problem. Without one, use only such.",
+    "tags": [
+      "c2",
+      "noun-phrases",
+      "degree-words",
+      "marked-word-order"
+    ],
+    "examples": [
+      {
+        "bad": "It was a too short visit to see everything.",
+        "good": "It was too short a visit to see everything."
+      },
+      {
+        "bad": "I have never tasted so good apples.",
+        "good": "I have never tasted such good apples."
+      },
+      {
+        "bad": "She gave a so clear answer that nobody asked again.",
+        "good": "She gave so clear an answer that nobody asked again."
+      },
+      {
+        "bad": "How a big difference does it make?",
+        "good": "How big a difference does it make?"
+      }
+    ],
+    "slug": "c2-so-serious-a-problem",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 440,
+    "focus_area": "degree-fronting-in-noun-phrases"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "One small tent",
+      "instructions": "Put the words in brackets into the correct order.",
+      "prompt_text": "This is ___ for five people and a dog. (a, small, tent, too)",
+      "accepted_answers": [
+        "too small a tent"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A question about distance",
+      "instructions": "Put the words in brackets into the correct order.",
+      "prompt_text": "___ is it from the camp to the lake? (a, how, long, walk)",
+      "accepted_answers": [
+        "how long a walk"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Plural noun",
+      "instructions": "Choose “so” or “such”.",
+      "prompt_text": "I had never seen ___ patient teachers before I came to this school.",
+      "accepted_answers": [
+        "such"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Uncountable noun",
+      "instructions": "Choose “so” or “such”.",
+      "prompt_text": "It is rare to hear ___ honest criticism from a close friend.",
+      "accepted_answers": [
+        "such"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "As good as any other",
+      "instructions": "Put the words in brackets into the correct order.",
+      "prompt_text": "Tuesday is ___ as any to start the repairs. (a, as, day, good)",
+      "accepted_answers": [
+        "as good a day"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A loud noise",
+      "instructions": "The article is in the wrong place. Correct the word order and keep all the words.",
+      "prompt_text": "It was a so loud noise that the horses bolted.",
+      "accepted_answers": [
+        "It was so loud a noise that the horses bolted."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Flowers for the stage",
+      "instructions": "“So” cannot be used here. Replace it with one word and keep the rest.",
+      "prompt_text": "Where did you find so tall sunflowers?",
+      "accepted_answers": [
+        "Where did you find such tall sunflowers?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A formal version",
+      "instructions": "Rewrite the sentence with “so” in place of “such” and make the change in word order that this requires.",
+      "prompt_text": "Nobody had expected such a sudden end to the talks.",
+      "accepted_answers": [
+        "Nobody had expected so sudden an end to the talks."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An offer you accept",
+      "instructions": "Rewrite the sentence with “too … to”. Begin with “It was” and use the noun “offer” and the verb “refuse”.",
+      "prompt_text": "The offer was so good that we could not refuse it.",
+      "accepted_answers": [
+        "It was too good an offer to refuse.",
+        "It was too good an offer for us to refuse."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From a clause to a phrase",
+      "instructions": "Rewrite the question so that “mistake” comes directly after “How serious a”. Use the past simple.",
+      "prompt_text": "The mistake that they made: how serious was it?",
+      "accepted_answers": [
+        "How serious a mistake did they make?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Not a small thing",
+      "instructions": "Make one sentence from all the tiles. Begin with “She”.",
+      "prompt_text": "a debt / to repay / great / She / owed him / too",
+      "accepted_answers": [
+        "She owed him too great a debt to repay."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A judge’s comments",
+      "instructions": "Three phrases have the wrong word order or the wrong degree word. Rewrite the whole passage, correcting only those phrases and keeping “so” or “too” where possible.",
+      "prompt_text": "This is a too serious charge to decide in one morning. I have seldom read a so careful report. The lawyers brought so detailed drawings that we could see every door.",
+      "accepted_answers": [
+        "This is too serious a charge to decide in one morning. I have seldom read so careful a report. The lawyers brought such detailed drawings that we could see every door."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A travel writer edits",
+      "instructions": "Rewrite the whole passage in a more literary style. Use “so” in place of “such” in both sentences and change the word order as this requires.",
+      "prompt_text": "It was such a clear night that we counted satellites. Seldom had the desert given us such a quiet evening.",
+      "accepted_answers": [
+        "It was so clear a night that we counted satellites. Seldom had the desert given us so quiet an evening."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.degree-fronting-in-noun-phrases"
+    }
+  ]
+}

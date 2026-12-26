@@ -1,0 +1,201 @@
+{
+  "item": {
+    "slug": "a2-someone-anything-nowhere",
+    "title": "Someone, anything, nowhere",
+    "level": "A2",
+    "focus_area": "indefinite-pronouns",
+    "explanation_text": "Join some, any, no and every with one (or body), thing and where. The first part works in the usual way. Use some- in positive sentences: “Someone is at the door.” Use any- in questions and after not: “Is anyone home?” “I didn't buy anything.” Use no- with a positive verb: “Nobody answered.” Every- means all: “Everything is ready.”\n\nSomeone and somebody mean the same. So do anyone and anybody. No one is two words, but nobody is one.\n\nThese words take a singular verb: “Everybody is here.” An adjective comes after them: “something cold”, “nothing interesting”.\n\nIn an offer or a request, use some- even in a question: “Would you like something to drink?”\n\nThe big problem for Uzbek and Russian speakers is the double negative. “Hech narsa bilmayman” and “Я ничего не знаю” both have two negative parts. In standard English, one is enough. Choose “I don't know anything” or “I know nothing.” The first is more common in speech. “I don't know nothing” is not correct in standard English.",
+    "contrast_text": "“Nobody called” and “I didn't call anybody” each have one negative. In the first, the phone was silent. In the second, I made no calls.",
+    "common_error_pattern": "Using two negatives (“I didn't see nobody”). Uzbek hech kimni ko‘rmadim and Russian никого не видел both need two. In standard English, use one: “I didn't see anybody” or “I saw nobody.”",
+    "tags": [
+      "A2",
+      "indefinite pronouns",
+      "negatives",
+      "someone and anyone"
+    ],
+    "examples": [
+      {
+        "bad": "I don't know nothing about cars.",
+        "good": "I don't know anything about cars."
+      },
+      {
+        "bad": "Everybody were tired.",
+        "good": "Everybody was tired."
+      },
+      {
+        "bad": "I want to eat hot something.",
+        "good": "I want to eat something hot."
+      },
+      {
+        "bad": "There isn't nobody in the office.",
+        "good": "There isn't anybody in the office."
+      }
+    ],
+    "status": "published",
+    "sort_order": 520
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A knock",
+      "instructions": "Choose the right word.",
+      "prompt_text": "There's ___ at the door. Can you open it? (someone / anyone)",
+      "accepted_answers": [
+        "someone"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a run",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I'm thirsty. I'd like ___ cold to drink. (nothing / something)",
+      "accepted_answers": [
+        "something"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A lost charger",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I can't find my charger ___. (anywhere / nowhere)",
+      "accepted_answers": [
+        "anywhere"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An empty fridge",
+      "instructions": "Choose the right word.",
+      "prompt_text": "The fridge is empty. There's ___ to eat. (anything / nothing)",
+      "accepted_answers": [
+        "nothing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a new café",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Does ___ know the wifi password? (anything / anyone)",
+      "accepted_answers": [
+        "anyone"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Ready to leave",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Everybody ___ ready. We can go. (is / are)",
+      "accepted_answers": [
+        "is"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A full café",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Every table was full. There was ___ to sit. (anywhere / nowhere)",
+      "accepted_answers": [
+        "nowhere"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "New in town",
+      "instructions": "Two negatives are one too many. Write the whole sentence correctly.",
+      "prompt_text": "I don't know nobody in this city.",
+      "accepted_answers": [
+        "I don't know anybody in this city.",
+        "I don't know anyone in this city.",
+        "I do not know anybody in this city.",
+        "I do not know anyone in this city.",
+        "I know nobody in this city.",
+        "I know no one in this city."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Weekend plans",
+      "instructions": "Two words are in the wrong order. Write the whole sentence correctly.",
+      "prompt_text": "Let's do interesting something this weekend.",
+      "accepted_answers": [
+        "Let's do something interesting this weekend."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "At the entrance",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Everyone have a ticket.",
+      "accepted_answers": [
+        "Everyone has a ticket."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A broken laptop",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "wrong / there's / with / something / my laptop",
+      "accepted_answers": [
+        "There's something wrong with my laptop."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An empty box",
+      "instructions": "Say the same thing with nothing. Start with There.",
+      "prompt_text": "There isn't anything in the box.",
+      "accepted_answers": [
+        "There's nothing in the box.",
+        "There is nothing in the box."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Alone at the gym",
+      "instructions": "Say the same thing with anyone. Start with I.",
+      "prompt_text": "I saw no one at the gym.",
+      "accepted_answers": [
+        "I didn't see anyone at the gym.",
+        "I did not see anyone at the gym."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Lunch for a guest",
+      "instructions": "Offer your guest food. Use the words in brackets and one more word.",
+      "prompt_text": "(would you like / to eat)",
+      "accepted_answers": [
+        "Would you like something to eat?",
+        "Would you like anything to eat?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.indefinite-pronouns"
+    }
+  ]
+}

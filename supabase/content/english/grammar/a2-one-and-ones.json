@@ -1,0 +1,195 @@
+{
+  "item": {
+    "slug": "a2-one-and-ones",
+    "title": "The red one, the blue ones",
+    "level": "A2",
+    "focus_area": "one-and-ones",
+    "explanation_text": "Use one or ones when you do not want to repeat a noun. Use one for a singular noun and ones for a plural noun: “This shirt is too small. Do you have a bigger one?” “I like the red apples, not the green ones.”\n\nYou need one or ones after an adjective, after the, and often after which: “Which one is yours?” “The one near the door.” If there is an adjective, keep a or an before it: “a new one”.\n\nWithout an adjective, say one alone, not a one: “Do you need a pen?” “No, I have one.”\n\nDo not use one for things you cannot count, such as milk or money. Use some: “We have no milk. I'll buy some.” And if you mean the same thing again, use it, not one: “Where is my pen?” “It's on the table.”\n\nIn Uzbek you say “yangisi”, and in Russian you can use the adjective alone: “Я хочу новый.” So learners say “I want a new.” An English adjective cannot stand alone like that. It needs one or ones after it: “I want a new one.”",
+    "contrast_text": "“I lost my umbrella. I need one” means any umbrella. “I found my umbrella. I need it” means that same umbrella.",
+    "common_error_pattern": "Stopping after the adjective (“I want a new”, “the big are better”). Russian новый and Uzbek yangisi can stand alone, but an English adjective needs one or ones after it: “I want a new one”, “the big ones are better”.",
+    "tags": [
+      "A2",
+      "one and ones",
+      "pronouns",
+      "shopping"
+    ],
+    "examples": [
+      {
+        "bad": "This phone is slow. I want a faster.",
+        "good": "This phone is slow. I want a faster one."
+      },
+      {
+        "bad": "I like the black shoes, not the brown one.",
+        "good": "I like the black shoes, not the brown ones."
+      },
+      {
+        "bad": "Do you need a pen? No, I have a one.",
+        "good": "Do you need a pen? No, I have one."
+      },
+      {
+        "bad": "Where's your car? One is outside.",
+        "good": "Where's your car? It's outside."
+      }
+    ],
+    "status": "published",
+    "sort_order": 480
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "In a clothes shop",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I don't like this jacket. Do you have a black ___? (one / ones)",
+      "accepted_answers": [
+        "one"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the fruit stall",
+      "instructions": "Choose the right word.",
+      "prompt_text": "These grapes are sour. The green ___ are sweeter. (one / ones)",
+      "accepted_answers": [
+        "ones"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Is there any milk?",
+      "instructions": "Choose the right word.",
+      "prompt_text": "A: Is there any milk? B: Yes, there's ___ in the fridge. (one / some)",
+      "accepted_answers": [
+        "some"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Under the chair",
+      "instructions": "Choose the right word.",
+      "prompt_text": "A: Where's my pen? B: ___ is under your chair. (One / It)",
+      "accepted_answers": [
+        "It"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Window shopping",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Which shoes do you like, these or the ___ in the window? (one / ones)",
+      "accepted_answers": [
+        "ones"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the car park",
+      "instructions": "Write one or ones.",
+      "prompt_text": "There are three white cars here. Which ___ is yours?",
+      "accepted_answers": [
+        "one"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Broken glasses",
+      "instructions": "Write one or ones.",
+      "prompt_text": "My sunglasses are broken. I need new ___.",
+      "accepted_answers": [
+        "ones"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An old phone",
+      "instructions": "One word is missing. Write both sentences correctly.",
+      "prompt_text": "This phone is very old. I want a new.",
+      "accepted_answers": [
+        "This phone is very old. I want a new one.",
+        "This phone is very old. I want a new phone."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Cheaper apples",
+      "instructions": "Change one word only. Write the whole sentence correctly.",
+      "prompt_text": "The big apples are nice, but the small one are cheaper.",
+      "accepted_answers": [
+        "The big apples are nice, but the small ones are cheaper."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "At the airport",
+      "instructions": "Change one word only. Write the whole question correctly.",
+      "prompt_text": "Which ones is your suitcase?",
+      "accepted_answers": [
+        "Which one is your suitcase?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Choosing a dress",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "the / I / with / one / like / long sleeves",
+      "accepted_answers": [
+        "I like the one with long sleeves."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two toothbrushes",
+      "instructions": "Write the sentence again. Put another word in place of the second toothbrush.",
+      "prompt_text": "I have a blue toothbrush and a green toothbrush.",
+      "accepted_answers": [
+        "I have a blue toothbrush and a green one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Concert tickets",
+      "instructions": "Replace the last word of the sentence so that you do not repeat a noun. Write the whole sentence.",
+      "prompt_text": "The cheap tickets are sold out, but we can still get the expensive tickets.",
+      "accepted_answers": [
+        "The cheap tickets are sold out, but we can still get the expensive ones."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the bakery",
+      "instructions": "The shop assistant shows you a small cake. Ask for a different size. Use the words in brackets and do not say cake.",
+      "prompt_text": "(do you have / big)",
+      "accepted_answers": [
+        "Do you have a big one?",
+        "Do you have a bigger one?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.one-and-ones"
+    }
+  ]
+}

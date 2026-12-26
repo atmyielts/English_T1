@@ -1,0 +1,200 @@
+{
+  "item": {
+    "title": "Must have been waiting, should have been told, will have left",
+    "explanation_text": "A modal + have + past participle comments on the past. The same frame stretches to a continuous and a passive form. Modal + have been + -ing guesses at or criticises an activity in progress: “She must have been waiting for hours.” Modal + have been + past participle does the same for something done to a person or thing: “We should have been told.” The two look similar, so check who acts: “He must have been following us” and “He must have been followed” describe opposite situations.\n\nWill have + past participle can express a confident assumption about something already finished: “They’ll have landed by now.” It sounds calmer than must have, because it rests on what normally happens and not on a visible clue. For questions and negatives of the same type, English uses won’t have: “She won’t have seen your message yet.”\n\nMay have and might have both leave a past fact open: “He may have left” means we still do not know. If we know that the event did not happen, only might have or could have is accepted in careful English: “You might have broken your leg!” Might have and could have, with strong stress, also express annoyance about something not done: “You might have warned me!”",
+    "contrast_text": "“The letter may have been lost” leaves the question open. “The letter must have been lost” is a deduction. “The letter will have been delivered by now” is an assumption based on routine. “The letter could have been lost, but the porter saved it” refers to a danger that passed.",
+    "common_error_pattern": "Learners often drop been: “You must have waiting”, “It must have stolen.” Compare Uzbek kutayotgan bo‘lsa kerak with been waiting, and o‘g‘irlangan bo‘lsa kerak with been stolen. Spelling have as “of” (“must of been”) copies the weak pronunciation and is always an error in writing.",
+    "tags": [
+      "c1",
+      "modal-perfect",
+      "passive",
+      "deduction"
+    ],
+    "examples": [
+      {
+        "bad": "The bicycle isn’t here. It must have stolen.",
+        "good": "The bicycle isn’t here. It must have been stolen."
+      },
+      {
+        "bad": "Your hands are frozen. You must have waiting outside.",
+        "good": "Your hands are frozen. You must have been waiting outside."
+      },
+      {
+        "bad": "Luckily the shelf missed you. You may have been killed!",
+        "good": "Luckily the shelf missed you. You could have been killed!"
+      },
+      {
+        "bad": "Don’t worry, the guests must be arrived by now.",
+        "good": "Don’t worry, the guests will have arrived by now."
+      }
+    ],
+    "slug": "c1-modal-perfects-continuous-and-passive",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 420,
+    "focus_area": "modal-perfect-forms"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Snow on his shoulders",
+      "instructions": "Complete the deduction with the correct form of the verb in brackets. The activity lasted some time. Write two words.",
+      "prompt_text": "There’s an inch of snow on his hat. He must have ___ outside for at least an hour. (stand)",
+      "accepted_answers": [
+        "been standing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An empty bicycle rack",
+      "instructions": "Complete the deduction with the correct form of the verb in brackets.",
+      "prompt_text": "The lock has been cut in two, so the bike must have ___ by someone with proper tools. (take)",
+      "accepted_answers": [
+        "been taken"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lost for a moment",
+      "instructions": "Choose “may” or “might”. The danger is over and nothing bad happened.",
+      "prompt_text": "Why did you run across the tracks? You ___ have been hit by a train!",
+      "accepted_answers": [
+        "might"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Eight hours ahead",
+      "instructions": "Choose “will” or “should”. The speaker makes a confident assumption about something already finished.",
+      "prompt_text": "Don’t ring the Tashkent office now. It’s nine in the evening there, so everyone ___ have gone home.",
+      "accepted_answers": [
+        "will"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Nobody said a word",
+      "instructions": "Complete the complaint with the correct form of the verb in brackets. Other people had a duty to give the information.",
+      "prompt_text": "Passengers should have ___ about the closed platform before they bought their tickets. (tell)",
+      "accepted_answers": [
+        "been told"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A note from a night guard",
+      "instructions": "The verb phrase lacks one word. Rewrite the sentence with it.",
+      "prompt_text": "The alarm must have triggered by a moth on the sensor.",
+      "accepted_answers": [
+        "The alarm must have been triggered by a moth on the sensor."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Heard, but written wrongly",
+      "instructions": "One word is a common spelling of what people hear. Correct it.",
+      "prompt_text": "The cat should of been asleep by then.",
+      "accepted_answers": [
+        "The cat should have been asleep by then.",
+        "The cat should’ve been asleep by then."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From certainty to deduction",
+      "instructions": "Rewrite the sentence with “must have”. Begin with “The neighbours” and leave out “I’m sure”.",
+      "prompt_text": "I’m sure the neighbours were rehearsing for the concert.",
+      "accepted_answers": [
+        "The neighbours must have been rehearsing for the concert.",
+        "The neighbours must’ve been rehearsing for the concert."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A duty that was ignored",
+      "instructions": "Rewrite the criticism in the passive. Begin with “The brakes” and leave out “somebody”.",
+      "prompt_text": "Somebody should have checked the brakes before the trip.",
+      "accepted_answers": [
+        "The brakes should have been checked before the trip.",
+        "The brakes should’ve been checked before the trip."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An assumption about a parcel",
+      "instructions": "Rewrite the sentence with “will have” in the passive. Begin with “The parcel”, keep “already” and leave out “I assume that”.",
+      "prompt_text": "I assume that they have already delivered the parcel.",
+      "accepted_answers": [
+        "The parcel will already have been delivered.",
+        "The parcel will have already been delivered.",
+        "The parcel will’ve already been delivered.",
+        "The parcel will already’ve been delivered.",
+        "The parcel will have been delivered already.",
+        "The parcel will’ve been delivered already."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "An unread message",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "She / your message / have / yet / seen / won’t",
+      "accepted_answers": [
+        "She won’t have seen your message yet.",
+        "She won’t yet have seen your message.",
+        "She won’t have yet seen your message."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A detective’s notebook",
+      "instructions": "Rewrite the whole passage. Put each verb in brackets into the correct form after “have” and change nothing else.",
+      "prompt_text": "The kettle was still hot, so someone must have (make) tea just before we came. The window can’t have (force), because the paint is untouched. Perhaps the visitor had a key and may have (hide) upstairs the whole time.",
+      "accepted_answers": [
+        "The kettle was still hot, so someone must have made tea just before we came. The window can’t have been forced, because the paint is untouched. Perhaps the visitor had a key and may have been hiding upstairs the whole time.",
+        "The kettle was still hot, so someone must have made tea just before we came. The window can’t have been forced, because the paint is untouched. Perhaps the visitor had a key and may have hidden upstairs the whole time.",
+        "The kettle was still hot, so someone must have made tea just before we came. The window cannot have been forced, because the paint is untouched. Perhaps the visitor had a key and may have been hiding upstairs the whole time.",
+        "The kettle was still hot, so someone must have made tea just before we came. The window cannot have been forced, because the paint is untouched. Perhaps the visitor had a key and may have hidden upstairs the whole time.",
+        "The kettle was still hot, so someone must have been making tea just before we came. The window can’t have been forced, because the paint is untouched. Perhaps the visitor had a key and may have been hiding upstairs the whole time.",
+        "The kettle was still hot, so someone must have been making tea just before we came. The window can’t have been forced, because the paint is untouched. Perhaps the visitor had a key and may have hidden upstairs the whole time.",
+        "The kettle was still hot, so someone must have been making tea just before we came. The window cannot have been forced, because the paint is untouched. Perhaps the visitor had a key and may have been hiding upstairs the whole time.",
+        "The kettle was still hot, so someone must have been making tea just before we came. The window cannot have been forced, because the paint is untouched. Perhaps the visitor had a key and may have hidden upstairs the whole time."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A complaint to a tour company",
+      "instructions": "Rewrite the passage. Use “should have” in the first sentence, beginning with “We”, and “could have” in the second, beginning with “Somebody”. Keep the other words.",
+      "prompt_text": "It was wrong that we were not warned about the strike. It was possible for somebody to phone us at the hotel.",
+      "accepted_answers": [
+        "We should have been warned about the strike. Somebody could have phoned us at the hotel.",
+        "We should’ve been warned about the strike. Somebody could’ve phoned us at the hotel."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-perfect-forms"
+    }
+  ]
+}

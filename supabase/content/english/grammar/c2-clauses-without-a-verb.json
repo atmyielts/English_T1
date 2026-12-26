@@ -1,0 +1,183 @@
+{
+  "item": {
+    "title": "Though small, if possible, when in doubt: clauses without a verb",
+    "explanation_text": "After certain conjunctions, English can leave out the subject and the verb be: “Though (it was) small, the room was bright.” “When (you are) in doubt, ask.” What remains is an adjective, a noun phrase, a prepositional phrase or a participle: “while a student”, “if in pain”, “once opened”, “when asked”, “unless otherwise stated”.\n\nThe usual conjunctions are though, although, if, unless, when, while, once, whether and where. Because and since (of cause) do not allow it: “because tired” is not English. Before and after need an -ing form: “before leaving”.\n\nThe missing subject must be the subject of the main clause: “While in Rome, she learned to paint.” “While in Rome, the weather was hot” suggests that the weather was visiting. The exceptions are fixed: in “if possible”, “if necessary” and “where appropriate”, the missing words are it is and refer to the whole action.\n\nIf not and if anything have meanings of their own. “Hundreds, if not thousands” means perhaps even thousands. “It is, if anything, colder today” means that any difference is in that direction. “A useful if imperfect guide” uses if to mean though.\n\nThese reductions suit instructions, reports and compact prose. In conversation, use the full clause, apart from the fixed phrases. Too many in one paragraph make the text read like a telegram.",
+    "contrast_text": "“When a child, he lived in Osh” is compact and literary. “When he was a child, he lived in Osh” is the ordinary version. “As a child, he lived in Osh” uses a preposition and is both short and natural.",
+    "common_error_pattern": "Russian allows будучи студентом and Uzbek talaba paytida without any conjunction, so learners either omit the conjunction (“Student, he lived in Osh”) or keep half of the clause: “while was a student”. Keep both subject and verb, or drop both.",
+    "tags": [
+      "c2",
+      "verbless-clauses",
+      "reduced-clauses",
+      "concise-style"
+    ],
+    "examples": [
+      {
+        "bad": "While was a student, he drove a taxi.",
+        "good": "While a student, he drove a taxi."
+      },
+      {
+        "bad": "Because tired, she took the lift.",
+        "good": "Because she was tired, she took the lift."
+      },
+      {
+        "bad": "When opened, you must keep the jar in the fridge.",
+        "good": "Once opened, the jar must be kept in the fridge."
+      },
+      {
+        "bad": "The bag is old, but if anything it is useful.",
+        "good": "The bag is old, but it is still useful."
+      }
+    ],
+    "slug": "c2-clauses-without-a-verb",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 560,
+    "focus_area": "verbless-clauses"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A rule for spelling",
+      "instructions": "Complete the fixed phrase with one word.",
+      "prompt_text": "When in ___ about a spelling, look it up.",
+      "accepted_answers": [
+        "doubt"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On a jar of honey",
+      "instructions": "Complete the instruction with the correct form of the verb in brackets.",
+      "prompt_text": "Once ___, the jar should be kept away from sunlight. (open)",
+      "accepted_answers": [
+        "opened"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Perhaps even more",
+      "instructions": "Complete the sentence with two words that mean “and perhaps even”.",
+      "prompt_text": "The fire destroyed hundreds, ___ thousands, of old postcards.",
+      "accepted_answers": [
+        "if not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Small but loud",
+      "instructions": "Choose “though” or “because”. Look at what follows the gap.",
+      "prompt_text": "___ tiny, the bird has a voice that fills the valley.",
+      "accepted_answers": [
+        "though"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In that direction, if any",
+      "instructions": "Complete the sentence with two words. The first is “if”.",
+      "prompt_text": "The new road hasn’t made the journey shorter; it is, ___, five minutes longer.",
+      "accepted_answers": [
+        "if anything"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Half a clause",
+      "instructions": "Remove one word so that the first clause is correctly reduced.",
+      "prompt_text": "While was a waiter in Bukhara, he learned four languages.",
+      "accepted_answers": [
+        "While a waiter in Bukhara, he learned four languages."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A conjunction that needs a verb",
+      "instructions": "“Because” cannot stand before an adjective alone. Add two words, using “they” for the players.",
+      "prompt_text": "Because hungry, the players ate the oranges before half-time.",
+      "accepted_answers": [
+        "Because they were hungry, the players ate the oranges before half-time."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Cut what is not needed",
+      "instructions": "Rewrite the sentence, leaving out two words from the first clause.",
+      "prompt_text": "Although it was expensive, the lamp broke within a week.",
+      "accepted_answers": [
+        "Although expensive, the lamp broke within a week."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A line for a form",
+      "instructions": "Rewrite the instruction, shortening the if-clause to two words. Keep its position.",
+      "prompt_text": "If it is possible, attach a recent photograph.",
+      "accepted_answers": [
+        "If possible, attach a recent photograph."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The wrong visitor",
+      "instructions": "The reduced clause suggests that the city was abroad. Rewrite the sentence with a full first clause, using “she” and “was”. Keep the main clause.",
+      "prompt_text": "While abroad, her city changed beyond recognition.",
+      "accepted_answers": [
+        "While she was abroad, her city changed beyond recognition."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A rule in a studio",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "stated, / Unless / to visitors / are open / otherwise / all rooms",
+      "accepted_answers": [
+        "Unless otherwise stated, all rooms are open to visitors.",
+        "All rooms are open to visitors unless otherwise stated."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Care instructions",
+      "instructions": "Rewrite the whole text. Shorten the first clause of every sentence by leaving out its subject and the verb “be”, and change nothing else.",
+      "prompt_text": "When it is wet, the leather must be dried slowly. If it is necessary, use a soft cloth. Once it is dry, the bag should be kept in the dark.",
+      "accepted_answers": [
+        "When wet, the leather must be dried slowly. If necessary, use a soft cloth. Once dry, the bag should be kept in the dark."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A biography that is too compact",
+      "instructions": "Rewrite the passage in a fuller style. Expand each reduced clause with “she” and the correct past form of “be”, and change nothing else.",
+      "prompt_text": "While a student, Saida sold drawings in the park. Though shy, she talked to every customer. When asked about prices, she blushed.",
+      "accepted_answers": [
+        "While she was a student, Saida sold drawings in the park. Though she was shy, she talked to every customer. When she was asked about prices, she blushed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verbless-clauses"
+    }
+  ]
+}

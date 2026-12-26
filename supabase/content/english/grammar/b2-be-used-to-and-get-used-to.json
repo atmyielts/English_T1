@@ -1,0 +1,189 @@
+{
+  "item": {
+    "title": "Be used to and get used to",
+    "explanation_text": "Three patterns look alike and mean different things. Used to + base verb talks about a past habit or state that has ended: “I used to live near the airport.” Be used to + noun or -ing means that something is familiar and no longer feels strange: “I’m used to the noise” or “I’m used to living near the airport.” Get used to + noun or -ing describes the change from strange to familiar: “It took me a month to get used to the noise.”\n\nIn be used to and get used to, the word to is a preposition. That is why a noun, a pronoun or an -ing form follows, never a base verb. The verbs be and get carry the tense, so every tense is possible: “She wasn’t used to driving on the left”, “We’re slowly getting used to it”, “You’ll get used to them.” In a formal text, become accustomed to has the same meaning as get used to and takes the same grammar.\n\nBe used to does not say whether you like something. A nurse who is used to night shifts may still hate them. Questions and negatives follow the verb be or the verb get: “Are you used to the food?”, “I can’t get used to this keyboard.” Compare the past habit, which uses did: “Did you use to play chess?”",
+    "contrast_text": "“Sardor used to get up at five” tells us about a habit that is finished. “Sardor is used to getting up at five” says that early mornings are normal for him now. “Sardor is getting used to getting up at five” says that they are becoming normal.",
+    "common_error_pattern": "Uzbek o‘rganib qolmoq and Russian привыкнуть / привык are covered by two English patterns, so learners mix the state and the change (“I already get used to it” for I’m already used to it). Another frequent error is a base verb after the preposition to: “I am used to work late”.",
+    "tags": [
+      "b2",
+      "be-used-to",
+      "get-used-to",
+      "habits-and-adaptation"
+    ],
+    "examples": [
+      {
+        "bad": "I am used to work with loud music on.",
+        "good": "I am used to working with loud music on."
+      },
+      {
+        "bad": "After two weeks in Seoul, I was got used to the spicy food.",
+        "good": "After two weeks in Seoul, I got used to the spicy food."
+      },
+      {
+        "bad": "My grandfather is used to be a driver, but now he keeps bees.",
+        "good": "My grandfather used to be a driver, but now he keeps bees."
+      },
+      {
+        "bad": "Don’t worry about the accent. You will used to it.",
+        "good": "Don’t worry about the accent. You will get used to it."
+      }
+    ],
+    "slug": "b2-be-used-to-and-get-used-to",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 430,
+    "focus_area": "be-get-used-to"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Nights at the bakery",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "Zuhra has baked bread for nine years, so she is used to ___ at three in the morning. (start)",
+      "accepted_answers": [
+        "starting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new keyboard layout",
+      "instructions": "Complete the sentence with the correct form of be or get. The sentence describes a change that is happening gradually now.",
+      "prompt_text": "The new keyboard felt terrible on Monday, but I am slowly ___ used to it.",
+      "accepted_answers": [
+        "getting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the metro line",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. The habit has ended.",
+      "prompt_text": "Before the metro reached our district, my father used to ___ us to school in his old Nexia. (drive)",
+      "accepted_answers": [
+        "drive"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Snow for the first time",
+      "instructions": "Write the correct past form of be. The sentence is about how unfamiliar something felt, so make it negative.",
+      "prompt_text": "The exchange students from Malaysia ___ used to the cold, so we lent them our thickest coats.",
+      "accepted_answers": [
+        "weren’t",
+        "were not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One plate at a time",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "It took the new waiter a week to get used to ___ four plates at once. (carry)",
+      "accepted_answers": [
+        "carrying"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Living with four brothers",
+      "instructions": "Correct one mistake in the verb form. Keep the meaning and all the other words.",
+      "prompt_text": "Having grown up with four brothers, Diyora is used to share everything.",
+      "accepted_answers": [
+        "Having grown up with four brothers, Diyora is used to sharing everything."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Life before the internet shop",
+      "instructions": "The sentence is about a past state that is no longer true. Remove the unnecessary word.",
+      "prompt_text": "This phone shop was used to be a bookshop.",
+      "accepted_answers": [
+        "This phone shop used to be a bookshop."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The question about the choir",
+      "instructions": "The guest wants to know about a past habit. Correct the question by changing one word.",
+      "prompt_text": "Did you used to sing in the choir at school?",
+      "accepted_answers": [
+        "Did you use to sing in the choir at school?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No longer strange",
+      "instructions": "Rewrite the sentence so that it has the same meaning. Begin with “Jasur is used to”.",
+      "prompt_text": "Talking to large audiences is nothing unusual for Jasur.",
+      "accepted_answers": [
+        "Jasur is used to talking to large audiences.",
+        "Jasur is used to speaking to large audiences."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From strange to normal",
+      "instructions": "Rewrite the sentence with a past form of get used to (use “get”, not “be”). Begin with “After a month,” and keep the word “we”.",
+      "prompt_text": "After a month, the noise of the trams no longer seemed strange to us.",
+      "accepted_answers": [
+        "After a month, we got used to the noise of the trams.",
+        "After a month, we had got used to the noise of the trams.",
+        "After a month, we had gotten used to the noise of the trams.",
+        "After a month, we’d got used to the noise of the trams.",
+        "After a month, we’d gotten used to the noise of the trams."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Driving on the other side",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "on the left / isn’t / Sevara / driving / used to",
+      "accepted_answers": [
+        "Sevara isn’t used to driving on the left."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A message from a new city",
+      "instructions": "Rewrite the whole message. Put the verbs in brackets into the correct form and change nothing else.",
+      "prompt_text": "In Tashkent I used to (take) taxis everywhere. Here I am getting used to (walk), and my legs are finally used to (climb) hills.",
+      "accepted_answers": [
+        "In Tashkent I used to take taxis everywhere. Here I am getting used to walking, and my legs are finally used to climbing hills.",
+        "In Tashkent I used to take taxis everywhere. Here I’m getting used to walking, and my legs are finally used to climbing hills."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A letter to a host family",
+      "instructions": "Rewrite the passage. Replace “become accustomed to” and “are accustomed to” with the more everyday expressions from this lesson, in the same tense, and change nothing else.",
+      "prompt_text": "Our son will soon become accustomed to your dog. He and his sister are accustomed to sharing a room.",
+      "accepted_answers": [
+        "Our son will soon get used to your dog. He and his sister are used to sharing a room."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.be-get-used-to"
+    }
+  ]
+}
