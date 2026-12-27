@@ -4,6 +4,7 @@ export const grammarCatalog: SkillCatalog = {
   en: {
     'grammar.result.practisedMistakes': "{count|one:# mistake|other:# mistakes} from your writing and speaking marked as practised.",
     'grammar.rule.title': 'The rule',
+    'grammar.rule.inYourLanguage': 'In your language',
     'grammar.rule.examples': 'Examples',
     'grammar.rule.watchOut': 'Watch out:',
     'grammar.practice.title': 'Practice',
@@ -27,6 +28,7 @@ export const grammarCatalog: SkillCatalog = {
   ru: {
     'grammar.result.practisedMistakes': "{count|one:# ошибка|few:# ошибки|many:# ошибок|other:# ошибки} из письма и устной речи отмечены как отработанные.",
     'grammar.rule.title': 'Правило',
+    'grammar.rule.inYourLanguage': 'Объяснение на русском',
     'grammar.rule.examples': 'Примеры',
     'grammar.rule.watchOut': 'Обратите внимание:',
     'grammar.practice.title': 'Практика',
@@ -50,6 +52,7 @@ export const grammarCatalog: SkillCatalog = {
   uz: {
     'grammar.result.practisedMistakes': "Yozish va gapirishdagi {count|one:# ta xato|other:# ta xato} mashq qilingan deb belgilandi.",
     'grammar.rule.title': 'Qoida',
+    'grammar.rule.inYourLanguage': 'Oʻzbekcha tushuntirish',
     'grammar.rule.examples': 'Misollar',
     'grammar.rule.watchOut': 'Eʼtibor bering:',
     'grammar.practice.title': 'Mashq',

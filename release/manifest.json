@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "releaseId": "telos-name-and-address",
+  "releaseId": "grammar-explanations-uz-ru",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "admission"
+    "english-hub"
   ],
-  "migrations": [],
-  "edgeFunctions": [
-    "admission"
+  "migrations": [
+    "20270104100000_grammar_explanations_uz_ru.sql",
+    "20270104110000_grammar_rule_fixes.sql"
   ],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "function:admission",
-    "verify:telos-closed"
+    "migration:20270104100000_grammar_explanations_uz_ru.sql",
+    "migration:20270104110000_grammar_rule_fixes.sql",
+    "verify:grammar-explanations"
   ],
   "manualFollowUps": [
-    "Run the 'Configure Schood Telos Domains' workflow to connect telos.schood.online to schood-admission.",
-    "supabase secrets set ADMISSION_ALLOWED_ORIGINS=https://admission.schood.online,https://telos.schood.online (addresses, not a secret value).",
-    "supabase functions deploy admission. The service stays switched off (ADMISSION_ENABLED is not set)."
+    "Apply only the two listed migrations with supabase db push --linked from an isolated copy; the payment migrations that are pending on purpose must stay out."
   ],
   "verification": [
-    "telos.schood.online and admission.schood.online both show Schood Telos.",
-    "The admission function accepts both addresses and still answers 503 not_enabled."
+    "All 175 published grammar units have an Uzbek and a Russian explanation; the 43 older ones are unchanged.",
+    "A grammar lesson in Uzbek or Russian shows the explanation above the English rule, open at A1-B1."
   ],
   "rollback": {
-    "frontend": "Roll schood-admission back to the previous deployment.",
-    "backend": "Redeploy admission from the previous main commit; no data changes. telos.schood.online can be left connected or removed in Cloudflare Pages."
+    "frontend": "Roll schood-english back to the previous deployment.",
+    "backend": "Run the UNDO statements in the header of each migration; tested to restore the previous rows exactly."
   }
 }

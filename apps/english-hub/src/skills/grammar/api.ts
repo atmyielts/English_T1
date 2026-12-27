@@ -7,6 +7,8 @@ export type GrammarUnit = {
   level: string | null;
   focus_area: string | null;
   explanation_text: string | null;
+  /** Holds `explanation_uz` and `explanation_ru` when the rule has been explained in those languages. */
+  metadata?: Record<string, unknown> | null;
   contrast_text: string | null;
   common_error_pattern: string | null;
   examples_json: Array<{ bad?: string; good?: string }> | null;
