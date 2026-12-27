@@ -1,11 +1,11 @@
 import type { en } from './en.ts';
 
 export const ru: Record<keyof typeof en, string> = {
-  'app.name': 'Marra',
-  'app.title': 'Schood Marra',
-  'app.notConfigured': 'Marra ещё не настроена.',
+  'app.name': 'Telos',
+  'app.title': 'Schood Telos',
+  'app.notConfigured': 'Telos ещё не настроен.',
   'app.loading': 'Загружаем ваш план…',
-  'app.footer': 'Schood Marra готовит к вступительному тестированию в вузы. Прогноз балла приблизительный, это не обещание.',
+  'app.footer': 'Schood Telos готовит к вступительному тестированию в вузы. Прогноз балла приблизительный, это не обещание.',
   'signin.title': 'Подготовка к вступительному тесту по математике',
   'signin.lead': 'Сначала короткая проверка покажет ваш уровень. Затем каждый день — самые нужные вам темы, подробные решения и примерный балл.',
   'signin.email': 'Электронная почта',
@@ -91,7 +91,7 @@ export const ru: Record<keyof typeof en, string> = {
   'strand.logic': 'Множества и логика',
   'strand.geometry': 'Планиметрия',
   'strand.solid_geometry': 'Стереометрия',
-  'error.not_enabled': 'Schood Marra ещё не открыта. Мы сообщим, когда она заработает.',
+  'error.not_enabled': 'Schood Telos ещё не открыт. Мы сообщим, когда он заработает.',
   'error.goal_required': 'Сначала укажите цель.',
   'error.no_questions': 'По этой теме пока нет вопросов. Мы их добавляем.',
   'error.invalid_goal': 'Проверьте цель: одно из полей заполнено неверно.',

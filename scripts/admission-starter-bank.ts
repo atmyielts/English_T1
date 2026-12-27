@@ -1,4 +1,4 @@
-// Starter Maths question bank for Schood Admission, as an Assessment Cloud import file.
+// Starter Maths question bank for Schood Telos, as an Assessment Cloud import file.
 //
 // Every answer is computed here, so the arithmetic is right by construction. The
 // wording and the choice of questions are machine drafts: import them into the

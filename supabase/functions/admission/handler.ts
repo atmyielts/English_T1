@@ -7,7 +7,7 @@ import {
   type PlanTask, type SectionPrediction, type Taxonomy,
 } from '../../../packages/subject-core/src/mod.ts';
 
-// Schood Admission API: goal, exam path, daily plan, practice, mistakes, weekly mock,
+// Schood Telos API: goal, exam path, daily plan, practice, mistakes, weekly mock,
 // habit and prediction. Questions are approved Assessment Cloud item versions in the
 // Schood content workspace. Answer keys and worked solutions never leave the server
 // before the learner has answered (or, in a mock, submitted).
@@ -537,7 +537,7 @@ export function createAdmissionHandler(repository: AdmissionRepository, allowedO
     const json = (status: number, value: unknown) => new Response(JSON.stringify(value), { status, headers });
     if (origin && !allowedOrigins.includes(origin)) return json(403, { code: 'origin_denied', error: 'Origin is not allowed', request_id: requestId });
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers });
-    if (!options.enabled) return json(503, { code: 'not_enabled', error: 'Schood Admission is not open yet.', request_id: requestId });
+    if (!options.enabled) return json(503, { code: 'not_enabled', error: 'Schood Telos is not open yet.', request_id: requestId });
     try {
       const token = (req.headers.get('authorization') ?? '').replace(/^Bearer\s+/i, '');
       const user = token ? await repository.user(token) : null;
