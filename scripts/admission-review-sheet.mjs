@@ -36,7 +36,7 @@ h1{font-size:19pt;line-height:1.2;margin:0 0 2mm}.lead{margin:0 0 1.5mm;max-widt
 section{break-inside:avoid;border-top:.3mm solid #16181d;padding:2.5mm 0 4mm}header{display:flex;gap:4mm;align-items:baseline;margin-bottom:1mm}header>b{font-size:13pt}.tick{margin-left:auto}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:8mm}p{margin:0}.ask{font-weight:600}ol{list-style:none;margin:1.5mm 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.6mm 3mm}li{padding:.4mm 1.4mm}li.right{outline:.35mm solid #16181d;border-radius:1mm;font-weight:600}
 .key{font-weight:600;margin:1.5mm 0}.solution{font-size:9.6pt}.mistakes{font-size:9pt;color:#4a4f5a;margin-top:1.5mm}.note{margin-top:2mm;height:8mm;border-bottom:.2mm dotted #8a8f99;font-size:9pt}</style>
-<h1>${topic.uz}</h1><p class="lead">Schood Marra, matematika. ${topic.questions.length} ta savol, o‘zbek va rus tillarida.</p>
+<h1>${topic.uz}</h1><p class="lead">Schood Telos, matematika. ${topic.questions.length} ta savol, o‘zbek va rus tillarida.</p>
 <p class="lead">Iltimos, har bir savolni o‘zingiz yechib chiqing. Javob, yechim va matn ikkala tilda ham to‘g‘ri bo‘lsa, “To‘g‘ri” katagini belgilang. Bo‘lmasa, nimani tuzatish kerakligini “Izoh” qatoriga yozing.</p>
 <p class="who">Tekshiruvchi: ______________________________ &nbsp;&nbsp; Sana: ______________</p>${body}`;
   const source = path.join(folder, `${topic.tag}.tmp.html`);

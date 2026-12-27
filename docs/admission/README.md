@@ -1,6 +1,6 @@
-# Schood Marra (national admission test prep, Maths first)
+# Schood Telos (national admission test prep, Maths first)
 
-Marra is Uzbek for “finish line”. The name replaced Abituriyent on 2026-12-27, because the owner found that hard to say. Code, tables, the function and the address still say `admission`.
+Telos means “goal”. The name was chosen on 2026-12-27: Abituriyent was hard to say, and the owner does not want Uzbek or ethnic-sounding names for services. Its address is `telos.schood.online`; `admission.schood.online` keeps working. Code, tables, the function and the Pages project still say `admission`.
 
 A separate Schood service, built like Assessment Cloud, Exam and Proctor: its own app, Pages project, subdomain and server function. It shares the Schood account, design (`packages/service-design`) and uz/ru/en localization (`packages/service-i18n`). It does not live inside Academy or the main platform.
 
@@ -15,7 +15,7 @@ Product thesis and feature list: `docs/product/11_NATIONAL_ADMISSION.md` (strate
 | Question bank, review and item statistics | Assessment Cloud, in a Schood content workspace; each question's `classification` holds its topic codes and estimated difficulty, and the private key holds the worked solution (new editor field) | Phase 2, built; the workspace and questions are still to be created |
 | Learner state (goal, mastery, answers, daily plans) | `learner_subject_*` tables (migration `20261024200000`), separate from the English `learner_language_*` tables; server-only, with replay-safe and lost-update-safe answer recording | Phase 2, built |
 | Server API | `supabase/functions/admission`: `GET state`, `PUT goal`, `GET question`, `POST answer`; off until `ADMISSION_ENABLED` and `ADMISSION_CONTENT_TENANT_ID` are set | Phase 2, built |
-| Learner app | `apps/admission` (Today, diagnostic, practice with worked solutions, Progress heat-map, goal), Pages project `schood-admission`, working domain `admission.schood.online`; shown as Marra in all three languages | Phase 2, built |
+| Learner app | `apps/admission` (Today, diagnostic, practice with worked solutions, Progress heat-map, goal), Pages project `schood-admission`, addresses `telos.schood.online` and `admission.schood.online`; shown as Telos in all three languages | Phase 2, built |
 | Centre view and full mocks for groups | Assessment Cloud sittings delivered in Exam; a centre dashboard in this service | Next |
 | AI step-by-step hints | OpenRouter, never revealing the answer | Next |
 | Parent report | Telegram, through the existing bots | Phase 3 |
@@ -120,7 +120,7 @@ They are drafts until a Maths teacher approves each one in Assessment Cloud.
 
 ## Who it is for and why learners stay
 
-Schood Marra is a Schood service sold directly to test takers (and their parents). It is a subscription, not a one-exam purchase, because the real path has several exams:
+Schood Telos is a Schood service sold directly to test takers (and their parents). It is a subscription, not a one-exam purchase, because the real path has several exams:
 
 - **Maths national certificate:** held several times a year, can be retaken to raise the grade, valid three years. An A gives full Maths points at admission (93 as the first specialised subject, 63 as the second, 11 in the compulsory block).
 - **National admission test:** once a year, in summer.

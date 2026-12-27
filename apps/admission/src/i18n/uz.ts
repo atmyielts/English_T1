@@ -1,11 +1,11 @@
 import type { en } from './en.ts';
 
 export const uz: Record<keyof typeof en, string> = {
-  'app.name': 'Marra',
-  'app.title': 'Schood Marra',
-  'app.notConfigured': 'Marra hali sozlanmagan.',
+  'app.name': 'Telos',
+  'app.title': 'Schood Telos',
+  'app.notConfigured': 'Telos hali sozlanmagan.',
   'app.loading': 'Rejangiz yuklanmoqda…',
-  'app.footer': 'Schood Marra oliygohga kirish testiga tayyorlaydi. Ko‘rsatilgan ball taxminiy, kafolat emas.',
+  'app.footer': 'Schood Telos oliygohga kirish testiga tayyorlaydi. Ko‘rsatilgan ball taxminiy, kafolat emas.',
   'signin.title': 'Kirish testiga matematikadan tayyorlaning',
   'signin.lead': 'Avval qisqa sinov darajangizni ko‘rsatadi. Keyin har kuni o‘zingizga eng kerakli mavzulardan mashq qilasiz, yechimlarni o‘qiysiz va taxminiy balingizni ko‘rib borasiz.',
   'signin.email': 'Elektron pochta',
@@ -91,7 +91,7 @@ export const uz: Record<keyof typeof en, string> = {
   'strand.logic': 'To‘plamlar va mantiq',
   'strand.geometry': 'Planimetriya',
   'strand.solid_geometry': 'Stereometriya',
-  'error.not_enabled': 'Schood Marra hali ochilmagan. Boshlanganida sizga xabar beramiz.',
+  'error.not_enabled': 'Schood Telos hali ochilmagan. Boshlanganida sizga xabar beramiz.',
   'error.goal_required': 'Avval maqsadingizni belgilang.',
   'error.no_questions': 'Bu mavzudan hali savol yo‘q. Tez orada qo‘shamiz.',
   'error.invalid_goal': 'Kiritgan ma’lumotlaringizni tekshiring: biror joyi noto‘g‘ri.',

@@ -1,4 +1,4 @@
-// Local stand-in for trying Schood Marra in a browser: serves a built app
+// Local stand-in for trying Schood Telos in a browser: serves a built app
 // (apps/admission built with VITE_SUPABASE_URL pointing here) and runs the real
 // admission handler over an in-memory store filled with the written topics, and the
 // starter question bank for the topics that are not written yet.
@@ -65,4 +65,4 @@ Deno.serve({ hostname: '127.0.0.1', port }, async (req) => {
     return new Response(await Deno.readFile(`${dist}/index.html`), { headers: { 'Content-Type': 'text/html' } });
   }
 });
-console.log(`Schood Marra dev stack on ${origin} (password: synthetic)`);
+console.log(`Schood Telos dev stack on ${origin} (password: synthetic)`);

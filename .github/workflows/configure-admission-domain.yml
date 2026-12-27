@@ -1,4 +1,4 @@
-name: Configure Schood Admission Domain
+name: Configure Schood Telos Domains
 
 on:
   workflow_dispatch:
@@ -11,6 +11,8 @@ jobs:
       matrix:
         include:
           - domain: admission.schood.online
+            project: schood-admission
+          - domain: telos.schood.online
             project: schood-admission
 
     steps:
