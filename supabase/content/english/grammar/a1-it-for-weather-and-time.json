@@ -1,0 +1,209 @@
+{
+  "item": {
+    "slug": "a1-it-for-weather-and-time",
+    "title": "It's cold, it's late: sentences with it",
+    "level": "A1",
+    "focus_area": "it-as-subject",
+    "explanation_text": "An English sentence needs a subject (only orders such as “Sit down” do not), even when there is no real person or thing to talk about. For weather, time, days and distance, the subject is it.\n\nWeather: “It's cold.” “It's raining.” “It snows here in January.” Time and days: “It's ten o'clock.” “It's Friday.” “It's late.” Distance: “It's five kilometres to the airport.” Light: “It's dark in here.”\n\nIn a question, it comes after is: “Is it cold outside?” “How far is it?”\n\nDo not use it to say that something exists. For that, use there is or there are: “There is a café near here.” Compare: “It's snowy” (an adjective) and “There is a lot of snow” (a noun).\n\nIn Russian, one word is a full sentence: Холодно. Поздно. In Uzbek, Sovuq or Kech bo‘ldi is also enough. So learners say “Is cold” or just “Cold today.” In English, the word it has no meaning here, but the sentence is broken without it. Say “It's cold today.”",
+    "contrast_text": "“It's windy” describes the weather with an adjective. “There's a strong wind” names a thing, the wind, so it begins with there.",
+    "common_error_pattern": "Starting a sentence with is and no subject (“Is very hot today”). Russian and Uzbek weather sentences do not need a subject (Жарко; Issiq). English always does, so begin with it: “It's very hot today.”",
+    "tags": [
+      "A1",
+      "it",
+      "weather",
+      "time",
+      "sentence subject"
+    ],
+    "examples": [
+      {
+        "bad": "Is very hot today.",
+        "good": "It's very hot today."
+      },
+      {
+        "bad": "In winter snows a lot.",
+        "good": "In winter it snows a lot."
+      },
+      {
+        "bad": "There is Friday today.",
+        "good": "It's Friday today."
+      },
+      {
+        "bad": "It is a bank near the station.",
+        "good": "There is a bank near the station."
+      }
+    ],
+    "status": "published",
+    "sort_order": 530
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Summer in the city",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ is very hot here in July. (It / There)",
+      "accepted_answers": [
+        "It"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Looking for medicine",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ is a pharmacy next to the bank. (It / There)",
+      "accepted_answers": [
+        "There"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A walk by the sea",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Is ___ windy at the beach today? (it / there)",
+      "accepted_answers": [
+        "it"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "January",
+      "instructions": "Choose the right words.",
+      "prompt_text": "___ a lot of snow in the mountains in January. (It is / There is)",
+      "accepted_answers": [
+        "There is"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Take an umbrella",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Take an umbrella. It ___ now. (raining / is raining)",
+      "accepted_answers": [
+        "is raining"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Which day?",
+      "instructions": "Complete the answer. Use it.",
+      "prompt_text": "A: What day is it today? B: ___ Monday.",
+      "accepted_answers": [
+        "It's",
+        "It is"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "fill",
+      "title": "To the airport",
+      "instructions": "Complete the answer.",
+      "prompt_text": "A: How far is the airport? B: ___ about ten kilometres.",
+      "accepted_answers": [
+        "It's",
+        "It is"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Turn on the light",
+      "instructions": "One word is missing. Write the whole sentence. Do not make a question.",
+      "prompt_text": "Is dark in this room.",
+      "accepted_answers": [
+        "It is dark in this room.",
+        "It's dark in this room."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Winter in the village",
+      "instructions": "One word is missing. Write the whole sentence.",
+      "prompt_text": "In winter snows a lot here.",
+      "accepted_answers": [
+        "In winter it snows a lot here."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The weekend",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "There is Sunday today.",
+      "accepted_answers": [
+        "It is Sunday.",
+        "It is Sunday today.",
+        "It's Sunday.",
+        "It's Sunday today.",
+        "Today is Sunday.",
+        "Today it is Sunday.",
+        "Today it's Sunday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A tourist asks",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "is / to the station / far / it / from here",
+      "accepted_answers": [
+        "Is it far to the station from here?",
+        "Is it far from here to the station?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Good weather",
+      "instructions": "Say the same thing. Start with It.",
+      "prompt_text": "The weather is warm today.",
+      "accepted_answers": [
+        "It is warm today.",
+        "It's warm today."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "What time?",
+      "instructions": "Answer the question with a full sentence. Write the time in words.",
+      "prompt_text": "What time is it? (3:00)",
+      "accepted_answers": [
+        "It's three.",
+        "It's three o'clock.",
+        "It is three.",
+        "It is three o'clock."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A call from a friend",
+      "instructions": "Your friend is in another city. Ask about the weather there. Make a question with be.",
+      "prompt_text": "(cold / there / today)",
+      "accepted_answers": [
+        "Is it cold there today?",
+        "Is it cold today there?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.it-as-subject"
+    }
+  ]
+}

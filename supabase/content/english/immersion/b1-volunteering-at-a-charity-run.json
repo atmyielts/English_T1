@@ -45,11 +45,11 @@
         {
           "prompt": "What should you do if a runner is hurt?",
           "options": [
-            "Take them to the blue tent",
             "Call the medical team and stay with them",
+            "Walk with them to the blue tent and find the coordinator",
             "Give them water and let them continue"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Do not move them. Call the medical team… and stay with them until help arrives.\""
         }
       ],
@@ -70,11 +70,11 @@
         {
           "prompt": "Why has Water Station 2 moved?",
           "options": [
-            "The lake path is muddy",
+            "There are too many runners",
             "The café asked them to",
-            "There are too many runners"
+            "The lake path is muddy"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Because of the rain last night, the path next to the lake is really muddy.\""
         },
         {
@@ -114,7 +114,8 @@
             "stop",
             "rest",
             "wait",
-            "don't walk"
+            "don't walk",
+            "do not walk"
           ]
         },
         {
@@ -138,7 +139,10 @@
             "with you",
             "i'll stay",
             "i will stay",
-            "calm"
+            "calm",
+            "do not worry",
+            "it is ok",
+            "it is okay"
           ]
         }
       ],
@@ -147,7 +151,7 @@
     },
     {
       "title": "Report to the coordinator",
-      "instructions": "After the run, Jamshid asks for feedback. Write a short message: what happened at your station, what went wrong, and what should change next time.",
+      "instructions": "The run is over, and Jamshid wants to know how it went. At about nine o’clock a runner twisted her ankle at your station. You called the medical team on the radio, and they came quickly. At twenty past nine you had no cups left, but some runners were still coming. Write a short message: what happened, what went wrong, and what should be different next time.",
       "prompt_text": "Jamshid: Thanks for today! Anything I should know about Water Station 2?",
       "estimated_minutes": 6,
       "target_skill_key": "writing.task_completion",
@@ -175,18 +179,38 @@
             "not enough",
             "short",
             "mud*",
-            "bins"
+            "bins",
+            "no cups",
+            "no more cups",
+            "cups left",
+            "enough cups",
+            "not have enough",
+            "didn’t have enough",
+            "without water",
+            "run out",
+            "finished"
           ]
         },
         {
           "label": "suggest a change",
           "any": [
             "next time",
-            "should",
             "suggest",
             "more",
             "could",
-            "would be"
+            "would be",
+            "next year",
+            "need",
+            "better to",
+            "let’s",
+            "have to",
+            "must",
+            "a second",
+            "extra",
+            "bigger",
+            "bring",
+            "another time",
+            "let us"
           ]
         }
       ],

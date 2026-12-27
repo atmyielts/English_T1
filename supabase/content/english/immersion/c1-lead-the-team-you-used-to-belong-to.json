@@ -1,0 +1,239 @@
+{
+  "item": {
+    "slug": "c1-lead-the-team-you-used-to-belong-to",
+    "title": "Lead the team you used to belong to",
+    "level": "C1",
+    "mission_type": "workplace",
+    "context_text": "For three years you have been one of seven people in the customer team of an online furniture shop. On Monday you became its manager. Your former boss, Irena, has left you a note, and your closest friend in the team has already written to you.",
+    "objective_text": "Start well in your new role: keep the promises you can check, treat a friend like everybody else and set clear rules early.",
+    "target_vocabulary": [
+      "hand over",
+      "informal arrangement",
+      "precedent",
+      "resent",
+      "accountable",
+      "in confidence",
+      "rota"
+    ],
+    "cultural_note": "A new manager who knows everybody is watched closely in the first week. The team rarely remembers the speech, but it does remember the first favour.",
+    "success_conditions": [
+      "Recognise which arrangements were never agreed openly",
+      "Tell the team what stays and what will be decided",
+      "Answer a friend honestly",
+      "Protect confidential information"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read Irena’s note and two messages",
+      "instructions": "It’s your first morning as a manager, and other people’s decisions are waiting on your desk. Which of them were ever agreed openly, and which of them have just gone on because nobody asked?",
+      "estimated_minutes": 6,
+      "prompt_text": "HANDOVER NOTE\nCongratulations, and good luck. The figures are in the shared folder. Here is what is not in it.\n\nMarek leaves at three on Fridays. I agreed to this in the spring, when his father was in hospital. His father has been well since June, and Marek still leaves at three. I ought to have raised it and never found the right moment. The others have noticed. No one has said anything to me, which is not the same as no one minding.\n\nYulduz applied for your job too. She was told on Friday that she didn’t get it. She would have been good at it, and she knows that you know. Whatever you do, don’t pretend that it didn’t happen.\n\nI told the team that the rota for December would be “fair”. I did not say what that meant. Last year the two newest people worked on both Saturdays before the holidays, because nobody else had volunteered. They should not have to do it again.\n\nOne thing in confidence: there may be money for an eighth person in January. It hasn’t been decided. If you mention it now and it falls through, you will spend the spring explaining why.\n\nMESSAGE FROM MAREK, SUNDAY, 21:10\nBoss!!! Still can’t believe it. We must celebrate. By the way, Fridays stay as they are, right? You know the story. Don’t mention it in the meeting, people get funny about it.\n\nMESSAGE FROM YULDUZ, MONDAY, 8:02\nCongratulations. I’ll have the returns report ready by noon, as usual. Could we find ten minutes this week? No drama, I promise.",
+      "questions": [
+        {
+          "prompt": "What does Irena regret about Marek’s Fridays?",
+          "options": [
+            "Letting them continue after the reason had gone",
+            "Agreeing to them without asking her own manager",
+            "Telling the rest of the team about them too late"
+          ],
+          "answer_index": 0,
+          "explanation": "His father has been well since June. “I ought to have raised it and never found the right moment.”"
+        },
+        {
+          "prompt": "What does she suggest by “which is not the same as no one minding”?",
+          "options": [
+            "The others would like to leave early as well",
+            "The others have probably not noticed anything",
+            "The others may be annoyed but keep quiet about it"
+          ],
+          "answer_index": 2,
+          "explanation": "The team has noticed, and its silence does not mean that people accept it."
+        },
+        {
+          "prompt": "Why should the possible eighth person not be mentioned?",
+          "options": [
+            "The team would be against a new colleague",
+            "It might raise hopes that come to nothing",
+            "Yulduz would expect to train the new person"
+          ],
+          "answer_index": 1,
+          "explanation": "It hasn’t been decided. If it fell through, the manager would “spend the spring explaining why”."
+        },
+        {
+          "prompt": "What does Marek’s last sentence show?",
+          "options": [
+            "He wants the team to celebrate his friend",
+            "He thinks that everybody has agreed to it",
+            "He knows that the arrangement looks unfair"
+          ],
+          "answer_index": 2,
+          "explanation": "He asks for silence because “people get funny about it”, so he is aware of how it looks."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to the whole team",
+      "instructions": "Send a short message before the first meeting. Say what stays the same for now. Explain how the December rota will be decided and make sure that nobody has to do both Saturdays. Invite people to talk to you alone. Mention neither Marek nor Yulduz nor the plans for January.",
+      "prompt_text": "To: Customer team\nSubject: This week",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "The team knows what to expect, sees that the rota will be decided openly and learns nothing confidential.",
+      "model_answer": "Hello everyone, last week I was sitting next to you, and I know that this is a change for all of us. For now, our tasks and shifts stay exactly as they are. The first thing I would like us to settle is the rota for December. I suggest that each of us works one of the two Saturdays at most, and that we decide it together in the meeting on Wednesday. I would also like to talk to each of you alone for fifteen minutes this week, about whatever is on your mind. Please choose a time in my calendar.",
+      "points": [
+        {
+          "label": "Say what stays the same",
+          "any": [
+            "stay*",
+            "the same",
+            "as they are",
+            "as it is",
+            "for now",
+            "unchanged",
+            "no changes",
+            "nothing changes",
+            "continue",
+            "as before",
+            "as usual",
+            "not going to change",
+            "won't change",
+            "not change",
+            "as they’re",
+            "as it’s"
+          ]
+        },
+        {
+          "label": "Explain how the rota will be decided",
+          "any": [
+            "rota",
+            "december",
+            "saturday*"
+          ]
+        },
+        {
+          "label": "Set a fair limit",
+          "any": [
+            "one saturday",
+            "one of the",
+            "nobody",
+            "no one",
+            "not both",
+            "only once",
+            "at most",
+            "more than one",
+            "share*",
+            "take turns",
+            "equally",
+            "everyone will work one",
+            "each of us",
+            "fair*"
+          ]
+        },
+        {
+          "label": "Invite people to talk",
+          "any": [
+            "talk to each",
+            "speak to each",
+            "each of you",
+            "one to one",
+            "alone",
+            "in private",
+            "privately",
+            "individually",
+            "my door",
+            "fifteen minutes",
+            "15 minutes",
+            "ten minutes",
+            "come to me",
+            "talk to me",
+            "come and see me",
+            "meet each"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Marek",
+      "instructions": "Marek comes to your desk after work. Value the friendship. Say why the arrangement cannot simply go on, and why you will not keep it secret. Offer a proper way: he can ask for different hours, and the same rule will apply to everybody.",
+      "prompt_text": "Marek: Come on, it’s two hours. Irena never had a problem with it. Are you really going to start with me?",
+      "estimated_minutes": 4,
+      "min_words": 38,
+      "goal": "Marek hears a clear no to the secret arrangement and a fair way to ask for what he needs.",
+      "model_answer": "You’re my friend, and that’s exactly why I can’t do it quietly. Irena agreed because your father was ill, and I’m really glad he’s better. But the others stay until five, and they’ve noticed. If you need shorter Fridays, ask me officially, and suggest when you’d make up the time. I’ll treat it like a request from anyone else. Until then, please stay until five.",
+      "points": [
+        {
+          "label": "Explain why it cannot go on",
+          "any": [
+            "the others",
+            "other people",
+            "everybody else",
+            "everyone else",
+            "team",
+            "noticed",
+            "fair",
+            "unfair",
+            "secret",
+            "was ill",
+            "the reason",
+            "hospital",
+            "back in the spring",
+            "in the spring",
+            "since june",
+            "everybody",
+            "everyone",
+            "the rest",
+            "colleagues",
+            "until five",
+            "recovered",
+            "better now",
+            "well again",
+            "no longer",
+            "not anymore",
+            "not any more",
+            "reason is gone",
+            "quietly",
+            "hide",
+            "rule"
+          ]
+        },
+        {
+          "label": "Offer a proper way",
+          "any": [
+            "ask me",
+            "openly",
+            "apply",
+            "make up",
+            "start earlier",
+            "earlier",
+            "same rule*",
+            "anyone else",
+            "anybody else",
+            "in writing",
+            "proposal",
+            "suggest",
+            "other days",
+            "monday to thursday",
+            "other hours",
+            "apply for",
+            "request*",
+            "official*",
+            "formal*",
+            "email",
+            "write to me",
+            "other times",
+            "different hours",
+            "flexible",
+            "make up the",
+            "on other",
+            "lunch",
+            "earlier on",
+            "open to"
+          ]
+        }
+      ]
+    }
+  ]
+}

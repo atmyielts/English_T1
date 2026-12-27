@@ -1,0 +1,185 @@
+{
+  "item": {
+    "title": "In case, so that and so as not to",
+    "explanation_text": "To + verb is enough when one person acts for a simple purpose: “I called to ask about the price.” Use so that when the purpose needs its own subject, or when you want to include ability or permission: “I’ll leave the key under the pot so that you can get in.” So that is followed by a full clause, usually with can or will after a present verb and could or would after a past one. In speech, that is often dropped.\n\nFor a negative purpose, “not to” alone normally sounds wrong after an action. Use so as not to or in order not to: “She whispered so as not to wake the baby.” With a new subject, use so that … don’t / won’t / wouldn’t: “She whispered so that the baby wouldn’t wake up.”\n\nIn case gives a precaution. You act first, because something may happen later: “Take a jumper in case it gets cold.” The verb after in case is in the present simple when the main clause points to the future, and in the past simple when the story is in the past; will and would are not used there. In case is different from if. “I’ll buy more bread if Aziz comes” means that I will wait and see. “I’ll buy more bread in case Aziz comes” means that I will buy it anyway. On public notices, in case of + noun means “if there is”: “In case of fire, break the glass.”",
+    "contrast_text": "“Phone me if you get lost” asks for a call only when the problem exists. “Take my number in case you get lost” asks you to act now, before any problem. “Take my number so that you can phone me” states the purpose of taking it.",
+    "common_error_pattern": "Russian чтобы and Uzbek uchun cover all of these meanings, which gives “I spoke quietly to not wake him” or “for not to wake him”. Russian в случае если makes learners use in case for a plain condition: “In case you see him, tell him” should normally be If you see him.",
+    "tags": [
+      "b2",
+      "purpose-clauses",
+      "in-case",
+      "precaution"
+    ],
+    "examples": [
+      {
+        "bad": "Write it down in case you will forget.",
+        "good": "Write it down in case you forget."
+      },
+      {
+        "bad": "We left early for not to miss the start.",
+        "good": "We left early so as not to miss the start."
+      },
+      {
+        "bad": "She turned the screen that I could read it.",
+        "good": "She turned the screen so that I could read it."
+      },
+      {
+        "bad": "I’ll open the window in case it gets too hot, but not before that.",
+        "good": "I’ll open the window if it gets too hot, but not before that."
+      }
+    ],
+    "slug": "b2-in-case-so-that-so-as-not-to",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 490,
+    "focus_area": "purpose-and-precaution"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Before a long walk",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "Charge your phone tonight in case we ___ to use the map tomorrow. (need)",
+      "accepted_answers": [
+        "need"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Act now or wait?",
+      "instructions": "Choose “if” or “in case”. The speaker packs the umbrella before knowing about the weather.",
+      "prompt_text": "I’ve put an umbrella in your bag ___ it rains this afternoon.",
+      "accepted_answers": [
+        "in case"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Wait and see",
+      "instructions": "Choose “if” or “in case”. The speaker will do nothing unless there is a problem.",
+      "prompt_text": "Don’t call the repair shop yet. I’ll ring them ___ the noise comes back.",
+      "accepted_answers": [
+        "if"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Large letters",
+      "instructions": "Complete the sentence with “can” or “could”.",
+      "prompt_text": "The teacher wrote the title in huge letters so that the back row ___ read it.",
+      "accepted_answers": [
+        "could"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the night train",
+      "instructions": "Complete the sentence with four words that express a negative purpose. The second word is “as”.",
+      "prompt_text": "He took off his boots in the corridor ___ wake the other passengers.",
+      "accepted_answers": [
+        "so as not to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Spare batteries",
+      "instructions": "One word should not be there. Rewrite the sentence without it.",
+      "prompt_text": "I packed spare batteries in case the torch would died.",
+      "accepted_answers": [
+        "I packed spare batteries in case the torch died."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Speaking softly",
+      "instructions": "The negative purpose is expressed wrongly. Correct it with “so as” and keep the other words.",
+      "prompt_text": "They spoke softly for not to disturb the reading group.",
+      "accepted_answers": [
+        "They spoke softly so as not to disturb the reading group."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A purpose with a new subject",
+      "instructions": "Join the sentences with “so that”. Leave out “I wanted this:”.",
+      "prompt_text": "I drew a map. I wanted this: my cousins could find the house.",
+      "accepted_answers": [
+        "I drew a map so that my cousins could find the house."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A precaution",
+      "instructions": "Join the sentences with “in case”. Leave out “perhaps” and use the past simple after “in case”.",
+      "prompt_text": "We bought extra bread. Perhaps the neighbours would drop in.",
+      "accepted_answers": [
+        "We bought extra bread in case the neighbours dropped in."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A notice in a lift",
+      "instructions": "Rewrite the notice with “In case of” and the noun “fire”. Keep the instruction in the same words.",
+      "prompt_text": "If there is a fire, use the stairs.",
+      "accepted_answers": [
+        "In case of fire, use the stairs.",
+        "In case of a fire, use the stairs."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Tickets on paper",
+      "instructions": "Make one sentence from all the tiles. Begin with “She”.",
+      "prompt_text": "in case / her phone / printed / She / the battery in / the tickets / ran out",
+      "accepted_answers": [
+        "She printed the tickets in case the battery in her phone ran out."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Advice for a mountain trip",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “if”, “in case” or “so that” and change nothing else.",
+      "prompt_text": "Take a whistle (…) you lose sight of the group. Wear something bright (…) the guide can see you. We will turn back (…) the wind gets stronger.",
+      "accepted_answers": [
+        "Take a whistle in case you lose sight of the group. Wear something bright so that the guide can see you. We will turn back if the wind gets stronger.",
+        "Take a whistle in case you lose sight of the group. Wear something bright so that the guide can see you. We’ll turn back if the wind gets stronger."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A film set at night",
+      "instructions": "Rewrite the passage. Join the first two sentences with “so as not to” and the last two with “so that”. Leave out “They did not want to” and “This way”.",
+      "prompt_text": "The crew worked in silence. They did not want to wake the street. They covered the lamps. This way the light would not reach the windows.",
+      "accepted_answers": [
+        "The crew worked in silence so as not to wake the street. They covered the lamps so that the light would not reach the windows.",
+        "The crew worked in silence so as not to wake the street. They covered the lamps so that the light wouldn’t reach the windows."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.purpose-and-precaution"
+    }
+  ]
+}

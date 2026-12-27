@@ -21,8 +21,8 @@
         "skill": "reading.main_idea",
         "prompt": "What problem drives the report?",
         "options": [
-          "Choosing which café to close",
-          "Finding a place where a donated piano can be moved in and used",
+          "Finding someone who would like to own an old piano",
+          "Finding a suitable room for a donated piano",
           "Deciding who should pay for lessons",
           "Making station announcements louder"
         ],
@@ -37,7 +37,7 @@
         "options": [
           "The stairs made it impossible to turn the piano safely.",
           "There were steps inside the room.",
-          "The school was only open in the mornings.",
+          "The room could be used for music only on Monday mornings.",
           "It did not have enough chairs."
         ],
         "answer_index": 0,

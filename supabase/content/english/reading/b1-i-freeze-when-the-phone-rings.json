@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "b1-i-freeze-when-the-phone-rings",
+    "title": "I Freeze When the Phone Rings",
+    "level": "B1",
+    "summary": "Shirin writes good English, but on the phone she says “yes” to everything. Other learners offer advice.",
+    "content_markdown": "**Shirin:** I can write emails in English all day, and I have passed two exams. But last week a woman from a university in Poland called me about my application. I couldn’t follow her, so I said “yes” to everything. I don’t even know what I agreed to! How do you get over this?\n\n**Tomás:** Start with what you agreed to. Send her an email today. Say that it was good to talk to her, and ask her to confirm the main points in writing. Nobody will think it’s strange. People do this in their own language all the time.\n\n**Hui Min:** On the phone you can’t see the other person’s face or hands, so of course it’s harder than talking in a room. What helped me was learning a few sentences so well that I could say them half asleep. “Could you say that again, please?” “Could you speak a little more slowly?” And the best one: “Let me check that I’ve understood.” Then you repeat the information, and if you’ve got it wrong, the other person will tell you.\n\n**Viktor:** I’m not so sure about learning sentences. I tried that, and I sounded like a machine. My problem was fear, not words. So I began calling places where nothing bad could happen. I called a museum to ask when it opened and a hotel to ask about parking. After ten calls, I was almost bored.\n\n**Hui Min:** Fair enough, but you still need something to say in call number one!\n\n**Shirin:** An update! I wrote the email. It turns out that I had agreed to an online interview on Sunday at six in the morning, my time. The woman had made a mistake with the time difference, and she moved it to eleven. Then I called a museum in Kraków, just to practise. I understood everything except the last sentence. My heart was beating fast, but I asked the man to say it again. It was “Have a nice day.”",
+    "category": "Study",
+    "theme": "speaking English on the phone",
+    "tone": "lime",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "forum posts",
+      "word_count": 332
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is Shirin’s problem?",
+        "options": [
+          "She has not passed her English exams yet.",
+          "She does not know how to write formal emails.",
+          "She does not want to study at a university in Poland.",
+          "She finds it hard to understand English calls."
+        ],
+        "answer_index": 3,
+        "explanation": "She writes well and has passed two exams, but she could not follow the woman on the phone."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What will Shirin find out if she follows Tomás’s advice?",
+        "options": [
+          "What the woman thinks of her English",
+          "What the woman said during the call",
+          "Which exam she needs for the university",
+          "How to write a better application"
+        ],
+        "answer_index": 1,
+        "explanation": "He tells her to ask the woman to confirm the main points of the call in writing."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does Hui Min like “Let me check that I’ve understood” best?",
+        "options": [
+          "It makes the other person speak more slowly.",
+          "It is easier to remember than the other sentences.",
+          "It gives the other person a chance to correct you.",
+          "It hides the fact that you did not understand."
+        ],
+        "answer_index": 2,
+        "explanation": "You repeat the information, and “if you’ve got it wrong, the other person will tell you”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "How did Viktor become less afraid of phone calls?",
+        "options": [
+          "He made calls that were not important.",
+          "He learned useful sentences by heart.",
+          "He called museums where he knew people.",
+          "He practised with a machine every day."
+        ],
+        "answer_index": 0,
+        "explanation": "He called places “where nothing bad could happen”, such as a museum and a hotel."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does Shirin mean by “get over this”?",
+        "options": [
+          "Tell other people about it",
+          "Finish a call politely",
+          "Understand why it happened",
+          "Stop having this problem"
+        ],
+        "answer_index": 3,
+        "explanation": "She wants the problem with phone calls to end, so she asks others how they did it."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Shirin’s interview was changed to a later time.",
+        "answer": "true",
+        "explanation": "It was moved from six in the morning to eleven."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Viktor and Hui Min agree that learning sentences is the best solution.",
+        "answer": "false",
+        "explanation": "Viktor tried it and sounded like a machine. He thinks that practice against fear helped him more."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Shirin did well in her interview with the university.",
+        "answer": "not_given",
+        "explanation": "Her last post tells us about the time of the interview, but not about the interview itself."
+      }
+    ]
+  },
+  "children": []
+}

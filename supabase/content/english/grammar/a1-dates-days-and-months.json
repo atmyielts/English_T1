@@ -1,0 +1,200 @@
+{
+  "item": {
+    "slug": "a1-dates-days-and-months",
+    "title": "The first of May: days, months and dates",
+    "level": "A1",
+    "focus_area": "dates-and-ordinals",
+    "explanation_text": "For dates, English uses first, second, third, fourth, fifth and so on, not one, two, three. Most of these words end in -th: sixth, tenth, twentieth. Learn the special ones: first, second, third, fifth, eighth, ninth, twelfth. For bigger numbers, only the last part changes: twenty-first, thirty-first.\n\nWe write “3 June” or “June 3”, but we say “the third of June” or “June the third”.\n\nUse on with a day or a full date: on Monday, on 3 June. Use in with a month or a year alone: in June, in 2010. Do not use a preposition after is when you name today's date: “Today is 3 June.”\n\nDays and months always begin with a capital letter: Monday, April. In Russian and in Uzbek they begin with a small letter, so check this when you write.\n\nAnother trap is in. Russian says в for both days and months (в понедельник, в мае). Uzbek uses -da for both a month and an exact date (mayda, 5-mayda). English changes the word: on Monday, on 5 May, but in May.",
+    "contrast_text": "“My birthday is in August” gives only the month. “My birthday is on 9 August” gives the exact day, so in changes to on.",
+    "common_error_pattern": "Using in with an exact date (“in 5 May”) or a simple number in speech (“the five of May”). Uzbek -da covers both mayda and 5-mayda, but English needs in for a month and on for a day. Say “on the fifth of May”.",
+    "tags": [
+      "A1",
+      "dates",
+      "ordinal numbers",
+      "in and on"
+    ],
+    "examples": [
+      {
+        "bad": "The exam is in 14 June.",
+        "good": "The exam is on 14 June."
+      },
+      {
+        "bad": "We go on holiday on July.",
+        "good": "We go on holiday in July."
+      },
+      {
+        "bad": "Today is the two of April.",
+        "good": "Today is the second of April."
+      },
+      {
+        "bad": "My brother was born on 2015.",
+        "good": "My brother was born in 2015."
+      }
+    ],
+    "status": "published",
+    "sort_order": 470
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A month for a birthday",
+      "instructions": "Choose the right word.",
+      "prompt_text": "My birthday is ___ September. (on / at / in)",
+      "accepted_answers": [
+        "in"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Exam day",
+      "instructions": "Choose the right word.",
+      "prompt_text": "The exam is ___ 14 June. (in / at / on)",
+      "accepted_answers": [
+        "on"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A year",
+      "instructions": "Choose the right word.",
+      "prompt_text": "My little sister was born ___ 2018. (on / in / at)",
+      "accepted_answers": [
+        "in"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After January",
+      "instructions": "Write the name of the month.",
+      "prompt_text": "The month after January is ___.",
+      "accepted_answers": [
+        "February"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Midweek",
+      "instructions": "Write the name of the day.",
+      "prompt_text": "The day before Thursday is ___.",
+      "accepted_answers": [
+        "Wednesday"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The start of spring",
+      "instructions": "Write the number as we say it in a date.",
+      "prompt_text": "1 March: we say “the ___ of March”.",
+      "accepted_answers": [
+        "first"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A summer flight",
+      "instructions": "Write the number as we say it in a date.",
+      "prompt_text": "12 July: we say “the ___ of July”.",
+      "accepted_answers": [
+        "twelfth"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A concert",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "The concert is in 5 May.",
+      "accepted_answers": [
+        "The concert is on 5 May.",
+        "The concert is on the 5th of May.",
+        "The concert is on the 5th May.",
+        "The concert is on 5th of May.",
+        "The concert is on 5th May.",
+        "The concert is on the fifth of May.",
+        "The concert is on May 5.",
+        "The concert is on May 5th."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Back to school",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "The school year starts on September.",
+      "accepted_answers": [
+        "The school year starts in September."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A family birthday",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "My aunt's birthday is on the nine of October.",
+      "accepted_answers": [
+        "My aunt's birthday is on the ninth of October.",
+        "My aunt's birthday is on the 9th of October.",
+        "My aunt's birthday is on the 9th October.",
+        "My aunt's birthday is on 9th of October.",
+        "My aunt's birthday is on 9th October.",
+        "My aunt's birthday is on 9 October.",
+        "My aunt's birthday is on October 9."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "My day",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "on / my / of / the / is / August / third / birthday",
+      "accepted_answers": [
+        "My birthday is on the third of August."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "What's the date?",
+      "instructions": "Write today's date in words, as we say it. Start with Today is.",
+      "prompt_text": "21 March",
+      "accepted_answers": [
+        "Today is the twenty-first of March.",
+        "Today is March the twenty-first.",
+        "Today is March twenty-first."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Party time",
+      "instructions": "Answer the question with a full sentence. Use the word in brackets.",
+      "prompt_text": "When is the party? (Saturday)",
+      "accepted_answers": [
+        "It is on Saturday.",
+        "It's on Saturday.",
+        "The party is on Saturday.",
+        "The party's on Saturday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dates-and-ordinals"
+    }
+  ]
+}

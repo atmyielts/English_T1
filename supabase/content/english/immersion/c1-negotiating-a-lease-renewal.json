@@ -3,11 +3,11 @@
     "slug": "c1-negotiating-a-lease-renewal",
     "title": "Negotiating a lease renewal",
     "level": "C1",
-    "context_text": "You have rented a one-bedroom flat in Istanbul for two years while working for a software company. You have always paid on time and looked after the flat. Your landlord has just sent a notice proposing a significant rent increase for the next year, and you would like to stay, but not at that price.",
+    "context_text": "You have rented a one-bedroom flat in a large city abroad for two years while working for a software company. You have always paid on time and looked after the flat. Your landlord has just sent a notice proposing a significant rent increase for the next year, and you would like to stay, but not at that price.",
     "objective_text": "Understand the notice and your options, learn the landlord's real position, write a reasoned counter-offer, and negotiate a compromise on the phone.",
     "mission_type": "problem_solving",
     "target_grammar": "conditionals and concessions for negotiation (If you were willing to…, I'd be prepared to…; While I understand…, …)",
-    "cultural_note": "Landlords often value a reliable long-term tenant more than a slightly higher rent, because an empty flat and a new tenant both cost money. Framing your offer around reliability and commitment is usually more persuasive than simply saying the increase is unfair. Tenancy rules differ by country, so check the local regulations before you negotiate.",
+    "cultural_note": "Landlords often value a reliable long-term tenant more than a slightly higher rent, because an empty flat and a new tenant both cost money. Framing your offer around reliability and commitment is usually more persuasive than simply saying that the increase is unfair. In this mission your contract contains every rule you need; in real life, find out what the law of the country says before you negotiate.",
     "target_vocabulary": [
       "lease",
       "renewal",
@@ -26,32 +26,32 @@
   },
   "children": [
     {
-      "title": "Read the renewal notice",
-      "instructions": "Read the notice from your landlord. Then answer the questions.",
-      "prompt_text": "Dear Tenant,\nYour current lease ends on 31 May. I would be happy to renew it for a further twelve months. Due to rising maintenance and property costs, the new monthly rent would be increased by 25%, payable from 1 June.\nPlease confirm by 30 April whether you wish to renew on these terms. If I do not hear from you by then, I will assume you intend to leave at the end of the current lease and will begin advertising the flat.\nKind regards,\nMr Demir",
+      "title": "Read the notice and your contract",
+      "instructions": "Read the notice from your landlord, then the part of your contract that deals with renewal. What are you allowed to do that the notice does not mention?",
+      "prompt_text": "Dear Tenant,\nYour current lease ends on 31 May. I would be happy to renew it for a further twelve months. Due to rising maintenance and property costs, the new monthly rent would be increased by 25%, payable from 1 June.\nPlease confirm by 30 April whether you wish to renew on these terms. If I do not hear from you by then, I will assume you intend to leave at the end of the current lease and will begin advertising the flat.\nKind regards,\nMr Demir\n\nFROM YOUR CONTRACT\n§ 12 If the landlord wants to change the rent, he must tell the tenant at least thirty days before the lease ends and name a date for the answer. Up to that date the tenant may accept, refuse or make a different offer in writing.\n§ 13 The new rent is whatever both sides agree on. There is no upper limit.\n§ 14 A lease may be renewed for twelve or for twenty-four months. The rent cannot be changed during that time.\n§ 15 If the two sides do not agree, the lease ends on its last day.",
       "estimated_minutes": 4,
       "target_skill_key": "reading.detail",
       "kind": "read",
       "accent": null,
       "questions": [
         {
-          "prompt": "What reason does the landlord give for the increase?",
+          "prompt": "Mr Demir’s notice gives you two choices. Which third one does the contract add?",
           "options": [
-            "Rising maintenance and property costs",
-            "A new tenant has offered more",
-            "Repairs you caused"
+            "You may stay at the old rent until he finds a new tenant",
+            "You may ask for the increase to begin a few months later",
+            "You may answer his proposal with an offer of your own"
           ],
-          "answer_index": 0,
-          "explanation": "\"Due to rising maintenance and property costs.\""
+          "answer_index": 2,
+          "explanation": "§ 12 says that the tenant may accept, refuse “or make a different offer in writing”."
         },
         {
           "prompt": "What happens if you don't reply by 30 April?",
           "options": [
-            "The lease renews automatically at the old rent",
             "The landlord will assume you are leaving",
+            "The lease renews automatically at the old rent",
             "The increase is cancelled"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I will assume you intend to leave at the end of the current lease and will begin advertising the flat.\""
         }
       ],
@@ -83,8 +83,8 @@
           "prompt": "What does he hint he would accept in exchange for a lower increase?",
           "options": [
             "A longer commitment from you",
-            "Payment in cash",
-            "You doing repairs yourself"
+            "Your help with paying for the new roof",
+            "Several months of rent in advance"
           ],
           "answer_index": 0,
           "explanation": "\"If you could commit for a longer period, maybe we could talk about the number.\""
@@ -92,11 +92,11 @@
         {
           "prompt": "Why does he need steady income?",
           "options": [
-            "He is selling the building",
-            "The bank wants to see it before the roof work",
-            "He is moving abroad"
+            "He wants to sell the building when the roof is finished",
+            "He has lost two tenants in the last few months",
+            "The bank wants to see it before the roof work"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The building needs a new roof next year, and the bank wants me to show steady income.\""
         }
       ],
@@ -107,7 +107,7 @@
     },
     {
       "title": "Write your counter-offer",
-      "instructions": "Reply to Mr Demir in writing before the deadline. Acknowledge his situation, remind him of your record as a tenant, and make a specific counter-offer that uses what you learned on the stairs.",
+      "instructions": "Mr Demir needs a new roof next year and has to show the bank a steady income. He has told you that he might talk about the number if you stayed for longer. Reply to him in writing before the deadline. Acknowledge his situation, remind him of your record as a tenant, and make a specific counter-offer: an increase of ten per cent if you sign for two years.",
       "prompt_text": "To: Mr Demir\nSubject: Lease renewal – flat 7",
       "estimated_minutes": 9,
       "target_skill_key": "writing.task_completion",
@@ -125,7 +125,13 @@
             "roof",
             "while i",
             "i realise",
-            "i realize"
+            "i realize",
+            "bank",
+            "repair*",
+            "expenses",
+            "see why",
+            "see that",
+            "know that"
           ]
         },
         {
@@ -137,7 +143,15 @@
             "reliable",
             "looked after",
             "good condition",
-            "careful"
+            "careful",
+            "always paid",
+            "paid my",
+            "paid the",
+            "not once",
+            "every month",
+            "good tenant",
+            "no complaints",
+            "care of"
           ]
         },
         {
@@ -148,7 +162,11 @@
             "increase of",
             "prepared to",
             "willing to",
-            "offer"
+            "offer",
+            "ten",
+            "10",
+            "suggest*",
+            "propose*"
           ]
         },
         {
@@ -161,7 +179,12 @@
             "eighteen months",
             "18 months",
             "commit*",
-            "fixed term"
+            "fixed term",
+            "two more years",
+            "twenty four",
+            "24",
+            "2 years",
+            "until"
           ]
         }
       ],
@@ -170,7 +193,7 @@
     },
     {
       "title": "Agree terms on the phone",
-      "instructions": "Mr Demir calls. He proposes a middle figure. Respond: weigh up his offer, propose or accept a final compromise, and confirm the terms clearly so there is no misunderstanding.",
+      "instructions": "In your letter you offered ten per cent more for a two-year lease. Now Mr Demir is on the phone with a figure of his own. Weigh up his offer, propose or accept a final compromise, and repeat the terms clearly so that there is no misunderstanding.",
       "prompt_text": "Mr Demir: I read your email. Ten per cent is too low for me, but I like the idea of two years. What would you say to fifteen?",
       "estimated_minutes": 4,
       "target_skill_key": "speaking.task_completion",
@@ -182,38 +205,76 @@
         {
           "label": "respond to his offer",
           "any": [
-            "fifteen",
             "15",
             "twelve",
             "12",
             "meet halfway",
             "middle",
             "that's fair",
-            "i could accept"
+            "thirteen",
+            "13",
+            "fourteen",
+            "eleven",
+            "accept",
+            "agree",
+            "a stretch",
+            "too much",
+            "too high",
+            "still a lot",
+            "a bit high",
+            "i can do",
+            "works for me",
+            "deal",
+            "between",
+            "all right",
+            "more than i",
+            "that is fair"
           ]
         },
         {
           "label": "link it to the longer lease",
           "any": [
-            "two years",
             "two-year",
             "24 months",
             "fixed",
             "lease",
-            "commit*"
+            "commit*",
+            "twenty four",
+            "24",
+            "longer",
+            "whole time",
+            "until",
+            "contract",
+            "for the full",
+            "sign for",
+            "long term",
+            "both years",
+            "second year"
           ]
         },
         {
           "label": "confirm the terms clearly",
           "any": [
-            "so just to confirm",
-            "to confirm",
             "in writing",
-            "from 1 june",
             "send me",
             "new contract",
             "agreed",
-            "sign"
+            "sign",
+            "confirm*",
+            "so that’s",
+            "so we",
+            "repeat",
+            "june",
+            "written",
+            "write it",
+            "put it",
+            "paper",
+            "by email",
+            "draft",
+            "to sum up",
+            "summar*",
+            "start*",
+            "so that is"
           ]
         }
       ],

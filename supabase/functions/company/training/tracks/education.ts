@@ -7,7 +7,7 @@ export const track = buildTrack({
   summary: [
     "English for teachers, school administrators and university staff: classroom language, admissions, talking with parents, setting work, progress meetings, professional feedback, international partnerships and sensitive issues such as bullying.",
     "Английский для учителей, администраторов школ и сотрудников вузов: язык класса, приём учеников, общение с родителями, задания, встречи о прогрессе, профессиональная обратная связь, международные партнёрства и деликатные темы, например травля.",
-    "O‘qituvchilar, maktab ma’muriyati va universitet xodimlari uchun ingliz tili: sinf tili, qabul, ota-onalar bilan muloqot, topshiriqlar, natijalar bo‘yicha uchrashuvlar, kasbiy fikr-mulohaza, xalqaro hamkorlik va zo‘ravonlik kabi nozik mavzular."
+    "O‘qituvchilar, maktab ma’muriyati va universitet xodimlari uchun ingliz tili: darsda ishlatiladigan iboralar, qabul, ota-onalar bilan muloqot, topshiriqlar, natijalar bo‘yicha uchrashuvlar, kasbiy fikr-mulohaza, xalqaro hamkorlik va zo‘ravonlik kabi nozik mavzular."
   ],
   scenarios: [
     {
@@ -16,7 +16,7 @@ export const track = buildTrack({
       persona: "Mrs. Ji-woo Park, a Korean mother who has just moved to Tashkent. Her 9-year-old son speaks little English and she wants him at Yulduz International School, a fictional school. She's polite and a little anxious, and asks about classes, the placement test and support.",
       learner: "Admissions officer at Yulduz International School",
       setting: "A visit to the school office. There's a placement test on Fridays; English support classes are three times a week; classes have about 20 children. Fees are on the official fee sheet; don't guess.",
-      goal: ["Welcome her, ask about her son, explain the steps and the support, and arrange a test and school tour.", "Встретьте её, спросите о сыне, объясните этапы и поддержку, договоритесь о тесте и экскурсии.", "Uni kutib oling, o‘g‘li haqida so‘rang, bosqichlar va yordamni tushuntiring, test va maktab sayohatini kelishing."],
+      goal: ["Welcome her, ask about her son, explain the steps and the support, and arrange a test and school tour.", "Встретьте её, спросите о сыне, объясните этапы и поддержку, договоритесь о тесте и экскурсии.", "Uni kutib oling, o‘g‘li haqida so‘rang, bosqichlar va yordamni tushuntiring, test vaqtini va maktabni ko‘rib chiqishni kelishing."],
       difficulty: 'easy',
       opening: "Hello. We have just moved here from Seoul. My son is nine years old, but his English is not good. Can he come to this school?",
       check: ["Welcomes her warmly", "Asks about the child's age and school history", "Explains test and English support", "Agrees on a clear next step"],
@@ -80,7 +80,7 @@ export const track = buildTrack({
     {
       slug: 'partnership-email', kind: 'email',
       title: ['A partnership proposal email', 'Письмо о партнёрстве', 'Hamkorlik taklifi xati'],
-      situation: ["Follow up your call with Dr. Novak: propose an exchange of up to 5 students per term in Business and IT from next September, with a B2 language requirement. Ask for her course list and a draft agreement. Rector's signature is needed on your side.", "Напишите после звонка доктору Новак: предложите обмен до 5 студентов в семестр по бизнесу и IT с сентября, требование — английский B2. Попросите перечень курсов и проект соглашения. С вашей стороны нужна подпись ректора.", "Doktor Novak bilan qo‘ng‘iroqdan keyin yozing: kelgusi sentyabrdan biznes va IT bo‘yicha semestriga 5 tagacha talaba almashinuvini taklif qiling, ingliz tili B2 talab qilinadi. Kurslar ro‘yxati va shartnoma loyihasini so‘rang. Sizda rektor imzosi kerak."],
+      situation: ["Follow up your call with Dr. Novak: propose an exchange of up to 5 students per term in Business and IT from next September, with a B2 language requirement. Ask for her course list and a draft agreement. Rector's signature is needed on your side.", "Напишите после звонка доктору Новак: предложите обмен до 5 студентов в семестр по бизнесу и IT с сентября, требование — английский B2. Попросите перечень курсов и проект соглашения. С вашей стороны нужна подпись ректора.", "Doktor Novak bilan qo‘ng‘iroqdan keyin yozing: kelgusi sentabrdan biznes va IT bo‘yicha semestriga 5 tagacha talaba almashinuvini taklif qiling, ingliz tili B2 talab qilinadi. Kurslar ro‘yxati va shartnoma loyihasini so‘rang. Sizda rektor imzosi kerak."],
       starter: "Subject: Student exchange: next steps\n\nDear Dr Novak,\n\nThank you for our conversation. As discussed, …\n\nCould you please send …\n\nOn our side, …\n\nBest regards,",
       check: ["Refers to the conversation", "Sets out the proposal clearly", "Asks for specific documents", "Explains the approval process"],
     },
@@ -88,16 +88,16 @@ export const track = buildTrack({
   lessons: [
     {
       id: 'f1', level: 'a2',
-      title: ['Classroom language', 'Язык класса', 'Sinfdagi til'],
+      title: ['Classroom language', 'Язык класса', 'Darsda ishlatiladigan iboralar'],
       goal: ["By the end you can start a lesson, give simple instructions and praise students in English.", "В конце урока вы сможете начать занятие, давать простые указания и хвалить учеников на английском.", "Dars oxirida darsni boshlab, oddiy ko‘rsatmalar bera olasiz va o‘quvchilarni inglizcha maqtay olasiz."],
       phrases: [
         ["Good morning, everyone. Please sit down.", "Доброе утро всем. Садитесь, пожалуйста.", "Hammaga xayrli tong. O‘tiring, iltimos."],
-        ["Open your books at page twelve.", "Откройте книги на странице двенадцать.", "Kitoblaringizni o‘n ikkinchi sahifada oching."],
+        ["Open your books at page twelve.", "Откройте книги на странице двенадцать.", "Kitobingizning o‘n ikkinchi sahifasini oching."],
         ["Please work in pairs.", "Работайте, пожалуйста, в парах.", "Juft bo‘lib ishlang, iltimos."],
         ["Who can answer question three?", "Кто может ответить на третий вопрос?", "Uchinchi savolga kim javob bera oladi?"],
         ["Well done! That's correct.", "Молодец! Правильно.", "Barakalla! To‘g‘ri."],
         ["Try again. You're nearly right.", "Попробуй ещё раз. Ты почти прав.", "Yana urinib ko‘r. Deyarli to‘g‘ri."],
-        ["Please put your phones away.", "Уберите, пожалуйста, телефоны.", "Telefonlaringizni olib qo‘ying, iltimos."],
+        ["Please put your phones away.", "Уберите, пожалуйста, телефоны.", "Telefonlaringizni yig‘ishtirib qo‘ying, iltimos."],
         ["That's all for today. See you tomorrow.", "На сегодня всё. До завтра.", "Bugunga shu. Ertaga ko‘rishamiz."],
       ],
       words: [
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["page", "страница", "sahifa"],
         ["pair", "пара", "juftlik"],
       ],
-      setting: ["The start of a science lesson at the fictional Yulduz International School in Tashkent.", "Начало урока естествознания в вымышленной Yulduz International School в Ташкенте.", "Toshkentdagi to‘qima Yulduz International School maktabida tabiiy fanlar darsining boshlanishi."],
+      setting: ["The start of a science lesson at the fictional Yulduz International School in Tashkent.", "Начало урока естествознания в вымышленной Yulduz International School в Ташкенте.", "Toshkentdagi xayoliy Yulduz International School maktabida tabiiy fanlar darsining boshlanishi."],
       who: ['Teacher', 'Student'],
       lines: [
         "Good morning, everyone. Please sit down.",
@@ -127,9 +127,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["A student gives a good answer. What do you say?", ["Stop.", "Well done! That's correct.", "Open your book."], 1],
-          ["How do you ask students to work with one partner?", ["Please work in pairs.", "Please work alone.", "Please sit down."], 0],
-          ["A student is nearly right. What do you say?", ["Wrong. Sit down.", "That's bad.", "Try again. You're nearly right."], 2],
+          ["A student gives a good answer. What do you say?", ["Well done! That's correct.", "Well done! That's nearly right.", 'Thank you. Now put your phone away.'], 0],
+          ["How do you ask students to work with one partner?", ['Please work in groups.', 'Please work in pairs.', 'Please work in pair of two.'], 1],
+          ["A student is nearly right. What do you say?", ["No, that's wrong. Who knows it better?", "Yes, that's correct. Well done!", "Try again. You're nearly right."], 2],
         ),
         gap(["open", "pairs", "answer", "done", "away"],
           ["___ your books at page twelve.", "open"],
@@ -195,9 +195,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What is a placement test for?", ["To give a certificate", "To find the right class or level", "To pay the fees"], 1],
-          ["Which is the right question?", ["How old is your child?", "How old has your child?", "How many old is your child?"], 0],
-          ["What is the application form?", ["A school lunch", "A kind of uniform", "A paper you fill in to join"], 2],
+          ["What is a placement test for?", ['To choose the best student', 'To decide the school fee', 'To find the right class or level'], 2],
+          ["Which is the right question?", ['How old has your child?', 'How old is your child?', 'How many years is your child?'], 1],
+          ["What is the application form?", ['A paper you fill in to join', 'A list of the school fees', 'A test that new pupils take'], 0],
         ),
         gap(["old", "finishes", "extra", "test", "see"],
           ["How ___ is your child?", "old"],
@@ -263,9 +263,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How can you check students understand?", ["Say it louder.", "Ask them to say what they have to do.", "Give more homework."], 1],
-          ["What's plagiarism?", ["Using another person's work as your own", "Writing too much", "Being late with work"], 0],
-          ["What does 'hand in' mean?", ["Raise your hand", "Shake hands", "Give your work to the teacher"], 2],
+          ['What is the best way to check that students understand a task?', ['Ask them if everything is clear', 'Repeat the instructions more slowly and loudly', 'Ask them to say what they have to do'], 2],
+          ["What's plagiarism?", ['Using too many sources in one essay', "Using another person's work as your own", "Writing about a topic you haven't studied"], 1],
+          ["What does 'hand in' mean?", ['Give your work to the teacher', 'Put your hand up', 'Work with a partner'], 0],
         ),
         gap(["minutes", "hand", "counts", "working", "allowed"],
           ["You have ten ___ to finish this task.", "minutes"],
@@ -299,7 +299,7 @@ export const track = buildTrack({
         ["Please sign and return the form by Tuesday.", "Пожалуйста, подпишите и верните форму до вторника.", "Shaklni imzolab, seshanbagacha qaytaring."],
         ["Your daughter wasn't at school today.", "Вашей дочери сегодня не было в школе.", "Qizingiz bugun maktabda bo‘lmadi."],
         ["Could you let us know why?", "Не могли бы вы сообщить нам причину?", "Sababini bizga ayta olasizmi?"],
-        ["Parents' evening is on the fifth of November.", "Родительское собрание пятого ноября.", "Ota-onalar kechasi besh noyabrda."],
+        ["Parents' evening is on the fifth of November.", "Родительское собрание пятого ноября.", "Ota-onalar yig‘ilishi beshinchi noyabrda."],
         ["Please book a time with the class teacher.", "Запишитесь, пожалуйста, на время к классному руководителю.", "Sinf rahbari bilan vaqt belgilang."],
         ["He was a great help to his classmates today.", "Сегодня он очень помогал одноклассникам.", "U bugun sinfdoshlariga katta yordam berdi."],
         ["If you have any concerns, please contact me.", "Если у вас есть опасения, свяжитесь со мной.", "Xavotirlaringiz bo‘lsa, men bilan bog‘laning."],
@@ -331,9 +331,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which is a polite way to ask about an absence?", ["Why is she always away?", "Could you let us know why?", "She can't do that."], 1],
-          ["What does 'sign and return' mean?", ["Write your name and give it back", "Keep it at home", "Take a photo"], 0],
-          ["What's a packed lunch?", ["A school canteen", "A paid meal", "Food you bring from home"], 2],
+          ["Which is a polite way to ask about an absence?", ['Could you explain why you never call us?', 'Why did you keep her at home again?', 'Could you let us know why she was away?'], 2],
+          ["What does 'sign and return' mean?", ['Read it and keep it at home', 'Write your name and give it back', 'Copy it and give it to your child'], 1],
+          ["What's a packed lunch?", ['Food you bring from home', 'A meal you buy at school', 'Food for the whole class'], 0],
         ),
         gap(["know", "return", "concerns", "book", "wasn't"],
           ["I'm writing to let you ___ about next week's trip.", "know"],
@@ -363,7 +363,7 @@ export const track = buildTrack({
       title: ['Progress meetings with parents', 'Встречи с родителями об успехах', 'Ota-onalar bilan natijalar bo‘yicha uchrashuv'],
       goal: ["By the end you can discuss a student's progress with facts, stay positive and agree on actions.", "В конце урока вы сможете обсуждать успехи ученика на основе фактов, сохранять позитивный настрой и договариваться о действиях.", "Dars oxirida o‘quvchi natijasini faktlar bilan muhokama qilib, ijobiy ruhda bo‘lib, choralar bo‘yicha kelisha olasiz."],
       phrases: [
-        ["Let me start with what's going well.", "Позвольте начать с того, что идёт хорошо.", "Yaxshi ketayotgan narsalardan boshlay."],
+        ["Let me start with what's going well.", "Позвольте начать с того, что идёт хорошо.", "Avval yaxshi tomonlaridan boshlay."],
         ["He contributes really well in class.", "Он очень хорошо участвует в работе на уроке.", "U darsda juda faol qatnashadi."],
         ["His test scores have fallen since September.", "Его результаты тестов снизились с сентября.", "Sentyabrdan beri test natijalari pasaydi."],
         ["He has missed homework four times.", "Он четыре раза не сдавал домашнюю работу.", "U to‘rt marta uy vazifasini topshirmadi."],
@@ -399,9 +399,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How should a parent meeting begin?", ["With his worst mark", "With what's going well", "With complaints about the parent"], 1],
-          ["Which sentence uses facts?", ["His test scores fell from 85 to 62.", "He's lazy.", "He never tries."], 0],
-          ["A parent blames your homework. What's best?", ["Agree and give no homework.", "End the meeting.", "Show understanding, then share the facts."], 2],
+          ["How should a parent meeting begin?", ["With what's going well", 'With the latest test result', 'With a question about his phone'], 0],
+          ["Which sentence uses facts?", ['His maths is much worse than before.', 'His test scores fell from 85 to 62.', "He doesn't try hard enough this year."], 1],
+          ["A parent blames your homework. What's best?", ['Say sorry, then stop giving homework', 'Explain that other parents never complain', 'Show understanding, then share the facts'], 2],
         ),
         gap(["going", "fallen", "missed", "session", "again"],
           ["Let me start with what's ___ well.", "going"],
@@ -434,10 +434,10 @@ export const track = buildTrack({
         ["What do you think went well in the lesson?", "Как вы считаете, что на уроке прошло хорошо?", "Sizningcha, darsda nima yaxshi o‘tdi?"],
         ["I noticed that the students were very engaged.", "Я заметил, что ученики были очень вовлечены.", "O‘quvchilar juda faol ekanini sezdim."],
         ["The second activity took longer than you planned.", "Второе задание заняло больше времени, чем вы планировали.", "Ikkinchi mashg‘ulot rejadan uzoqroq davom etdi."],
-        ["Have you thought about grouping them differently?", "Вы думали о том, чтобы по-другому разделить их на группы?", "Ularni boshqacha guruhlash haqida o‘ylab ko‘rdingizmi?"],
+        ["Have you thought about grouping them differently?", "Вы думали о том, чтобы по-другому разделить их на группы?", "Ularni guruhlarga boshqacha bo‘lib ko‘rish haqida o‘ylaganmisiz?"],
         ["That's an interesting idea, but I'm not sure it would work with this class.", "Интересная идея, но не уверен, что это сработает с этим классом.", "Qiziq fikr, lekin bu sinfda ish berishiga amin emasman."],
         ["Could we share this approach with the department?", "Можем поделиться этим подходом с кафедрой?", "Bu yondashuvni kafedra bilan bo‘lishsak bo‘ladimi?"],
-        ["He has made steady progress in writing this term.", "В этой четверти он стабильно улучшил письмо.", "Bu chorakda yozishda barqaror rivojlandi."],
+        ["He has made steady progress in writing this term.", "В этой четверти он постепенно, но стабильно улучшает письменную речь.", "Bu chorakda uning yozuvi asta-sekin yaxshilanib boryapti."],
         ["She would benefit from more speaking practice.", "Ей было бы полезно больше практиковать разговорную речь.", "Unga ko‘proq og‘zaki mashq foydali bo‘lardi."],
       ],
       words: [
@@ -446,7 +446,7 @@ export const track = buildTrack({
         ["engaged", "вовлечённый", "faol"],
         ["differentiate", "дифференцировать обучение", "tabaqalashtirish"],
         ["department", "кафедра, отдел", "kafedra"],
-        ["peer", "коллега, равный", "tengdosh hamkasb"],
+        ["peer", "коллега, равный", "hamkasb"],
         ["objective", "цель урока", "dars maqsadi"],
         ["steady", "стабильный", "barqaror"],
       ],
@@ -467,9 +467,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How does good feedback usually begin?", ["With a list of mistakes", "By asking what the teacher thinks went well", "By comparing to another teacher"], 1],
-          ["Which is a suggestion, not an order?", ["Have you thought about grouping them differently?", "You must change the groups.", "That was wrong."], 0],
-          ["Which is a useful report comment?", ["He's OK.", "She's good sometimes.", "She would benefit from more speaking practice."], 2],
+          ["How does good feedback usually begin?", ['By listing what the teacher should change', 'By describing your own lessons', 'By asking what the teacher thinks went well'], 2],
+          ["Which is a suggestion, not an order?", ['You need to group them differently next week.', 'Have you thought about grouping them differently?', "Why didn't you group them differently?"], 1],
+          ["Which is a useful report comment?", ['She would benefit from more speaking practice.', "She is quite a good student, but sometimes she isn't.", 'She has a problem with speaking.'], 0],
         ),
         gap(["noticed", "planned", "thought", "engaged", "benefit"],
           ["I ___ that the students were very engaged.", "noticed", "saw"],
@@ -536,9 +536,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which is a clear proposal?", ["Maybe students could come sometime.", "We could host up to five exchange students per term.", "Please send everybody."], 1],
-          ["What is a pilot?", ["A small trial before a bigger plan", "A person who teaches", "An exam"], 0],
-          ["Who usually signs a university's agreements?", ["A student", "A tutor", "The rector"], 2],
+          ["Which is a clear proposal?", ['We could host up to five exchange students per term.', 'We could host some students at some point in the future.', 'We hope that you will send us as many as possible.'], 0],
+          ["What is a pilot?", ['The last stage of a plan', 'A signed agreement', 'A small trial before a bigger plan'], 2],
+          ["Who usually signs a university's agreements?", ['The legal office', 'The rector', 'The exchange coordinator'], 1],
         ),
         gap(["links", "host", "taught", "transfer", "pilot"],
           ["We're looking to build ___ with universities in Europe.", "links"],
@@ -565,13 +565,13 @@ export const track = buildTrack({
     },
     {
       id: 'p4', level: 'b2',
-      title: ['Behaviour, wellbeing and sensitive issues', 'Поведение, благополучие и деликатные темы', 'Xulq, farovonlik va nozik mavzular'],
-      goal: ["By the end you can listen to a student safely, follow school procedures and talk to parents about a serious issue.", "В конце урока вы сможете безопасно выслушать ученика, следовать правилам школы и говорить с родителями о серьёзной проблеме.", "Dars oxirida o‘quvchini xavfsiz tinglay olasiz, maktab tartiblariga amal qilasiz va ota-onalar bilan jiddiy masala haqida gaplashasiz."],
+      title: ['Behaviour, wellbeing and sensitive issues', 'Поведение, благополучие и деликатные темы', 'Xulq, ruhiy holat va nozik mavzular'],
+      goal: ["By the end you can listen to a student safely, follow school procedures and talk to parents about a serious issue.", "В конце урока вы сможете безопасно выслушать ученика, следовать правилам школы и говорить с родителями о серьёзной проблеме.", "Dars oxirida o‘quvchini ehtiyotkorlik bilan tinglay olasiz, maktab tartiblariga amal qilasiz va ota-onalar bilan jiddiy masala haqida gaplashasiz."],
       phrases: [
-        ["Thank you for telling me. That was brave.", "Спасибо, что рассказала. Это было смело.", "Aytganing uchun rahmat. Bu jasorat edi."],
+        ["Thank you for telling me. That was brave.", "Спасибо, что рассказала. Это было смело.", "Aytganing uchun rahmat. Buning uchun jasorat kerak edi."],
         ["It's not your fault.", "Это не твоя вина.", "Bu sening aybing emas."],
         ["Can you tell me what happened, in your own words?", "Можешь рассказать, что случилось, своими словами?", "Nima bo‘lganini o‘z so‘zlaring bilan ayta olasanmi?"],
-        ["I can't keep this a secret, because I need to keep you safe.", "Я не могу держать это в секрете, потому что должна обеспечить твою безопасность.", "Buni sir saqlay olmayman, chunki seni xavfsiz saqlashim kerak."],
+        ["I can't keep this a secret, because I need to keep you safe.", "Я не могу держать это в секрете, потому что должна обеспечить твою безопасность.", "Buni sir saqlay olmayman, chunki sening xavfsizliging uchun javobgarman."],
         ["I need to speak to the person responsible for student safety.", "Мне нужно поговорить с ответственным за безопасность учеников.", "O‘quvchilar xavfsizligi uchun mas’ul xodim bilan gaplashishim kerak."],
         ["We'd like to work with you to solve this.", "Мы хотели бы вместе с вами решить это.", "Buni siz bilan birga hal qilmoqchimiz."],
         ["We take all reports of bullying seriously.", "Мы серьёзно относимся ко всем сообщениям о травле.", "Zo‘ravonlik haqidagi har qanday xabarga jiddiy qaraymiz."],
@@ -579,7 +579,7 @@ export const track = buildTrack({
       ],
       words: [
         ["bullying", "травля", "zo‘ravonlik, tazyiq"],
-        ["wellbeing", "благополучие", "farovonlik"],
+        ["wellbeing", "благополучие", "ruhiy va jismoniy holat"],
         ["counsellor", "школьный психолог", "maktab psixologi"],
         ["cyberbullying", "кибертравля", "kiberzo‘ravonlik"],
         ["safeguarding", "защита детей", "bolalarni himoya qilish"],
@@ -604,9 +604,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["A student asks you to keep a safety problem secret. What do you say?", ["OK, I'll tell no one.", "I can't keep this a secret, because I need to keep you safe.", "Don't tell me, then."], 1],
-          ["Which is a helpful first response?", ["Thank you for telling me. That was brave.", "What did you do to them?", "That's not my job."], 0],
-          ["What's cyberbullying?", ["Learning online", "A computer class", "Hurting someone through messages online"], 2],
+          ["A student asks you to keep a safety problem secret. What do you say?", ["I can't keep this a secret, because I need to keep you safe.", "I promise that I won't tell anybody, not even your parents or the school.", "I can't help you if you don't want me to tell anyone."], 0],
+          ["Which is a helpful first response?", ['Are you sure? Maybe they were only joking.', 'You should leave the class chat today.', 'Thank you for telling me. That was brave.'], 2],
+          ["What's cyberbullying?", ['Sending homework through a class chat', 'Hurting someone through messages online', 'Using a phone during a lesson'], 1],
         ),
         gap(["brave", "fault", "secret", "seriously", "screenshots"],
           ["Thank you for telling me. That was ___.", "brave"],

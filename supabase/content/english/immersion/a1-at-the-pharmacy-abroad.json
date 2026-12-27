@@ -35,11 +35,11 @@
         {
           "prompt": "When is the pharmacy closed?",
           "options": [
-            "On Saturday",
             "On Sunday",
+            "On Saturday",
             "On Monday"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The sign says \"Sunday: closed\"."
         },
         {
@@ -70,31 +70,31 @@
         {
           "prompt": "How often do you take the tablets?",
           "options": [
-            "Once a day",
             "Twice a day",
+            "Once a day",
             "Three times a day"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Take one tablet twice a day, in the morning and in the evening.\""
         },
         {
           "prompt": "When do you take them?",
           "options": [
-            "After food",
             "Before food",
+            "After food",
             "At night only"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"Take them after food, not before.\""
         },
         {
           "prompt": "How much are the tablets?",
           "options": [
             "Three euros",
-            "Five euros",
-            "Nine euros"
+            "Nine euros",
+            "Five euros"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"That's five euros, please.\""
         }
       ],
@@ -138,7 +138,9 @@
             "i would like",
             "medicine",
             "tablets",
-            "recommend"
+            "recommend",
+            "do you’ve",
+            "can i’ve"
           ]
         },
         {
@@ -148,8 +150,12 @@
             "thank you",
             "thanks",
             "excuse me",
-            "hello",
-            "hi"
+            "hi",
+            "good morning",
+            "good afternoon",
+            "good evening",
+            "could you",
+            "can you help"
           ]
         }
       ],

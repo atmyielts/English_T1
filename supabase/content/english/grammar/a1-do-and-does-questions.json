@@ -1,0 +1,199 @@
+{
+  "item": {
+    "slug": "a1-do-and-does-questions",
+    "title": "Do you…? Does she…? Questions and short answers",
+    "level": "A1",
+    "focus_area": "present-simple-questions",
+    "explanation_text": "To ask a yes-or-no question about habits, facts and likes, put do or does before the person. Use do with I, you, we and they: “Do you work here?” “Do they speak Russian?” Use does with he, she, it and one person or thing: “Does she live near you?” “Does this bus go to the airport?”\n\nThe main verb stays in its basic form. Only does has the -s: “She lives here” becomes “Does she live here?”\n\nIn a short answer, repeat do or does, not the main verb. “Do you drink coffee?” “Yes, I do.” or “No, I don't.” “Does he drive?” “Yes, he does.” or “No, he doesn't.”\n\nDo not use do with the verb be or with can. Say “Are you tired?” and “Can you swim?”\n\nIn Uzbek, a small ending (-mi) makes the question. In Russian, your voice is often enough. So it is easy to forget that English needs an extra word at the start. “Like you tea?” is wrong. Say “Do you like tea?”",
+    "contrast_text": "“Are you hungry?” asks with be, because hungry is an adjective. “Do you eat meat?” asks with do, because eat is a verb.",
+    "common_error_pattern": "Leaving out do or does (“You like tea?”), or adding -s twice (“Does she likes tea?”). Uzbek and Russian have no word like do in questions, so learners forget it. Put do or does first and keep the main verb simple.",
+    "tags": [
+      "A1",
+      "present simple",
+      "questions",
+      "short answers"
+    ],
+    "examples": [
+      {
+        "bad": "Like you spicy food?",
+        "good": "Do you like spicy food?"
+      },
+      {
+        "bad": "Does she works on Fridays?",
+        "good": "Does she work on Fridays?"
+      },
+      {
+        "bad": "Do your brother play chess?",
+        "good": "Does your brother play chess?"
+      },
+      {
+        "bad": "Do you tired?",
+        "good": "Are you tired?"
+      },
+      {
+        "bad": "Do you have a pet? Yes, I have.",
+        "good": "Do you have a pet? Yes, I do."
+      }
+    ],
+    "status": "published",
+    "sort_order": 420
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Your friend's sister",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ your sister live in Tashkent? (Do / Does)",
+      "accepted_answers": [
+        "Does"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two brothers, one room",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ you and your brother share a room? (Do / Does)",
+      "accepted_answers": [
+        "Do"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a phone shop",
+      "instructions": "Choose the right form of the verb.",
+      "prompt_text": "Does this shop ___ phone cases? (sells / sell)",
+      "accepted_answers": [
+        "sell"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Soup on the table",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ you hungry? There is some soup. (Do / Are)",
+      "accepted_answers": [
+        "Are"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Parents and languages",
+      "instructions": "Complete the short answer.",
+      "prompt_text": "A: Do your parents speak English? B: No, they ___.",
+      "accepted_answers": [
+        "don't",
+        "do not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A chess player",
+      "instructions": "Complete the short answer.",
+      "prompt_text": "A: Does Kamola play chess? B: Yes, she ___.",
+      "accepted_answers": [
+        "does"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lunch at a café",
+      "instructions": "Make a question with the words in brackets.",
+      "prompt_text": "This is a nice café. ___ here every day? (you / eat)",
+      "accepted_answers": [
+        "Do you eat"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A football fan",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Does he likes football?",
+      "accepted_answers": [
+        "Does he like football?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Work on Saturday",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Do your mother work on Saturdays?",
+      "accepted_answers": [
+        "Does your mother work on Saturdays?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A morning habit",
+      "instructions": "This question is about a habit. Find the mistake and write the whole question correctly.",
+      "prompt_text": "Are you drink coffee every morning?",
+      "accepted_answers": [
+        "Do you drink coffee every morning?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Is it still open?",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "close / the pharmacy / at six / does",
+      "accepted_answers": [
+        "Does the pharmacy close at six?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A new office",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "English / your / do / at work / colleagues / speak",
+      "accepted_answers": [
+        "Do your colleagues speak English at work?",
+        "Do your colleagues at work speak English?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The girl next door",
+      "instructions": "Change this sentence into a yes-or-no question.",
+      "prompt_text": "She plays the guitar.",
+      "accepted_answers": [
+        "Does she play the guitar?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A question for a new classmate",
+      "instructions": "Write a yes-or-no question to ask a new classmate. Use the words in brackets.",
+      "prompt_text": "(you / live / near the school)",
+      "accepted_answers": [
+        "Do you live near the school?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-questions"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "item": {
+    "slug": "c1-the-fish-that-seemed-to-be-everywhere",
+    "title": "The Fish That Seemed to Be Everywhere",
+    "level": "C1",
+    "summary": "Off Newfoundland, good catches hid the collapse of one of the richest fisheries in the world.",
+    "content_markdown": "On 2 July 1992 the Canadian government closed the northern cod fishery. People had been taking cod from the waters off Newfoundland for almost five hundred years, and whole villages existed for no other reason. The ban was expected to last two years. Tens of thousands of people, about thirty thousand by the usual estimate, lost their work, in what is often described as the largest single lay-off in Canadian history, and many of them would never go back to it. By the time the boats were tied up, the quantity of cod old enough to breed had fallen to around one per cent of what it had once been.\n\nA decline of that size does not happen overnight, and it is natural to ask how anyone could have missed it. The uncomfortable answer is that some of the best-looking evidence had pointed the other way.\n\nNobody can count the fish in an ocean. What can be counted is what comes up in the nets, and how long it took to catch it. If a day’s fishing brings in more than it did last year, there are presumably more fish; if it brings in less, there are fewer. The figure is called catch per unit effort, and it has the great merit of being cheap, since fishing boats collect it for nothing. It rests on an assumption that sounds too obvious to mention: when there are half as many fish, they will be twice as hard to find.\n\nFor northern cod in those years, that was not so. As the population shrank, the survivors did not spread themselves thinly over the empty space. They gathered in dense groups, and the big offshore trawlers, which had sonar to find them and radios to tell one another where they were, gathered on top of them. Each boat was fishing the last crowded corner of an emptying room. From inside that corner the room looked full. Scientists who later went back over the records found that catch rates had actually risen while the stock was collapsing. There was nothing wrong with the sums. What they recorded, very exactly, was how good the trawlers had become at finding cod.\n\nThere were other voices. Inshore fishers, working from small boats near the coast with nets that stayed where they were put, had been complaining for years that the cod were fewer and smaller. Their equipment could not chase the fish, so it registered what the trawlers’ equipment was able to conceal. In the second half of the 1980s their association paid for a study of its own, which argued that the official estimates were far too high. But complaints from people whose income is falling are easily heard as pleading, and the fishers had no long tables of figures to put beside the government’s. Research ships made surveys of their own, and these did not agree with the trawlers’ figures. The official assessments combined the two, as though a misleading number became harmless once it had been mixed with a better one.\n\nThe scientists were not careless. They knew that catch rates could mislead, they argued about it, and before the decade was out some of them had concluded that the catch ought to be halved. Every cut, however, meant closing a fish plant in a town that had nothing else, and each recommendation reached a minister’s desk accompanied by a margin of error. Uncertainty can be a reason for caution. It can also be used as a reason to wait for one more year of data, and that is how it was used.\n\nThe two years became more than thirty. Now and then a little fishing close to the shore was permitted, and sometimes forbidden again, but the ban was not formally ended until 2024, amid argument over whether even that was wise. In the meantime crab and shrimp, which cod used to eat, had multiplied, and some of the ports now do well out of them. Boats that once came home with cod come home with crab. Each of them, as before, hands in a record of what it caught and how long it took.",
+    "category": "Environment",
+    "theme": "the northern cod collapse",
+    "tone": "mint",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "feature article",
+      "word_count": 692
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "Which statement best expresses the article’s central point?",
+        "options": [
+          "Fishing communities suffered because the ban was introduced without warning.",
+          "Accurate figures were taken as a sign of something they no longer measured.",
+          "The cod disappeared because nobody was making any attempt to count them.",
+          "Scientists and ministers agreed to hide the truth from fishing communities."
+        ],
+        "answer_index": 1,
+        "explanation": "The catch figures were correct, but they reflected the trawlers’ skill at finding the last fish, not the size of the stock."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What assumption lay behind the use of catch per unit effort?",
+        "options": [
+          "Boats with better equipment would always report their catches honestly.",
+          "Fish would move closer to the coast as their numbers began to fall.",
+          "The largest boats would give the most reliable picture of the stock.",
+          "Fish would become harder to catch in proportion as they became scarcer."
+        ],
+        "answer_index": 3,
+        "explanation": "The third paragraph gives it: “when there are half as many fish, they will be twice as hard to find”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the comparison with an “emptying room” explain?",
+        "options": [
+          "Why the smaller boats were unable to reach the best places",
+          "Why the trawlers had to travel further every year to find any fish",
+          "Why boats could have good catches although few fish were left",
+          "Why fish that lived close together were smaller than the others"
+        ],
+        "answer_index": 2,
+        "explanation": "The remaining fish crowded together and the trawlers followed, so from where they were “the room looked full”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why did the inshore fishers’ nets give a truer picture?",
+        "options": [
+          "They stayed in one place and could not follow the remaining fish.",
+          "They were used only in the months when the cod were breeding.",
+          "They were checked regularly by scientists from research ships.",
+          "They caught several kinds of fish as well as the northern cod."
+        ],
+        "answer_index": 0,
+        "explanation": "“Their equipment could not chase the fish, so it registered what the trawlers’ equipment was able to conceal.”"
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer imply about combining the trawlers’ figures with the ships’ surveys?",
+        "options": [
+          "It was a sensible way of checking one set of figures against the other.",
+          "It gave the inshore fishers a reason to trust the official estimates.",
+          "It was done in order to hide the results of the independent surveys.",
+          "It did not remove the error that the trawlers’ figures had brought in."
+        ],
+        "answer_index": 3,
+        "explanation": "“As though” signals that the writer rejects the idea: a misleading number does not become harmless by being mixed with a better one."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How does the writer see the part that uncertainty played?",
+        "options": [
+          "It showed that the scientists had not done their work with enough care.",
+          "It served as an excuse for putting off a decision that was needed.",
+          "It persuaded the ministers to be more careful than they had to be.",
+          "It was exaggerated by the towns that depended on the fish plants."
+        ],
+        "answer_index": 1,
+        "explanation": "Uncertainty could have been “a reason for caution” but was used “as a reason to wait for one more year of data”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The inshore fishers’ own study suggested that there were fewer cod than the government believed.",
+        "answer": "true",
+        "explanation": "It argued that the official estimates “were far too high”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Most of the people who lost their jobs moved to other parts of Canada.",
+        "answer": "not_given",
+        "explanation": "The article says many never returned to cod fishing, but not where they went."
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "The ban was at first expected to last two ___. After the cod had gone, numbers of crab and ___ increased.",
+        "answers": [
+          [
+            "years"
+          ],
+          [
+            "shrimp"
+          ]
+        ],
+        "word_bank": [
+          "shrimp",
+          "seals",
+          "months",
+          "years"
+        ],
+        "explanation": "The first paragraph gives the expected length of the ban; the last names the two animals that multiplied."
+      }
+    ]
+  },
+  "children": []
+}

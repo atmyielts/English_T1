@@ -1,0 +1,182 @@
+{
+  "item": {
+    "title": "Has and will continue to: sharing words safely",
+    "explanation_text": "When two clauses are joined, English lets them share words. The rule is strict: the shared words must fit both halves exactly as they stand.\n\nTwo verbs can share an object: “She repaired and repainted the boat.” Two prepositions can share one too: “He is interested in, and rather worried about, the results.” What you cannot do is drop a preposition that differs: “interested and worried about” leaves interested without its in. Two auxiliaries can share a main verb if they need the same form: “We can and should help.” They cannot if the forms differ: “The town has and will continue to grow” fails, because has needs grown. Write “has grown and will continue to grow”.\n\nIn comparisons, complete both patterns: “as good as, or better than, the original”.\n\nGapping leaves out a repeated verb in the second clause: “Aziz ordered soup, and Lola a salad.” The two clauses must be parallel, and the missing verb must be the same one, though its form may change for the subject: “Aziz is studying law, and his sisters medicine.” It is mostly written style. A comma may mark the gap when the sentence is long.\n\nThe subject can be shared across and, but or or: “He opened the letter but did not read it.” Do not share it across because or although, which start a new clause.",
+    "contrast_text": "“I can, and always will, help you” works, because both auxiliaries need help. “I have, and always will, help you” does not, because have needs helped. The correct version is “I have always helped you and always will.”",
+    "common_error_pattern": "In Russian and Uzbek, case endings do much of the work that English gives to prepositions, so a missing one is easy to overlook: “interested and worried about the results”. Test each half separately: read the sentence once with only the first word and once with only the second.",
+    "tags": [
+      "c2",
+      "ellipsis",
+      "coordination",
+      "gapping"
+    ],
+    "examples": [
+      {
+        "bad": "The city has and will continue to change.",
+        "good": "The city has changed and will continue to change."
+      },
+      {
+        "bad": "She is familiar and proud of the tradition.",
+        "good": "She is familiar with and proud of the tradition."
+      },
+      {
+        "bad": "This copy is as good or better than the original.",
+        "good": "This copy is as good as or better than the original."
+      },
+      {
+        "bad": "I never have and never will eat snails.",
+        "good": "I have never eaten and never will eat snails."
+      }
+    ],
+    "slug": "c2-shared-words-in-coordination",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 490,
+    "focus_area": "coordination-ellipsis"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Two adjectives, two prepositions",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "Visitors are often curious ___ but rarely afraid of the bees.",
+      "accepted_answers": [
+        "about"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two forms of one verb",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "The dunes have ___ and will continue to move towards the village. (move)",
+      "accepted_answers": [
+        "moved"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two comparisons",
+      "instructions": "Write the missing word.",
+      "prompt_text": "His second novel is as long ___ or longer than the first.",
+      "accepted_answers": [
+        "as"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A gap in the second half",
+      "instructions": "Complete the second clause with one word so that no verb is repeated.",
+      "prompt_text": "The older sister collects stamps, and the younger ___. (the younger sister collects coins)",
+      "accepted_answers": [
+        "coins"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Do both halves fit?",
+      "instructions": "Choose “can and should” or “has and should”.",
+      "prompt_text": "The council ___ repair the footbridge before winter.",
+      "accepted_answers": [
+        "can and should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "One half does not fit",
+      "instructions": "One verb form is missing. Rewrite the sentence with “helped” in the right place and keep all the other words.",
+      "prompt_text": "The clinic has and always will help travellers.",
+      "accepted_answers": [
+        "The clinic has helped and always will help travellers."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Knowledge and pride",
+      "instructions": "One preposition is missing. Rewrite the sentence with it.",
+      "prompt_text": "The guide is familiar and passionate about the caves.",
+      "accepted_answers": [
+        "The guide is familiar with and passionate about the caves."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Leave out the repeated verb",
+      "instructions": "Rewrite the sentence, leaving out the second verb.",
+      "prompt_text": "Bobur plays the piano, and his cousin plays the drums.",
+      "accepted_answers": [
+        "Bobur plays the piano, and his cousin the drums."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Share the object",
+      "instructions": "Rewrite the two sentences as one, with “and” between the verbs. Name the bicycle only once, after the second verb.",
+      "prompt_text": "Kamila cleaned the bicycle. Kamila sold the bicycle.",
+      "accepted_answers": [
+        "Kamila cleaned and sold the bicycle."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Complete both comparisons",
+      "instructions": "Rewrite the two sentences as one. Begin with “The new battery is as light as” and use “or lighter than”. Name the old one only once, at the end.",
+      "prompt_text": "The new battery is as light as the old one. Perhaps it is lighter than the old one.",
+      "accepted_answers": [
+        "The new battery is as light as or lighter than the old one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Did and did not",
+      "instructions": "Make one sentence from all the tiles. Begin with “The clerk”.",
+      "prompt_text": "the envelope / did not / but / The clerk / stamped / seal",
+      "accepted_answers": [
+        "The clerk stamped but did not seal the envelope."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A letter about a neighbourhood",
+      "instructions": "Two sentences share words that do not fit both halves. Rewrite the whole passage, correcting only those two sentences. Use “seen” in the first and “in” in the second.",
+      "prompt_text": "Our street has and will see many changes. Some residents are interested but doubtful about the new square. The trees, at least, please everyone.",
+      "accepted_answers": [
+        "Our street has seen and will see many changes. Some residents are interested in but doubtful about the new square. The trees, at least, please everyone."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A programme for a school concert",
+      "instructions": "Rewrite the passage as one sentence. Leave out the verb after its first use, separate the first two parts with a comma, and use “and” before the last.",
+      "prompt_text": "Dilnoza will sing a lullaby. Otabek will sing a folk song. The choir will sing the anthem.",
+      "accepted_answers": [
+        "Dilnoza will sing a lullaby, Otabek a folk song, and the choir the anthem."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.coordination-ellipsis"
+    }
+  ]
+}

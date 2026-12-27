@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage gives the price of the green stamp.",
+        "prompt": "The green stamp costs two dollars.",
         "answer": "not_given",
         "explanation": "It gives the colour of each stamp and says Amal pays, but lists no price."
       },

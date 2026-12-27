@@ -23,7 +23,7 @@
         "options": [
           "To show where a new pet shop is",
           "To invite a friend to lunch",
-          "To ask Kamila to bring a newspaper",
+          "To ask the neighbour, Kamila, to feed Milo at the weekend",
           "To tell a visitor what to do while looking after Milo"
         ],
         "answer_index": 3,
@@ -75,7 +75,7 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The note tells the visitor where Milo usually sleeps.",
+        "prompt": "Milo sleeps in the kitchen at night.",
         "answer": "not_given",
         "explanation": "It says he will probably be in the kitchen when the visitor arrives. It does not say where he sleeps at night."
       },

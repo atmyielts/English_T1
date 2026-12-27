@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "c2-an-island-put-right-twice",
+    "title": "An Island Put Right Twice",
+    "level": "C2",
+    "summary": "On a remote island, removing the cats seemed an obvious kindness to the birds. Then the rabbits came back.",
+    "content_markdown": "Macquarie Island is a strip of green rock thirty-four kilometres long and about five wide, some 1,500 kilometres south-east of Tasmania. No tree grows on it. It belongs to penguins, to seals, and to seabirds that spend most of their lives out of sight of land and come ashore to breed in burrows, because for most of their history nothing on shore has wished to eat them.\n\nShips changed that in the nineteenth century. The men who came to hunt seals brought cats, and about sixty years afterwards they brought rabbits, to have something fresh to cook. Rats and mice came without being asked. The cats ate the birds, and the rabbits ate the island. They grazed on the steep slopes until the roots that held the soil had gone. In the 1970s the rabbits numbered around 130,000, and a disease that affects no other animal there was let loose among them. In the following decade there were fewer than 20,000. The vegetation began to recover.\n\nThe cats, however, had been living largely on rabbit. With less of it to be had they turned to the seabirds in greater earnest, and so in 1985 a campaign against the cats was begun. It was difficult, it took fifteen years, and by the standard it had set itself it succeeded completely. The last cat on Macquarie Island was killed in 2000. Birds that had not nested there for generations started to come back.\n\nWithin a few years, so did the rabbits. By 2007 the change could be seen from space: satellite pictures suggested that the plant cover had been altered over nearly forty per cent of the island, and that on almost twenty per cent the change was moderate to severe. Slopes that had been waist-deep in giant herbs were bare. In places the ground slid, taking the burrows with it. In a paper published in 2009 a group of Australian scientists drew the conclusion that was to make the island famous. The cats had been holding the rabbits down. Remove one, and you release the other.\n\nIt is a story with the shape of a proverb, which should always put a reader on guard. Another group of researchers replied within months. The disease had been losing its grip, they pointed out; several other things had been changing in the same years; and there was little direct evidence that cats had ever controlled the rabbits of Macquarie effectively. The first group defended its analysis. Both sides agreed on more than the headlines suggested. Neither thought that the cats should have been left where they were. What was in dispute was how much of the damage to lay at the door of their departure, and that is a question about a world in which they had stayed, to which nobody has a ticket.\n\nWhat was to be done did not have to wait for the answer. If the trouble came from removing one invader at a time, then the rest should be removed at one time. Rabbits, rats and mice were to be killed by poisoned grain dropped from helicopters over every part of the island, since a method that reaches ninety-nine per cent of a population of rats has achieved nothing except a delay. In 2010 the weather allowed only about a tenth of the area to be treated before the season closed. It also became clear that some 960 birds, chiefly those that feed on carcasses, had died from eating the poison or the poisoned. That was more than had been hoped, and the plan was looked at again before anybody went back.\n\nThe following year the work was resumed with two alterations. A second rabbit disease was released beforehand, so that there would be fewer poisoned bodies lying about to tempt a hungry petrel, and teams went over the ground to collect the bodies there were. Hunters with trained dogs then walked the island for the survivors, and went on walking it long after they had stopped finding any. In April 2014 the authorities announced that there were none. The Macquarie Island cabbage, with its huge glossy leaves, and the tall grasses are back on the slopes, and so are the burrows.\n\nThe scientists of 2009 had called for exactly this kind of plan, one that dealt with the whole of the island at once. It is easy to ask why nobody had made it in 1985. The people who removed the cats knew perfectly well what a food chain was. They had a limited sum of money and birds that were running out of time, and they did the thing that they could do. What it costs to do only part of the work was not known until somebody had done part of it, and by then it could be photographed from space. The dogs and their handlers have gone home. Researchers have been back since to walk the slopes and count the burrows.",
+    "category": "Environment",
+    "theme": "invasive species on Macquarie Island",
+    "tone": "mint",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "science report",
+      "word_count": 818
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What view of the removal of the cats does the writer finally suggest?",
+        "options": [
+          "It was a foolish mistake that proper planning would have prevented.",
+          "It had no real connection with the changes that followed it.",
+          "It was a success whose bad effects have been greatly exaggerated.",
+          "It was a reasonable step whose cost taught others to plan more widely."
+        ],
+        "answer_index": 3,
+        "explanation": "The writer says that those involved “did the thing that they could do”, and that the price of doing only part of the work “was not known until somebody had done part of it”."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why did the cats begin to eat more seabirds?",
+        "options": [
+          "The birds had started to nest in places that were easier to reach.",
+          "A disease had greatly reduced the number of rabbits they could catch.",
+          "The rabbits had destroyed the plants in which the cats used to hide.",
+          "The number of cats had grown after more ships visited the island."
+        ],
+        "answer_index": 1,
+        "explanation": "The cats had been “living largely on rabbit”. The disease made rabbits scarce, so they turned to the birds “in greater earnest”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What warning is contained in the phrase “a story with the shape of a proverb”?",
+        "options": [
+          "A story that teaches so neat a lesson may be too simple.",
+          "A story that is often repeated is likely to be very old.",
+          "A story told by scientists may be hard for others to follow.",
+          "A story about animals is usually meant for human beings."
+        ],
+        "answer_index": 0,
+        "explanation": "Such a shape “should always put a reader on guard”, and the next sentences describe the evidence that complicates it."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer mean by “to which nobody has a ticket”?",
+        "options": [
+          "The island is closed to anyone who is not carrying out research.",
+          "The scientists had refused to let their rivals see their figures.",
+          "No one can observe what would have happened if the cats had stayed.",
+          "It would cost too much to repeat the experiment on another island."
+        ],
+        "answer_index": 2,
+        "explanation": "How much damage was due to the cats’ removal depends on “a world in which they had stayed”, which cannot be visited."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why was it necessary to spread the poison over the whole island?",
+        "options": [
+          "The authorities could not find out where the rats were living.",
+          "The rabbits had learned to avoid the areas treated before.",
+          "The helicopters could not fly slowly enough to be selective.",
+          "A few survivors would be enough to undo everything achieved."
+        ],
+        "answer_index": 3,
+        "explanation": "Reaching ninety-nine per cent of the rats would achieve “nothing except a delay”, because the rest would breed."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What was the purpose of releasing a second rabbit disease?",
+        "options": [
+          "To test whether rabbits could be controlled without using any poison",
+          "To find out why the effect of the first disease had become weaker",
+          "To reduce the number of poisoned bodies that birds might feed on",
+          "To kill the rabbits living in places where helicopters could not go"
+        ],
+        "answer_index": 2,
+        "explanation": "It was done “so that there would be fewer poisoned bodies lying about to tempt a hungry petrel”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The two groups of researchers disagreed about whether the cats should have been removed.",
+        "answer": "false",
+        "explanation": "“Neither thought that the cats should have been left where they were.” They disagreed about how much of the damage followed from it."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The first attempt to spread poison was interrupted partly because of the weather.",
+        "answer": "true",
+        "explanation": "In 2010 “the weather allowed only about a tenth of the area to be treated before the season closed”."
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The rats and mice had done more harm to the birds than the cats had.",
+        "answer": "not_given",
+        "explanation": "The report mentions the arrival of rats and mice, but never compares their effect on the birds with that of the cats."
+      }
+    ]
+  },
+  "children": []
+}

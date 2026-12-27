@@ -67,7 +67,7 @@ export const MaterialPanels = ({ material }: { material: StudyMaterial }) => {
     case 'listening': return <Recordings sources={material.sources} />;
     case 'grammar': return (
       <Panel title={<span lang="en">{material.focus}</span>}>
-        <p lang="en">{material.explanation}</p>
+        <p className="intensive-prose" lang="en">{material.explanation}</p>
         <ul className="intensive-examples" lang="en">
           {material.examples.map((example) => (
             <li key={example.before}>
@@ -77,7 +77,7 @@ export const MaterialPanels = ({ material }: { material: StudyMaterial }) => {
           ))}
         </ul>
         <h3>{t('intensive.transfer')}</h3>
-        <p lang="en">{material.transfer}</p>
+        <p className="intensive-prose" lang="en">{material.transfer}</p>
       </Panel>
     );
     case 'vocabulary': return (

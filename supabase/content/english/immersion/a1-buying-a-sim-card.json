@@ -59,28 +59,27 @@
     },
     {
       "title": "Ask for a plan",
-      "instructions": "The shop assistant asks you a question. Answer out loud. Say which plan you want and how you want to pay.",
+      "instructions": "You want Plan M. Tell the shop assistant, and say how you want to pay.",
       "prompt_text": "Shop assistant: Hello! Which one would you like?",
       "estimated_minutes": 2,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",
       "accent": null,
       "questions": [],
-      "goal": "Ask for one plan and say how you want to pay.",
+      "goal": "Ask for Plan M and say how you want to pay.",
       "points": [
         {
           "label": "say which plan you want",
           "any": [
             "plan m",
-            "plan s",
-            "plan l",
+            "m",
+            "the m",
             "medium",
-            "small",
-            "large",
             "15 gb",
-            "5 gb",
-            "50 gb",
-            "fifteen"
+            "15",
+            "fifteen",
+            "the second",
+            "middle"
           ]
         },
         {
@@ -132,7 +131,7 @@
     },
     {
       "title": "Send your new number",
-      "instructions": "Your friend Aziz cannot call you. Write a short message. Say your phone is OK, say you have a new SIM card, and give him your new number.",
+      "instructions": "Your friend Aziz can’t call you. Write a short message. Say that your phone is OK and that you have a new SIM card. Your new number is 07700 900123. Give it to him.",
       "prompt_text": "Aziz: Hi! I can't call you. Is your phone OK?",
       "estimated_minutes": 3,
       "target_skill_key": "writing.task_completion",
@@ -172,7 +171,17 @@
             "yes",
             "all right",
             "alright",
-            "no problem"
+            "no problem",
+            "is ok",
+            "is okay",
+            "it’s ok",
+            "it’s okay",
+            "ok now",
+            "okay now",
+            "works",
+            "working",
+            "not broken",
+            "great"
           ]
         }
       ],

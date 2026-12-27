@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "c2-the-object-that-could-not-be-wrong",
+    "title": "The Object That Could Not Be Wrong",
+    "level": "C2",
+    "summary": "For a hundred and thirty years a metal cylinder was the kilogram, whatever it happened to weigh.",
+    "content_markdown": "For a hundred and thirty years there was one object in the world that could not weigh the wrong amount. It was a cylinder of platinum and iridium, a little under four centimetres high and the same across, and it stood under three glass bells in a vault on the edge of Paris. To open the vault you needed three separate keys. From 1889 the kilogram was, by international agreement, the mass of that object. Whatever the cylinder weighed was a kilogram, on its good days and its bad ones, because that was what the word had been made to mean.\n\nThe arrangement had a peculiar consequence. Copies had been made, as nearly identical as skill allowed. Some went to the countries that had signed the agreement; others were kept in the same vault. At long intervals a number of them were brought together and compared with the original, and by the third of these comparisons, around 1990, a difference had opened up. As a group the copies had become heavier than the original by something like fifty millionths of a gram, which is roughly what a fingerprint weighs.\n\nOr rather, the original had become lighter than the copies. Which was it? The question sounds like one that a laboratory could settle. The copies agreed fairly well among themselves, and anyone with common sense would have suspected the odd one out. But here common sense was speaking out of turn. The cylinder could not have lost mass, since the cylinder was what a loss of mass was measured by. Had somebody dropped it and knocked a shaving of metal off the edge, the correct conclusion would have been that everything else in the universe, every mountain and every loaf of bread, had become very slightly heavier.\n\nPhilosophers enjoy this kind of thing. Wittgenstein imagines someone saying of the old standard metre, another metal bar kept near Paris, that it is the one thing of which we can say neither that it is a metre long nor that it is not. Scholars still disagree about how far he meant it. The thought behind the remark, though, is plain enough. When we say that something measures such and such, we are reporting how it compares; and at the standard itself the comparisons run out, as directions do at the North Pole.\n\nThose who were responsible for the thing enjoyed it less. Nobody’s potatoes were affected. What troubled them was having hung so much on an article that could be dropped or scratched, and that had to be washed by hand, with soft leather and a jet of steam, before it could be used, so that the care taken of it was itself a source of change. Other units had already been released from this sort of custody. The metre had not been a bar since 1960, and is now tied to the speed of light. The kilogram was the last to live in a box.\n\nOn 20 May 2019 it was let out. The kilogram is now defined by means of the Planck constant, a quantity from the physics of the very small, which is, as far as anyone can tell, the same everywhere and always. Its value has been fixed, exactly and permanently. A laboratory with a sufficiently refined balance, and such balances consume whole careers, can now arrive at a kilogram without asking Paris.\n\nThe speeches made on the occasion described this as a passage from the arbitrary to the natural. I am not sure that they were right. The constant belongs to nature, but the number we have attached to it does not. It was chosen so that the new kilogram should agree with the old one as closely as could be managed, for no one wanted to reprint the world’s labels. The cylinder’s last service was to be weighed against, with extraordinary care, so that the value of the constant could be set to match it. We have not got rid of convention. We have moved it to a place where nobody can scratch it.\n\nThe cylinder itself is still there, under its three glass bells, in the position at last of everything else. It has a mass that can be measured. It may turn out to be a kilogram, or slightly less, or slightly more, and for the first time since 1889 it is possible to be mistaken about it. I find that I am rather pleased on its behalf.",
+    "category": "Science",
+    "theme": "what a unit of measurement is",
+    "tone": "sky",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "reflective essay",
+      "word_count": 743
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the central idea of the essay?",
+        "options": [
+          "The old kilogram had to be replaced because it had become dangerously inaccurate.",
+          "A standard cannot be judged by itself, and changing it moves convention without ending it.",
+          "The new kilogram is superior because human choice no longer plays any part in defining it.",
+          "Units of measurement are matters of opinion on which philosophers will always disagree."
+        ],
+        "answer_index": 1,
+        "explanation": "The essay explains why the cylinder could not be “wrong”, then argues that the new definition also rests on a chosen number: convention has been moved, not abolished."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why could a laboratory not decide whether the original had lost mass?",
+        "options": [
+          "Any loss would have had to be measured against that very object.",
+          "The copies had been made by methods that differed too widely.",
+          "The difference was too small for the instruments then available.",
+          "The copies had been handled more often than the original had."
+        ],
+        "answer_index": 0,
+        "explanation": "The cylinder “was what a loss of mass was measured by”, so by definition it could not have changed."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does it mean that common sense was “speaking out of turn”?",
+        "options": [
+          "It was offering an explanation that scientists had already considered.",
+          "It was repeating an idea that had been accepted for far too long.",
+          "It was giving an answer that the rules of the system did not allow.",
+          "It was drawing a conclusion before all of the copies had been compared."
+        ],
+        "answer_index": 2,
+        "explanation": "Common sense blames the odd one out, but under the definition the original could not be at fault. The remark is natural but not permitted here."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the comparison with the North Pole illustrate?",
+        "options": [
+          "Standards are kept in places that few people are able to visit.",
+          "Scientists must sometimes work without any reliable guide.",
+          "A measurement becomes less certain the further one travels.",
+          "A question that makes sense elsewhere may lose its sense at one point."
+        ],
+        "answer_index": 3,
+        "explanation": "You cannot go further north from the Pole, and you cannot compare the standard with a standard. The question has no application there."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What was awkward about cleaning the cylinder?",
+        "options": [
+          "It could be done only when all three of the keys were available.",
+          "The treatment meant to keep it reliable could itself alter it.",
+          "It removed marks by which the original could be recognised.",
+          "It took so long that comparisons with the copies were delayed."
+        ],
+        "answer_index": 1,
+        "explanation": "“The care taken of it was itself a source of change.”"
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer doubt what was said in the speeches?",
+        "options": [
+          "The new balances are too expensive for most laboratories to own.",
+          "The Planck constant may turn out to vary from one place to another.",
+          "The number given to the constant was picked to fit the old kilogram.",
+          "The labels on goods all over the world will have to be printed again."
+        ],
+        "answer_index": 2,
+        "explanation": "The constant is natural, but its fixed value “was chosen so that the new kilogram should agree with the old one”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The kilogram was the first of the units to stop being defined by an object.",
+        "answer": "false",
+        "explanation": "It “was the last to live in a box”; the metre had been changed long before."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The countries that held copies paid for the work on the new definition.",
+        "answer": "not_given",
+        "explanation": "The essay does not mention who paid for the work."
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "Since 2019 the cylinder could be found to weigh slightly less than a kilogram.",
+        "answer": "true",
+        "explanation": "Its mass can now be measured, and it may turn out to be “a kilogram, or slightly less, or slightly more”."
+      }
+    ]
+  },
+  "children": []
+}

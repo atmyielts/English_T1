@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What did the review reveal about the original access claim?",
         "options": [
-          "The petition exaggerated the number of people working late.",
-          "Staff could settle the issue with the existing ticket sales figures.",
-          "An easier departure from the city could be offset by the loss of an onward connection.",
-          "A shift of twenty minutes could never improve access without a new train."
+          "The petition had exaggerated the number of people who work late shifts.",
+          "The effects could be measured from the existing ticket sales alone.",
+          "Leaving the city later could cost some people their connection home.",
+          "A later train could never help anyone without an extra service as well."
         ],
         "answer_index": 2,
         "explanation": "The revised timetable would help some people catch the train while preventing another group from completing its journey by bus."
@@ -49,12 +49,12 @@
         "skill": "reading.inference",
         "prompt": "Why were tickets to Lindal insufficient for estimating the impact?",
         "options": [
-          "Only passengers whose trip depends on the village bus would lose that specific connection.",
-          "The rail tickets listed general arrival time but not the station.",
-          "The theatre sold a separate ticket for connecting passengers.",
-          "Every Lindal ticket included the onward bus fare."
+          "The tickets did not show at which station a passenger got off the train.",
+          "Theatre visitors were sold a separate ticket for their connection.",
+          "Every ticket to Lindal already included the fare for the onward bus.",
+          "Only some of those passengers went on to take the village bus."
         ],
-        "answer_index": 0,
+        "answer_index": 3,
         "explanation": "Lindal is the end of the rail trip for all those ticket holders, but only some take the village bus next."
       },
       {
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “forecourt” refer to here?",
         "options": [
-          "A ticket office inside the village",
-          "A waiting room beneath the train platform",
+          "The ticket office in the middle of the village",
+          "The waiting room underneath the railway platform",
           "The open area immediately outside the station",
-          "The last stop of the bus route"
+          "The final stop on the route of the village bus"
         ],
         "answer_index": 2,
         "explanation": "The village bus leaves from the area directly in front of the station."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The committee established that the Friday timetable would cost less than running a shuttle.",
+        "prompt": "The Friday timetable would cost less than running a shuttle.",
         "answer": "not_given",
-        "explanation": "It presents both options and says the committee still needs to compare their costs."
+        "explanation": "Both options are described, but their costs had still to be compared, so we cannot tell which was cheaper."
       },
       {
         "id": "q6",
@@ -95,7 +95,7 @@
         ],
         "word_bank": [
           "train",
-          "bus",
+          "station",
           "five",
           "shuttle"
         ],

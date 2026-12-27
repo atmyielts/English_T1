@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The story tells us the boy’s name.",
+        "prompt": "The boy’s name is Tom.",
         "answer": "not_given",
         "explanation": "The story calls him a little boy but never gives his name."
       },

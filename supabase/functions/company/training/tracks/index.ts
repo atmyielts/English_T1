@@ -38,30 +38,47 @@ import { more as itSoftwareMore } from './more/it_software.ts';
 import { more as healthcareMore } from './more/healthcare.ts';
 import { more as logisticsMore } from './more/logistics.ts';
 import { more as managementMore } from './more/management.ts';
+import { more as callCentreMore } from './more/call_centre.ts';
+import { more as retailMore } from './more/retail.ts';
+import { more as tourismMore } from './more/tourism.ts';
+import { more as aviationMore } from './more/aviation.ts';
+import { more as restaurantMore } from './more/restaurant.ts';
+import { more as constructionMore } from './more/construction.ts';
+import { more as procurementMore } from './more/procurement.ts';
+import { extendStages } from './more/_stages.ts';
+import { more as humanResourcesMore } from './more/human_resources.ts';
+import { more as accountingAuditMore } from './more/accounting_audit.ts';
+import { more as marketingPrMore } from './more/marketing_pr.ts';
+import { more as legalComplianceMore } from './more/legal_compliance.ts';
+import { more as educationMore } from './more/education.ts';
+import { more as governmentMore } from './more/government.ts';
+import { more as pharmaSalesMore } from './more/pharma_sales.ts';
+import { mixChoices } from './_mix.ts';
 import { workplacePractice } from './workplace-practice.ts';
 
 const byCode: Record<JobRole, Track> = {
   general: extendTrack(general, generalMore), customer_service: extendTrack(customerService, customerServiceMore), sales: extendTrack(sales, salesMore), hospitality: extendTrack(hospitality, hospitalityMore), banking_finance: extendTrack(bankingFinance, bankingFinanceMore), it_software: extendTrack(itSoftware, itSoftwareMore),
   healthcare: extendTrack(healthcare, healthcareMore), logistics: extendTrack(logistics, logisticsMore), office_admin: extendTrack(officeAdmin, officeAdminMore), management: extendTrack(management, managementMore), engineering: extendTrack(engineering, engineeringMore),
-  call_centre: callCentre,
-  retail,
-  tourism,
-  aviation,
-  legal_compliance: legalCompliance,
-  marketing_pr: marketingPr,
-  human_resources: humanResources,
-  construction,
-  pharma_sales: pharmaSales,
-  education,
-  government,
-  restaurant,
-  procurement,
-  accounting_audit: accountingAudit,
+  call_centre: extendStages(callCentre, callCentreMore),
+  retail: extendStages(retail, retailMore),
+  tourism: extendStages(tourism, tourismMore),
+  aviation: extendStages(aviation, aviationMore),
+  legal_compliance: extendStages(legalCompliance, legalComplianceMore),
+  marketing_pr: extendStages(marketingPr, marketingPrMore),
+  human_resources: extendStages(humanResources, humanResourcesMore),
+  construction: extendStages(construction, constructionMore),
+  pharma_sales: extendStages(pharmaSales, pharmaSalesMore),
+  education: extendStages(education, educationMore),
+  government: extendStages(government, governmentMore),
+  restaurant: extendStages(restaurant, restaurantMore),
+  procurement: extendStages(procurement, procurementMore),
+  accounting_audit: extendStages(accountingAudit, accountingAuditMore),
 };
 for (const code of Object.keys(workplacePractice) as (keyof typeof workplacePractice)[]) {
   const track = byCode[code];
   byCode[code] = { ...track, scenarios: [...track.scenarios, workplacePractice[code]] };
 }
+for (const code of JOB_ROLES) byCode[code] = mixChoices(byCode[code]);
 export const TRACKS: Track[] = JOB_ROLES.map((code) => byCode[code]);
 
 const lessons = new Map<string, { track: Track; lesson: Lesson; index: number }>();

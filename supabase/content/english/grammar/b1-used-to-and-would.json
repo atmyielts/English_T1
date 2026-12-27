@@ -1,0 +1,208 @@
+{
+  "item": {
+    "slug": "b1-used-to-and-would",
+    "title": "Used to or would? Remembering how life was",
+    "level": "B1",
+    "focus_area": "used-to-and-would",
+    "explanation_text": "When you talk about old habits, you can use used to or would: “Every summer we used to sleep on the roof.” “Every summer we would sleep on the roof.” Both say that it happened many times and does not happen now.\n\nThe difference is in the kind of verb. Would works only with actions that were repeated. For a state, use only used to: “I used to have long hair.” “We used to live near the river.” “She used to like maths.” You cannot say “We would live near the river” with this meaning.\n\nWould also needs a clear past time. Speakers often begin with used to and then continue with would: “My grandfather used to keep bees. He would check them every morning, and we would watch from the window.”\n\nUse neither for one event, or when you say how many times: “I broke my arm in 2015.” “We went there three times.”\n\nWith did, the spelling is use to: “Did you use to play here?” “I didn't use to like fish.”\n\nUzbek has one pattern for both (borardim, yashardim), and Russian uses the imperfective past, sometimes with бывало. So the choice between action and state is new, and it is worth checking your verb every time.",
+    "contrast_text": "“We would visit her every Friday” is a repeated action, so used to is also possible. “We used to have a garden” is a state, so would is not possible.",
+    "common_error_pattern": "Using would for a state (“I would have a dog when I was small”) or adding to (“We would to play outside”). Uzbek borardim (an action) and yashardim (a state) have the same ending, so learners treat both alike. Check: did it happen again and again, or was it just true?",
+    "tags": [
+      "B1",
+      "used to",
+      "would",
+      "past habits"
+    ],
+    "examples": [
+      {
+        "bad": "I would be very shy at school.",
+        "good": "I used to be very shy at school."
+      },
+      {
+        "bad": "We would to swim there every day.",
+        "good": "We would swim there every day."
+      },
+      {
+        "bad": "Did you used to live here?",
+        "good": "Did you use to live here?"
+      },
+      {
+        "bad": "I used to visit Rome in 2019.",
+        "good": "I visited Rome in 2019."
+      }
+    ],
+    "status": "published",
+    "sort_order": 440
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The smell of bread",
+      "instructions": "Choose the words that fit.",
+      "prompt_text": "We ___ live next to a bakery. (would / used to)",
+      "accepted_answers": [
+        "used to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "My first phone",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I ___ my first phone in 2015. (used to buy / bought)",
+      "accepted_answers": [
+        "bought"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A story every night",
+      "instructions": "Choose the right form.",
+      "prompt_text": "My grandmother ___ tell us a story every night. (would / would to)",
+      "accepted_answers": [
+        "would"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the hairdresser's",
+      "instructions": "Choose the words that fit.",
+      "prompt_text": "I ___ have long hair when I was at school. (used to / would)",
+      "accepted_answers": [
+        "used to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Three visits",
+      "instructions": "Choose the right form.",
+      "prompt_text": "We ___ to that museum three times when I was ten. (would go / went)",
+      "accepted_answers": [
+        "went"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Piano lessons",
+      "instructions": "Make a question with used to and the words in brackets.",
+      "prompt_text": "I didn't know there was a piano here. ___ the piano as a child? (you / play)",
+      "accepted_answers": [
+        "Did you use to play"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new supermarket",
+      "instructions": "Write the negative of used to with the verb in brackets.",
+      "prompt_text": "There ___ a supermarket here. It opened last year. (be)",
+      "accepted_answers": [
+        "didn't use to be",
+        "did not use to be",
+        "used not to be",
+        "never used to be"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Playing outside",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "We would to play in the street until dark.",
+      "accepted_answers": [
+        "We would play in the street until dark.",
+        "We'd play in the street until dark.",
+        "We used to play in the street until dark."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two sisters, one room",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Did you used to share a room with your sister?",
+      "accepted_answers": [
+        "Did you use to share a room with your sister?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Losing touch",
+      "instructions": "The first verb form is wrong for this meaning. Write the whole sentence correctly.",
+      "prompt_text": "I would know all the neighbours, but now I don't.",
+      "accepted_answers": [
+        "I used to know all the neighbours, but now I don't.",
+        "I used to know all the neighbours, but now I do not.",
+        "I knew all the neighbours, but now I don't.",
+        "I knew all the neighbours, but now I do not."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A changed street",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "used / there / a cinema / be / to / in our street",
+      "accepted_answers": [
+        "There used to be a cinema in our street.",
+        "In our street there used to be a cinema."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Up at five",
+      "instructions": "Say the same thing with would.",
+      "prompt_text": "Grandad used to wake us up at five in the summer.",
+      "accepted_answers": [
+        "Grandad would wake us up at five in the summer.",
+        "Grandad'd wake us up at five in the summer.",
+        "In the summer Grandad would wake us up at five."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No more cycling",
+      "instructions": "Write one sentence. Start with “I used to have” and end with “at school”.",
+      "prompt_text": "I don't have a bike now, but I had one at school.",
+      "accepted_answers": [
+        "I used to have a bike at school.",
+        "I used to have one at school.",
+        "I used to have a bike when I was at school."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A childhood habit",
+      "instructions": "Write one sentence with would and the words in brackets. Start with “Every Sunday”.",
+      "prompt_text": "Think of your grandfather when you were small. (he / take us / to the park)",
+      "accepted_answers": [
+        "Every Sunday he would take us to the park.",
+        "Every Sunday he'd take us to the park.",
+        "Every Sunday my grandfather would take us to the park."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.used-to-and-would"
+    }
+  ]
+}

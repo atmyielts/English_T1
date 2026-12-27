@@ -7,7 +7,7 @@ export const track = buildTrack({
   summary: [
     "English for accountants, controllers and auditors: numbers and invoices, payment reminders, expense claims, month-end close, explaining financial statements, audit requests, audit findings and reporting variances to a foreign head office.",
     "Английский для бухгалтеров, контролёров и аудиторов: цифры и счета, напоминания об оплате, авансовые отчёты, закрытие месяца, объяснение отчётности, запросы аудиторов, результаты аудита и отчёты об отклонениях для зарубежного головного офиса.",
-    "Buxgalterlar, nazoratchilar va auditorlar uchun ingliz tili: raqamlar va hisoblar, to‘lov eslatmalari, xarajat hisobotlari, oyni yopish, moliyaviy hisobotni tushuntirish, audit so‘rovlari, audit natijalari va chet eldagi bosh ofisga farqlar hisoboti."
+    "Buxgalterlar, moliyaviy nazoratchilar va auditorlar uchun ingliz tili: raqamlar va hisoblar, to‘lov eslatmalari, xarajat hisobotlari, oyni yopish, moliyaviy hisobotni tushuntirish, audit so‘rovlari, audit natijalari va chet eldagi bosh ofisga farqlar hisoboti."
   ],
   scenarios: [
     {
@@ -59,7 +59,7 @@ export const track = buildTrack({
     {
       slug: 'payment-reminder', kind: 'email',
       title: ['A payment reminder', 'Напоминание об оплате', 'To‘lov haqida eslatma'],
-      situation: ["Your customer, Mr. Ali Yusuf at a fictional company in Dubai, hasn't paid invoice INV-2230 for 8,500 US dollars, due on 15 May, now 20 days overdue. Write a polite but clear reminder, attach the invoice and ask for payment by 10 June.", "Ваш клиент, господин Али Юсуф из вымышленной компании в Дубае, не оплатил счёт INV-2230 на 8500 долларов США со сроком 15 мая, просрочка 20 дней. Напишите вежливое, но чёткое напоминание, приложите счёт и попросите оплатить до 10 июня.", "Mijozingiz, Dubaydagi to‘qima kompaniyadan janob Ali Yusuf 15 maygacha to‘lanishi kerak bo‘lgan 8500 AQSh dollarlik INV-2230 hisobni to‘lamadi, 20 kun kechikkan. Odobli, lekin aniq eslatma yozing, hisobni ilova qiling va 10 iyungacha to‘lashni so‘rang."],
+      situation: ["Your customer, Mr. Ali Yusuf at a fictional company in Dubai, hasn't paid invoice INV-2230 for 8,500 US dollars, due on 15 May, now 20 days overdue. Write a polite but clear reminder, attach the invoice and ask for payment by 10 June.", "Ваш клиент, господин Али Юсуф из вымышленной компании в Дубае, не оплатил счёт INV-2230 на 8500 долларов США со сроком 15 мая, просрочка 20 дней. Напишите вежливое, но чёткое напоминание, приложите счёт и попросите оплатить до 10 июня.", "Mijozingiz, Dubaydagi xayoliy kompaniyadan janob Ali Yusuf 15 maygacha to‘lanishi kerak bo‘lgan 8500 AQSh dollarlik INV-2230 hisobni to‘lamadi, 20 kun kechikkan. Odobli, lekin aniq eslatma yozing, hisobni ilova qiling va 10 iyungacha to‘lashni so‘rang."],
       starter: "Subject: Overdue invoice INV-2230\n\nDear Mr Yusuf,\n\nOur records show that …\n\nPlease find attached …\n\nCould you please arrange payment by …\n\nIf you have already paid, …\n\nKind regards,",
       check: ["States invoice number, amount and due date", "Asks for payment by a date", "Allows for the case of payment already made", "Stays polite and firm"],
     },
@@ -80,7 +80,7 @@ export const track = buildTrack({
     {
       slug: 'variance-report', kind: 'report',
       title: ['A monthly variance report', 'Ежемесячный отчёт об отклонениях', 'Oylik farqlar hisoboti'],
-      situation: ["Write a short report to head office: sales 2.16 million dollars (budget 2.0 million, +8 percent); gross margin 31 percent (budget 33 percent) because of transport costs; profit 5 percent below budget due to 90,000 dollars of exchange losses (one-off). Actions: renegotiate transport, review currency exposure.", "Напишите короткий отчёт для головного офиса: продажи 2,16 млн долларов (бюджет 2,0 млн, +8 процентов); валовая маржа 31 процент (бюджет 33 процента) из-за транспорта; прибыль на 5 процентов ниже бюджета из-за курсовых потерь 90 000 долларов (разовые). Действия: пересмотреть транспорт, проверить валютные риски.", "Bosh ofisga qisqa hisobot yozing: savdo 2,16 mln dollar (byudjet 2,0 mln, +8 foiz); yalpi marja 31 foiz (byudjet 33 foiz), transport tufayli; foyda byudjetdan 5 foiz past, 90 000 dollar valyuta kursi zarari tufayli (bir martalik). Choralar: transportni qayta kelishish, valyuta xavfini ko‘rib chiqish."],
+      situation: ["Write a short report to head office: sales 2.16 million dollars (budget 2.0 million, +8 percent); gross margin 31 percent (budget 33 percent) because of transport costs; profit 5 percent below budget due to 90,000 dollars of exchange losses (one-off). Actions: renegotiate transport, review currency exposure.", "Напишите короткий отчёт для головного офиса: продажи 2,16 млн долларов (бюджет 2,0 млн, +8 процентов); валовая маржа 31 процент (бюджет 33 процента) из-за транспорта; прибыль на 5 процентов ниже бюджета из-за курсовых потерь 90 000 долларов (разовые). Действия: пересмотреть транспорт, проверить валютные риски.", "Bosh ofisga qisqa hisobot yozing: savdo 2,16 mln dollar (byudjet 2,0 mln, +8 foiz); yalpi marja 31 foiz (byudjet 33 foiz), transport tufayli; foyda byudjetdan 5 foiz past, valyuta kursi farqidan ko‘rilgan 90 000 dollar zarar tufayli (bir martalik). Choralar: transportni qayta kelishish, valyuta xavfini ko‘rib chiqish."],
       starter: "Monthly report\n\nSummary:\nSales:\nGross margin:\nProfit:\nReasons:\nActions and owners:",
       check: ["Starts with the main message", "Compares with budget", "Explains causes", "Lists actions with owners"],
     },
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["bank account", "банковский счёт", "bank hisobi"],
         ["accountant", "бухгалтер", "buxgalter"],
       ],
-      setting: ["The accounts department of fictional Bahor Trading in Tashkent.", "Бухгалтерия вымышленной Bahor Trading в Ташкенте.", "Toshkentdagi to‘qima Bahor Trading buxgalteriya bo‘limi."],
+      setting: ["The accounts department of fictional Bahor Trading in Tashkent.", "Бухгалтерия вымышленной Bahor Trading в Ташкенте.", "Toshkentdagi xayoliy Bahor Trading buxgalteriya bo‘limi."],
       who: ['Accountant', 'Supplier'],
       lines: [
         "Accounts department, Dilnoza speaking. How can I help you?",
@@ -127,9 +127,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["You didn't hear the amount. What do you say?", ["What?", "Could you repeat the amount, please?", "Say again money."], 1],
-          ["What is VAT?", ["A kind of tax added to prices", "A bank name", "A type of invoice"], 0],
-          ["Which is correct for a date?", ["the five May", "May fifth the", "the fifteenth of May"], 2],
+          ["You didn't hear the amount. What do you say?", ['Could you repeat the amount, please?', 'Could you repeat me the amount, please?', 'Why do you speak so fast?'], 0],
+          ["What is VAT?", ['A discount for early payment', 'A tax added to prices', 'A fee for a bank transfer'], 1],
+          ["Which is correct for a date?", ['the fifteen of May', 'fifteenth from May', 'the fifteenth of May'], 2],
         ),
         gap(["total", "due", "repeat", "include", "paid"],
           ["The ___ is twelve thousand dollars.", "total"],
@@ -160,7 +160,7 @@ export const track = buildTrack({
       goal: ["By the end you can check a payment, chase an overdue invoice and solve simple payment problems.", "В конце урока вы сможете проверить платёж, напомнить о просрочке и решать простые проблемы с оплатой.", "Dars oxirida to‘lovni tekshira olasiz, kechikkan hisobni eslatasiz va oddiy to‘lov muammolarini hal qilasiz."],
       phrases: [
         ["We haven't received your payment yet.", "Мы ещё не получили ваш платёж.", "To‘lovingizni hali olmadik."],
-        ["This invoice is ten days overdue.", "Этот счёт просрочен на десять дней.", "Bu hisob o‘n kun kechikkan."],
+        ["This invoice is ten days overdue.", "Этот счёт просрочен на десять дней.", "Bu hisobning to‘lovi o‘n kunga kechikdi."],
         ["When can we expect payment?", "Когда нам ожидать оплату?", "To‘lovni qachon kutishimiz mumkin?"],
         ["Could you send us proof of payment?", "Пришлите, пожалуйста, подтверждение оплаты.", "To‘lov tasdig‘ini yubora olasizmi?"],
         ["The payment was made on Monday.", "Платёж был сделан в понедельник.", "To‘lov dushanba kuni qilingan."],
@@ -169,12 +169,12 @@ export const track = buildTrack({
         ["I can't find this invoice in our system.", "Я не могу найти этот счёт в нашей системе.", "Bu hisobni tizimimizdan topa olmayapman."],
       ],
       words: [
-        ["overdue", "просроченный", "kechikkan"],
+        ["overdue", "просроченный", "muddati o‘tgan, to‘lovi kechikkan"],
         ["proof of payment", "подтверждение оплаты", "to‘lov tasdig‘i"],
         ["bank details", "банковские реквизиты", "bank ma’lumotlari"],
         ["transfer", "перевод", "o‘tkazma"],
         ["payment run", "платёжный день", "to‘lov kuni"],
-        ["credit note", "кредит-нота", "kredit xati"],
+        ["credit note", "кредит-нота", "kredit-nota (hisob summasini kamaytiruvchi hujjat)"],
         ["debtor", "дебитор", "debitor"],
         ["creditor", "кредитор", "kreditor"],
       ],
@@ -195,9 +195,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does 'overdue' mean?", ["Paid early", "Late; not paid by the due date", "Cancelled"], 1],
-          ["What's proof of payment?", ["A document that shows you paid", "A bank loan", "A new price"], 0],
-          ["Which sentence asks about timing?", ["Why is this so hard?", "Who paid?", "When can we expect payment?"], 2],
+          ["What does 'overdue' mean?", ['Not paid by the due date', 'Paid too early', 'Sent to the wrong company'], 0],
+          ["What's proof of payment?", ['A letter that asks you to pay', 'A document that shows you paid', 'A list of unpaid bills'], 1],
+          ["Which sentence asks about timing?", ['How much do we have to pay?', 'Which invoice are you asking about?', 'When can we expect payment?'], 2],
         ),
         gap(["received", "overdue", "proof", "run", "system"],
           ["We haven't ___ your payment yet.", "received"],
@@ -225,7 +225,7 @@ export const track = buildTrack({
     {
       id: 'f3', level: 'b1',
       title: ['Expenses and internal requests', 'Авансовые отчёты и внутренние запросы', 'Xarajatlar va ichki so‘rovlar'],
-      goal: ["By the end you can explain expense rules, ask colleagues for documents and refuse a claim politely.", "В конце урока вы сможете объяснять правила расходов, запрашивать у коллег документы и вежливо отказывать.", "Dars oxirida xarajat qoidalarini tushuntira olasiz, hamkasblardan hujjat so‘raysiz va da’voni odob bilan rad etasiz."],
+      goal: ["By the end you can explain expense rules, ask colleagues for documents and refuse a claim politely.", "В конце урока вы сможете объяснять правила расходов, запрашивать у коллег документы и вежливо отказывать.", "Dars oxirida xarajat qoidalarini tushuntira olasiz, hamkasblardan hujjat so‘raysiz va xarajat hisobotini odob bilan rad etasiz."],
       phrases: [
         ["Please attach all your receipts to the claim.", "Приложите, пожалуйста, все чеки к отчёту.", "Hisobotga barcha cheklarni ilova qiling."],
         ["I'm afraid we can't pay this without a receipt.", "К сожалению, мы не можем оплатить это без чека.", "Afsuski, buni cheksiz to‘lay olmaymiz."],
@@ -262,9 +262,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["A person has no receipt. What's a helpful reply?", ["You can't have any money, ever.", "You could ask the hotel for a copy.", "Just write any amount."], 1],
-          ["What does 'reimburse' mean?", ["Pay back money someone has spent", "Spend more", "Save money"], 0],
-          ["Which is a polite question about a cost?", ["Why so much?", "Are you cheating?", "Could you explain this taxi cost?"], 2],
+          ["A person has no receipt. What's a helpful reply?", ['You can write the amount on the form yourself.', 'You should have looked after it better.', 'You could ask the hotel for a copy.'], 2],
+          ["What does 'reimburse' mean?", ['Ask a manager to approve a cost', 'Pay back money someone has spent', "Take money from someone's salary"], 1],
+          ["Which is a polite question about a cost?", ['Could you explain this taxi cost?', 'Why was your taxi so expensive?', 'Did you really need a taxi there?'], 0],
         ),
         gap(["attach", "afraid", "approved", "within", "explain"],
           ["Please ___ all your receipts.", "attach"],
@@ -298,8 +298,8 @@ export const track = buildTrack({
         ["Have you reconciled the bank account?", "Вы сверили банковский счёт?", "Bank hisobini solishtirdingizmi?"],
         ["There's a difference of two hundred dollars.", "Есть расхождение в двести долларов.", "Ikki yuz dollar farq bor."],
         ["Please send me all invoices by Wednesday.", "Пришлите мне, пожалуйста, все счета до среды.", "Barcha hisoblarni chorshanbagacha yuboring."],
-        ["We need to accrue for this cost.", "Нам нужно начислить этот расход.", "Bu xarajatni hisoblab qo‘yishimiz kerak."],
-        ["The trial balance doesn't balance yet.", "Оборотная ведомость ещё не сходится.", "Aylanma varaqa hali mos kelmayapti."],
+        ["We need to accrue for this cost.", "Этот расход нужно начислить в этом месяце.", "Bu xarajatni shu oyning o‘zida hisobga olishimiz kerak."],
+        ["The trial balance doesn't balance yet.", "Оборотная ведомость ещё не сходится.", "Aylanma qaydnomada debet bilan kredit hali teng chiqmayapti."],
         ["I've posted the journal entries.", "Я провёл бухгалтерские проводки.", "Buxgalteriya yozuvlarini kiritdim."],
         ["The reports go to the CFO on the eighth.", "Отчёты уходят финансовому директору восьмого числа.", "Hisobotlar sakkizinchi sanada moliya direktoriga boradi."],
       ],
@@ -307,7 +307,7 @@ export const track = buildTrack({
         ["month-end", "конец месяца", "oy oxiri"],
         ["reconcile", "сверять", "solishtirmoq"],
         ["accrual", "начисление", "hisoblab qo‘yish"],
-        ["trial balance", "оборотная ведомость", "aylanma varaqa"],
+        ["trial balance", "оборотная ведомость", "aylanma qaydnoma"],
         ["journal entry", "бухгалтерская проводка", "buxgalteriya yozuvi"],
         ["ledger", "главная книга", "bosh kitob"],
         ["depreciation", "амортизация", "amortizatsiya"],
@@ -330,9 +330,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does 'reconcile' mean?", ["Make friends again only", "Check that two records agree", "Close a bank account"], 1],
-          ["An invoice hasn't arrived, but you've used the service. What do you do?", ["Accrue for the cost.", "Ignore it this month.", "Pay twice."], 0],
-          ["What's a ledger?", ["A printer", "A kind of bank", "The main accounting book or record"], 2],
+          ["What does 'reconcile' mean?", ['Check that two records agree', 'Add a new item to a record', 'Send a record to the CFO'], 0],
+          ["An invoice hasn't arrived, but you've used the service. What do you do?", ['Record it when the invoice comes', 'Accrue for the cost', "Pay last month's amount again"], 1],
+          ["What's a ledger?", ['The report for the CFO', 'A list of the bank charges', 'The main accounting record'], 2],
         ),
         gap(["close", "reconciled", "difference", "accrue", "posted"],
           ["We ___ the books on the fifth working day.", "close"],
@@ -381,7 +381,7 @@ export const track = buildTrack({
         ["gross margin", "валовая маржа", "yalpi marja"],
         ["receivables", "дебиторская задолженность", "debitorlik qarzi"],
       ],
-      setting: ["A controller explains the accounts to the sales director.", "Контролёр объясняет отчётность коммерческому директору.", "Nazoratchi hisobotni savdo direktoriga tushuntirmoqda."],
+      setting: ["A controller explains the accounts to the sales director.", "Контролёр объясняет отчётность коммерческому директору.", "Moliyaviy nazoratchi hisobotni savdo direktoriga tushuntirmoqda."],
       who: ['Sales director', 'Controller'],
       lines: [
         "I don't understand. We sold more this quarter, so why are you telling me that money is tight?",
@@ -399,9 +399,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does a balance sheet show?", ["Only the sales for one week", "What a company owns and owes", "Staff holidays"], 1],
-          ["Why can profit be high and cash low?", ["Customers may not have paid yet.", "Profit is always in the bank.", "It can't happen."], 0],
-          ["How do you explain to a non-finance manager?", ["Use lots of technical words.", "Read every line of the report.", "In simple terms, with one clear example."], 2],
+          ["What does a balance sheet show?", ['What a company sold', 'What a company owns and owes', 'How much cash came in this month'], 1],
+          ["Why can profit be high and cash low?", ['Sales may be lower now.', 'The margin may be too high.', 'Customers may not have paid yet.'], 2],
+          ["How do you explain to a non-finance manager?", ['In simple terms, with one clear example', 'In detail, with all the figures in the report', 'In accounting terms, so that nothing is lost'], 0],
         ),
         gap(["shows", "owe", "paid", "margin", "collect"],
           ["The income statement ___ profit over a period.", "shows"],
@@ -435,10 +435,10 @@ export const track = buildTrack({
         ["The bank letters will be ready by Wednesday.", "Письма из банка будут готовы к среде.", "Bank xatlari chorshanbagacha tayyor bo‘ladi."],
         ["We couldn't find the support for this payment.", "Мы не смогли найти подтверждение этого платежа.", "Bu to‘lov uchun hujjatni topa olmadik."],
         ["The employee who dealt with this has left the company.", "Сотрудник, занимавшийся этим, уволился из компании.", "Bu bilan shug‘ullangan xodim kompaniyadan ketgan."],
-        ["What sample size do you need?", "Какой размер выборки вам нужен?", "Sizga qancha tanlanma kerak?"],
+        ["What sample size do you need?", "Сколько документов вам нужно для выборки?", "Tekshirish uchun nechta hujjat tanlab olishingiz kerak?"],
         ["Could you explain why you need this document?", "Объясните, пожалуйста, зачем вам этот документ.", "Bu hujjat nega kerakligini tushuntira olasizmi?"],
-        ["We have a clear audit trail for this transaction.", "По этой операции есть чёткий аудиторский след.", "Bu operatsiya bo‘yicha aniq audit izi bor."],
-        ["I'll get back to you by Friday with the status.", "Я сообщу вам о статусе до пятницы.", "Jumagacha holat haqida sizga qaytaman."],
+        ["We have a clear audit trail for this transaction.", "По документам можно проследить каждый шаг этой операции.", "Bu operatsiyaning har bir bosqichi hujjatlarda ko‘rinib turibdi."],
+        ["I'll get back to you by Friday with the status.", "Я сообщу вам о статусе до пятницы.", "Jumagacha ish qay holatdaligini sizga aytaman."],
       ],
       words: [
         ["audit", "аудит", "audit"],
@@ -446,7 +446,7 @@ export const track = buildTrack({
         ["evidence", "доказательство", "dalil"],
         ["outstanding", "незакрытый, неоплаченный", "bajarilmagan, to‘lanmagan"],
         ["sample", "выборка", "tanlanma"],
-        ["audit trail", "аудиторский след", "audit izi"],
+        ["audit trail", "аудиторский след", "operatsiyaning hujjatlardagi tarixi"],
         ["bank confirmation", "подтверждение банка", "bank tasdig‘i"],
         ["year-end", "конец года", "yil oxiri"],
       ],
@@ -468,9 +468,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["You can't find a document. What's the right approach?", ["Create a new one.", "Say so honestly and say when you'll update them.", "Say it was never needed."], 1],
-          ["What does 'outstanding' mean on an audit list?", ["Not yet done or delivered", "Excellent", "Paid"], 0],
-          ["What is an audit trail?", ["A hiking path", "A list of auditors", "Records showing how a transaction happened"], 2],
+          ["You can't find a document. What's the right approach?", ['Write a new document with the same date and amount', "Say so honestly and say when you'll update them", 'Wait until the auditor asks about it again'], 1],
+          ["What does 'outstanding' mean on an audit list?", ['Not yet delivered', 'Very well prepared', 'Checked and accepted'], 0],
+          ["What is an audit trail?", ["The plan of an auditor's visits for the year", "The auditor's letter to the managers", 'Records showing how a transaction happened'], 2],
         ),
         gap(["outstanding", "ready", "support", "sample", "status"],
           ["Which items are still ___?", "outstanding"],
@@ -502,12 +502,12 @@ export const track = buildTrack({
       phrases: [
         ["We found no evidence of fraud.", "Мы не нашли доказательств мошенничества.", "Firibgarlik dalilini topmadik."],
         ["However, we did find a weakness in internal control.", "Однако мы обнаружили слабое место во внутреннем контроле.", "Biroq ichki nazoratda zaif joy topdik."],
-        ["One person creates suppliers and approves payments.", "Один человек создаёт поставщиков и одобряет платежи.", "Bir kishi yetkazib beruvchi yaratadi va to‘lovni tasdiqlaydi."],
+        ["One person creates suppliers and approves payments.", "Один и тот же сотрудник заносит поставщиков в систему и утверждает платежи.", "Bitta xodim ham yetkazib beruvchini tizimga kiritadi, ham to‘lovni tasdiqlaydi."],
         ["This creates a risk, even though nothing went wrong.", "Это создаёт риск, хотя ничего плохого не случилось.", "Hech narsa bo‘lmagan bo‘lsa ham, bu xavf tug‘diradi."],
         ["This isn't about anyone's honesty.", "Речь не о чьей-либо честности.", "Gap hech kimning halolligida emas."],
         ["We recommend separating these duties.", "Мы рекомендуем разделить эти обязанности.", "Bu vazifalarni ajratishni tavsiya qilamiz."],
         ["Since you're a small team, a manager could review them monthly.", "Поскольку команда маленькая, руководитель может проверять их ежемесячно.", "Jamoangiz kichik bo‘lgani uchun rahbar ularni har oy tekshirishi mumkin."],
-        ["Can we agree on a date for this?", "Можем согласовать дату?", "Bu uchun sanani kelisha olamizmi?"],
+        ["Can we agree on a date for this?", "Можем согласовать дату?", "Buning sanasini kelishib olsak bo‘ladimi?"],
       ],
       words: [
         ["finding", "замечание, вывод", "xulosa"],
@@ -537,9 +537,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How should a finding be presented?", ["As an attack on people", "With facts, focusing on the control", "Very quietly, without any detail"], 1],
-          ["What is segregation of duties?", ["Different people do different stages of a process.", "Everyone does the same job.", "People work in different offices."], 0],
-          ["A team is small. What's a practical solution?", ["Ignore the rule.", "Stop paying suppliers.", "A manager reviews the payments monthly."], 2],
+          ["How should a finding be presented?", ['With the name of the guilty person', 'With facts about the control', "With doubts about people's honesty"], 1],
+          ["What is segregation of duties?", ['One person checks all the stages of a process.', 'Two teams do the same task.', 'Different people do different stages of a process.'], 2],
+          ["A team is small. What's a practical solution?", ['A manager reviews the payments monthly', 'One person continues to do both jobs alone', 'The company hires a new accountant straight away'], 0],
         ),
         gap(["evidence", "weakness", "creates", "separating", "agree"],
           ["We found no ___ of fraud.", "evidence"],
@@ -562,7 +562,7 @@ export const track = buildTrack({
           ["finding", "something an audit discovers"],
         ),
       ],
-      mission: ['rp', 'audit-finding', ["Role-play: a proud finance manager rejects your finding. Stay factual, explain the risk and agree on a practical fix.", "Ролевая игра: гордый финансовый менеджер не принимает ваше замечание. Опирайтесь на факты, объясните риск и согласуйте практичное решение.", "Rolli o‘yin: mag‘rur moliya menejeri xulosangizni rad etmoqda. Faktlarga tayaning, xavfni tushuntiring va amaliy yechim kelishing."]],
+      mission: ['rp', 'audit-finding', ["Role-play: a proud finance manager rejects your finding. Stay factual, explain the risk and agree on a practical fix.", "Ролевая игра: гордый финансовый менеджер не принимает ваше замечание. Опирайтесь на факты, объясните риск и согласуйте практичное решение.", "Rolli o‘yin: o‘z ishidan g‘ururlanadigan moliya menejeri xulosangizni rad etmoqda. Faktlarga tayaning, xavfni tushuntiring va amaliy yechim kelishing."]],
     },
     {
       id: 'p4', level: 'b2',
@@ -571,8 +571,8 @@ export const track = buildTrack({
       phrases: [
         ["Sales were eight percent above budget.", "Продажи были на восемь процентов выше бюджета.", "Savdo byudjetdan sakkiz foiz yuqori bo‘ldi."],
         ["Profit was five percent below budget.", "Прибыль была на пять процентов ниже бюджета.", "Foyda byudjetdan besh foiz past bo‘ldi."],
-        ["The main reason is an exchange rate loss of ninety thousand dollars.", "Основная причина — курсовой убыток девяносто тысяч долларов.", "Asosiy sabab — to‘qson ming dollar valyuta kursi zarari."],
-        ["This was a one-off item.", "Это была разовая статья.", "Bu bir martalik modda edi."],
+        ["The main reason is an exchange rate loss of ninety thousand dollars.", "Основная причина — курсовой убыток девяносто тысяч долларов.", "Asosiy sabab — valyuta kursi farqidan ko‘rilgan to‘qson ming dollar zarar."],
+        ["This was a one-off item.", "Это был разовый расход.", "Bu bir martalik xarajat edi."],
         ["Transport costs are likely to stay high.", "Транспортные расходы, вероятно, останутся высокими.", "Transport xarajatlari yuqori bo‘lib qolishi mumkin."],
         ["We've revised our full-year forecast down by three percent.", "Мы снизили прогноз на год на три процента.", "Yillik prognozimizni uch foizga pasaytirdik."],
         ["The action plan has two main points.", "В плане действий два основных пункта.", "Harakat rejasida ikki asosiy band bor."],
@@ -596,7 +596,7 @@ export const track = buildTrack({
         "Why?",
         "The main reason is an exchange rate loss of ninety thousand dollars. Our supplier invoices are in dollars and euros.",
         "Is that a one-off item?",
-        "This was a one-off item in the size of the loss, but we still have the exposure. We're reviewing it.",
+        "A loss of this size should be a one-off, but we still have the currency exposure. We're reviewing it.",
         "And what about margin? It's down.",
         "Yes, by two points. Transport costs are likely to stay high until we change the contract.",
         "What does that mean for the full year?",
@@ -606,9 +606,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What's the best opening when explaining a variance?", ["A long history of the company", "The main message and the numbers", "An apology for everything"], 1],
-          ["What's a one-off item?", ["It happens once, not every month.", "A regular monthly cost", "A type of discount"], 0],
-          ["Which word means 'difference from budget'?", ["Forecast", "Margin", "Variance"], 2],
+          ["What's the best opening when explaining a variance?", ['The main message and the numbers', 'The full history of the last three years', 'An apology to the director'], 0],
+          ["What's a one-off item?", ['It appears every month', 'It was planned in the budget', 'It happens once, not every month'], 2],
+          ["Which word means 'difference from budget'?", ['Exposure', 'Variance', 'Forecast'], 1],
         ),
         gap(["above", "below", "reason", "one-off", "revised"],
           ["Sales were eight percent ___ budget.", "above"],

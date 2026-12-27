@@ -2,427 +2,476 @@
   "slug": "aprons-for-the-cooking-room",
   "title": "Aprons for the cooking room",
   "level": "A1",
-  "summary": "Get aprons ready for an adult cooking class. Read a peg note and a sign-up list, then prepare an apron board that reflects a change. Use this, that, these and those to show people where things are.",
+  "summary": "Lina goes to her first cooking class. Read her story and the sign by the kitchen door. Learn kitchen words and use this, that, these and those. At the end, write a sign and help a new person find things in a kitchen.",
   "documents": [
     {
-      "title": "Note on the peg board",
-      "text": "The cooking aprons are on the board by the door. There are six pegs. Start on the left. Pegs 1 and 2 have short green aprons. Pegs 3 and 4 have medium blue aprons. Pegs 5 and 6 have large grey aprons. You can read the size on a white tag inside each apron.\n\nThe yellow name tags in the cup are for the art class. Leave them in the cup. Use the blank white cards on the shelf for cooking class names. Write one name on each card. Put the card above the peg. Please keep the floor clear."
+      "title": "Lina’s first cooking class",
+      "text": "My name is Lina and I am nineteen. I live with my brother. He cooks very well, but I can only make tea and eggs! So on Saturdays I go to a cooking class. It is in a big white kitchen near my home.\n\nToday is my first day. There are eight people in the class. Our teacher is Mr Karim. He is tall and funny. “Look at these aprons,” he says. “They are for you.” I take a green apron and put it on.\n\nToday we make vegetable soup. I cut the carrots, and my new friend Omar washes the potatoes. The soup is hot and very good. I want to make it for my brother on Sunday."
     },
     {
-      "title": "Saturday apron sign-up",
-      "text": "Cooking class, Saturday. Please come to the cooking room at 10:00. Pick up your apron from 10:05 to 10:15. Here is our list for the peg board.\n\nLina wants a short apron. Her card goes above peg 1. Omar wants a medium apron. His card goes above peg 3. Sam wants a short apron. His card goes above peg 2. Eva wants a medium apron. Her card goes above peg 4.\n\nBen is on the class list too. He has his own apron in his bag. Leave his name off the board. Check the four cards before people come in."
+      "title": "The sign by the kitchen door",
+      "text": "WELCOME TO THE COOKING CLASS\n\nPlease read this before you start.\n\nCoats and bags: Put them on the chairs by the door.\nAprons: They are on the wall, next to the window. Green aprons are small. Blue aprons are big.\nHands: Wash your hands with soap. The soap is next to the sink.\nKnives: They are in the top drawer. Be careful!\nPlates and cups: They are on the long shelf, above the table.\nAfter class: Wash your plate and your cup. Put your apron in the white basket. We wash the aprons on Sunday.\n\nDo you need help? Ask Mr Karim."
     }
   ],
   "recordings": [
     {
-      "title": "Ella talks to the class",
-      "text": "Hello, everyone. I’m Ella, your teacher. Come and stand by the door, please. Take your apron when I say your name. I can help you with the size. Hold the apron in front of you. Does it go below your knees? Try a shorter one. It’s OK to ask me for help. You can keep your coat on while you check. If you take an apron from a different peg, tell me. I can change the card for you. When you have an apron that fits, go to the big table. Put your bag under your chair."
+      "title": "Mr Karim starts the class",
+      "text": "Good morning, everyone! Come in, come in. My name is Karim and this is my kitchen. Please take an apron. Those aprons on the wall are clean. This apron here is mine, so please don’t take it! Now, look at the table. These carrots are for the soup. Those onions by the sink are for the soup too. And this is my favourite thing: fresh bread from my mother. We eat it with the soup at twelve o’clock. Are your hands clean? Good. Then let’s start. Take a knife, be careful, and cut two carrots."
     },
     {
-      "title": "Mo leaves a voice message",
-      "text": "Hi, Ella. It’s Mo. I’m in the cooking room now. I moved the two large grey aprons from the board. They are in the blue box under the low shelf. The lid is open, so you can see them. Pegs 5 and 6 are empty now. The four aprons for Lina, Omar, Sam and Eva are still on their pegs. Their white cards are up too. I put a pen next to the blank cards on the shelf. The yellow tags are still in the cup. I’ll leave at 9:55. The room is ready for you."
+      "title": "Lina calls her brother",
+      "text": "Hi, Timur, it’s Lina. I’m at home now, and I have a question. Do we have any potatoes? I want to make soup for dinner on Sunday. It’s easy. You need two potatoes, three carrots and one onion. I have the carrots, but I don’t have an onion. Can you buy one, please? Oh, and buy some bread too. The class is great! The people are nice and the teacher is very funny. And guess what? I have a new apron for our kitchen at home. It’s red, and it has a big pocket for my phone. See you tonight. Bye!"
     }
   ],
   "reading": [
     {
-      "prompt": "Read “Note on the peg board” once. What does the note mainly help you do?",
+      "prompt": "Read “Lina’s first cooking class”. What is the story about?",
       "options": [
-        "Find out who is in the class.",
-        "Choose a time to come to class.",
-        "Find aprons and put name cards in the right place.",
-        "Pack aprons in a box after class."
+        "A big family dinner at Lina’s home",
+        "Lina’s first day at a new job",
+        "A new class that Lina likes",
+        "A birthday party in a kitchen"
       ],
       "answer": 2,
-      "explanation": "The note gives the sizes by peg and says to put each name card above its peg."
+      "explanation": "Lina tells us about her first day in the class. She likes the teacher and the soup."
     },
     {
-      "prompt": "Read “Note on the peg board” again. Draw six circles in a row and number them from the left. Which two pegs have medium blue aprons?",
+      "prompt": "What can Lina cook before the class?",
       "options": [
-        "Pegs 3 and 4",
-        "Pegs 1 and 2",
-        "Pegs 2 and 3",
-        "Pegs 5 and 6"
-      ],
-      "answer": 0,
-      "explanation": "The note puts the medium blue aprons on pegs 3 and 4."
-    },
-    {
-      "prompt": "In “Note on the peg board”, you find a yellow tag and a blank white card. What do you do to make a cooking class name card?",
-      "options": [
-        "Write the name on the yellow tag.",
-        "Put both items above the peg.",
-        "Put both items in the cup.",
-        "Write the name on the white card and leave the yellow tag in the cup."
-      ],
-      "answer": 3,
-      "explanation": "The yellow tags are for art, and the blank white cards are for cooking class names."
-    },
-    {
-      "prompt": "Read “Saturday apron sign-up”. Make two notes, one for when to come and one for when to pick up an apron. What goes in the pickup note?",
-      "options": [
-        "Before 10:00",
-        "From 10:05 to 10:15",
-        "At 10:00",
-        "After 10:15"
+        "Potatoes and carrots",
+        "Tea and eggs",
+        "Soup and bread",
+        "Fish and vegetables"
       ],
       "answer": 1,
-      "explanation": "The list says to come at 10:00 and pick up an apron from 10:05 to 10:15."
+      "explanation": "Lina says, “I can only make tea and eggs.”"
     },
     {
-      "prompt": "Use “Saturday apron sign-up” to add names to your six circles. Sam is at the board. Where is his card?",
+      "prompt": "Who is Omar?",
       "options": [
-        "Above peg 4",
-        "Above peg 3",
-        "Above peg 2",
-        "Above peg 1"
-      ],
-      "answer": 2,
-      "explanation": "The sign-up list says Sam wants a short apron and puts his card above peg 2."
-    },
-    {
-      "prompt": "In “Saturday apron sign-up”, Ben is on the class list. Why do you leave his name off the board?",
-      "options": [
-        "He has his own apron in his bag.",
-        "He has a card above peg 4.",
-        "He is picking up Sam’s apron.",
-        "He is in the art class."
-      ],
-      "answer": 0,
-      "explanation": "The last part of the list says Ben brings his own apron in his bag."
-    },
-    {
-      "prompt": "In “Saturday apron sign-up”, you are doing the check before people come in. Which set of names should you see on the board? Reread and check your six circles.",
-      "options": [
-        "Lina, Omar, Eva and Ben",
-        "Lina, Omar, Sam, Eva and Ben",
-        "Lina, Sam and Eva",
-        "Lina, Omar, Sam and Eva"
+        "The cooking teacher",
+        "Lina’s brother",
+        "The teacher’s son",
+        "Lina’s new friend"
       ],
       "answer": 3,
-      "explanation": "The list gives four peg numbers to Lina, Omar, Sam and Eva, and leaves Ben off the board."
+      "explanation": "Lina writes “my new friend Omar”. He washes the potatoes."
+    },
+    {
+      "prompt": "What does Lina do in the class?",
+      "options": [
+        "She buys the vegetables.",
+        "She cuts the carrots.",
+        "She makes tea for everyone.",
+        "She washes the potatoes."
+      ],
+      "answer": 1,
+      "explanation": "Lina cuts the carrots. Omar washes the potatoes."
+    },
+    {
+      "prompt": "Lina says, “I want to make it for my brother.” What is “it”?",
+      "options": [
+        "The tea",
+        "The kitchen",
+        "The apron",
+        "The soup"
+      ],
+      "answer": 3,
+      "explanation": "The sentence before is about the soup. Lina wants to make the soup at home."
+    },
+    {
+      "prompt": "Now read “The sign by the kitchen door”. Lina has a green apron. What size is it?",
+      "options": [
+        "Big",
+        "Very big",
+        "Small",
+        "Long"
+      ],
+      "answer": 2,
+      "explanation": "The sign says, “Green aprons are small.”"
+    },
+    {
+      "prompt": "You want a cup. Where do you look?",
+      "options": [
+        "On the shelf above the table",
+        "In the top drawer by the sink",
+        "In the white basket by the door",
+        "On a chair next to the window"
+      ],
+      "answer": 0,
+      "explanation": "Plates and cups are on the long shelf, above the table."
+    },
+    {
+      "prompt": "The class is finished. What do you do with your apron?",
+      "options": [
+        "Put it in the white basket",
+        "Take it home and wash it",
+        "Put it on the wall again",
+        "Give it to Mr Karim’s mother"
+      ],
+      "answer": 0,
+      "explanation": "The sign says, “Put your apron in the white basket.” The school washes the aprons on Sunday."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to “Ella talks to the class”. What is Ella mainly helping people do?",
+      "prompt": "Listen to “Mr Karim starts the class”. When does he say this?",
       "options": [
-        "Find a place to leave their coats.",
-        "Pick up an apron and check its size.",
-        "Write their names on blank cards.",
-        "Put the aprons away after class."
-      ],
-      "answer": 1,
-      "explanation": "Ella says when to take an apron and how to see if a shorter one is needed."
-    },
-    {
-      "prompt": "Listen to “Ella talks to the class” again. Make short notes for take, check and go. When can you take your apron?",
-      "options": [
-        "When you arrive at the door.",
-        "After you sit at the big table.",
-        "After you take your coat off.",
-        "When Ella says your name."
-      ],
-      "answer": 3,
-      "explanation": "Ella asks people to take an apron when she says their name."
-    },
-    {
-      "prompt": "In “Ella talks to the class”, you hold an apron in front of you. It goes below your knees. What does Ella say to try?",
-      "options": [
-        "A shorter apron",
-        "An apron from the same peg",
-        "A longer apron",
-        "The same apron with your coat off"
+        "Before the class cooks",
+        "When they wash the plates",
+        "After the class is finished",
+        "When they eat the soup"
       ],
       "answer": 0,
-      "explanation": "Ella says to try a shorter apron if the first one goes below your knees."
+      "explanation": "He says good morning and then “let’s start”. The class does not cook yet."
     },
     {
-      "prompt": "In “Ella talks to the class”, you take an apron from a different peg. Why do you tell Ella?",
+      "prompt": "Which aprons can people take?",
       "options": [
-        "She can bring your bag to the table.",
-        "She can put your coat by the door.",
-        "She can change the card for you.",
-        "She can show you where to sit."
+        "The aprons on the table",
+        "The aprons in the basket",
+        "Mr Karim’s apron",
+        "The aprons on the wall"
+      ],
+      "answer": 3,
+      "explanation": "He says the aprons on the wall are clean. His own apron is only for him."
+    },
+    {
+      "prompt": "Where are the onions?",
+      "options": [
+        "By the sink",
+        "On the wall",
+        "In a bag",
+        "On the table"
+      ],
+      "answer": 0,
+      "explanation": "The carrots are on the table. The onions are by the sink."
+    },
+    {
+      "prompt": "What is Mr Karim’s favourite thing?",
+      "options": [
+        "The soup",
+        "The kitchen",
+        "The new knife",
+        "The bread"
+      ],
+      "answer": 3,
+      "explanation": "He says his favourite thing is fresh bread from his mother."
+    },
+    {
+      "prompt": "What is the first cooking job?",
+      "options": [
+        "Eat some bread",
+        "Wash an onion",
+        "Cut two carrots",
+        "Cook the soup"
       ],
       "answer": 2,
-      "explanation": "Ella says she can change your card if you take an apron from a different peg."
+      "explanation": "At the end he says, “Take a knife, be careful, and cut two carrots.”"
     },
     {
-      "prompt": "Listen to “Mo leaves a voice message”. Which change is Mo telling Ella about? Write the old and new places.",
+      "prompt": "Listen to “Lina calls her brother”. What does Lina want to do on Sunday?",
       "options": [
-        "The yellow tags are now in the box.",
-        "The large grey aprons are now in the blue box.",
-        "The four name cards are now on the shelf.",
-        "The medium aprons are now on pegs 5 and 6."
+        "Eat in a café",
+        "Make soup at home",
+        "Go to another class",
+        "Buy a new apron"
       ],
       "answer": 1,
-      "explanation": "Mo moved both large grey aprons off the board and into the blue box."
+      "explanation": "Lina wants to make soup for dinner on Sunday."
     },
     {
-      "prompt": "Listen to “Mo leaves a voice message” again. Make two short lists for the board and the shelf area. You need a pen to write another name. Where is the pen?",
+      "prompt": "What does Timur need to buy?",
       "options": [
-        "In the cup with the yellow tags.",
-        "In the box with the grey aprons.",
-        "Above peg 6.",
-        "Next to the blank cards on the shelf."
+        "Potatoes and an onion",
+        "An onion and bread",
+        "Carrots and bread",
+        "Three carrots and an onion"
       ],
-      "answer": 3,
-      "explanation": "Mo says the pen is on the shelf next to the blank cards."
+      "answer": 1,
+      "explanation": "Lina says, “Can you buy one?” about the onion. Then she says, “buy some bread too.”"
     },
     {
-      "prompt": "In “Mo leaves a voice message”, what happens at 9:55? Listen again and check what this time goes with.",
+      "prompt": "What do we know about Lina’s new apron?",
       "options": [
-        "Mo leaves the room.",
-        "The class comes to the room.",
-        "The apron pickup starts.",
-        "Ella moves the large aprons."
+        "It is blue and has a pocket.",
+        "It is red and very old.",
+        "It is red and has a pocket.",
+        "It is green and very small."
       ],
-      "answer": 0,
-      "explanation": "At the end of the message, Mo says he will leave at 9:55."
+      "answer": 2,
+      "explanation": "Lina says it is red, with a big pocket for her phone."
     }
   ],
   "grammar": {
     "focus": "This, that, these and those",
-    "explanation": "Think about where you are when you speak. Is the thing near you or far from you? Then count the things you point to. Use this for one thing near you. Use that for one thing far from you. Use these for two or more things near you. Use those for two or more things far from you. Say “This is” or “That is” for one thing. Say “These are” or “Those are” for two or more things. If you walk to the board, the aprons there are near you now. You can say “those aprons” from the table and “these aprons” at the board.",
+    "explanation": "Is the thing near you? Say this or these. Is the thing far from you? Say that or those.\n\nOne thing: this cup (near), that cup (far). Two or more things: these cups (near), those cups (far).\n\nUse is with one thing: “This is my cup.” Use are with two or more things: “These are my cups.”\n\nLook at Mr Karim. The carrots are near him, so he says, “These carrots are for the soup.” The onions are far from him, so he says, “Those onions are for the soup too.”",
     "examples": [
       {
-        "before": "You hold one card. “That is Eva’s card.”",
-        "after": "You hold one card. “This is Eva’s card.”",
-        "why": "You hold one card, so it is near you."
+        "before": "You have one cup in your hand. “That is my cup.”",
+        "after": "You have one cup in your hand. “This is my cup.”",
+        "why": "The cup is near you, and there is one cup."
       },
       {
-        "before": "You point to one peg across the room. “This peg is empty.”",
-        "after": "You point to one peg across the room. “That peg is empty.”",
-        "why": "There is one peg, and it is far from you."
+        "before": "You point to one window far away. “This window is open.”",
+        "after": "You point to one window far away. “That window is open.”",
+        "why": "There is one window, and it is far from you."
       },
       {
-        "before": "You have two cards in your hand. “Those are the white cards.”",
-        "after": "You have two cards in your hand. “These are the white cards.”",
-        "why": "There are two cards, and they are near you."
+        "before": "You have two apples in your hand. “This apples are sweet.”",
+        "after": "You have two apples in your hand. “These apples are sweet.”",
+        "why": "There are two apples, so we say these."
       },
       {
-        "before": "You point to two coats across the room. “That is the coats.”",
-        "after": "You point to two coats across the room. “Those are the coats.”",
-        "why": "The coats are far from you, and there are two."
+        "before": "You point to three chairs far away. “Those is free.”",
+        "after": "You point to three chairs far away. “Those are free.”",
+        "why": "Three chairs need are."
       }
     ],
     "questions": [
       {
-        "prompt": "You hold one green apron. What do you say to Lina?",
+        "prompt": "Which word is for one thing near you?",
         "options": [
-          "Those are your green aprons.",
-          "That is your green apron.",
-          "This is your green apron.",
-          "These are your green aprons."
+          "these",
+          "those",
+          "this",
+          "that"
         ],
         "answer": 2,
-        "explanation": "You are holding one apron, so it is near you."
+        "explanation": "This is for one thing near you."
       },
       {
-        "prompt": "You are by the door. Two bags are across the room. What do you say about the bags?",
+        "prompt": "Which word is for two or more things far from you?",
         "options": [
-          "Those bags are under the table.",
-          "These bags are under the table.",
-          "That bag is under the table.",
-          "This bag is under the table."
-        ],
-        "answer": 0,
-        "explanation": "You are talking about two bags far from where you stand."
-      },
-      {
-        "prompt": "You have two clean cloths in your hands. Which question fits?",
-        "options": [
-          "Is that cloth for you?",
-          "Are those cloths for you?",
-          "Is this cloth for you?",
-          "Are these cloths for you?"
+          "these",
+          "this",
+          "that",
+          "those"
         ],
         "answer": 3,
-        "explanation": "There are two cloths and you have them in your hands."
+        "explanation": "Those is for two or more things far from you."
       },
       {
-        "prompt": "You are at the table. You point to one chair far away by the door. What do you ask?",
+        "prompt": "You have a green apron in your hand. What do you say?",
         "options": [
-          "Is this chair free?",
-          "Is that chair free?",
-          "Are those chairs free?",
-          "Are these chairs free?"
+          "This is my apron.",
+          "That is my apron.",
+          "These are my aprons.",
+          "Those are my aprons."
+        ],
+        "answer": 0,
+        "explanation": "You have one apron, and it is in your hand."
+      },
+      {
+        "prompt": "Two plates are in your hands. You ask a friend: “Are ___ plates clean?”",
+        "options": [
+          "this",
+          "these",
+          "those",
+          "that"
         ],
         "answer": 1,
-        "explanation": "You are asking about one chair far from your table."
+        "explanation": "Two plates are near you, so you say these."
       },
       {
-        "prompt": "One cup is beside your hand. Two cups are across the room. Which pair of sentences fits?",
+        "prompt": "You are at the door. One bag is on a chair far away. You say: “___ bag is mine.”",
         "options": [
-          "That cup is mine. These cups are yours.",
-          "These cups are mine. That cup is yours.",
-          "This cup is mine. Those cups are yours.",
-          "Those cups are mine. This cup is yours."
+          "Those",
+          "These",
+          "This",
+          "That"
+        ],
+        "answer": 3,
+        "explanation": "There is one bag, and it is far from you."
+      },
+      {
+        "prompt": "Choose the right word. “Those ___ are very hot.”",
+        "options": [
+          "cups",
+          "soup",
+          "cup",
+          "tea"
+        ],
+        "answer": 0,
+        "explanation": "Those needs a word for two or more things: cups."
+      },
+      {
+        "prompt": "Choose the right word. “These carrots ___ for the soup.”",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
         ],
         "answer": 2,
-        "explanation": "One cup is near you, and the two other cups are far away."
+        "explanation": "Carrots are two or more things, so we use are."
       },
       {
-        "prompt": "You stand across the room from two boxes. You walk over and stand right beside them. What do you say now?",
+        "prompt": "A: “What’s ___ in your hand?” B: “It’s an onion.” Speaker A is far from the onion.",
         "options": [
-          "That box is open.",
-          "Those boxes are open.",
-          "This box is open.",
-          "These boxes are open."
-        ],
-        "answer": 3,
-        "explanation": "After you walk over, both boxes are right beside you."
-      },
-      {
-        "prompt": "Omar stands by one window. You stand across the room and point to it. What do you say from where you stand?",
-        "options": [
-          "That is the window.",
-          "This is the window.",
-          "Those are the windows.",
-          "These are the windows."
-        ],
-        "answer": 0,
-        "explanation": "The one window is far from you, the person speaking."
-      },
-      {
-        "prompt": "You stand beside two empty pegs and point across the room to one box. Which pair of sentences fits?",
-        "options": [
-          "Those pegs are empty. This box is full.",
-          "These pegs are empty. That box is full.",
-          "This peg is empty. Those boxes are full.",
-          "That peg is empty. These boxes are full."
+          "these",
+          "that",
+          "this",
+          "those"
         ],
         "answer": 1,
-        "explanation": "The two pegs are near you and the one box is far away."
+        "explanation": "There is one onion, and it is far from speaker A."
+      },
+      {
+        "prompt": "You point to a man far away. What do you say to your friend?",
+        "options": [
+          "Those man is my teacher.",
+          "This man is my teacher.",
+          "These man is my teacher.",
+          "That man is my teacher."
+        ],
+        "answer": 3,
+        "explanation": "There is one man, and he is far from you."
+      },
+      {
+        "prompt": "One shoe is near you. Two shoes are far away. Which is right?",
+        "options": [
+          "This shoe is dry. Those shoes are wet.",
+          "Those shoe is dry. This shoes are wet.",
+          "These shoe is dry. That shoes are wet.",
+          "That shoe is dry. These shoes are wet."
+        ],
+        "answer": 0,
+        "explanation": "Say this for one thing near you and those for two things far away."
       }
     ],
-    "transfer": "Draw a small room with a board and a table far apart. Put one card and two aprons on the board. Write two lines you can say from the table. Walk to the board in your drawing and change both lines. Underline each pointing word. Check where you are and count the things in each line."
+    "transfer": "Stand in your kitchen or your room. Touch two things and write: “This is ___.” “These are ___.” Then look at two things far from you and write: “That is ___.” “Those are ___.” Now walk to those far things and touch them. Write the last two sentences again. What words change?"
   },
   "vocabulary": [
     {
       "word": "apron",
-      "meaning": "clothing you wear over the front of your clothes to keep them clean",
-      "example": "I wear a white apron at work.",
-      "pair": "tie an apron"
+      "meaning": "clothing you wear over your clothes when you cook",
+      "example": "My father wears an apron when he makes fish.",
+      "pair": "put on an apron"
     },
     {
-      "word": "peg",
-      "meaning": "a small piece that sticks out and holds things",
-      "example": "I hang my coat on the peg.",
-      "pair": "an empty peg"
+      "word": "kitchen",
+      "meaning": "the room where you cook food",
+      "example": "Our kitchen is small but very warm.",
+      "pair": "a big kitchen"
     },
     {
-      "word": "board",
-      "meaning": "a flat piece where you can put cards or pegs",
-      "example": "We put our class photos on the board.",
-      "pair": "a board on the wall"
+      "word": "soap",
+      "meaning": "you use it with water to wash your hands",
+      "example": "There is no soap in the bathroom.",
+      "pair": "wash with soap"
     },
     {
-      "word": "size",
-      "meaning": "how big or small something is",
-      "example": "What size do you wear in this coat?",
-      "pair": "the right size"
+      "word": "sink",
+      "meaning": "the place in a kitchen where you wash plates",
+      "example": "The cups are in the sink.",
+      "pair": "next to the sink"
     },
     {
-      "word": "name tag",
-      "meaning": "a small piece of paper or card with a name on it",
-      "example": "Sara wears a name tag at work.",
-      "pair": "wear a name tag"
+      "word": "knife",
+      "meaning": "a thing you use to cut food",
+      "example": "This knife is good for bread.",
+      "pair": "a clean knife"
     },
     {
-      "word": "blank",
-      "meaning": "with no words or marks on it",
-      "example": "Please write your address on this blank card.",
-      "pair": "a blank page"
-    },
-    {
-      "word": "pick up",
-      "meaning": "go to get something that is ready for you",
-      "example": "I pick up my new glasses after work.",
-      "pair": "pick up an order"
+      "word": "drawer",
+      "meaning": "a box in a table or cupboard that you open to put things in",
+      "example": "My pens are in the top drawer.",
+      "pair": "open the drawer"
     },
     {
       "word": "shelf",
-      "meaning": "a flat place to put things above the floor",
-      "example": "The clean cups are on the top shelf.",
-      "pair": "a low shelf"
+      "meaning": "a long flat place on a wall for books or plates",
+      "example": "Put the sugar on the shelf.",
+      "pair": "on the top shelf"
     },
     {
-      "word": "below",
-      "meaning": "in a lower place than something",
-      "example": "The bottom of my coat is below my knees.",
-      "pair": "below eye level"
+      "word": "basket",
+      "meaning": "an open box for clothes, fruit or bread",
+      "example": "There are six apples in the basket.",
+      "pair": "a basket of fruit"
     },
     {
-      "word": "fit",
-      "meaning": "be the right size for a person",
-      "example": "These shoes fit me, so I can walk in them.",
-      "pair": "fit well"
+      "word": "carrot",
+      "meaning": "a long orange vegetable",
+      "example": "My sister eats a carrot every day.",
+      "pair": "cut a carrot"
     },
     {
-      "word": "lid",
-      "meaning": "the top you can take off or open",
-      "example": "I put the lid back on the jar.",
-      "pair": "close the lid"
+      "word": "onion",
+      "meaning": "a round vegetable; you can cry when you cut it",
+      "example": "I don’t like onion in my salad.",
+      "pair": "a red onion"
     },
     {
-      "word": "borrow",
-      "meaning": "take something to use and give it back later",
-      "example": "Can I borrow your pen for this form?",
-      "pair": "borrow a book"
+      "word": "fresh",
+      "meaning": "new and good to eat",
+      "example": "We buy fresh milk in the morning.",
+      "pair": "fresh bread"
+    },
+    {
+      "word": "careful",
+      "meaning": "you think and go slowly because you don’t want a problem",
+      "example": "Be careful! The tea is hot.",
+      "pair": "be careful"
     }
   ],
   "speaking": {
-    "audience": "Lina, an adult learner at the apron board.",
-    "first": "Mo has moved the large grey aprons to the blue box under the low shelf. Pegs 5 and 6 are empty, and the other aprons and cards stay. Ella says to try a shorter apron if it goes below your knees. If you change pegs, tell Ella. When the apron fits, go to the big table and put your bag under your chair. Draw the new board. Make three small cue cards for name, size and fit. Read Lina’s three questions aloud, then answer each as the helper in one or two short sentences. “Where is my apron?” “It goes below my knees. What can I do?” “What do I do when it fits?” Start beside peg 1 and point to her apron as you answer.",
-    "change": "At 10:10, Lina brings her child, Nuri. Lina is shorter than you thought. She tries the green apron, and it goes below her knees. Ella puts a shorter white adult apron on the shelf. Nuri has a borrowed red apron in a bag.",
-    "second": "Take three new turns. Answer “Where is the shorter apron?” from the board, with the shelf across the room. Answer “Does Nuri need an apron from the board?” and “Who do I tell about the change?” Keep the rule about telling Ella. Say this or that clearly once or twice as you point.",
+    "audience": "Anna. She is new in the cooking class.",
+    "first": "You are in the kitchen with Anna. Help her. Say hello and tell her your name. Then say where three things are: the aprons, the soap and the cups. Use the sign to help you. Say five or six short sentences. You can start: “Hello, Anna. My name is ___. The aprons are ___.”",
+    "change": "Anna is tall, so the green apron is too small for her. And look! There are no cups on the shelf today. The clean cups are on the table, near you.",
+    "second": "Talk to Anna again. Tell her which apron is good for her. Show her the cups near you. Then ask her one question, for example, “Do you like ___?” Use this, that, these or those two times.",
     "checklist": [
-      "In the first take, I point to the short green apron on peg 1.",
-      "I say what to do if an apron goes below Lina’s knees.",
-      "I send Lina to the big table after she has an apron that fits.",
-      "In the second take, I say where the shorter white apron is and say that Nuri already has a borrowed red apron.",
-      "I tell Lina to speak to Ella about the change and use a pointing word from where I stand.",
-      "I pause after each question and give a short answer."
+      "I say hello and my name.",
+      "I say where the aprons, the soap and the cups are.",
+      "The second time, I give Anna a blue apron.",
+      "I use this, that, these or those two times.",
+      "I ask one question."
     ]
   },
   "writing": {
-    "audience": "Ella, the teacher reading the first note before class and the new one during pickup.",
-    "first": "Use the sign-up list and this update. Mo has put both large grey aprons in the blue box under the low shelf. Pegs 5 and 6 are empty. The other aprons and white name cards stay on the board. Make a six-peg map for Ella. Write one row per peg. Add the name, size and colour where there is an apron. Then write a short handover note of about 25 to 45 words across several lines. Say when people come, when pickup starts and ends, where the large aprons are, and where the yellow tags go. Use the vocabulary cards to check your words.",
-    "change": "At 10:05, Omar asks to collect his apron at 10:12. The blue apron on peg 3 has a broken tie. Ella puts a clean medium blue apron on peg 5 and moves Omar’s white card there. She takes the apron with the broken tie away.",
-    "second": "Correct both peg rows and make a white name card for the new peg. Rewrite the handover in about 25 to 45 words across several lines. Add Omar’s pickup time and new peg. Keep the class arrival time, the class pickup window, the box location and the line about the yellow tags.",
+    "audience": "New people in the cooking class",
+    "first": "Write a short sign for a kitchen. It can be the class kitchen or your kitchen at home. Write a title. Then write four lines. Tell people where to find four things. For example: “Cups: They are on the shelf next to the window.” Write about 25 to 35 words.",
+    "change": "A new week starts and the kitchen is different. The knives are in a box on the table now. There is a new rule too: people can’t have phones near the food.",
+    "second": "Write your sign again. Change one line or add one line for the knives. Add one line about phones. Put a friendly last line for new people. Write about 35 to 50 words.",
     "checklist": [
-      "My map shows all six pegs in order, including the empty ones.",
-      "My new map shows peg 3 empty and Omar’s medium blue apron on peg 5.",
-      "My white name card says Omar and goes above peg 5.",
-      "My note shows 10:00 as arrival time, 10:05 to 10:15 as the pickup window, and 10:12 as Omar’s pickup time.",
-      "My note puts the large grey aprons in the blue box under the low shelf and the yellow art tags in the cup."
+      "My sign has a title.",
+      "People can find four things with my sign.",
+      "I use is for one thing and are for two or more things.",
+      "The new sign has the knives and the phones.",
+      "I start every line with a big letter."
     ]
   },
   "immersion": {
-    "role": "Apron helper for the last pickup at the cooking room door.",
-    "goal": "Help a late learner get an apron while you keep a second learner’s apron ready. Make a board map and a named label that Ella can use when you leave the door.",
+    "role": "You help Mr Karim on Saturday morning.",
+    "goal": "Make the kitchen ready for four new people and tell them where things are.",
     "constraints": [
-      "Start this pickup practice with pegs 5 and 6 already empty. Mo moved their two large grey aprons to the blue box. Use the sign-up list for names and numbers.",
-      "At 10:13, Lina and Omar have their aprons. Pegs 1 and 3 are empty, and their cards are off the board.",
-      "Keep Sam’s short green apron on peg 2 until he comes at 10:15.",
-      "Leave both large grey aprons in the blue box under the low shelf.",
-      "Use a blank white card for a cooking class name. The yellow tags stay in the cup."
+      "There are four new people: Anna and Bek are tall. Mina and Sara are small.",
+      "Green aprons are small and blue aprons are big.",
+      "The class makes soup and eats bread.",
+      "Use easy words. The new people know only a little English."
     ],
-    "change": "At 10:14, Ada arrives. The medium apron on peg 4 goes below Ada’s knees. Eva is away today, so Ella takes Eva’s card down and puts that apron on the shelf. Ella finds one clean short green apron in a bag by the door. Put it on an empty peg for Ada.",
+    "change": "Mr Karim calls you. He is ten minutes late, so you say welcome to the people. Sara doesn’t eat bread. She can have rice.",
     "deliverables": [
-      "Draw a six-peg map just before Ada takes her apron. Mark every peg as empty or write its learner name, size and colour.",
-      "Write one white name card for Ada. Show it above the peg you choose for her.",
-      "Write a three-line note for Ella. Say where Sam’s apron is, where the medium blue apron from peg 4 is, and where the two large grey aprons are.",
-      "Say two short lines for Ada. First imagine standing at the big table with the board across the room. Then imagine standing beside Ada’s peg. Point to her apron in both lines."
+      "A list with four names and the right apron for each person",
+      "A small picture of the kitchen with six words on it, for example sink and shelf",
+      "A welcome talk of four or five sentences",
+      "A short note to Mr Karim about Sara’s food"
     ],
     "checklist": [
-      "All six pegs are on my map. Sam is on peg 2 and Ada has a different peg.",
-      "Ada’s white card shows her name, and her apron is short and green.",
-      "Peg 4 is empty and the medium apron from that peg is on the shelf.",
-      "My note gives three places that Ella can find.",
-      "I say that near the big table and this beside Ada’s peg.",
-      "I reread my map and note together to check that the names and places match."
+      "Anna and Bek have blue aprons. Mina and Sara have green aprons.",
+      "My picture has six English words.",
+      "In my welcome talk, I say Mr Karim is ten minutes late.",
+      "My note says “Sara” and “rice”."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Look at the two titles. Which text is a story? Which text is a sign? Step 2. Read Lina’s story. In the first box, write three facts: “Lina is ___. The teacher is ___. They make ___.” Step 3. Read the sign. In the first box, write three places: “The soap is ___.” Step 4. Answer the questions. In the second box, write one answer that was not right and the right answer. All right? Then write one new question about the story and answer it. Step 5. Read both texts aloud. Step 6. In the last box, write three sentences to a friend: Where is the class? Who is the teacher? What do they make?",
+    "listening": "Step 1. Listen to Mr Karim. Is he happy or angry? Step 2. Listen again. In the first box, write the food words you hear. Step 3. Listen to Lina’s call. Write her shopping list: what does she have, and what does she need? Step 4. Answer the questions. Step 5. Play one short part again and write two sentences in the second box. Then open the text and check them. Step 6. Say Lina’s message in your own words. In the last box, write the four most important words.",
+    "grammar": "Step 1. Read the rule. Put one pen near you and two books far from you. Say “this pen” and “those books”. Step 2. Do the questions. In the first box, write near or far and one or two for three questions. Step 3. Do the task under “Apply the pattern” in your room. Write your sentences in the second box. Step 4. Read them aloud and point to the things. In the last box, write your best four sentences again with no mistakes.",
+    "vocabulary": "Step 1. Read the twelve words. Which ones do you know? Write them in the first box with a word in your language. Step 2. Open the cards and check. Step 3. Write six new sentences about your home in the second box: “In my kitchen there is ___.” Step 4. Find four of the words in Lina’s story or in the sign. Step 5. In the last box, write a short talk between two people in a kitchen. Use six words. Step 6. Close the cards. Say the words you remember.",
+    "speaking": "Step 1. Read the sign again. In the first box, write three places: aprons, soap, cups. Don’t write all your sentences. Step 2. Say it aloud and record it. Step 3. Listen. In the second box, write one good thing and one thing to change. Step 4. Open the new situation. What is different? Say it again to Anna. Step 5. In the last box, write two sentences you like from the second time. Say them once more, slowly.",
+    "writing": "Step 1. Think of four things in a kitchen. In the first box, write each thing and its place. Step 2. Write your sign in the second box. Look at the sign by the kitchen door for help. Step 3. Read it. Can a new person find everything? Step 4. Open the new situation. Write the new sign in the last box. Step 5. Check your words: is or are? Big letters? Then read the sign aloud.",
+    "immersion": "Step 1. Read about the four people. In the first box, write who is tall and who is small. Step 2. In the second box, write the list of names and aprons. Draw your kitchen on paper. Step 3. Write your welcome talk, and say it aloud. Step 4. Open the new situation. What do you need to change? Step 5. In the last box, write the note to Mr Karim. Check it with the list."
   }
 }

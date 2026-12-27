@@ -2,7 +2,7 @@
   "slug": "c2-borrowed-weather",
   "title": "Borrowed Weather",
   "level": "C2",
-  "summary": "Interpret and extend a speculative story about a device that lends an isolated sensation but cannot bring back the world around it.\n\nReading: Write a literal and a personal reading of Iona’s last question in the first extract. Trace the moment at which the notebook supports or changes each one. Quote two different observations that allow a revising reader to retain both accounts.\n\nVocabulary: Contrast a description of the mechanism with a description of one sibling’s internal response. Place six target terms between the two versions, and explain which vocabulary commits you to an interpretation rather than a sensory observation.",
+  "summary": "In an old telephone box you can borrow a minute of weather. A man feels the wind of his childhood in it. His sister won’t even press the switch. Find out what she is really asking for.\n\nReading: Read Iona’s last question in the first extract twice: once as a question about the size of the box, and once as something else. Then find the line in her notebook that helps you to choose, or that lets you keep both.\n\nVocabulary: Describe the machine in four sentences that an engineer would sign. Then describe the same minute as the brother feels it. Put three words from the list into each version. Which words could never change places?",
   "documents": [
     {
       "title": "Fiction extract: the first visit to the weather kiosk",
@@ -10,17 +10,17 @@
     },
     {
       "title": "Fiction extract: a page from Iona’s notebook",
-      "text": "I know the air in the box does not carry seawater. The little gauge on the nozzle shows pressure and temperature. There is no reason to believe it has any opinion about a past summer. I would probably have used it if my brother had said, ‘Feel how quickly that cools your hands.’ He said, ‘You’ll remember.’ He had already decided what the next minute was meant to put in my mind.\n\nAt the old house I used to come down to the kitchen and wait on the step while our mother counted the windows. While she did this I turned the key in the back door. I would count too, though I did not know which side of the house she had started from. When we left, I still remembered the counting long after I stopped feeling the weather in the old way.\n\nThe kiosk closes on its own. My brother was enjoying a sensation he had come to curate for himself. I would have liked somebody to stand beside me for a particular minute under those circumstances. I did not know whether there was room. I wasn't asking him to prove that the weather belonged to me as well."
+      "text": "I know the air in the box does not carry seawater. The little gauge on the nozzle shows pressure and temperature. There is no reason to believe it has any opinion about a past summer. I would probably have used it if my brother had said, ‘Feel how quickly that cools your hands.’ He said, ‘You’ll remember.’ He had already decided what the next minute was meant to put in my mind.\n\nAt the old house I used to come down to the kitchen and wait on the step while our mother counted the windows. While she did this I turned the key in the back door. I would count too, though I did not know which side of the house she had started from. When we left, I still remembered the counting long after I stopped feeling the weather in the old way.\n\nThe kiosk closes on its own. My brother was enjoying a wind that he had arranged for himself. I would have liked somebody to stand beside me for that one minute. I did not know whether there was room. I wasn't asking him to prove that the weather belonged to me as well."
     }
   ],
   "recordings": [
     {
       "title": "Story editor and reader talk about the switch",
-      "text": "Editor: Some readers thought Iona was resisting a trick. I expected that; he talks as if the machine is selling something and assumes she sees through it.\n\nReader: She knows what the nozzle does. Her objection is partly to his instructions. He starts a sentence for her that she has to finish from her own past.\n\nEditor: Could we simply say at the end that she wants him in the box with her?\n\nReader: Her question is how many can stand inside. I'd keep it as a question. He can answer with the dimensions without knowing what she wants. Good stories sometimes let a small mechanical problem carry a second one.\n\nEditor: The inside is large enough for two if neither carries a bag. Is it important to supply that fact?\n\nReader: If you do, put it somewhere outside the scene, as a line on the faded notice. He has been seven times and still hasn't considered sharing. Do not give him a grand speech about the meaning of companionship before he has made room to turn.\n\nEditor: We can let the edges of the two coats touch while it starts. He can notice that before he knows how to talk about it."
+      "text": "Editor: Some readers thought Iona was resisting a trick. I expected that; he talks as if the machine is selling something and assumes she sees through it.\n\nReader: She knows what the nozzle does. Her objection is partly to his instructions. He starts a sentence for her that she has to finish from her own past.\n\nEditor: Could we simply say at the end that she wants him in the box with her?\n\nReader: Her question is how many can stand inside. I'd keep it as a question. He can answer with the dimensions without knowing what she wants. Good stories sometimes let a small mechanical problem carry a second one.\n\nEditor: The inside is large enough for two if neither carries a bag. Is it important to supply that fact?\n\nReader: If you do, put it on the faded notice by the door, where nobody has to say it. He has been seven times and still hasn't considered sharing. Don’t give him a grand speech about brothers and sisters before he has even moved over.\n\nEditor: We can let the edges of the two coats touch while it starts. He can notice that before he knows how to talk about it."
     },
     {
       "title": "Fiction extract: the attendant's demonstration",
-      "text": "The boy asked if we had fog. I told him we could cool the side of his face but nothing would come out visibly. He was disappointed. His grandfather had brought him down for a sensation the grandfather had once known on the cliffs. The boy had a football tucked under his arm. He left it with me so that he could enter without getting stuck. For a minute he stood with his eyes shut. His grandfather watched the little control panel as if it might report a success.\n\n“What did you see?” he asked when the boy stepped out.\n\n“Nothing, but it was cold by my ear,” the boy said. He took the ball. He had given a perfectly good account of something that was available to him. I thought the old man might ask him to try again. Instead he told him how it felt to walk in fog with a dog that kept a few feet ahead and then disappeared. The boy put the ball between his grandfather’s shoes to show how far. The box was shut by then. They were still talking about the distance when I went in to switch it off."
+      "text": "The boy asked if we had fog. I told him we could cool the side of his face but nothing would come out visibly. He was disappointed. His grandfather had brought him down for a sensation the grandfather had once known on the cliffs. The boy had a football tucked under his arm. He left it with me so that he could enter without getting stuck. For a minute he stood with his eyes shut. His grandfather watched the little control panel as if it might report a success.\n\n“What did you see?” he asked when the boy stepped out.\n\n“Nothing, but it was cold by my ear,” the boy said. He took the ball. It was a perfectly good answer. There had been nothing else to feel. I thought the old man might ask him to try again. Instead he told him how it felt to walk in fog with a dog that kept a few feet ahead and then disappeared. The boy put the ball between his grandfather’s shoes to show how far. The box was shut by then. They were still talking about the distance when I went in to switch it off."
     }
   ],
   "reading": [
@@ -38,12 +38,12 @@
     {
       "prompt": "Why does Iona's refusal initially puzzle him?",
       "options": [
-        "He remembers Iona calling that wind clean.",
+        "He saw her use the machine in the summer before.",
         "She had long wanted to sell their house.",
         "The kiosk has only enough space for one person at a time.",
-        "He saw her use the machine in the summer before."
+        "He remembers Iona calling that wind clean."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Her earlier approving term leads him to a mistaken expectation."
     },
     {
@@ -60,7 +60,7 @@
     {
       "prompt": "What is the function of the mother's counting in the notebook?",
       "options": [
-        "It establishes the exact dates of the water damage.",
+        "It establishes the exact dates on which the water damage to the notebook must have occurred.",
         "It gives the numerical code used by the council device.",
         "It confirms she knew how to enter the kiosk with another person.",
         "It shows Iona’s memory is organised around shared activity as well as sensation."
@@ -84,7 +84,7 @@
       "options": [
         "One narrator knows no weather-related memories.",
         "The same physical stimulus can invite different accounts of its significance.",
-        "Both siblings fear the kiosk will run out of power.",
+        "Both siblings fear that the kiosk will run out of power before they can compare memories.",
         "The event both remember takes place in a borrowed house."
       ],
       "answer": 1,
@@ -96,7 +96,7 @@
       "prompt": "Why keep Iona’s concern in the form of a question?",
       "options": [
         "It prevents the story from giving any facts about the box.",
-        "It lets the reader disregard both witnesses’ earlier accounts.",
+        "It lets the reader disregard the accounts that both witnesses have already given of the weather in the box.",
         "It makes Iona stop understanding the nozzle’s effect.",
         "It can express a practical and a more personal concern without directly declaring the latter."
       ],
@@ -118,8 +118,8 @@
       "prompt": "Why might dimensions appear on the notice rather than in a dialogue?",
       "options": [
         "The size would be an ordinary fact without resolving what Iona meant.",
-        "The editor has discarded that detail entirely.",
-        "The editor wants the girl to see the box collapse.",
+        "The editor has decided that the size of the box no longer matters to the story at all.",
+        "The editor wants the brother to read the numbers aloud to Iona.",
         "The story must hide how many people ever entered."
       ],
       "answer": 0,
@@ -160,50 +160,50 @@
     }
   ],
   "grammar": {
-    "focus": "Free indirect style and shifting viewpoint",
-    "explanation": "Free indirect style can keep third-person narration while allowing a character’s language or judgement into it without quotation marks. Pronouns and tense usually fit the narrative frame. The wording attributed to a character can remain partial or mistaken. A neutral report or a direct quotation uses different signals.",
+    "focus": "Hearing a character’s thoughts without “she thought”",
+    "explanation": "“He looked at the door. Why was she still outside?”\nNobody says the second sentence aloud. It is his thought, but there is no “he thought” and there are no quotation marks. This is called free indirect style.\n\nHow to build it: begin with the thought, “Why is she still outside?” Then use the person and the tense of the story: is becomes was, and I becomes he or she. Keep the character’s own words. Now, here, surely and of course can stay too.\n\nA question keeps its question order: “Why was she outside?” Compare “He wondered why she was outside.”\n\nWhen you read, be careful. Such a sentence shows what the character believes. It may be unfair or wrong.\n\nUsual mistake: forgetting to change I to he or she. In a story about her, “I didn’t need help” sounds like a new narrator.",
     "examples": [
       {
         "before": "He wondered, ‘Why is she still outside?’",
-        "after": "Why was she still outside? He could have fitted both bags.",
-        "why": "The sentence keeps the narrative tense while its question follows the character’s concern."
+        "after": "Why was she still outside? There was room for two.",
+        "why": "He wondered has gone, and is has become was. The question keeps its order, so we seem to be inside his head."
       },
       {
         "before": "She was deliberately insulting him, the narrator stated.",
         "after": "She would not even try the switch. Couldn’t she see he had come to help?",
-        "why": "A character’s loaded reading can emerge without making an omniscient claim."
+        "why": "Would not even try sounds angry, and the anger is his. The narrator doesn’t say that she really wanted to insult him."
       },
       {
         "before": "She thought, ‘I don’t need to see fog.’",
         "after": "She didn’t need to see fog. She knew how air felt at the cliff.",
-        "why": "The third-person, past-tense wording retains the immediacy of her evaluation."
+        "why": "I has become she, and don’t has become didn’t, but the strong feeling is still hers."
       }
     ],
     "questions": [
       {
-        "prompt": "Which passage most clearly uses free indirect style?",
+        "prompt": "In which passage do we hear Iona’s own thoughts, with no quotation marks and no “she said” or “she asked”?",
         "options": [
           "The caller recorded Iona’s refusal to enter.",
           "Iona said, ‘Why should it tell me what counts as remembering?’",
-          "Iona asked whether the machine could tell her what to remember.",
+          "Iona stayed outside and asked the attendant whether the machine could really tell her what she ought to remember.",
           "Iona stayed outside. Why did a little machine have to tell her what counted as remembering?"
         ],
         "answer": 3,
-        "explanation": "The close question takes Iona's concern while keeping third-person narration and past tense."
+        "explanation": "The question sounds like Iona, but the narration stays in the third person and in the past."
       },
       {
-        "prompt": "What can ‘Of course he had left again’ convey in a scene centred on Iona?",
+        "prompt": "The story follows Iona. What does the sentence “Of course he had left again” give us?",
         "options": [
-          "A confirmed record from a security log.",
-          "A hypothetical condition triggered next week.",
-          "A verbatim present-tense interview.",
-          "Her interpretation rather than an independently guaranteed fact."
+          "A fact that somebody checked in the records",
+          "A plan for something that he will do next week",
+          "The exact words he used when he told her that he was leaving",
+          "Her own tired view of what he had done"
         ],
         "answer": 3,
-        "explanation": "Of course can signal the viewpoint’s expectation or irritation."
+        "explanation": "Of course sounds like Iona. It shows what she expected and how she feels, not a fact that somebody has checked."
       },
       {
-        "prompt": "Which rewrites a direct thought into close third person without committing the narrator to its truth?",
+        "prompt": "“He expects me to remember that summer,” she thought. Which sentence keeps her doubt but turns it into narration, without “she thought”?",
         "options": [
           "‘He expects me to remember,’ she thought.",
           "She reported that he expected her to remember.",
@@ -211,65 +211,65 @@
           "He demanded that the truth be permanently recorded."
         ],
         "answer": 2,
-        "explanation": "The question is untagged but retains the character’s concern and the third-person frame."
+        "explanation": "The question keeps her worry, but me has become her, and there are no quotation marks."
       },
       {
-        "prompt": "Which line most clearly changes the point-of-view character?",
+        "prompt": "Until now, the story has followed the brother. In which lines do we enter another person’s mind?",
         "options": [
           "His sister left. Behind the glass, the attendant wondered whether she had seen the nozzle.",
           "His sister left and did not turn to talk to him.",
           "His sister left, the narrator reported later.",
-          "His sister left. Why did she never give him a reason?"
+          "His sister left. He looked through the glass and wondered again why she never gave him a reason."
         ],
         "answer": 0,
-        "explanation": "The attendant’s thought establishes a second viewpoint beyond the brother’s."
+        "explanation": "Wondered takes us into the attendant’s thoughts. The other lines stay with the brother or with the narrator."
       },
       {
-        "prompt": "Which answer describes the role of ‘here’ in ‘Now she could stand here with him’?",
+        "prompt": "“Now she could stand here with him.” The story is told in the past. What does the word “here” do?",
         "options": [
-          "It necessarily refers to wherever the later reader lives.",
-          "It prevents the scene being narrated in the past.",
-          "It can locate the place from within the current character’s perspective.",
-          "It always signals an unsupported quotation."
+          "It points to the place where the reader is sitting.",
+          "It shows that the scene can’t be in the past.",
+          "It lets us see the place as the character sees it.",
+          "It shows that somebody’s exact words are being quoted."
         ],
         "answer": 2,
-        "explanation": "Deictic terms can use the character’s now and location even in a past-tense story."
+        "explanation": "Now and here belong to the character’s moment and place, even when the story is told in the past."
       },
       {
-        "prompt": "Which phrase keeps an observed action distinct from a possibly biased reading?",
+        "prompt": "He sees her touch the switch, and he guesses why. In which lines is the reason clearly only his guess?",
         "options": [
-          "She told him she needed him to stay; later he denied hearing it.",
+          "She touched the switch because she had always wanted him to stay with her.",
           "She touched the switch. Surely that meant she wanted him to stay.",
-          "She had always wanted him to stay, the official records confirmed.",
-          "She wrote in the register that he ought to stay."
+          "She wanted him to stay, so she touched the switch.",
+          "Her hand on the switch proved that she wanted him to stay."
         ],
         "answer": 1,
-        "explanation": "The action is given first; surely signals the viewing character’s inference."
+        "explanation": "The action comes first as a fact. Surely then shows that he is guessing. The other lines give the reason as if it were a fact."
       },
       {
-        "prompt": "Which does the sentence ‘Did she have to ruin everything?’ strongly cue in close narration?",
+        "prompt": "The narrator stays close to one character, and we read: “Did she have to ruin everything?” What does this sentence do?",
         "options": [
-          "An accusation understood from somebody's viewpoint",
-          "A condition for using the machine past closing",
-          "An exact transcript of a literal question necessarily spoken aloud",
-          "A professionally verified statement"
+          "It lets us feel how angry that character is with her.",
+          "It asks whether the machine can stay on after closing time.",
+          "It gives the exact words that somebody said to her aloud.",
+          "It tells us as a proven fact that she ruined everything."
         ],
         "answer": 0,
-        "explanation": "An evaluative question can carry subjective language without being spoken."
+        "explanation": "Ruin everything is that character’s angry judgement. Nobody has to say the question aloud."
       },
       {
-        "prompt": "Which asks the reader to reassess an earlier inference without contradicting an observed action?",
+        "prompt": "He saw her step back, and he thought that she was rejecting him. Which lines keep the step but give it a new meaning?",
         "options": [
-          "She stayed outside because she had definitively rejected the weather.",
+          "She had stepped back, and that could only mean that she didn’t want him there.",
           "She had stepped back, yes. She was reaching for space for both of them.",
           "She never stepped back; every record of it was false.",
-          "She never raised a question about space."
+          "She had stepped back, and he never asked himself why."
         ],
         "answer": 1,
-        "explanation": "The step stays a fact; the new viewpoint gives an alternative motive."
+        "explanation": "The step stays a fact, and the next sentence gives a different reason for it."
       }
     ],
-    "transfer": "Rewrite a thirty-second episode twice: as a close third-person account from each sibling. Circle three words in each version that cannot be attributed to a neutral narrator alone."
+    "transfer": "Choose a small scene of about thirty seconds between a brother and a sister. Write it twice, once close to him and once close to her, without he thought or she thought. Then circle three words in each version that show the character’s own opinion."
   },
   "vocabulary": [
     {
@@ -346,49 +346,49 @@
     }
   ],
   "speaking": {
-    "audience": "A reading group debating Iona’s first question",
-    "first": "Present two defensible ways to read the question after the first extract. Quote the evidence that favours each at that point, then explain what the notebook changes. Read your own three-line continuation.",
-    "change": "The audience hears the notebook first and expects a direct declaration from Iona later.",
-    "second": "Perform a new opening in that order and hold a short discussion. Use an action instead of a declaration and explain why this alters the audience’s expectation.",
+    "audience": "Listeners to a radio programme about short stories",
+    "first": "Record a talk of three or four minutes. Explain two ways to understand Iona’s question, and read one line aloud for each. Then say what her notebook changes, and finish with three lines of your own that continue the story.",
+    "change": "The programme decides to read Iona’s notebook first. Now everybody waits for her to say what she wants.",
+    "second": "Record a new opening for this order. Don’t let Iona say what she wants: let her do something instead. Then listen to both recordings and check two things: in which one do you understand Iona sooner, and in which one are you more curious about her?",
     "checklist": [
-      "Preserve both literal and other plausible meanings.",
-      "Explain the point-of-view shift precisely.",
-      "Distinguish text evidence from your added detail.",
-      "Respond to an interpretation you cannot completely exclude."
+      "Read at least one line from the story aloud.",
+      "Make clear what the text says and what you have added.",
+      "Leave one question open.",
+      "Use your voice to show who is thinking."
     ]
   },
   "writing": {
-    "audience": "Editor of a speculative fiction collection",
-    "first": "Write a 430-word continuation and a note explaining which sensation, memory and relationship your story treats as available. Give Iona an independent action.",
-    "change": "The ending must involve a person who has no shared memory with either sibling.",
-    "second": "Write a second ending with a new observer, and compare the two endings' choices about which detail remains unexplained.",
+    "audience": "The editor of a collection of strange short stories",
+    "first": "Continue the story in about 430 words. Let Iona do something that her brother doesn’t expect. Show some of her thoughts without “she thought”. Then add three sentences for the editor: what did you leave unexplained, and why?",
+    "change": "The editor likes it, but asks for a new ending with a stranger in it, somebody who never knew the house or the wind.",
+    "second": "Write the new ending in about 200 words. Then compare the two endings in five sentences: what does the stranger notice that the brother and sister can’t?",
     "checklist": [
-      "Use at least one deliberate shift of viewpoint.",
-      "Avoid making the device supply a memory.",
-      "Keep observed action distinct from a character's assumption.",
-      "Use the new person's experience to change the story's movement."
+      "Change the point of view at least once, and on purpose.",
+      "The machine cools people’s skin. It doesn’t bring back memories.",
+      "Show what people do before you say what it means.",
+      "The stranger should change something."
     ]
   },
   "immersion": {
-    "role": "Workshop leader designing a reading experience around an uncertain request",
-    "goal": "Create a miniature scene and evidence trail that allow audiences to revise one inference.",
+    "role": "Director of a very short radio play",
+    "goal": "Turn the scene at the telephone box into three minutes of radio that people understand in two ways.",
     "constraints": [
-      "The device changes physical sensations only.",
-      "No character can access another person’s memories.",
-      "The siblings should make independent decisions.",
-      "At least one interpretation from the opening should remain plausible until the next voice."
+      "The machine can change only what people feel on their skin.",
+      "Nobody can see another person’s memories.",
+      "Brother and sister each decide something for themselves.",
+      "At the end, a listener must still be able to doubt."
     ],
-    "change": "An actor wants the capacity notice read aloud before the scene, making the pragmatic sense of the last question more prominent.",
+    "change": "The actor who plays the brother wants to read the notice aloud at the beginning: “Room for two without bags.”",
     "deliverables": [
-      "Design a timed, two-order reading with a short performance or full script.",
-      "Create an evidence map distinguishing intention, observation and later confirmation.",
-      "Invite a listener to report their first interpretation and revise the second version using that account."
+      "Write the script, with sounds, for about three minutes.",
+      "Record it twice: once with the notice at the beginning and once without. You can play all the parts.",
+      "Wait a day, listen to both and write down what you thought at the end of each. Then choose one, and give your reason in five sentences."
     ],
     "checklist": [
-      "Use real details rather than generic ambiguity.",
-      "Leave re-reading possible.",
-      "Make the order change produce a different inference.",
-      "Preserve a concrete event that both accounts can agree on."
+      "There are real things in the scene: a coat, a switch, a ball.",
+      "Nobody explains the story.",
+      "The two versions really feel different.",
+      "Both of them agree about one thing that happened."
     ]
   }
 }

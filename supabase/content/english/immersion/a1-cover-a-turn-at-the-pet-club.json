@@ -14,28 +14,29 @@
       "list"
     ],
     "success_conditions": [
-      "Explain the short job and find someone who can cover it.",
-      "Name the replacement and time",
-      "State the water task",
-      "Confirm the written check"
+      "Say who will come",
+      "Say what time",
+      "Name the water job",
+      "Name the food job",
+      "Say how she will show it is done"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the feeding card",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "This card is next to the rabbits. What do they need, and when?",
       "prompt_text": "The rabbits need fresh water and one small bowl of greens each at four. No bread. Mark both tasks on the list when you finish.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "How many bowls of greens do the rabbits get together?",
           "options": [
-            "Two",
             "One",
+            "Two",
             "Four"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "There are two rabbits and each gets one small bowl."
         },
         {
@@ -53,85 +54,140 @@
     {
       "kind": "listen",
       "title": "Hear your classmate’s message",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Lili can help you today. Listen. What does she know? How long can she stay?",
       "prompt_text": "I can be there at four. I know where the greens are. Is the water in the bottle fresh? I can't stay after half past four.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "What does your classmate know already?",
           "options": [
-            "Where the greens are",
+            "Whether the water is fresh",
             "Where the list is",
-            "Whether the water is fresh"
+            "Where the greens are"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "They say they know where to find the greens."
         },
         {
           "prompt": "What time must your classmate leave?",
           "options": [
-            "By 4:30",
             "By 4:00",
+            "By 4:30",
             "By 5:30"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "They cannot stay after half past four."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask for short cover",
-      "prompt_text": "Your classmate can cover your turn. Thank them and explain the water job.",
-      "instructions": "Ask them to replace the water and tell them the feeding time.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Explain the job",
+      "prompt_text": "Lili: I can go today! What do I need to do?",
+      "instructions": "Lili is your classmate. Thank her. Tell her the time, and tell her about the water and the food.",
+      "goal": "Lili knows when to come and what to do for the rabbits.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 12,
       "model_answer": "Thanks for coming at four. Please put fresh water in the bottle for the rabbits. Give each rabbit one bowl of greens.",
       "points": [
         {
-          "label": "Ask for clean water",
+          "label": "Say thank you",
           "any": [
-            "fresh water"
+            "thank*",
+            "great",
+            "you are kind",
+            "you're kind",
+            "so kind",
+            "very kind"
           ]
         },
         {
-          "label": "Give the food rule",
+          "label": "Say what time to come",
           "any": [
-            "each rabbit one bowl",
-            "one bowl of greens"
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
+          ]
+        },
+        {
+          "label": "Tell her about the water",
+          "any": [
+            "water"
+          ]
+        },
+        {
+          "label": "Tell her about the food",
+          "any": [
+            "greens",
+            "bowl*",
+            "vegetable*",
+            "food",
+            "salad",
+            "feed",
+            "bread",
+            "eat"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the club a record",
-      "prompt_text": "Another learner checks who is feeding the rabbits today.",
-      "instructions": "Name the replacement, the two tasks and how they will confirm that everything is done. The classmate’s name is Lili.",
-      "goal": "Explain the short job and find someone who can cover it.",
+      "title": "Write to the club leader",
+      "prompt_text": "Club leader: Who is looking after our rabbits today?",
+      "instructions": "You cannot come today. Lili will do your turn. Say her name, the time and the two jobs. Say how she will show that everything is done.",
+      "goal": "The club leader knows who will come, when, and that both jobs will be done.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "Lili will feed the rabbits at four today. She will give them fresh water and one bowl of greens each. Please do not give the rabbits any bread. Lili will mark both jobs on the list before she leaves.",
       "points": [
         {
-          "label": "Name the replacement and time",
+          "label": "Say who will come",
           "any": [
-            "Lili will feed the rabbits at four",
-            "Lili at four"
+            "lili",
+            "lily",
+            "lilly",
+            "lilli"
           ]
         },
         {
-          "label": "State the water task",
+          "label": "Say what time",
           "any": [
-            "fresh water"
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
           ]
         },
         {
-          "label": "Confirm the written check",
+          "label": "Name the water job",
           "any": [
-            "mark both jobs on the list",
-            "mark the list"
+            "water"
+          ]
+        },
+        {
+          "label": "Name the food job",
+          "any": [
+            "greens",
+            "bowl*",
+            "vegetable*",
+            "food",
+            "feed",
+            "salad",
+            "lettuce"
+          ]
+        },
+        {
+          "label": "Say how she will show it is done",
+          "any": [
+            "list",
+            "mark*",
+            "tick*",
+            "write",
+            "sign",
+            "check*"
           ]
         }
       ]

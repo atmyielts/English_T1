@@ -1,0 +1,239 @@
+{
+  "item": {
+    "slug": "a1-first-morning-at-the-bookshop",
+    "title": "First morning at the bookshop",
+    "level": "A1",
+    "mission_type": "workplace",
+    "context_text": "You have a new Saturday job in a bookshop. The shop is called Page One. Ruth is the manager, and Omar works there too. Tomorrow is your first day.",
+    "objective_text": "Understand the plan for your first day, meet Omar and tell Ruth how it was.",
+    "target_vocabulary": [
+      "manager",
+      "first day",
+      "comfortable",
+      "upstairs",
+      "customer",
+      "help"
+    ],
+    "cultural_note": "On your first day nobody thinks that you know everything. It is normal to ask, “Where do I put this?” or “Can you show me, please?”",
+    "success_conditions": [
+      "Come at the right time to the right door",
+      "Know who can answer your questions",
+      "Say who you are and ask a question",
+      "Answer about next Saturday"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read Ruth’s message",
+      "instructions": "Ruth writes to you on Friday evening. When must you be there? How do you go in?",
+      "estimated_minutes": 2,
+      "prompt_text": "Hi, and welcome to Page One!\n\nTomorrow is your first day. We open at 9:00, but please come at 8:45. The front door is closed at that time, so use the green door behind the shop.\n\nWear black trousers and comfortable shoes. We have a blue T-shirt for you.\n\nYou don’t need any lunch from home. On Saturdays we all eat together at 1:00.\n\nSee you tomorrow!\nRuth",
+      "questions": [
+        {
+          "prompt": "When must you arrive?",
+          "options": [
+            "At 9:00",
+            "At 8:45",
+            "At 1:00"
+          ],
+          "answer_index": 1,
+          "explanation": "The shop opens at 9:00, but Ruth writes: “please come at 8:45”."
+        },
+        {
+          "prompt": "Which door do you use?",
+          "options": [
+            "The green door",
+            "The blue door",
+            "The front door"
+          ],
+          "answer_index": 0,
+          "explanation": "The front door is closed. “Use the green door behind the shop.”"
+        },
+        {
+          "prompt": "What does the shop give you?",
+          "options": [
+            "Shoes",
+            "Trousers",
+            "A T-shirt"
+          ],
+          "answer_index": 2,
+          "explanation": "“We have a blue T-shirt for you.”"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the note on the wall",
+      "instructions": "You are in the shop. This note is on the wall. Read it and answer the questions.",
+      "estimated_minutes": 2,
+      "prompt_text": "SATURDAY\n\n9:00 – 11:00\nNew books: put them on the table near the window. (You)\nPay desk: Omar\n\n11:00 – 1:00\nChildren’s corner: put the books back and clean the table. (You and Omar)\nPay desk: Ruth\n\nRuth is upstairs until 11:00 and can’t come down.\nAny questions? Ask Omar.\nPhones stay in your bag, please.",
+      "questions": [
+        {
+          "prompt": "It is ten o’clock. What do you do?",
+          "options": [
+            "Clean a table",
+            "Put out new books",
+            "Work at the pay desk"
+          ],
+          "answer_index": 1,
+          "explanation": "From 9:00 to 11:00 you put the new books on the table near the window."
+        },
+        {
+          "prompt": "You have a question at 9:30. Who can help you?",
+          "options": [
+            "Omar",
+            "Ruth",
+            "A customer"
+          ],
+          "answer_index": 0,
+          "explanation": "Ruth is upstairs until 11:00. The note says: “Any questions? Ask Omar.”"
+        },
+        {
+          "prompt": "Who works at the pay desk at twelve o’clock?",
+          "options": [
+            "Omar",
+            "You",
+            "Ruth"
+          ],
+          "answer_index": 2,
+          "explanation": "From 11:00 to 1:00 it is Ruth. Omar is there before that, from 9:00 to 11:00."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Meet Omar",
+      "instructions": "It is five to nine. Omar comes to you. Say who you are, say that it is your first day, and ask him one question about the work.",
+      "prompt_text": "Omar: Hello! Welcome to Page One! I work here too. What’s your name?",
+      "estimated_minutes": 2,
+      "min_words": 10,
+      "goal": "Omar knows who the learner is and can answer one question about the work.",
+      "model_answer": "Good morning, Omar. My name is Sevara. Today is my first day here. Where are the new books, please?",
+      "points": [
+        {
+          "label": "Say who you are",
+          "any": [
+            "my name is",
+            "my name's",
+            "i am",
+            "name is",
+            "call me",
+            "nice to meet you too",
+            "i'm the",
+            "i'm new",
+            "i'm a",
+            "i'm your",
+            "i'm from",
+            "this is",
+            "i’m",
+            "my name"
+          ]
+        },
+        {
+          "label": "Say that it is your first day",
+          "any": [
+            "first",
+            "new",
+            "today",
+            "start",
+            "begin"
+          ]
+        },
+        {
+          "label": "Ask a question",
+          "any": [
+            "when",
+            "where",
+            "what",
+            "who",
+            "how",
+            "can i",
+            "can we",
+            "do i",
+            "do we",
+            "is there",
+            "are there",
+            "which",
+            "may i",
+            "when’s",
+            "where’s",
+            "who’s",
+            "how’s"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to Ruth",
+      "instructions": "It is evening. Tell Ruth how your day was and one thing that you did. Answer her question about next week.",
+      "prompt_text": "Ruth: Thank you for today! Did you like it? Can you come next Saturday too?",
+      "estimated_minutes": 3,
+      "min_words": 14,
+      "goal": "Ruth knows how the day was and if the learner can come next week.",
+      "model_answer": "Hi Ruth! Yes, it was a good day. I helped Omar in the children’s corner. I was tired, but happy. I can come next week. See you!",
+      "points": [
+        {
+          "label": "Say how the day was",
+          "any": [
+            "good",
+            "great",
+            "nice",
+            "fun",
+            "tired",
+            "i liked",
+            "liked it",
+            "loved",
+            "love it",
+            "happy",
+            "busy",
+            "interesting",
+            "difficult",
+            "hard",
+            "easy",
+            "fine",
+            "long"
+          ]
+        },
+        {
+          "label": "Say one thing that you did",
+          "any": [
+            "book",
+            "books",
+            "omar",
+            "table",
+            "children*",
+            "customer*",
+            "helped",
+            "worked",
+            "cleaned",
+            "people",
+            "lunch",
+            "talked",
+            "corner"
+          ]
+        },
+        {
+          "label": "Answer about next week",
+          "any": [
+            "yes",
+            "i can",
+            "can't",
+            "cannot",
+            "no",
+            "sorry",
+            "i will",
+            "i'll",
+            "see you",
+            "next week",
+            "of course",
+            "sure",
+            "free",
+            "can not"
+          ]
+        }
+      ]
+    }
+  ]
+}

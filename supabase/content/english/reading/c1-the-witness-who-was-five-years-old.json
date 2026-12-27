@@ -1,0 +1,153 @@
+{
+  "item": {
+    "slug": "c1-the-witness-who-was-five-years-old",
+    "title": "The Witness Who Was Five Years Old",
+    "level": "C1",
+    "summary": "A review of a three-hundred-year-old book that reads like the memories of a man who was there.",
+    "content_markdown": "*A Journal of the Plague Year*, by Daniel Defoe, first published in 1722\n\nThe man who tells this story signs it with two letters, H. F. He is a saddler, unmarried, living in the east of London in 1665, and when the plague comes he cannot make up his mind to leave. His brother tells him to go. His business tells him to stay. He opens his Bible at random, finds a psalm about being kept safe from pestilence, and takes the hint. For the next two hundred pages he walks about a city that is emptying around him, looking into things he would do better to avoid, and counting.\n\nHe is one of the great guides in English writing, and he did not exist. The first readers were not told so. The title page announced the observations of a citizen who had remained in London all the while, never made public before. Defoe, whose name was nowhere on it, had been about five years old in 1665. He may have had an uncle in mind, a saddler called Henry Foe, and he certainly had documents: official orders, medical books, and the printed lists of the dead that were sold in London every week. Everything else he made up, or picked up from old people’s talk, or both.\n\nYou would expect a modern reader who knows this to feel cheated. What surprised me, coming back to the book after many years, was how little the knowledge matters while one is reading, and how much it matters afterwards.\n\nPart of the explanation is that H. F. is so bad at telling stories. A novelist who wanted to move us would choose one family and follow it to the end. H. F. begins an anecdote, breaks off to complain about the way the authorities shut up healthy people with the sick, gives us a table of figures, apologises, and returns to his anecdote forty pages later. He repeats himself. He has no chapters. It is exactly the disorder of someone who has seen too much and is trying to be fair to all of it, and Defoe, who could be as orderly as a bank when he wished, must have worked hard to achieve it.\n\nThe other part is that H. F. doubts things. He hears that nurses are smothering their patients with wet cloths, and he notices that, in whichever part of town he hears the tale, it always happened at the opposite end. He buys the weekly lists and explains why the true number must be higher: families were hiding their dead, and parish officers were writing down other diseases. An invented witness is teaching us how to question witnesses. I know of few better lessons in how to read the news.\n\nAnd yet afterwards an uneasiness sets in. When H. F. tells us that he looked into the great pit at Aldgate by night, we believe him because he has been so careful elsewhere. His scruples are genuine as advice and false as evidence. They buy our trust, and the trust is then spent on scenes for which there was no eye. Historians have found that much of the book agrees well enough with other records. That is to Defoe’s credit as a researcher. It is no answer to the objection, because the reader of 1722 had no means of telling which pages had a document behind them and which had only a chair and a candle.\n\nShould you read it? Without hesitation, though not quickly. It is a book for a wet week. The middle sags, the figures multiply, and there is a long episode about three men camping in the countryside that seems to have wandered in from a cheerful novel. Put up with all that. What you get in return is something no actual survivor left us in so complete a form, the feeling of a whole city going quiet, street by street, reported in the voice of a sensible man who wishes he could be more certain.",
+    "category": "Literature",
+    "theme": "fact and invention in Defoe",
+    "tone": "lavender",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "book review",
+      "word_count": 672
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does the reviewer think of the book?",
+        "options": [
+          "It is a remarkable novel that was ruined by its author’s dishonesty.",
+          "It is a reliable history that has been wrongly classed as fiction.",
+          "It is a powerful book whose method raises a problem that will not go away.",
+          "It is an interesting document that few modern readers will enjoy."
+        ],
+        "answer_index": 2,
+        "explanation": "The reviewer recommends it “without hesitation” but describes an uneasiness about how invented evidence wins the reader’s trust."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What effect does the reviewer see in H. F.’s disorganised way of telling his story?",
+        "options": [
+          "It makes him sound like a real person who has lived through the events.",
+          "It shows that Defoe was writing too fast to plan his chapters.",
+          "It prevents readers from becoming interested in any one family.",
+          "It proves that Defoe copied his material from several different books."
+        ],
+        "answer_index": 0,
+        "explanation": "The disorder is “exactly” that of “someone who has seen too much”, and Defoe “must have worked hard to achieve it”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does H. F. doubt the story about the nurses?",
+        "options": [
+          "He has met several of the patients they were said to have harmed.",
+          "He knows that the nurses in his own district are carefully chosen.",
+          "He cannot find the deaths in the lists that are printed every week.",
+          "He is always told that it took place in some distant part of the city."
+        ],
+        "answer_index": 3,
+        "explanation": "Wherever he hears the tale, “it always happened at the opposite end” of town."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does the reviewer mean by “His scruples are genuine as advice and false as evidence”?",
+        "options": [
+          "H. F. gives good advice to others but fails to follow it himself.",
+          "The caution is worth learning from, but it does not prove he saw anything.",
+          "The facts in the book are correct, but the conclusions drawn are not.",
+          "Defoe believed that he was honest, although his readers disagreed."
+        ],
+        "answer_index": 1,
+        "explanation": "H. F.’s careful doubts are useful lessons for readers. They cannot serve as evidence, because no such person was there."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is meant by pages that had “only a chair and a candle” behind them?",
+        "options": [
+          "Pages that describe the poor rooms in which people were living",
+          "Pages that Defoe is known to have written in a single night",
+          "Pages that the author imagined without any written source",
+          "Pages that were added to the book after it had been published"
+        ],
+        "answer_index": 2,
+        "explanation": "They are contrasted with pages that “had a document behind them”: Defoe simply sat at his desk and invented them."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does agreement with other records not answer the reviewer’s objection?",
+        "options": [
+          "The other records may have been based on Defoe’s own account.",
+          "Historians have never agreed on how many people died that year.",
+          "Defoe refused to say where he had found his information.",
+          "The first readers could not tell the researched parts from the invented ones."
+        ],
+        "answer_index": 3,
+        "explanation": "The objection concerns trust: in 1722 a reader “had no means of telling” which parts were documented."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The title page presented the book as the work of someone who had stayed in London.",
+        "answer": "true",
+        "explanation": "It “announced the observations of a citizen who had remained in London all the while”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Henry Foe left written notes that Defoe used in his book.",
+        "answer": "not_given",
+        "explanation": "The reviewer says only that Defoe may have had this uncle in mind. No notes are mentioned."
+      },
+      {
+        "id": "q9",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "A narrator who questions what he hears",
+          "The disorder that makes a voice convincing",
+          "A warning, and a recommendation",
+          "Trust that was gained under false pretences",
+          "Why the author hid from the authorities"
+        ],
+        "items": [
+          {
+            "paragraph": 5,
+            "answer_index": 1
+          },
+          {
+            "paragraph": 6,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 7,
+            "answer_index": 3
+          },
+          {
+            "paragraph": 8,
+            "answer_index": 2
+          }
+        ],
+        "explanation": "Paragraph 5 is about H. F.’s untidy storytelling, 6 about his doubts, 7 about the misuse of the reader’s trust, and 8 about whether to read the book."
+      }
+    ]
+  },
+  "children": []
+}

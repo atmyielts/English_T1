@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-two-reviews-of-one-backpack",
+    "title": "Two Reviews of One Backpack",
+    "level": "A1",
+    "summary": "Malika gives a bag five stars. Daniel gives the same bag two.",
+    "content_markdown": "## City Backpack, blue or black\n\n**Malika, 5 stars.** I love this bag! I take it to university every day. It is light, and it has a big pocket for my laptop and a small one for my keys. It rained yesterday, and my books stayed dry. I have the blue one. Two people on the bus asked me, “Where did you buy it?”\n\n**Daniel, 2 stars.** It is a nice bag, but not for me. I took it to the mountains for three days. My food was in the bag, so there was no place for my warm clothes. I was very cold at night! I sent the bag back on Monday. The shop was good. I had my money on Thursday.\n\n**Answer from the shop.** Thank you, Malika! Daniel, we are sorry. This bag is for the city. Please look at our Mountain Bag. It is much bigger.",
+    "category": "Everyday",
+    "theme": "online shopping reviews",
+    "tone": "mint",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "reviews",
+      "word_count": 149
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What do the two reviews tell us?",
+        "options": [
+          "The bag is too small for a student with a laptop.",
+          "The bag is good for some people, but not for all.",
+          "The shop does not help people with problems.",
+          "The blue bag is better than the black bag."
+        ],
+        "answer_index": 1,
+        "explanation": "Malika is happy with the bag at university, but it was too small for Daniel’s three days in the mountains."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What does Malika put in the small pocket?",
+        "options": [
+          "Her books",
+          "Her laptop",
+          "Her food",
+          "Her keys"
+        ],
+        "answer_index": 3,
+        "explanation": "She has a big pocket for her laptop and a small one for her keys."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why was Daniel cold at night?",
+        "options": [
+          "He did not have his warm clothes.",
+          "Rain came into his backpack.",
+          "He had no food for the evening.",
+          "He lost his jacket on the bus."
+        ],
+        "answer_index": 0,
+        "explanation": "His food was in the bag, so there was no place for his warm clothes."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“My books stayed dry” means…",
+        "options": [
+          "the books were very old",
+          "she left the books at home",
+          "no water came into the bag",
+          "the books were not heavy"
+        ],
+        "answer_index": 2,
+        "explanation": "It rained, but the rain did not get to her books."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Malika has a black backpack.",
+        "answer": "false",
+        "explanation": "She says, “I have the blue one.”"
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Daniel got his money back from the shop.",
+        "answer": "true",
+        "explanation": "He sent the bag back on Monday and had his money on Thursday."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The Mountain Bag is more expensive than the City Backpack.",
+        "answer": "not_given",
+        "explanation": "The shop says it is bigger, but it does not write about the price."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Malika uses her bag at ___. The shop says the Mountain Bag is much ___.",
+        "answers": [
+          [
+            "university"
+          ],
+          [
+            "bigger"
+          ]
+        ],
+        "word_bank": [
+          "light",
+          "bigger",
+          "mountains",
+          "university"
+        ],
+        "explanation": "Malika takes the bag to university. The shop’s answer says the other bag is “much bigger”."
+      }
+    ]
+  },
+  "children": []
+}

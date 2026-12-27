@@ -4,79 +4,178 @@
     "title": "Negotiate a quoted correction",
     "level": "C2",
     "mission_type": "workplace",
-    "context_text": "An editor needs to correct a conference report. A quoted sentence was reproduced accurately, but it described a prototype and now appears next to a claim about an operational system.",
+    "context_text": "An editor needs to correct an article. A sentence by a developer was quoted exactly, but it described a prototype and now stands next to a claim about a system in daily use.",
     "objective_text": "Fix the framing without misattributing a view to the speaker.",
     "target_vocabulary": [
-      "framing",
-      "verbatim",
-      "qualification",
       "prototype",
+      "misspeak",
+      "dispute",
+      "quotation",
+      "verbatim",
       "correction"
     ],
     "success_conditions": [
-      "Fix the framing without misattributing a view to the speaker."
+      "Say what the quotation was about",
+      "Correct the claim about the figure",
+      "Take the blame",
+      "Say what to change in the article",
+      "Agree that the words are accurate"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "EDITORIAL RECORD\nOriginal interview: ‘The system handled every request.’ The preceding sentence was ‘In our scripted prototype demonstration, we sent it twelve requests.’ The article places the quote after a sentence about handling thousands of weekday enquiries. The guest asked for a correction, explaining they never made a capacity claim. A producer proposes deleting the quote altogether but leaving the preceding capacity sentence as it is.",
-      "estimated_minutes": 4,
+      "title": "Read the editorial record",
+      "instructions": "Every word in the quotation is accurate, and still the article misleads its readers. Use the record to work out how that happened, and which repair would only make it worse.",
+      "prompt_text": "EDITORIAL RECORD\n\nThe published passage. “The library’s new assistant now deals with thousands of enquiries every weekday. ‘The system handled every request,’ says its developer, Dilnoza Karim.”\n\nThe recording, at 14:05. “In our scripted prototype demonstration, we sent it twelve requests. We had written them ourselves. The system handled every request. Whether it would cope with real people, who change their minds halfway through a sentence, I’m not going to guess.”\n\nThe complaint. Ms Karim wrote to us the next morning. She does not dispute a single word. She says that colleagues have congratulated her on a success that has not happened, and that another library has asked when it can have a system “like the one in the article”. She would like a correction, and she asks us not to suggest that she misspoke.\n\nWhere the number came from. Our reporter found “thousands of enquiries” in the library’s annual report. The figure is real. It is the number of questions the staff answer, at the desk and by telephone. The assistant is not in use at all. The library hopes to try it out next year.\n\nThe proposals. The producer would cut the quotation and leave the rest. That is quick, but it would remove the only accurate sentence in the passage and keep the false one. The reporter would put “prototype” in front of “system”. This is better, yet the reader would still meet thousands of enquiries first and a perfect score second, and would draw the same conclusion. Somebody also suggested doing nothing, because the quotation is exact. It is. So is the number. Exactness is not what we got wrong.\n\nHouse style. A correction says what was wrong and what is right. It does not tell the reader how busy we were, and it never leaves any doubt about whose mistake it was.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "Why is the article misleading despite the exact quotation?",
+          "prompt": "What makes the published passage misleading?",
           "options": [
-            "The sentence was mistranslated",
-            "Its position changes what a reasonable reader takes the sentence to support",
-            "The guest's prototype used fewer than twelve requests"
+            "The words were translated carelessly",
+            "The quotation supports a claim it was never about",
+            "The developer exaggerated what the system had done"
           ],
           "answer_index": 1,
-          "explanation": "The surrounding capacity claim and missing prototype condition change the implication."
+          "explanation": "The remark was about twelve scripted requests. In the article it seems to confirm that the system deals with thousands of real ones."
         },
         {
-          "prompt": "Why might deleting the quote alone be insufficient?",
+          "prompt": "Why would cutting the quotation make things worse?",
           "options": [
-            "The title would become too short",
-            "The capacity claim may still remain as a claim made by the report",
-            "The demonstration would become statistically valid"
+            "The passage would no longer mention a system",
+            "Ms Karim would be left out",
+            "The false claim would be left standing"
+          ],
+          "answer_index": 2,
+          "explanation": "It would “remove the only accurate sentence in the passage and keep the false one”."
+        },
+        {
+          "prompt": "What does the figure of “thousands” really refer to?",
+          "options": [
+            "Questions answered by library staff",
+            "Questions sent in by readers of the article",
+            "Requests sent to the prototype"
+          ],
+          "answer_index": 0,
+          "explanation": "It comes from the annual report and covers questions answered at the desk and by telephone."
+        },
+        {
+          "prompt": "Which sentence would break the house style?",
+          "options": [
+            "“The assistant is not yet in use.”",
+            "“We were working to a very tight deadline.”",
+            "“We placed the quotation wrongly.”"
           ],
           "answer_index": 1,
-          "explanation": "The correction must address the unsupported sentence as well as its apparent evidence."
+          "explanation": "A correction “does not tell the reader how busy we were”."
         }
       ]
     },
     {
       "kind": "reply",
       "title": "Draft a correction",
-      "prompt_text": "Senior editor: Write a correction that avoids blaming the speaker and states the limit of the evidence.",
-      "instructions": "Offer concise published wording and an editorial action.",
-      "goal": "Correct the misleading implication without inventing new evidence.",
+      "prompt_text": "Senior editor: Draft the correction, please, and tell me in a line what we should do with the article itself.",
+      "instructions": "Say what the quotation was really about and where the figure belongs. Make it clear that the mistake was ours, not the speaker’s. Then say what to change in the article.",
+      "goal": "Readers learn what was wrong and what is right, and nobody can blame the speaker.",
       "estimated_minutes": 5,
       "min_words": 48,
-      "model_answer": "Correction: The quoted description referred to a scripted prototype demonstration with twelve requests. It did not establish the operational system's capacity. We have removed the surrounding claim about thousands of weekday enquiries because the demonstration did not support it. The quotation itself was accurate, but our placement gave it a broader implication.",
+      "model_answer": "Correction: This article said that the library’s assistant deals with thousands of enquiries every weekday. It is not in use. The figure refers to questions answered by the library’s staff. We wrongly placed it before a remark by Dilnoza Karim, who was describing a demonstration with twelve prepared requests. Her words were quoted accurately. For the article: remove the sentence with the figure, restore her sentence about the prototype and link to this correction.",
       "points": [
         {
-          "label": "Identify the scripted prototype",
+          "label": "Say what the quotation was about",
           "any": [
             "prototype",
-            "scripted"
-          ]
-        },
-        {
-          "label": "Give the twelve-request limit",
-          "any": [
+            "demonstration",
+            "demo",
+            "scripted",
             "twelve",
-            "12"
+            "12",
+            "trial version",
+            "test*",
+            "requests",
+            "twelve requests",
+            "trial"
           ]
         },
         {
-          "label": "Remove or qualify the unsupported capacity claim",
+          "label": "Correct the claim about the figure",
           "any": [
-            "capacity",
+            "staff",
+            "not in use",
+            "isn't in use",
             "thousands",
-            "weekday volume"
+            "annual report",
+            "at the desk",
+            "telephone",
+            "not been used",
+            "has only been",
+            "only been tried",
+            "only been tested",
+            "not answering",
+            "not yet*",
+            "librarian*",
+            "people at",
+            "answered by",
+            "has not",
+            "enquiries",
+            "hasn’t"
+          ]
+        },
+        {
+          "label": "Take the blame",
+          "any": [
+            "we wrongly",
+            "our mistake",
+            "our error",
+            "we placed",
+            "we put",
+            "we used",
+            "we regret",
+            "we apologi*",
+            "we are sorry",
+            "our article",
+            "we connected",
+            "we linked",
+            "we suggested",
+            "our report",
+            "our fault",
+            "not hers",
+            "we implied",
+            "we reported",
+            "ours",
+            "we made",
+            "we got",
+            "the editors",
+            "not ms karim",
+            "not the speaker",
+            "no fault",
+            "not her fault",
+            "our own",
+            "we’re sorry"
+          ]
+        },
+        {
+          "label": "Say what to change in the article",
+          "any": [
+            "cut",
+            "replace",
+            "restore",
+            "add",
+            "move",
+            "link",
+            "amend",
+            "correct the",
+            "take out",
+            "edit",
+            "remov*",
+            "delet*",
+            "rewrit*",
+            "chang*",
+            "correct*",
+            "should be",
+            "insert",
+            "drop"
           ]
         }
       ]
@@ -84,36 +183,66 @@
     {
       "kind": "speak",
       "title": "Explain why the change is necessary",
-      "prompt_text": "Producer: We copied the exact words. Why change anything else?",
-      "instructions": "Distinguish verbatim accuracy from evidential framing and propose the fix.",
-      "goal": "Defend the correction diplomatically.",
+      "prompt_text": "Producer: We copied her exact words. Why change anything else?",
+      "instructions": "Agree with what is true in this. Explain what the passage makes readers believe, and say what you want to do.",
+      "goal": "The producer sees that exact words can still mislead and agrees to more than a cut.",
       "estimated_minutes": 3,
       "min_words": 26,
       "model_answer": "The exact words are accurate, but their position implies that the guest supplied evidence for the weekday capacity figure. We should restore the prototype context and remove the unsupported capacity claim.",
       "points": [
         {
-          "label": "Acknowledge exact words",
+          "label": "Agree that the words are accurate",
           "any": [
-            "verbatim",
-            "exact",
-            "accurate"
+            "accurate",
+            "correct",
+            "right",
+            "true",
+            "word for word",
+            "nobody disputes",
+            "the quote is",
+            "the quotation is",
+            "agree",
+            "yes",
+            "precise",
+            "verbatim"
           ]
         },
         {
-          "label": "State the context changes the implication",
+          "label": "Explain what readers will believe",
           "any": [
             "context",
-            "framing",
-            "implies",
-            "implication"
+            "reader*",
+            "people think",
+            "sounds as if",
+            "sounds like",
+            "looks as if",
+            "impl*",
+            "suggest*",
+            "believe",
+            "impression",
+            "next to",
+            "thousands",
+            "seem*",
+            "mislead*",
+            "framing"
           ]
         },
         {
-          "label": "Propose the full correction",
+          "label": "Say what should be done",
           "any": [
             "remove",
-            "qualify",
-            "correct"
+            "delete",
+            "cut",
+            "take out",
+            "rewrite",
+            "restore",
+            "add",
+            "publish a correction",
+            "correction",
+            "replace",
+            "fix",
+            "put back",
+            "move"
           ]
         }
       ]

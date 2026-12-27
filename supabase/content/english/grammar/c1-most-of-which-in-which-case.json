@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Most of which, by which time, in which case",
+    "explanation_text": "A non-defining relative clause can begin with more than a single pronoun. Put a quantity before of which (things) or of whom (people): “She has four cousins, two of whom are pilots.” “The shop sells old maps, most of which are copies.” All, both, some, neither, none, several, a third, the largest and similar words work in the same way. The pronoun must be which or whom, never that, what or them. If you use them, you need a new sentence or and: “She has four cousins, and two of them are pilots.”\n\nWhich can also refer to a whole situation and join with a noun. In which case means “and if that is true”: “The pass may be closed, in which case we’ll take the train.” By which time and at which point link events in a story: “The film ended at two, by which time half the audience was asleep.”\n\nOf which can show possession for things in formal style: “a word the origin of which is unknown”. Whose is shorter and equally correct, even for things: “a word whose origin is unknown”.\n\nA comma goes before these clauses when they add information, as the quantity clauses and in which case, by which time always do. A clause with whose or of which that identifies the noun takes no comma: “a word whose origin is unknown”. All these patterns are typical of writing and careful speech. In conversation, people prefer a new sentence or a simple and.",
+    "contrast_text": "“He has three bikes, none of which works” is one sentence with a relative clause. “He has three bikes. None of them works” is two sentences. “He has three bikes, none of them works” joins two sentences with a comma only, which is a punctuation error.",
+    "common_error_pattern": "Russian многие из которых and Uzbek ularning ko‘pi make the idea familiar, but learners choose the wrong pronoun: “many of them” after a comma, or “most of who”. After of, a person is always whom. Do not add a second subject: “two of which they are broken”.",
+    "tags": [
+      "c1",
+      "relative-clauses",
+      "quantifiers",
+      "sentence-linking"
+    ],
+    "examples": [
+      {
+        "bad": "I bought ten eggs, two of them were broken.",
+        "good": "I bought ten eggs, two of which were broken."
+      },
+      {
+        "bad": "He teaches thirty children, most of who speak three languages.",
+        "good": "He teaches thirty children, most of whom speak three languages."
+      },
+      {
+        "bad": "We may finish early, in that case I’ll call you.",
+        "good": "We may finish early, in which case I’ll call you."
+      },
+      {
+        "bad": "She wrote six novels, all of which they were set in Lisbon.",
+        "good": "She wrote six novels, all of which were set in Lisbon."
+      }
+    ],
+    "slug": "c1-most-of-which-in-which-case",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 530,
+    "focus_area": "relative-quantifiers-and-links"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Old photographs",
+      "instructions": "Choose “them”, “which” or “whom”. There is only one main clause.",
+      "prompt_text": "The box contained forty photographs, half of ___ had no names on the back.",
+      "accepted_answers": [
+        "which"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A large family",
+      "instructions": "Choose “them”, “which” or “whom”. There is only one main clause.",
+      "prompt_text": "My grandmother raised seven children, all of ___ became teachers.",
+      "accepted_answers": [
+        "whom"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "fill",
+      "title": "With a conjunction",
+      "instructions": "Choose “them”, “which” or “whom”. Look at the word before “most”.",
+      "prompt_text": "The club bought twenty tents, and most of ___ are still in their bags.",
+      "accepted_answers": [
+        "them"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A late arrival",
+      "instructions": "Complete the sentence with three words that mean “and by then”. The last is “time”.",
+      "prompt_text": "The plumber arrived at six, ___ the kitchen floor was under water.",
+      "accepted_answers": [
+        "by which time"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "fill",
+      "title": "If that happens",
+      "instructions": "Complete the sentence with three words that mean “and if this is true”. The last is “case”.",
+      "prompt_text": "The museum may be closed on Monday, ___ we will visit the fortress instead.",
+      "accepted_answers": [
+        "in which case"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two copies of the subject",
+      "instructions": "One word should not be there. Rewrite the sentence without it.",
+      "prompt_text": "The theatre has two balconies, neither of which it is open to the public.",
+      "accepted_answers": [
+        "The theatre has two balconies, neither of which is open to the public."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The form after of",
+      "instructions": "One word is in the wrong form. Correct it.",
+      "prompt_text": "He thanked the volunteers, many of who had worked through the night.",
+      "accepted_answers": [
+        "He thanked the volunteers, many of whom had worked through the night."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From two sentences to one",
+      "instructions": "Join the sentences with a relative clause. Begin with “She has lived in five cities,”.",
+      "prompt_text": "She has lived in five cities. Three of them are on the Black Sea.",
+      "accepted_answers": [
+        "She has lived in five cities, three of which are on the Black Sea."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Quantity and people",
+      "instructions": "Join the sentences with a relative clause. Begin with “The bus was carrying thirty passengers,”.",
+      "prompt_text": "The bus was carrying thirty passengers. None of them was hurt.",
+      "accepted_answers": [
+        "The bus was carrying thirty passengers, none of whom was hurt.",
+        "The bus was carrying thirty passengers, none of whom were hurt."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A shorter possessive",
+      "instructions": "Rewrite the sentence with “whose” in place of “the owner of which”.",
+      "prompt_text": "We passed a house the owner of which kept peacocks.",
+      "accepted_answers": [
+        "We passed a house whose owner kept peacocks."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A long concert",
+      "instructions": "Make one sentence from all the tiles. Begin with “The concert”.",
+      "prompt_text": "by which time / at midnight, / had left / The concert / the last bus / ended",
+      "accepted_answers": [
+        "The concert ended at midnight, by which time the last bus had left."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A report from a book fair",
+      "instructions": "Rewrite the passage as two sentences. In each, turn the second sentence into a relative clause that begins with a quantity word.",
+      "prompt_text": "The fair attracted ninety publishers. Most of them came from Asia. The jury read twelve novels. Two of them were by teenagers.",
+      "accepted_answers": [
+        "The fair attracted ninety publishers, most of whom came from Asia. The jury read twelve novels, two of which were by teenagers.",
+        "The fair attracted ninety publishers, most of which came from Asia. The jury read twelve novels, two of which were by teenagers."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A plan with an exit",
+      "instructions": "Rewrite the passage as two sentences. Join the first two with “in which case”, and the last two with “at which point”. Leave out “If so,” and “Then”.",
+      "prompt_text": "The river may be too high. If so, we will use the bridge. We will walk until noon. Then the guide will decide about the summit.",
+      "accepted_answers": [
+        "The river may be too high, in which case we will use the bridge. We will walk until noon, at which point the guide will decide about the summit.",
+        "The river may be too high, in which case we’ll use the bridge. We’ll walk until noon, at which point the guide will decide about the summit.",
+        "The river may be too high, in which case we will use the bridge. We’ll walk until noon, at which point the guide will decide about the summit.",
+        "The river may be too high, in which case we’ll use the bridge. We will walk until noon, at which point the guide will decide about the summit."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.relative-quantifiers-and-links"
+    }
+  ]
+}

@@ -17,7 +17,7 @@
         "prompt": "What is the main purpose of this guide?",
         "options": [
           "To explain how to put money on your transport card",
-          "To show a map of the metro",
+          "To help people choose between the metro, buses and trains",
           "To sell a new phone app",
           "To give the prices of tickets"
         ],
@@ -43,8 +43,8 @@
         "prompt": "At the machine, what should you do at the end?",
         "options": [
           "Take your card away quickly",
-          "Call the ticket office",
-          "Choose your language",
+          "Go to the ticket office and ask for your money back",
+          "Choose your language and touch \"Top up card\"",
           "Keep your card on the reader until you see \"Done\""
         ],
         "answer_index": 3,
@@ -69,7 +69,7 @@
         "prompt": "When can you get your money back after you lose your card?",
         "options": [
           "If the card is registered",
-          "If you lose it at night",
+          "If you lose it at a metro station",
           "If you find it again",
           "Never"
         ],

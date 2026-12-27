@@ -1,112 +1,212 @@
 {
   "item": {
     "slug": "b2-correct-a-community-map",
-    "title": "Correct a community map",
+    "title": "The path across Mrs Oduya’s field",
     "level": "B2",
     "mission_type": "problem_solving",
-    "context_text": "A volunteer has marked an accessible trail based on a map. You learn that the surface and access information apply to different parts of the route.",
-    "objective_text": "Correct the route description and state the limits accurately.",
+    "context_text": "You’re one of six volunteers who look after a free online map of your valley. Hikers, cyclists and families use it every day. On Monday two messages arrive about the same thin grey line, a track across a farm. One person wants it gone. The other one can’t do without it.",
+    "objective_text": "Find out what is behind two opposite demands and offer each side something that is true and possible.",
     "target_vocabulary": [
-      "surface",
-      "gradient",
-      "diversion",
-      "unsealed",
-      "segment"
+      "track",
+      "landowner",
+      "public",
+      "step-free",
+      "to be liable",
+      "gate",
+      "to mark something as private"
     ],
     "success_conditions": [
-      "Correct the route description and state the limits accurately."
-    ]
+      "Understand what Mrs Oduya is really angry about",
+      "See what the track means to Tomas",
+      "Offer Mrs Oduya something she can check",
+      "Give Tomas a straight answer"
+    ],
+    "cultural_note": "When you answer a complaint, separate what you can do yourself from what you can only try to arrange. “I’ll change the map tonight” and “I’ll ask the council” are different promises, and people should be able to hear the difference."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "TRAIL MAP AMENDMENT\nThe first kilometre from East Gate to the fountain is paved. Past the fountain, the trail rises steeply for two hundred metres and then becomes gravel. The West Gate route to the overlook has a shallow slope, but it will be closed for resurfacing on Wednesday and Thursday. The event takes place on Thursday.",
-      "estimated_minutes": 4,
+      "title": "Read the messages",
+      "instructions": "Both writers have good reasons. Look for the thing that would solve Mrs Oduya’s problem without taking the track away from Tomas.",
+      "estimated_minutes": 5,
+      "prompt_text": "GRACE ODUYA, UPPER FARM\nTwice this month I’ve collected my sheep from the main road, once in my nightdress. Somebody leaves the gate open. When I ask people what they’re doing on my land, they hold up their phones and say, “It’s on the map.” So it’s your map that’s sending them. It’s a farm track. It’s always been a farm track. Either that line is gone by the end of the month, or I put a lock on the gate.\n\nTOMAS REINER\nI hear that you’re thinking of taking out the track at Upper Farm. Please don’t. I use a wheelchair. The public path to the lake has fifty-two steps, so for me that track isn’t a short cut. It’s the only way there. I always close the gate. It takes me four minutes, and I’ve got quite good at it.\n\nPRIYA, VOLUNTEER\nI called the council. They can’t force her, because the track is private. But they have money for paths without steps. They’d pay for a gate that closes by itself, and they’d take responsibility if a visitor got hurt, as long as the owner signs an agreement. They’ve never written to her, because nobody had her address.\n\nVERA, VOLUNTEER\nEven if we delete the line tonight, people will have the old map on their phones for weeks. And the ones who leave gates open don’t read notes on maps. I’m not saying we should do nothing. I’m saying we shouldn’t promise her that it’ll be quiet by Friday.",
       "questions": [
         {
-          "prompt": "What is wrong with describing the east route as completely paved?",
+          "prompt": "What is Mrs Oduya’s real problem?",
           "options": [
-            "The whole east route is gravel",
-            "Only the first kilometre is paved",
-            "It says nothing about opening times"
-          ],
-          "answer_index": 1,
-          "explanation": "The paving ends at the fountain."
-        },
-        {
-          "prompt": "Why is the west route unsuitable for the Thursday event?",
-          "options": [
-            "It is steeper than the east route",
-            "The overlook is on private land",
-            "The route will be closed for resurfacing"
+            "Strangers walk past her house at night",
+            "The map shows her farm in the wrong place",
+            "Her animals get out onto the road"
           ],
           "answer_index": 2,
-          "explanation": "The notice expressly states that the west route is closed on Thursday."
+          "explanation": "People leave the gate open, and her sheep end up on the main road."
+        },
+        {
+          "prompt": "Why does Tomas say that the track isn’t a “short cut” for him?",
+          "options": [
+            "He has no other way to get to the lake",
+            "It takes him longer than the public path",
+            "He uses it only when the gate is open"
+          ],
+          "answer_index": 0,
+          "explanation": "A short cut is a choice. The public path has fifty-two steps, so he can’t use it."
+        },
+        {
+          "prompt": "Why might Mrs Oduya listen to the council’s offer?",
+          "options": [
+            "The council can force her to keep the track open",
+            "It would keep the gate shut and take a risk off her",
+            "She would be paid for every visitor to the lake"
+          ],
+          "answer_index": 1,
+          "explanation": "The gate would close by itself, and the council would be responsible if a visitor got hurt."
+        },
+        {
+          "prompt": "What does Vera want to prevent?",
+          "options": [
+            "A decision without the other volunteers",
+            "A long quarrel with the council",
+            "A promise that the group can’t keep"
+          ],
+          "answer_index": 2,
+          "explanation": "Old maps stay on people’s phones for weeks, so nobody can promise that the visitors will stop at once."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a corrected event listing",
-      "prompt_text": "Organiser: Please rewrite the access note so guests can plan ahead.",
-      "instructions": "Mention the paved limit, the steep/gravel continuation and the closure.",
-      "goal": "Write a clear access note.",
-      "estimated_minutes": 5,
-      "min_words": 36,
-      "model_answer": "The east trail is paved only as far as the fountain. Beyond it, there is a steep uphill section and then a gravel surface. The shallower west route is closed on Thursday for resurfacing. Please use this information when deciding whether to continue past the fountain.",
+      "title": "Answer Mrs Oduya",
+      "instructions": "Tell her what you’ll do with the line on the map, and be careful with promises about the effect. Tell her about the gate. And tell her that somebody depends on the track; she probably doesn’t know it. You may say that he uses a wheelchair, but don’t give his name.",
+      "prompt_text": "Mrs Oduya: I’m still waiting for an answer. Are you taking that line off your map or not?",
+      "estimated_minutes": 8,
+      "min_words": 70,
+      "goal": "Mrs Oduya sees that you take her problem seriously, and she’s ready to talk about the gate.",
+      "model_answer": "Dear Mrs Oduya, you’re right to be angry, and I’m sorry about your sheep. Tonight I’ll mark the track as private on our map. It won’t stop everyone at once, because many people have an old copy on their phones. But there may be a better solution: the council would pay for a gate that closes by itself, and they’d be responsible if somebody got hurt. There’s one person I’d like you to know about. He uses a wheelchair, and your track is his only way to the lake. He always closes the gate. May I give the council your address?",
       "points": [
         {
-          "label": "Say paving ends at the fountain",
+          "label": "Say what will change on the map",
           "any": [
-            "fountain"
+            "private",
+            "mark*",
+            "remove*",
+            "delet*",
+            "take it off",
+            "take the line",
+            "taken off",
+            "change the map",
+            "note",
+            "permission",
+            "tonight",
+            "not a public",
+            "hide"
           ]
         },
         {
-          "label": "Describe the continuation",
+          "label": "Tell her about the gate",
           "any": [
-            "steep",
-            "gravel"
+            "council",
+            "closes by itself",
+            "close by itself",
+            "shuts by itself",
+            "automatic*",
+            "self closing",
+            "new gate",
+            "pay for",
+            "agreement",
+            "closes itself"
           ]
         },
         {
-          "label": "Say the west route is closed",
+          "label": "Say who depends on the track",
           "any": [
-            "closed",
-            "resurfacing"
+            "wheelchair",
+            "steps",
+            "only way",
+            "disabled",
+            "can’t use the",
+            "can’t walk",
+            "depends on",
+            "step free",
+            "cannot use the",
+            "can not use the",
+            "cannot walk",
+            "can not walk"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Offer a shorter route",
-      "prompt_text": "Guest: I want a route that stays paved. What do you suggest?",
-      "instructions": "Give a useful turning point and explain why.",
-      "goal": "Suggest a limited route without overstating accessibility.",
+      "title": "Call Tomas",
+      "instructions": "Tomas deserves a straight answer. Tell him what will happen on the map now, what is still open, and what he can do until it’s decided. Don’t promise him the track.",
+      "prompt_text": "Tomas: I’ve heard that you’ve answered her. So, can I still get to the lake or not?",
       "estimated_minutes": 3,
-      "min_words": 19,
-      "model_answer": "Start at East Gate and turn back at the fountain. That keeps you on the paved section. The trail is steep after the fountain and becomes gravel.",
+      "min_words": 40,
+      "goal": "Tomas knows what is certain and what isn’t, and he doesn’t have to rely on rumours.",
+      "model_answer": "I can’t promise it yet. It’s her land, and from tonight the map will show the track as private. But I’ve told her about the council’s offer, and I’ve said that somebody with a wheelchair needs the track. She hasn’t answered so far. Until then, why don’t you ask her yourself? She’s angry about the open gate, not about you. I’ll call you as soon as I know more.",
       "points": [
         {
-          "label": "Use East Gate",
+          "label": "Say what is certain now",
           "any": [
-            "East Gate"
+            "private",
+            "her land",
+            "her decision",
+            "map",
+            "tonight",
+            "mark*",
+            "removed",
+            "not public",
+            "belongs to her",
+            "she can lock",
+            "gate",
+            "end of the month"
           ]
         },
         {
-          "label": "Turn at the fountain",
+          "label": "Say what is still open",
           "any": [
-            "fountain"
+            "can’t promise",
+            "cannot promise",
+            "not sure",
+            "don’t know",
+            "hasn’t",
+            "not yet",
+            "if she",
+            "depends",
+            "council",
+            "agreement",
+            "maybe",
+            "might",
+            "waiting",
+            "no answer",
+            "still open",
+            "until she",
+            "can not promise",
+            "do not know",
+            "has not"
           ]
         },
         {
-          "label": "Mention the change in surface",
+          "label": "Suggest what he can do or what happens next",
           "any": [
-            "gravel",
-            "unpaved",
-            "the paving ends"
+            "ask her",
+            "talk to her",
+            "speak to her",
+            "call you",
+            "let you know",
+            "meet her",
+            "visit her",
+            "write to her",
+            "together",
+            "introduce",
+            "permission",
+            "i’ll",
+            "i will",
+            "next week",
+            "as soon as",
+            "as long as",
+            "in the meantime",
+            "for now"
           ]
         }
       ]

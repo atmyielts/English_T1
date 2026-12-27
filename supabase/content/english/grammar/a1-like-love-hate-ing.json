@@ -1,0 +1,195 @@
+{
+  "item": {
+    "slug": "a1-like-love-hate-ing",
+    "title": "I love swimming: like, enjoy and hate with -ing",
+    "level": "A1",
+    "focus_area": "like-plus-ing",
+    "explanation_text": "To say how you feel about an activity, use like, love, enjoy or hate and then a verb with -ing: “I like cooking.” “She loves dancing.” “He hates waiting.” In a question or a negative, only the first verb changes: “Do you like cooking?” “She doesn't enjoy driving.”\n\nWatch the spelling. Most verbs add -ing: play, playing. Verbs that end in -e lose it: write, writing. Short verbs often double the last letter: swim, swimming; run, running.\n\nYou will also hear “I like to swim”, and it is correct. But after enjoy, only -ing is possible: “I enjoy swimming.” So -ing is the safe choice for all these verbs.\n\nDo not use -ing when the thing you like is a noun: “I like football.” And would like is different. It needs to: “I'd like to swim now.”\n\nIn Russian, you use the basic verb after люблю, so learners say “I like swim.” Uzbek speakers have help here: suzish in “suzishni yoqtiraman” works a lot like swimming.",
+    "contrast_text": "“I like swimming” is about what I enjoy in general. “I'd like to swim” is about what I want to do now or soon.",
+    "common_error_pattern": "Using the basic verb straight after like or enjoy (“I like swim”, “I enjoy cook”). Russian puts a basic verb there. In English, add -ing: “I like swimming”, “I enjoy cooking”.",
+    "tags": [
+      "A1",
+      "like",
+      "-ing form",
+      "hobbies"
+    ],
+    "examples": [
+      {
+        "bad": "I like listen to music.",
+        "good": "I like listening to music."
+      },
+      {
+        "bad": "She enjoys to read.",
+        "good": "She enjoys reading."
+      },
+      {
+        "bad": "We love swiming in the lake.",
+        "good": "We love swimming in the lake."
+      },
+      {
+        "bad": "Do you like cook?",
+        "good": "Do you like cooking?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 480
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Sunday morning",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I don't enjoy ___ up early on Sundays. (get / getting)",
+      "accepted_answers": [
+        "getting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Winter evenings",
+      "instructions": "Choose the right form.",
+      "prompt_text": "They enjoy ___ board games. (playing / play)",
+      "accepted_answers": [
+        "playing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a long queue",
+      "instructions": "Choose the right verb.",
+      "prompt_text": "He ___ waiting. After five minutes he is angry. (loves / hates)",
+      "accepted_answers": [
+        "hates"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At a wedding",
+      "instructions": "Write the -ing form of the verb in brackets.",
+      "prompt_text": "She loves ___. (dance)",
+      "accepted_answers": [
+        "dancing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Cold water",
+      "instructions": "Write the -ing form of the verb in brackets.",
+      "prompt_text": "We like ___ in cold water. (swim)",
+      "accepted_answers": [
+        "swimming"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A pen, not a phone",
+      "instructions": "Write the -ing form of the verb in brackets.",
+      "prompt_text": "Do you like ___ letters by hand? (write)",
+      "accepted_answers": [
+        "writing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the lake",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "My dad enjoys ___ fish at the lake. (catch)",
+      "accepted_answers": [
+        "catching"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "In the kitchen",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Do you enjoy cook?",
+      "accepted_answers": [
+        "Do you enjoy cooking?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Games after school",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "My brother likes play computer games.",
+      "accepted_answers": [
+        "My brother likes playing computer games.",
+        "My brother likes to play computer games."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Bad weather",
+      "instructions": "Find the spelling mistake and write the whole sentence correctly.",
+      "prompt_text": "I love runing in the rain.",
+      "accepted_answers": [
+        "I love running in the rain."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Driving",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "doesn't / my / enjoy / mother / driving / at night",
+      "accepted_answers": [
+        "My mother doesn't enjoy driving at night.",
+        "At night my mother doesn't enjoy driving."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A happy cook",
+      "instructions": "Write one short sentence about Umida with the words in brackets. Use the -ing form.",
+      "prompt_text": "Umida is in the kitchen every day, and she is always happy there. (Umida / love / cook)",
+      "accepted_answers": [
+        "Umida loves cooking."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Not again!",
+      "instructions": "Write one short sentence with the words in brackets. Use the -ing form.",
+      "prompt_text": "Shirts, shirts, shirts! I never want to do this again. (I / hate / iron shirts)",
+      "accepted_answers": [
+        "I hate ironing shirts."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A question about hobbies",
+      "instructions": "Ask your friend about this hobby. Use the -ing form.",
+      "prompt_text": "(you / like / take photos)",
+      "accepted_answers": [
+        "Do you like taking photos?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.like-plus-ing"
+    }
+  ]
+}

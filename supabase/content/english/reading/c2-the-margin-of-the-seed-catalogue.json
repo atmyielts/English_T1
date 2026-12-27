@@ -36,9 +36,9 @@
         "prompt": "What flaw does the note near the binding expose?",
         "options": [
           "Editors gave too much weight to variety names written in the printed descriptions.",
-          "Notes made in pencil can become illegible close to the binding.",
-          "A handwritten note’s position on the page can be a poor guide to its subject.",
-          "The photographs cropped out which printed variety was first."
+          "Notes made in pencil can become illegible close to the binding of a catalogue.",
+          "Where a note stands on the page may not show what it is about.",
+          "The photographs had cropped out which of the printed varieties came first."
         ],
         "answer_index": 2,
         "explanation": "The note slants towards the last printed entry but names the first variety, so the two clues point in different directions."
@@ -63,8 +63,8 @@
         "skill": "reading.vocabulary",
         "prompt": "In the last sentence, what does ‘recoverable address’ mean?",
         "options": [
-          "A definite subject or reference that can be established for a note",
-          "The original physical location of the printed catalogue",
+          "A definite subject that can be established for a note",
+          "The place where the printed catalogue was first kept",
           "The name and residence of the person pictured beside a line",
           "A stable web link pointing to an image of the complete page"
         ],
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The foreman originally distributed the catalogues in order to help group purchases.",
+        "prompt": "One reason for giving the catalogues to tenants was to make it easier to buy in groups.",
         "answer": "true",
-        "explanation": "He wanted orders entered under the right variety names so that purchases could be grouped."
+        "explanation": "The foreman wanted orders entered under the right variety names “so that he could group purchases”."
       },
       {
         "id": "q6",

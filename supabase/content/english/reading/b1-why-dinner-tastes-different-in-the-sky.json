@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "b1-why-dinner-tastes-different-in-the-sky",
+    "title": "Why Dinner Tastes Different in the Sky",
+    "level": "B1",
+    "summary": "If your meal on a plane seems to have no taste, the cook may not be the problem.",
+    "content_markdown": "You open the small box on your tray, take one bite of chicken and reach for the salt. The passenger next to you does the same. It is easy to blame the cook, but the cook may have done nothing wrong. Part of the problem is the plane.\n\nOne reason is the air. Cabin air is very dry, and it quickly dries the inside of your nose. That matters because much of what we call taste is really smell. Think of the last time you had a cold and your favourite soup tasted of nothing. The air pressure on a plane is also lower than on the ground. When researchers in Germany gave people food in a room that copied the conditions in a cabin, salt and sugar seemed weaker to them than usual.\n\nThe other reason is something you hear. In 2015, scientists at Cornell University in the United States asked people to taste different liquids, sometimes in a fairly quiet room and sometimes with loud cabin noise in their ears. With the noise, sweet liquids seemed less sweet. But one taste became stronger: umami, the deep, meaty taste of tomatoes, mushrooms and old cheese. This may help to explain why so many passengers ask for tomato juice on a plane, even if they never buy it at home.\n\nAirlines have learned from this. They could simply add more salt, but that is not healthy. Instead, many of their cooks choose strong spices or ingredients with plenty of umami. A tomato curry that seems perfect in the sky may taste almost too strong in the kitchen where it was made.\n\nSo what can a passenger do? Drink enough water, choose the curry rather than the plain chicken, and try wearing headphones that keep the noise out while you eat. And if the chocolate cake is disappointing, save half of it for later. It may improve after you land.",
+    "category": "Science",
+    "theme": "taste and flying",
+    "tone": "sky",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "science article",
+      "word_count": 319
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the main idea of the article?",
+        "options": [
+          "Airlines use cheaper food than most restaurants do.",
+          "Conditions on a plane change the way food tastes.",
+          "Passengers should bring their own meals on long flights.",
+          "Food on planes is less healthy than food on the ground."
+        ],
+        "answer_index": 1,
+        "explanation": "The article explains how dry air, low pressure and noise affect our sense of taste."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer mention having a cold?",
+        "options": [
+          "To warn that people often get ill on planes",
+          "To suggest that soup is a good choice on board",
+          "To explain why cabin air has to be dry",
+          "To show how much taste depends on smell"
+        ],
+        "answer_index": 3,
+        "explanation": "With a cold you cannot smell well, so food tastes of nothing. A dry nose on a plane has a similar effect."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What did the Cornell scientists find?",
+        "options": [
+          "Noise made sweet things taste weaker.",
+          "Noise made salty things taste stronger.",
+          "Tomato juice tasted sweeter with noise.",
+          "People tasted umami only in a quiet room."
+        ],
+        "answer_index": 0,
+        "explanation": "With loud cabin noise, sweet liquids seemed less sweet, while umami became stronger."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why might an airline’s curry taste too strong in the kitchen?",
+        "options": [
+          "It has more salt in it than other curries.",
+          "It has not been cooked for long enough yet.",
+          "It is made for people who will taste less.",
+          "It becomes weaker when it is heated again."
+        ],
+        "answer_index": 2,
+        "explanation": "Cooks use strong spices and umami because these flavours have to work in a cabin, where our sense of taste is weaker."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “blame the cook” mean in the first paragraph?",
+        "options": [
+          "Ask the cook to make a new meal",
+          "Say that the cook is responsible",
+          "Feel sorry for the tired cook",
+          "Tell the cook that the meal was good"
+        ],
+        "answer_index": 1,
+        "explanation": "The passenger thinks the poor taste is the cook’s fault, but the cook “may have done nothing wrong”."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "In the 2015 study, noise made every taste weaker.",
+        "answer": "false",
+        "explanation": "Umami became stronger with the noise."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Tomato juice is the most popular drink on planes.",
+        "answer": "not_given",
+        "explanation": "Many passengers ask for it, but the article does not compare it with other drinks."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Cabin air dries the inside of your ___. Some headphones can keep the ___ out while you eat.",
+        "answers": [
+          [
+            "nose"
+          ],
+          [
+            "noise"
+          ]
+        ],
+        "word_bank": [
+          "salt",
+          "noise",
+          "nose",
+          "water"
+        ],
+        "explanation": "The second paragraph describes the effect of dry air, and the last one suggests headphones."
+      }
+    ]
+  },
+  "children": []
+}

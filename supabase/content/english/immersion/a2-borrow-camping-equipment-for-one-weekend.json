@@ -5,7 +5,7 @@
     "level": "A2",
     "mission_type": "service",
     "context_text": "Your club lends camping gear. A friend can return the equipment but has never used the locker.",
-    "objective_text": "Choose suitable gear and leave a clear return plan.",
+    "objective_text": "Choose the right tent and explain to a friend how to bring it back.",
     "target_vocabulary": [
       "deposit",
       "return",
@@ -14,39 +14,39 @@
       "locker"
     ],
     "success_conditions": [
-      "Choose suitable gear and leave a clear return plan.",
-      "Name the side gate",
-      "State the locker limit",
-      "Give the wet-tent plan",
-      "Mention the dry-tent record"
+      "Say which way to go in",
+      "Say when the lockers close",
+      "Explain where a wet tent goes",
+      "Explain what to write for a dry tent",
+      "Choose the right tent"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the equipment page",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You are going camping with two friends. How much does your tent cost? And what do you do with it if it rains?",
       "prompt_text": "Two-person tent: six pounds for the weekend, ten-pound deposit. Three-person tent: nine pounds, fifteen-pound deposit. Wet tents go on the shelf beside the lockers. The hire desk closes at five on Sunday.",
       "estimated_minutes": 3,
       "questions": [
         {
-          "prompt": "What is paid up front for a three-person tent?",
+          "prompt": "You hire the three-person tent. How much is paid altogether, the fee plus the deposit?",
           "options": [
-            "Fifteen pounds",
+            "Nine pounds",
             "Twenty-four pounds",
-            "Nine pounds"
+            "Fifteen pounds"
           ],
           "answer_index": 1,
-          "explanation": "The hire fee and deposit together come to twenty-four pounds."
+          "explanation": "The fee is nine pounds and the deposit is fifteen: 9 + 15 = 24."
         },
         {
           "prompt": "Where should a wet tent go?",
           "options": [
-            "In the bottom locker",
-            "On the shelf beside the lockers",
-            "On the hire desk"
+            "In the bottom locker, near the door",
+            "On the desk with the return form",
+            "On the shelf beside the lockers"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The page asks borrowers to put wet tents on the shelf."
         }
       ]
@@ -54,92 +54,117 @@
     {
       "kind": "listen",
       "title": "Hear the club’s Sunday update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "On Sunday some things are different. Listen. Where do people go in, and how long do they have?",
       "prompt_text": "The road by the desk is being repaired. Come in through the side gate this Sunday. The locker area is open until six, even after the desk closes. If you leave a dry tent in a locker, put the locker number on your return form.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Which way should a borrower enter on Sunday?",
           "options": [
-            "On the main road",
+            "Through the side gate",
             "Through the tent shop",
-            "Through the side gate"
+            "On the main road"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "The club changes the entrance for one day."
         },
         {
           "prompt": "What number goes on the form for a dry tent?",
           "options": [
             "The tent size",
-            "The desk phone number",
-            "The locker number"
+            "The locker number",
+            "The desk phone number"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "A locker number identifies where the returned tent was left."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Confirm the hire",
-      "prompt_text": "There are three campers. The clerk asks which tent you need.",
-      "instructions": "Ask for the right size. Repeat the hire fee and deposit separately so the clerk can correct you if necessary.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Ask for your tent",
+      "prompt_text": "Clerk: There are three of you, right? Which tent would you like?",
+      "instructions": "Ask for the right size. Repeat the hire fee and the deposit so that the clerk can correct you if you are wrong.",
+      "goal": "The clerk gives you a tent that is big enough, and you both agree on the fee and the deposit.",
       "estimated_minutes": 4,
-      "min_words": 22,
+      "min_words": 16,
       "model_answer": "We need the three-person tent. Is the hire fee nine pounds and the deposit fifteen pounds? Could you show me the return form, please?",
       "points": [
         {
-          "label": "Choose the three-person tent",
+          "label": "Choose the right tent",
           "any": [
-            "three-person tent",
-            "tent for three"
+            "three person",
+            "3 person",
+            "three people",
+            "3 people",
+            "for three",
+            "for 3",
+            "bigger",
+            "big one",
+            "larger",
+            "large one",
+            "three persons",
+            "3 persons",
+            "nine pound*"
           ]
         },
         {
-          "label": "Check hire fee and deposit",
+          "label": "Check the hire fee",
           "any": [
-            "nine pounds and the deposit fifteen",
-            "nine pounds for hire and fifteen"
+            "nine",
+            "9"
+          ]
+        },
+        {
+          "label": "Check the deposit",
+          "any": [
+            "fifteen",
+            "15"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the return instructions",
-      "prompt_text": "Your friend will arrive at 5:30 on Sunday. They do not know if the tent will be wet.",
-      "instructions": "Give the entrance and deadline. Explain what to do for each condition. Avoid implying that the closed desk will be staffed.",
-      "goal": "Choose suitable gear and leave a clear return plan.",
+      "title": "Explain how to bring the tent back",
+      "prompt_text": "Your friend: I can take the tent back on Sunday, about half past five. Is that OK? What do I do?",
+      "instructions": "On Sunday people come in by the side gate, and the lockers are open until six, after the desk closes. Tell your friend which way to go in and how long the lockers are open. Explain that a wet tent goes on the shelf and a dry one in a locker, and that the number of the locker must be on the return form.",
+      "goal": "Your friend can return the tent alone, wet or dry, before the lockers close.",
       "estimated_minutes": 11,
-      "min_words": 40,
+      "min_words": 30,
       "model_answer": "On Sunday, use the side gate. The hire desk will be closed at half past five, but the lockers stay open until six. If the tent is wet, put it on the shelf beside the lockers. If it is dry, use a locker and write the locker number on the return form.",
       "points": [
         {
-          "label": "Name the side gate",
+          "label": "Say which way to go in",
           "any": [
-            "side gate"
+            "side gate",
+            "side entrance",
+            "side door",
+            "gate at the side",
+            "gate on the side",
+            "gate"
           ]
         },
         {
-          "label": "State the locker limit",
+          "label": "Say when the lockers close",
           "any": [
-            "until six",
-            "until 6"
+            "six",
+            "6",
+            "6pm",
+            "6am",
+            "18 00"
           ]
         },
         {
-          "label": "Give the wet-tent plan",
+          "label": "Explain where a wet tent goes",
           "any": [
-            "shelf beside the lockers",
-            "shelf next to the lockers"
+            "shelf"
           ]
         },
         {
-          "label": "Mention the dry-tent record",
+          "label": "Explain what to write for a dry tent",
           "any": [
-            "locker number"
+            "number"
           ]
         }
       ]

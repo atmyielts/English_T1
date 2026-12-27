@@ -1,0 +1,185 @@
+{
+  "item": {
+    "title": "May well, might as well, cannot but, could do worse",
+    "explanation_text": "Modal verbs combine with certain words into expressions whose meaning cannot be worked out from the parts.\n\nMay well, might well and could well make a possibility stronger: “She may well win” means that it is quite likely. Might as well or may as well has another meaning. It suggests something without enthusiasm, because nothing better is available: “The shop is shut, so we might as well go home.” The same words can also make an ironic comparison: “Talking to him, you might as well talk to a wall.” For the past, use might as well have + past participle: “I might as well have stayed at home.”\n\nCannot but + base verb is formal and means that there is no other possible reaction: “One cannot but admire her patience.” Cannot help but + base verb is common in American English, and can’t help + -ing is neutral everywhere: “I can’t help admiring her.”\n\nNeed hardly and can hardly soften a statement that is obvious: “I need hardly remind you …”, “You can hardly blame them.” They are already negative in sense, so do not add not.\n\nYou could do worse than + base verb is a cautious recommendation, typically British: “You could do worse than start with the soup.” It looks like criticism and is really praise. Wouldn’t dream of + -ing refuses an idea strongly and politely.",
+    "contrast_text": "“We may well take a taxi” tells you that a taxi is likely. “We may as well take a taxi” tells you that there is no reason not to. The first is a prediction and the second a suggestion with little enthusiasm.",
+    "common_error_pattern": "Russian keeps these ideas far apart (вполне может, but уж лучше тогда), and so does Uzbek. In English, may well and may as well differ by one small word, so they are easily confused. Learners also add to (“might as well to go”) or an extra negative (“I can’t hardly hear you”).",
+    "tags": [
+      "c2",
+      "modal-verbs",
+      "modal-idioms",
+      "nuance"
+    ],
+    "examples": [
+      {
+        "bad": "It’s raining, so we might well stay in; there is nothing else to do.",
+        "good": "It’s raining, so we might as well stay in; there is nothing else to do."
+      },
+      {
+        "bad": "One cannot but to admire the view.",
+        "good": "One cannot but admire the view."
+      },
+      {
+        "bad": "I can’t help to laugh when he sings.",
+        "good": "I can’t help laughing when he sings."
+      },
+      {
+        "bad": "I need hardly not say that the door must be locked.",
+        "good": "I need hardly say that the door must be locked."
+      }
+    ],
+    "slug": "c2-may-well-might-as-well-cannot-but",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 540,
+    "focus_area": "modal-idioms"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A likely winner",
+      "instructions": "Choose “may well” or “may as well”.",
+      "prompt_text": "The youngest swimmer has the best time this year and ___ take the gold.",
+      "accepted_answers": [
+        "may well"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Nothing better to do",
+      "instructions": "Choose “might well” or “might as well”.",
+      "prompt_text": "The last bus has gone and it’s only two kilometres, so we ___ walk.",
+      "accepted_answers": [
+        "might as well"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A useless effort",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. The day is over.",
+      "prompt_text": "Nobody read my report. I might as well have ___ it in invisible ink. (write)",
+      "accepted_answers": [
+        "written"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Impossible not to laugh",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "I couldn’t help ___ when the parrot answered the phone. (smile)",
+      "accepted_answers": [
+        "smiling"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A formal compliment",
+      "instructions": "Write one short word that completes the formal expression.",
+      "prompt_text": "Reading her diaries, one cannot ___ respect her courage.",
+      "accepted_answers": [
+        "but"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An extra word before the verb",
+      "instructions": "Remove one word from the modal expression.",
+      "prompt_text": "Since you’re already here, you may as well to stay for lunch.",
+      "accepted_answers": [
+        "Since you’re already here, you may as well stay for lunch.",
+        "Since you are already here, you may as well stay for lunch."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two negatives",
+      "instructions": "The sentence should mean that blaming them is unreasonable. Remove the extra negative by changing one word.",
+      "prompt_text": "You can’t hardly blame the children for wanting to go home.",
+      "accepted_answers": [
+        "You can hardly blame the children for wanting to go home."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Quite likely",
+      "instructions": "Rewrite the sentence with “may well”. Begin with “The dam”.",
+      "prompt_text": "It is quite likely that the dam will need repairs.",
+      "accepted_answers": [
+        "The dam may well need repairs."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No reason not to",
+      "instructions": "Rewrite the sentence with “might as well”. Begin with “We”.",
+      "prompt_text": "There is no reason why we shouldn’t start without them.",
+      "accepted_answers": [
+        "We might as well start without them."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Cautious praise",
+      "instructions": "Rewrite the advice with “could do worse than”. Begin with “You” and keep the verb “begin”.",
+      "prompt_text": "It would be quite a good idea to begin with the short stories.",
+      "accepted_answers": [
+        "You could do worse than begin with the short stories.",
+        "You could do worse than to begin with the short stories."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "An offer refused",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "I / your last / of / wouldn’t dream / piece of cake / taking",
+      "accepted_answers": [
+        "I wouldn’t dream of taking your last piece of cake."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Advice to a visitor",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “could do worse than”, “may as well” or “may well”, using each once and changing nothing else.",
+      "prompt_text": "Bring a coat, because it (…) snow tonight. If you have a free morning, you (…) visit the clock museum, which is small but charming. The ticket covers both floors, so you (…) see them both.",
+      "accepted_answers": [
+        "Bring a coat, because it may well snow tonight. If you have a free morning, you could do worse than visit the clock museum, which is small but charming. The ticket covers both floors, so you may as well see them both."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A referee’s column",
+      "instructions": "Rewrite the passage in a more formal style. Use “cannot but” in the first sentence in place of “can’t help admiring”, and “need hardly” in the second in place of “don’t need to”.",
+      "prompt_text": "I can’t help admiring the losing side. I don’t need to add that the winners played by the rules.",
+      "accepted_answers": [
+        "I cannot but admire the losing side. I need hardly add that the winners played by the rules.",
+        "I can’t but admire the losing side. I need hardly add that the winners played by the rules."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.modal-idioms"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "slug": "b1-the-indoor-beanbag-scoreboard",
   "title": "The Indoor Beanbag Scoreboard",
   "level": "B1",
-  "summary": "Run a short game, check the results and explain a fair change before play continues.",
+  "summary": "After the first round of Friday’s beanbag game, one pair has nine points and another pair has ten. But the two pairs didn’t play in exactly the same way. Is the result fair, and what should happen before the second round?",
   "documents": [
     {
       "title": "Rules for Friday's games",
@@ -16,7 +16,7 @@
   "recordings": [
     {
       "title": "At the throwing line",
-      "text": "Jay: Your bag is right across the edge here. I can see a little of the middle circle under it.\n\nRae: Do I get three and one?\n\nJay: Three only. Count a bag once. Your other bag is harder to see because Sam's bag is on top of it. We have two throws left. Let us wait before we move anything.\n\nRae: I can sit next time? My knee is fine until I stand for a long time.\n\nJay: Yes. I'll put the chair by this blue line for you before your next throw. Keep your feet behind the line.\n\nRae: Thanks. Does Sam go after me or can she finish both of her throws now?\n\nJay: Keep taking turns. She throws one, then you throw one. Tell me when you are finished and we'll look at each bag together.\n\nRae: All right. I wrote two points earlier when I thought the lower bag only touched the outside. I'll wait before changing it."
+      "text": "Jay: Your bag is right across the edge here. I can see a little of the middle circle under it.\n\nRae: Do I get three and one?\n\nJay: Three only. Count a bag once. Your other bag is harder to see because Sam's bag is on top of it. We have two throws left. Let us wait before we move anything.\n\nRae: I can sit next time? My knee is fine until I stand for a long time.\n\nJay: Yes. I'll put the chair by this blue line for you before your next throw. Keep your feet behind the line.\n\nRae: Thanks. Does Sam go after me or can she finish both of her throws now?\n\nJay: Keep taking turns. She throws one, then you throw one. Tell me when you are finished and we'll look at each bag together.\n\nRae: All right. I wrote one point earlier when I thought the lower bag only touched the outside. I'll wait before changing it."
     },
     {
       "title": "Before the second round",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. How many points does one bag score when it touches both circles?",
+      "prompt": "How many points does one bag score when it touches both circles?",
       "options": [
         "Four",
         "One",
@@ -36,18 +36,18 @@
       "explanation": "A bag that reaches the middle counts once, for three points."
     },
     {
-      "prompt": "1. When should the helper count the bags?",
+      "prompt": "According to the rules, when are the bags counted?",
       "options": [
         "After every throw in the round is complete",
         "Whenever a bag covers a part of a circle",
-        "Before the second player throws",
+        "As soon as each player has thrown two bags",
         "After the winner has been selected"
       ],
       "answer": 0,
       "explanation": "Scoring is done after all bags have landed."
     },
     {
-      "prompt": "1. When can two pairs share first place?",
+      "prompt": "When can two pairs share first place?",
       "options": [
         "When neither pair used a shorter target",
         "When they choose the same person to throw",
@@ -58,7 +58,7 @@
       "explanation": "The extra throw can separate tied totals, but another tie means joint first."
     },
     {
-      "prompt": "2. What does S beside a score mean?",
+      "prompt": "In the score note, what does an S beside a score mean?",
       "options": [
         "The pair used the short target.",
         "A pair asked to play while sitting.",
@@ -69,18 +69,18 @@
       "explanation": "The writer says which scores are marked S and why."
     },
     {
-      "prompt": "2. What difference could have affected the marked scores?",
+      "prompt": "What difference could have affected the marked scores?",
       "options": [
         "The middle circle was smaller for those pairs.",
-        "The short target had less outside scoring space.",
+        "The pairs received a different colour of bag.",
         "The throws came from a line farther away.",
-        "The pairs received a different color of bag."
+        "The short target had less outside scoring space."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The outside circles differ, though the middle circle and line stay the same."
     },
     {
-      "prompt": "2. Why should all bags begin behind the line in round two?",
+      "prompt": "Why should all bags begin behind the line in round two?",
       "options": [
         "The short target needs a bag as a marker.",
         "An old bag might be counted with the next throws.",
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. How many points does Jay say Rae's first visible bag earns?",
+      "prompt": "How many points does Jay give Rae’s bag that lies across the edge?",
       "options": [
         "Four",
         "Two",
@@ -104,7 +104,7 @@
       "explanation": "Jay counts it once because it touches the middle."
     },
     {
-      "prompt": "1. When will Jay check the lower bag?",
+      "prompt": "When will Jay check the bag that is under Sam’s bag?",
       "options": [
         "After the remaining throws",
         "Before Rae uses the chair",
@@ -115,7 +115,7 @@
       "explanation": "He wants the last two throws to happen before the bags are moved."
     },
     {
-      "prompt": "1. What does Rae ask to change about her next throw?",
+      "prompt": "What does Rae ask to change about her next throw?",
       "options": [
         "She wants to use the short target.",
         "She wants Sam to throw instead of her.",
@@ -126,7 +126,7 @@
       "explanation": "Rae asks whether she can sit, and Jay offers a chair by the line."
     },
     {
-      "prompt": "2. What happens if a short-target pair repeats the round and gets fewer points?",
+      "prompt": "What happens if a short-target pair repeats the round and gets fewer points?",
       "options": [
         "The lower new score replaces the old one.",
         "It can choose the better result.",
@@ -137,7 +137,7 @@
       "explanation": "The manager says the replacement rule applies even to a lower score."
     },
     {
-      "prompt": "2. Why doesn't every pair repeat its first round?",
+      "prompt": "Why doesn't every pair repeat its first round?",
       "options": [
         "There is no regular target to use.",
         "There is only a short time left before the next booking.",
@@ -148,7 +148,7 @@
       "explanation": "The manager says they have only ten minutes."
     },
     {
-      "prompt": "2. What should the helper do before making the first results public?",
+      "prompt": "What should the helper do before the first-round totals are posted?",
       "options": [
         "Check whether an extra throw is needed right now.",
         "Add a point to all scores with S beside them.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "If clauses for rules and next actions",
-    "explanation": "Use if plus present simple for the condition. For a fixed rule, the result can also use present simple. Use will or a command for a plan or instruction that applies when the condition happens.",
+    "focus": "Rules and plans with if",
+    "explanation": "“If you touch the line, you get no points.” This is a rule. It is always true, so we use the present simple in both parts.\n“If the chair arrives, I’ll sit down.” This is a plan for the future. We use the present after if, and will in the other part.\n“If you need help, ask me.” Here we tell somebody what to do.\n\nUsual mistake: will after if: “If the chair will arrive …” Say “If the chair arrives …”\n\nYou can change the order. If the part with if comes first, we write a comma: “If you’re ready, start.” If it comes second, we don’t: “Start if you’re ready.”\n\nIn Russian you use the future after если. In English, use the present.",
     "examples": [
       {
         "before": "If both pairs will tie, they get an extra throw.",
         "after": "If both pairs tie, they get an extra throw.",
-        "why": "Use present simple in an if clause that states a rule."
+        "why": "This is a rule, so we use the present simple after if: tie."
       },
       {
-        "before": "If the bag touches the middle, count it for three points.",
+        "before": "Count it for three points if the bag touch the middle.",
         "after": "Count it for three points if the bag touches the middle.",
-        "why": "The instruction can come first. In this order we usually do not need a comma."
+        "why": "The bag is one thing, so the verb has -es: touches."
       },
       {
-        "before": "If the lead arrives, we asking about the target.",
-        "after": "If the lead arrives, we'll ask about the target.",
-        "why": "Will plus a base verb shows the action planned if the condition happens."
+        "before": "If the manager arrives, we asking about the target.",
+        "after": "If the manager arrives, we'll ask about the target.",
+        "why": "We are talking about a plan, so we need will and a plain verb: we’ll ask."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "touch"
         ],
         "answer": 0,
-        "explanation": "A singular present-simple subject takes touches in this condition."
+        "explanation": "A bag is one thing, so the verb has -es: touches."
       },
       {
         "prompt": "If you need a chair, ___ a helper.",
@@ -200,7 +200,7 @@
           "asked"
         ],
         "answer": 1,
-        "explanation": "The main clause can be an instruction with a base verb."
+        "explanation": "We tell somebody what to do, so we use the plain verb: ask."
       },
       {
         "prompt": "If the totals are equal, we ___ one thrower for each team.",
@@ -211,10 +211,10 @@
           "will to choose"
         ],
         "answer": 0,
-        "explanation": "Will takes choose, the base verb."
+        "explanation": "After will we use the plain verb: choose."
       },
       {
-        "prompt": "Which is a correct way to give the fixed rule?",
+        "prompt": "The outside circle gives one point. Which sentence explains this rule correctly?",
         "options": [
           "A bag earns one point if it touching the outside circle.",
           "A bag earn one point if it will touches the outside circle.",
@@ -222,7 +222,7 @@
           "A bag earns one point if it touches only the outside circle."
         ],
         "answer": 3,
-        "explanation": "The two clauses have complete verbs in the present simple."
+        "explanation": "For a rule, both verbs are in the present simple: earns and touches."
       },
       {
         "prompt": "We'll wait if the two helpers ___ to check the total.",
@@ -233,7 +233,7 @@
           "is need"
         ],
         "answer": 1,
-        "explanation": "Helpers is plural and takes need."
+        "explanation": "Two helpers is plural, so the verb has no s: need."
       },
       {
         "prompt": "If the chair arrives before my turn, I ___ from it.",
@@ -244,10 +244,10 @@
           "throw will"
         ],
         "answer": 2,
-        "explanation": "Will plus throw describes a future action."
+        "explanation": "After will we use the plain verb: throw."
       },
       {
-        "prompt": "Choose a sentence that means 'Post the sheet only after the pairs have made their choice.'",
+        "prompt": "“Post the sheet only after both pairs have made their choice.” Which sentence means the same?",
         "options": [
           "If both pairs have decided, post the sheet.",
           "Post the sheet if both pairs are still deciding.",
@@ -255,7 +255,7 @@
           "If both pairs have not decided, post the sheet."
         ],
         "answer": 0,
-        "explanation": "The if clause makes the completed decision the condition for posting."
+        "explanation": "Have decided means that the choice is made. Then you can post the sheet."
       },
       {
         "prompt": "Don't move the bottom bag if another player ___ a turn left.",
@@ -266,10 +266,10 @@
           "having"
         ],
         "answer": 1,
-        "explanation": "Another player is singular and takes has."
+        "explanation": "Another player is one person, so we use has."
       }
     ],
-    "transfer": "Write six rule cards for a two-round game, including two if + instruction cards, two fixed scoring rules and two future plans for problems. Read the cards aloud and ask a partner to show what would happen in each case."
+    "transfer": "Write six cards for a small game: two rules that are always true, two cards that tell the player what to do, and two plans for problems. Then play one round alone and follow your cards exactly. Change every card that didn’t help you."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Two newcomers at the indoor games table",
     "first": "Prepare a two-minute demonstration. Use paper circles or a quick drawing to show what counts as one or three points, what to do if bags overlap, and how to start from a chair.",
     "change": "You are explaining to one of the short-target pairs. They need to decide whether to repeat the first round without hearing the other scores.",
-    "second": "Give a one-minute second explanation. Present the two choices evenly, clarify what happens to a lower new score, and ask the listener to repeat the rule.",
+    "second": "Record a second explanation of one minute. Describe the two choices in the same friendly way, and say what happens to a lower new score. Record it and listen as one of the pair. Check two things: do you know what happens to a lower new score, and did you hear anything about the other scores?",
     "checklist": [
       "Use the right numbers",
       "Speak one step at a time",
@@ -370,7 +370,7 @@
     ]
   },
   "immersion": {
-    "role": "Games table organizer",
+    "role": "Games table organiser",
     "goal": "Create a target diagram, score record and fair instruction for the change of equipment.",
     "constraints": [
       "Only two rounds count toward the total",

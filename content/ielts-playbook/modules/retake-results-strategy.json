@@ -1,0 +1,300 @@
+{
+  "slug": "retake-results-strategy",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results",
+      "title": "IELTS: getting and sharing your results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/changes-to-test-report-forms",
+      "title": "IELTS: changes to Test Report Forms",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/prepare/article-difference-between-eor-osr",
+      "title": "IDP IELTS: Enquiry on Results and One Skill Retake compared",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/cancellations-refunds-remarks-transfers",
+      "title": "IELTS: cancellations, refunds, re-marks and transfers",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/results/request-remark",
+      "title": "IDP IELTS: request a re-mark",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+      "title": "Canada.ca: Express Entry language test results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "title": "IELTS: scoring in detail",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "answer_key": "ACBACABCAB",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "92f82396-c6f4-4eb5-a27e-65b54c61437d",
+        "heading": "Key Outcomes",
+        "sort_order": 2,
+        "content_md5": "060a01e2c8de179366b8ca071ba1a371"
+      },
+      "block_type": "checklist",
+      "heading": "Key Outcomes",
+      "content": {
+        "items": [
+          "Understand what a TRF and eTRF are.",
+          "Understand typical result timing for IELTS on computer, IELTS Online, and IELTS Life Skills.",
+          "Read your result correctly, including overall and individual skill scores.",
+          "Decide whether your result meets your exact requirement.",
+          "Understand what Enquiry on Results means.",
+          "Know when EOR may or may not be useful.",
+          "Understand One Skill Retake and its limitations.",
+          "Decide between EOR, One Skill Retake, and a full retake.",
+          "Check whether your receiving institution accepts your result type.",
+          "Build a retake strategy based on score gaps and deadlines."
+        ]
+      }
+    },
+    {
+      "replaces": {
+        "id": "c9e9e0dd-8905-4167-975a-8a82123f8203",
+        "heading": "Result Timing",
+        "sort_order": 7,
+        "content_md5": "a65eddd5425a4eb1d65ba246c3b44432"
+      },
+      "block_type": "rich_text",
+      "heading": "Result Timing",
+      "content": {
+        "markdown": "Result timing depends on the test type and delivery format.\n\nCommon result timing patterns include:\n\n- IELTS on computer: usually 1 to 5 days, and often within the first two.\n- Computer test with Writing on Paper: usually within 5 days.\n- IELTS Online: usually 6 to 8 days.\n- IELTS Life Skills: up to 9 days.\n\nYou may still read about a wait of 13 days. That was the usual time for paper tests, which IELTS has been ending country by country.\n\nExact timing can vary by provider, country, test type, public holidays, administrative checks, and exceptional circumstances.\n\nAlways check the result timeline given by your test centre or test provider."
+      }
+    },
+    {
+      "replaces": {
+        "id": "bae8d16a-fafc-4b3b-bce9-f63f1855117b",
+        "heading": "EOR Fees and Refunds",
+        "sort_order": 16,
+        "content_md5": "b414a3fec4806e6f20ebe036e6b7559d"
+      },
+      "block_type": "rich_text",
+      "heading": "EOR Fees and Refunds",
+      "content": {
+        "markdown": "EOR has a fee. The IELTS site says it is refunded **if your band changes**. Some provider pages say it is refunded if the score goes up, so read the terms of the provider you used.\n\nFees vary by country and provider. Always check your local provider page."
+      }
+    },
+    {
+      "replaces": {
+        "id": "ef61adf8-8e16-4e32-b639-2d349b05c2fa",
+        "heading": "Important One Skill Retake Conditions",
+        "sort_order": 22,
+        "content_md5": "430ddbfe1acf5580c0d79a7fe6d176f2"
+      },
+      "block_type": "rich_text",
+      "heading": "Important One Skill Retake Conditions",
+      "content": {
+        "markdown": "Do not assume One Skill Retake is always available or always accepted.\n\nKey points to check:\n\n- Is One Skill Retake available in your country?\n- Is it available at your test centre?\n- Is your original test eligible?\n- Is your original test format eligible?\n- Can you book it within the required time period?\n- Is it limited to one retake per original test?\n- Does the receiving organisation accept One Skill Retake?\n- Will the new result arrive before your deadline?\n\nIELTS says a One Skill Retake must be taken within 60 days of the original test day, once per original test, and only after a full test on computer at a centre that offers it. It is not available for IELTS Online. If you chose Writing on Paper, a Writing retake is in the same form."
+      }
+    },
+    {
+      "replaces": {
+        "id": "de800d72-3a3b-4766-9767-1527ff8e78cc",
+        "heading": "Institution Acceptance Checks",
+        "sort_order": 35,
+        "content_md5": "f005ade4b3bae6d30f628a629c3f04b1"
+      },
+      "block_type": "rich_text",
+      "heading": "Institution Acceptance Checks",
+      "content": {
+        "markdown": "This is one of the most important parts of IELTS result strategy.\n\nDifferent organisations may have different rules about:\n\n- IELTS Academic vs General Training.\n- IELTS for UKVI.\n- IELTS Online.\n- Whether scores must come from a single sitting.\n- One Skill Retake.\n- eTRF.\n- Minimum overall score.\n- Minimum skill scores.\n- Result validity period.\n- Direct result verification.\n- Whether multiple results can be combined.\n- Whether older results are accepted.\n- Whether a result must be from a specific test date or provider.\n\nNever assume acceptance."
+      }
+    },
+    {
+      "replaces": {
+        "id": "1a9067ae-b344-4256-96a0-e772df130c12",
+        "heading": "FAQ",
+        "sort_order": 53,
+        "content_md5": "116a8a1b9f827d140d07fc2c516aba3c"
+      },
+      "block_type": "faq",
+      "heading": "FAQ",
+      "content": {
+        "items": [
+          {
+            "answer": "TRF means Test Report Form. It is the official IELTS document showing your scores for Listening, Reading, Writing, Speaking, and your overall band score.",
+            "question": "What is a TRF?"
+          },
+          {
+            "answer": "An eTRF is an electronic Test Report Form. It is a digital official version of your IELTS result.",
+            "question": "What is an eTRF?"
+          },
+          {
+            "answer": "Some provider pages note that online result previews may be provisional until the official TRF or eTRF is issued. Always rely on the official result document and the official sharing process.",
+            "question": "Are online results official?"
+          },
+          {
+            "answer": "Results from IELTS on computer usually arrive in 1 to 5 days. IELTS Online takes about 6 to 8 days and Life Skills up to 9. Any result can be held longer for a check, so look at your provider’s timeline and leave a margin.",
+            "question": "How long do IELTS results take?"
+          },
+          {
+            "answer": "Many organisations treat IELTS results as valid for two years, but receiving organisations may have their own rules. Always check the institution or authority.",
+            "question": "How long are IELTS results valid?"
+          },
+          {
+            "answer": "Enquiry on Results is a request to have your IELTS test remarked. It is often called EOR.",
+            "question": "What is Enquiry on Results?"
+          },
+          {
+            "answer": "Consider EOR if you missed your target by a small amount, especially in Writing or Speaking, and you believe your performance may have been marked lower than expected.",
+            "question": "When should I request EOR?"
+          },
+          {
+            "answer": "No, according to IDP. It says the score either stays the same or goes up, and that the fee is refunded if the band score changes. Confirm this with your own provider before you apply.",
+            "question": "Can EOR lower my score?"
+          },
+          {
+            "answer": "Provider pages commonly state that EOR must be requested within six weeks of the test date. Check your provider and location.",
+            "question": "How long do I have to request EOR?"
+          },
+          {
+            "answer": "Listening and Reading are objectively marked, so changes are less likely than in Writing or Speaking. However, check provider rules if you are considering it.",
+            "question": "Is EOR useful for Listening or Reading?"
+          },
+          {
+            "answer": "One Skill Retake allows eligible candidates to retake one IELTS skill: Listening, Reading, Writing, or Speaking.",
+            "question": "What is One Skill Retake?"
+          },
+          {
+            "answer": "No. Eligibility depends on official rules, test type, test format, location, and timing. Check with your provider and test centre.",
+            "question": "Can I use One Skill Retake for any IELTS result?"
+          },
+          {
+            "answer": "Official IELTS guidance states that One Skill Retake must be completed within 60 days of the original test day.",
+            "question": "How long after the original test can I take One Skill Retake?"
+          },
+          {
+            "answer": "Official IELTS guidance states that you can take One Skill Retake once per original test.",
+            "question": "Can I take One Skill Retake more than once?"
+          },
+          {
+            "answer": "No. You must check with the receiving organisation. Do not assume acceptance.",
+            "question": "Does every institution accept One Skill Retake?"
+          },
+          {
+            "answer": "Choose based on your score profile. EOR is for a possible marking issue. One Skill Retake is for retaking one skill. Both require deadline and acceptance checks.",
+            "question": "Should I choose EOR or One Skill Retake?"
+          },
+          {
+            "answer": "A full retake may be best if multiple skills are below target, OSR is not accepted, or you need to raise the overall score significantly.",
+            "question": "Should I retake the full IELTS test?"
+          },
+          {
+            "answer": "Do not assume this is allowed. Many organisations require one complete result unless they explicitly state otherwise.",
+            "question": "Can I combine scores from two IELTS tests?"
+          },
+          {
+            "answer": "Check your requirement. If the organisation requires minimum skill scores, you may not have met the requirement even if the overall score is high.",
+            "question": "What should I do if my result meets the overall score but one skill is low?"
+          },
+          {
+            "answer": "Only retake immediately if the gap is small, you know what went wrong, and you have a clear reason to believe the next result can improve. Otherwise, prepare strategically first.",
+            "question": "Should I retake immediately?"
+          },
+          {
+            "answer": "Organisations that accept IELTS can use official IELTS result verification services. Follow the result sharing process required by your receiving organisation.",
+            "question": "How do organisations verify IELTS results?"
+          }
+        ]
+      }
+    }
+  ],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "Three ways forward, compared",
+      "content": {
+        "markdown": "| | Enquiry on Results | One Skill Retake | Full test |\n|---|---|---|---|\n| What it is | Senior examiners mark your test again | You sit one paper again | You sit all four papers again |\n| Time limit | Six weeks from the test date | Within 60 days of the full test, once | None. You can book when you feel ready |\n| Usual wait | From the same day to 21 days | 3 to 5 days for the result | 1 to 5 days on computer |\n| Needs new preparation? | No | Yes, in one skill | Yes |\n| Can it lower a score you already have? | No, according to IDP: the score stays the same or goes up. Confirm with your provider | No. The first form stays valid | No. The first result stays valid |\n| Accepted by everyone? | The result is an ordinary one | No. See the table in [Updates and Policy](/updates-policy) | Yes, if the version is right |\n| The fee | IELTS and IDP say it is refunded if the band changes. Read your provider's terms | You pay for the retake | You pay for the test |\n\nRules for refunds and time limits are worded a little differently by each provider. Read the page of the one you used.\n\n**The order matters.** If you are thinking about both a re-mark and a retake, IDP advises asking for the re-mark within two weeks of the original **test date**, and waiting for its outcome before you book the retake. Six weeks from the test date is the last limit for a re-mark. The retake has to take place within 60 days of the same test, and those days keep running while you wait. Write all three dates down when the result arrives, and prepare during the wait."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Three results, three decisions",
+      "content": {
+        "markdown": "**Parvina** needs 6.5 overall and 6.0 in each skill for a master's course in Germany. She has Listening 7.0, Reading 7.0, Writing 5.5, Speaking 7.0. The university has confirmed by email that it accepts a One Skill Retake. In her practice essays her teacher usually wrote *6.0 to 6.5*.\n\n> **Decision:** a One Skill Retake in Writing, with three or four weeks of practice first. One skill is short, her usual work is above the line, and the organisation accepts the result.\n\n**Alisher** needs 7.0 in every skill for a professional body. He has 7.0, 7.0, 6.5 and 6.5, with Writing and Speaking short.\n\n> **Decision:** a full test. Two skills are short, and a retake covers only one. He keeps Listening and Reading alive with one test a week and puts everything else into the other two.\n\n**Nasiba** needs Writing 6.5 and received 6.0. Every other skill is above the line. Her last ten essays, marked by a teacher against the criteria, were between 7.0 and 7.5. She finished both tasks, and her test was eight days ago.\n\n> **Decision:** ask for a re-mark now, and prepare for a retake while she waits for the answer. Three things speak for it: one skill is well below steady, marked work, a single half band would be enough, and there is time. It does not prove a mistake, since a misread question could explain the result. She plans as if the band will not change.\n\nIn each case the decision came from three facts: how many skills are short, what the person's normal level is, and what the organisation accepts.",
+        "exercise": {
+          "prompt": "**Farrukh** is applying to migrate to Canada through Express Entry. He has Listening 8.0, Reading 7.0, Writing 6.0, Speaking 7.0, and needs Writing 7.0. His last five practice essays were marked 6.0, 6.0, 6.5, 6.0 and 6.5. His test was 20 days ago.\n\nWhich of the three routes makes sense? Give two reasons.",
+          "answer": "**A full test, after a longer period of work on Writing.**\n\nFirst, when we checked in December 2026, the Canadian government page said Express Entry does not accept One Skill Retake results. That route is closed for this purpose, even though his centre might offer it.\n\nSecond, a re-mark is unlikely to help. His result of 6.0 agrees with his practice, so there is no sign that the marking was wrong. He also needs a full band more, and his practice has not reached 7.0 yet. Booking next month would probably give the same result.\n\nHe should look at what separates his 6.5 essays from his 6.0 essays and do more of that."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Two clocks, one deadline",
+      "content": {
+        "markdown": "Oydin sat her test on **Monday 1 March 2027**. Her result came on Thursday 4 March. Writing is half a band short. Her application closes on **Friday 30 April**.\n\n| Clock | How it is counted | Ends |\n|---|---|---|\n| Re-mark, as IDP advises | Two weeks from 1 March | Monday 15 March |\n| Re-mark, last limit | Six weeks from 1 March | Monday 12 April |\n| One Skill Retake | 60 days from 1 March | Friday 30 April |\n| Application | Fixed by the university | Friday 30 April |\n\nAt first sight she has until 30 April for the retake. She does not. The result takes 3 to 5 days and has to reach the university, so the last sensible day is about **Tuesday 20 April**.\n\n**If she asks for a re-mark on 8 March**, inside the two weeks, the answer should come by 29 March, 21 days later. She can then book the retake if she still needs it, with three weeks left. **If she waits until 12 April to ask**, the answer could come on 3 May, after everything has closed.\n\nThe same two rules give her both chances or neither. What decides it is how soon she starts."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Reading your result like an examiner",
+      "content": {
+        "markdown": "Before you choose a route, find out what happened. Write one line for each skill.\n\n| Skill | Result | My last three practice scores | What I remember from the day | Likely cause |\n|---|---|---|---|---|\n| Listening | 7.0 | 7.0, 7.0, 6.5 | Fine | None needed |\n| Reading | 6.0 | 7.0, 6.5, 7.0 | Ran out of time in section 3 | Timing |\n| Writing | 6.0 | 6.0, 6.0, 5.5 | Finished both | Level |\n| Speaking | 6.5 | No recordings | Short answers in Part 3 | Not known |\n\nThere are two kinds of problem in this table. Reading is a **performance** problem: the person can do better and did not on the day. A few weeks of timed practice may be enough. Writing is a **level** problem: the result matches the practice. It needs new skills and feedback, and another test next week would only measure the same level again.\n\nThe last line shows a third case. With no recordings, nobody can tell. The first job is to make some."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Before you pay for a second attempt",
+      "content": {
+        "items": [
+          "I have compared each skill with its own minimum, as well as the overall band.",
+          "I have written down the last day for a re-mark and the last day for a One Skill Retake.",
+          "My organisation has told me in writing whether it accepts a One Skill Retake.",
+          "I know whether each low score is a performance problem or a level problem.",
+          "I have a recent timed practice score that meets the requirement.",
+          "The new result can arrive at least a week before my deadline.",
+          "I have read my provider's rules on refunds, date changes and re-marks."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** A test was taken on 1 September. When does the 60-day period for a One Skill Retake end?\n\n- **A** 31 October\n- **B** 1 November\n- **C** 14 October\n\n**2.** Which result is the strongest reason to ask for a re-mark?\n\n- **A** Reading 6.0, when practice scores were 6.0\n- **B** Speaking 6.5, when a friend expected 7.0\n- **C** Writing 6.0, when ten marked essays were 7.0 or more\n\n**3.** Umar is short in Writing and Speaking. His centre offers One Skill Retake. What is the difficulty?\n\n- **A** He must choose Writing first\n- **B** The retake covers one skill and he needs two\n- **C** He has to wait 60 days\n\n**4.** After a One Skill Retake in Reading, what does the new form show?\n\n- **A** The new Reading score, the other three scores and a new overall band\n- **B** The new Reading score only\n- **C** The better score in each of the four skills\n\n**5.** Two weeks after a result of 6.0 in Writing, Lena books the next test for the following Saturday without studying. What will the new test most likely measure?\n\n- **A** A higher level, because she knows the room\n- **B** Her luck with the examiner\n- **C** The same level again",
+          "answer": "**1. A.** September has 29 days after the 1st, and October adds 31, which makes 60. In practice, plan for a date well before the last one. The 14th of October is about six weeks, which is the limit for a re-mark.\n\n**2. C.** The difference is large and there is evidence from several pieces of work. Reading has an answer key, so changes are rare, and a friend's expectation is not evidence.\n\n**3. B.** Only one skill can be retaken after a full test, and only once. Raising one of them still leaves the other below the line.\n\n**4. A.** The other three scores come from the full test, and the overall band is worked out again. Nothing else is chosen or replaced.\n\n**5. C.** Nothing about her writing has changed in the meantime. A new attempt is worth paying for after practice scores have moved."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** Which question should come first when a result arrives?\n\n- **A** Does it meet every condition in my requirement?\n- **B** Is it better than my friend's?\n- **C** How soon can I take the test again?\n\n**7.** Rayhon wants a re-mark and may need a retake. Her result came yesterday. What is a good order?\n\n- **A** Retake now and ask for the re-mark afterwards\n- **B** Ask for the re-mark now and prepare for the retake while waiting\n- **C** Wait six weeks and then decide about both\n\n**8.** A result is Listening 8.5, Reading 8.0, Writing 6.0 and Speaking 7.0, overall 7.5. The requirement is 7.0 overall with 6.5 in Writing. What is true?\n\n- **A** The high overall band makes up for Writing\n- **B** The requirement is met, because three skills are above 6.5\n- **C** One condition is not met\n\n**9.** Your provider's page says the re-mark fee is refunded \"if your score goes up\". Another website says \"if it changes\". Which should you follow?\n\n- **A** Your own provider's terms\n- **B** The website that is better for you\n- **C** Neither, because fees are never refunded\n\n**10.** Bahrom handwrote his Writing paper through Writing on Paper. He is half a band short of what he needs and wants to type this time. What are his options?\n\n- **A** A One Skill Retake, typed\n- **B** A new full test, typed\n- **C** A re-mark, which will be typed for him",
+          "answer": "**6. A.** If every condition is met, there is nothing to repeat. If one is not, the answer also tells you which skill to think about.\n\n**7. B.** A re-mark can take up to 21 days, and the 60 days are running. Asking early lets her hear the answer before she books the retake, and the practice is not wasted whatever it says.\n\n**8. C.** The total is 29.5 and the average 7.375, so 7.5 overall is right. Writing has its own condition, and 6.0 does not meet 6.5.\n\n**9. A.** You are making an agreement with the provider that took your booking. If the wording is unclear, ask before you apply.\n\n**10. B.** A One Skill Retake has to be in the same form as the original, so it would be handwritten. To change the form, he needs a full test."
+        }
+      }
+    }
+  ]
+}

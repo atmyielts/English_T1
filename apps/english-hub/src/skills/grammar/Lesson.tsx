@@ -96,8 +96,8 @@ export const GrammarLesson = () => {
         title={t('grammar.rule.title')}
         aside={unit ? <Link to={`/grammar/handbook#${encodeURIComponent(unit.slug)}`}>{t('handbook.openLesson')}</Link> : null}
       >
-        {unit?.explanation_text ? <p className="en-passage" style={{ fontSize: '1rem' }}>{unit.explanation_text}</p> : null}
-        {unit?.contrast_text ? <p className="en-explain">{unit.contrast_text}</p> : null}
+        {unit?.explanation_text ? <p className="en-passage" style={{ fontSize: '1rem', whiteSpace: 'pre-line' }}>{unit.explanation_text}</p> : null}
+        {unit?.contrast_text ? <p className="en-explain" style={{ whiteSpace: 'pre-line' }}>{unit.contrast_text}</p> : null}
         {examples.length ? (
           <div className="en-stack" style={{ gap: '.5rem' }}>
             <h3 style={{ margin: 0, fontSize: '.95rem' }}>{t('grammar.rule.examples')}</h3>

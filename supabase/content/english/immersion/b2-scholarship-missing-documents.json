@@ -55,11 +55,11 @@
         {
           "prompt": "Which translation would be accepted?",
           "options": [
-            "One you do carefully yourself",
-            "One certified by a notary or an official agency",
-            "Any translation signed by a teacher"
+            "One you do yourself and check with an English teacher",
+            "Any translation, if the original is uploaded with it",
+            "One certified by a notary or an official agency"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Translations must be certified by a notary or an official translation agency.\""
         }
       ],
@@ -80,21 +80,21 @@
         {
           "prompt": "What is the technical problem?",
           "options": [
-            "The system rejects the file because it is too large",
             "The professor has forgotten her password",
+            "The system rejects the file because it is too large",
             "The upload page is closed"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"The university's system keeps rejecting my upload. It says the file is too large.\""
         },
         {
           "prompt": "What does the professor ask you to do?",
           "options": [
-            "Upload the letter yourself",
-            "Ask whether she can email the letter directly",
-            "Ask for a later deadline"
+            "Send the finished letter through your own account",
+            "Ask for a later deadline",
+            "Ask whether she can email the letter directly"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Could you ask the admissions office whether I can email it to them directly instead?\""
         }
       ],
@@ -105,7 +105,7 @@
     },
     {
       "title": "Write to the admissions office",
-      "instructions": "Write to the admissions office. Say what you are doing about the translation, explain the problem with the reference letter, and ask your question about it. Show that you are aware of the deadline.",
+      "instructions": "Professor Nazarova can finish her reference by Friday, but the university’s system rejects the file because it is too large. She would like to email it. Write to the admissions office. Say what you are doing about the translation, explain the problem with the reference letter, and ask your question about it. Show that you are aware of the deadline.",
       "prompt_text": "To: Admissions Office\nSubject: Global Futures Scholarship — incomplete file",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",

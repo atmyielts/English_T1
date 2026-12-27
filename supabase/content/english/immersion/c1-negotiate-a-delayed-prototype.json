@@ -1,141 +1,259 @@
 {
   "item": {
     "slug": "c1-negotiate-a-delayed-prototype",
-    "title": "Negotiate a delayed prototype",
+    "title": "A list with names",
     "level": "C1",
     "mission_type": "workplace",
-    "context_text": "Your team builds a classroom booking tool. A supplier has missed a deadline, and a partner school expects a demonstration this week.",
-    "objective_text": "Protect the relationship by distinguishing the usable demonstration from the unverified feature.",
-    "target_grammar": "Making conditional commitments and acknowledging a setback without overpromising.",
+    "context_text": "You manage a small software project. A language school has ordered a tool in which teachers can book the small rooms where they give individual lessons. The first version was due last week. It works, and yet you haven’t handed it over, because the school’s head and its teachers want two different things from it.",
+    "objective_text": "Negotiate a change to an order between two parties who distrust each other, without hiding whose side effects you’re worried about.",
     "target_vocabulary": [
-      "prototype",
-      "integration",
-      "workaround",
-      "verification",
-      "handover"
+      "cancellation",
+      "to hold something against somebody",
+      "to have a chilling effect",
+      "aggregate figures",
+      "to sign off",
+      "loophole",
+      "safeguard"
     ],
     "success_conditions": [
-      "Protect the relationship by distinguishing the usable demonstration from the unverified feature.",
-      "Offer the demo with prepared accounts",
-      "Identify live sign-in as outstanding",
-      "Tie the trial to verification",
-      "Acknowledge their need",
-      "Keep verification before live use",
-      "Offer a safe interim activity"
-    ]
+      "Work out what the head wants to know and what she has actually asked for",
+      "See why the teachers’ fear isn’t foolish",
+      "Offer the head something that serves her purpose",
+      "Answer the teachers’ hardest question"
+    ],
+    "cultural_note": "When a client asks for a feature, it helps to ask which decision the feature is for. People order solutions. If you find out what they want to decide, you can often offer them something smaller that does the job better."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "PROJECT UPDATE\nThe Friday demo can show booking and cancellation using prepared, fictional accounts. The supplier has not provided the live authentication connector. Production sign-in cannot be tested until the connector arrives. It is expected Tuesday, and the technical lead needs two working days after receipt for verification. The partner wants to decide whether to schedule a staff trial.",
-      "target_skill_key": "reading.detail",
-      "estimated_minutes": 3,
+      "title": "Read the file",
+      "instructions": "You have a meeting with Ms Marsh in an hour. Work out what she needs the figures for, what the report would do to the people who use the tool, and what each solution would cost in time.",
+      "estimated_minutes": 7,
+      "prompt_text": "HELEN MARSH, HEAD OF THE SCHOOL\nI turned away two private pupils in March because every small room was booked. Then I walked down the corridor, and on one afternoon twelve booked rooms were standing empty. Nobody had cancelled. So I need a monthly report that shows me, teacher by teacher, how many bookings were cancelled or not used. I’m not planning to punish anyone. I just want people to know that somebody is looking.\n\nDANIEL OSEI, FOR THE TEACHERS\n“Somebody is looking” is exactly what worries us. I have a pupil who can’t bear a classroom. Some days he gets as far as the front door and turns round. I’ve had nineteen cancellations because of him, and every one of those lessons mattered. In a table I’d simply be the man with nineteen. If the report comes, people won’t cancel less. They’ll stop using the tool and go back to the paper list on the door, and then nobody will know anything.\n\nYOUR DEVELOPER\nA few facts. Cancelling a room takes six steps at the moment. I’ve timed it, and it’s quicker to walk away. A button on the phone, “I don’t need the room”, would be easy.\nThree options: (a) We deliver it as it is, with the report by name. Tomorrow. (b) We take the report out. One day. (c) We count by room and week, without names, and add the button. Three weeks, so 22 September.\n\nYOUR BOSS\nMs Marsh signs, and Ms Marsh pays. But the teachers are the ones who’ll be using it. If they hate it, we’ll have a paid bill and a bad reputation. I don’t mind a delay if you can explain what the school gets for it.",
       "questions": [
         {
-          "prompt": "Which promise is supported by the project update?",
+          "prompt": "What does Ms Marsh actually need in order to solve her problem?",
           "options": [
-            "The team can demonstrate booking with fictional accounts on Friday.",
-            "The school can use live sign-in during Friday's demo.",
-            "The trial can definitely start on Wednesday."
+            "Evidence of which teachers are least reliable",
+            "Rooms that become free again when they aren’t needed",
+            "Larger rooms for the private pupils she turned away"
           ],
-          "answer_index": 0,
-          "explanation": "The prepared demo remains possible. The connector is still outstanding and verification must follow its arrival."
+          "answer_index": 1,
+          "explanation": "She lost pupils because booked rooms stood empty. The names are only the means that she has thought of."
         },
         {
-          "prompt": "Why should Thursday be described as provisional?",
+          "prompt": "What does Daniel’s pupil show about the report?",
           "options": [
-            "The demo must be repeated every Thursday.",
-            "Verification has no planned duration.",
-            "Verification starts after receipt, which is expected but not guaranteed on Tuesday."
+            "A high figure can be a sign of good work",
+            "Some pupils would prefer a paper list",
+            "Teachers with difficult pupils should book less"
+          ],
+          "answer_index": 0,
+          "explanation": "His nineteen cancellations belong to lessons that mattered. The bare number would make him look careless."
+        },
+        {
+          "prompt": "Which detail suggests that the tool itself is part of the problem?",
+          "options": [
+            "The report by name could be delivered tomorrow",
+            "The teachers used to have a list on the door",
+            "It’s easier to leave a room empty than to cancel it"
           ],
           "answer_index": 2,
-          "explanation": "Both the expected delivery and successful verification affect the live start date."
+          "explanation": "Cancelling takes six steps, and “it’s quicker to walk away”."
+        },
+        {
+          "prompt": "Why would option (b) leave Ms Marsh dissatisfied?",
+          "options": [
+            "She’d know no more about empty rooms than before",
+            "The delay would be longer than she can accept",
+            "The teachers would still refuse to use the tool"
+          ],
+          "answer_index": 0,
+          "explanation": "Without any report, and without the new button, nothing would change for her."
+        },
+        {
+          "prompt": "How does Daniel’s prediction weaken Ms Marsh’s argument?",
+          "options": [
+            "If people feel watched, they’ll cancel far more often",
+            "If people feel watched, her figures will become worthless",
+            "If people feel watched, she’ll have to punish somebody"
+          ],
+          "answer_index": 1,
+          "explanation": "They would go back to the paper list, “and then nobody will know anything”."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a transparent project update",
-      "instructions": "Offer Friday's demo, name the outstanding dependency, and give a conditional plan for the trial.",
-      "prompt_text": "Partner: Can staff try the tool after Friday's demonstration?",
-      "target_skill_key": "writing.task_completion",
-      "estimated_minutes": 6,
-      "goal": "Set expectations and offer a concrete next step.",
+      "title": "Write to Ms Marsh",
+      "instructions": "Persuade her to accept option (c). Start from her problem and not from the teachers’ complaint. Say what she’ll get instead of the names, when, and why the delay is worth it. Be open about the one thing that the new version won’t tell her.",
+      "prompt_text": "Ms Marsh: I expected the tool last week. The report was the reason I ordered it, so I hope you’re not going to tell me that it’s been dropped.",
+      "estimated_minutes": 10,
+      "min_words": 90,
+      "goal": "Ms Marsh sees that her own aim is better served by the new version, and she knows its limits and its date.",
+      "model_answer": "Dear Ms Marsh, it hasn’t been dropped, but I’d like to change it. You lost two pupils because booked rooms were empty. At the moment it takes six steps to cancel a room, so people simply walk away. We’d add a button that gives the room back in a second, and you’d see at once that it’s free. You’d also get a weekly report that shows, room by room, how often a booking wasn’t used. It won’t tell you who it was. I’m convinced that this is an advantage: if teachers feel watched, they’ll go back to paper, and your figures will be worth nothing. We need until 22 September for this. Could we talk about it this afternoon?",
       "points": [
         {
-          "label": "Offer the demo with prepared accounts",
+          "label": "Start from her problem",
           "any": [
-            "fictional",
-            "demo accounts",
-            "test accounts",
-            "prepared accounts"
+            "empty",
+            "lost two",
+            "two pupils",
+            "private pupils",
+            "turned away",
+            "turn away",
+            "free rooms",
+            "booked rooms",
+            "twelve",
+            "not used",
+            "unused",
+            "standing"
           ]
         },
         {
-          "label": "Identify live sign-in as outstanding",
+          "label": "Say what she will get instead",
           "any": [
-            "connector",
-            "authentication",
-            "live sign-in",
-            "live sign in"
+            "button",
+            "by room",
+            "per room",
+            "each room",
+            "room by room",
+            "every room",
+            "weekly",
+            "per week",
+            "one tap",
+            "one click",
+            "easier to cancel",
+            "six steps",
+            "give the room back",
+            "give back"
           ]
         },
         {
-          "label": "Tie the trial to verification",
+          "label": "Say when",
           "any": [
-            "verify",
-            "verified",
-            "verification",
-            "once tested",
-            "after testing"
+            "22",
+            "september",
+            "three weeks",
+            "3 weeks",
+            "three more weeks",
+            "21 days"
+          ]
+        },
+        {
+          "label": "Be open about what it won’t show",
+          "any": [
+            "names",
+            "won’t tell",
+            "will not tell",
+            "won’t show",
+            "will not show",
+            "not show you",
+            "doesn’t show",
+            "who",
+            "which teacher",
+            "individual*",
+            "anonym*",
+            "by name",
+            "who’s",
+            "does not show"
           ]
         }
-      ],
-      "model_answer": "We can still demonstrate booking and cancellation on Friday using test accounts. Staff sign-in depends on the supplier's connector, which is expected Tuesday. If it arrives on schedule and passes two days of verification, I'll confirm a trial date on Thursday.",
-      "min_words": 38
+      ]
     },
     {
       "kind": "speak",
-      "title": "Respond to an earlier trial request",
-      "instructions": "Acknowledge the partner's need, keep the safety condition, and suggest a useful interim activity.",
-      "prompt_text": "Partner: Can we let two real employees sign in on Wednesday just to see what happens?",
-      "target_skill_key": "speaking.task_completion",
-      "estimated_minutes": 4,
-      "goal": "Explain the verification condition and propose a test-account walkthrough.",
+      "title": "Answer Daniel Osei",
+      "instructions": "Ms Marsh has agreed to the version without names. Daniel is relieved, but he has been a teachers’ representative for a long time, and he asks the obvious question. Don’t just reassure him. Tell him what would really stop it, what you can’t guarantee, and what he should do now.",
+      "prompt_text": "Daniel: Good news, thank you. But she could change her mind. What stops her asking you for the names in October?",
+      "estimated_minutes": 3,
+      "min_words": 55,
+      "goal": "Daniel knows which safeguard he has, and where its limits are.",
+      "model_answer": "It’s a fair question, and a promise from me wouldn’t be enough. What helps is that the names won’t be in the report at all: once a booking is over, the tool keeps only the room and the time. So in October there’d be nothing to hand over for the past. What I can’t rule out is that she orders a change later. That’s why you should ask her now to put it in writing that the teachers will be consulted first. I’ll send you both the description of what we store.",
       "points": [
         {
-          "label": "Acknowledge their need",
+          "label": "Name a real safeguard",
           "any": [
-            "understand",
-            "appreciate",
-            "see why",
-            "makes sense"
+            "not store*",
+            "stores",
+            "stored",
+            "store",
+            "delet*",
+            "not be saved",
+            "not saved",
+            "don’t save",
+            "doesn’t save",
+            "keep only",
+            "keeps only",
+            "don’t keep",
+            "no names",
+            "not be in",
+            "in writing",
+            "written",
+            "contract",
+            "agreement",
+            "sign*",
+            "nothing to hand over",
+            "no data",
+            "do not save",
+            "does not save",
+            "do not keep"
           ]
         },
         {
-          "label": "Keep verification before live use",
+          "label": "Say what you can’t guarantee",
           "any": [
-            "verification",
-            "verify",
-            "tested",
-            "passes testing"
+            "can’t guarantee",
+            "cannot guarantee",
+            "can’t promise",
+            "cannot promise",
+            "can’t rule out",
+            "cannot rule out",
+            "can’t stop",
+            "cannot stop",
+            "she could still",
+            "she could order",
+            "might",
+            "no guarantee",
+            "honest*",
+            "she’s the client",
+            "she is the client",
+            "not in my power",
+            "can’t exclude",
+            "in theory",
+            "can not guarantee",
+            "can not promise",
+            "can not rule out",
+            "can not stop",
+            "cannot exclude",
+            "can not exclude"
           ]
         },
         {
-          "label": "Offer a safe interim activity",
+          "label": "Say what he should do now",
           "any": [
-            "test accounts",
-            "fictional",
-            "walkthrough",
-            "recorded demo",
-            "sandbox"
+            "you should",
+            "ask her",
+            "ask for",
+            "talk to her",
+            "speak to her",
+            "suggest",
+            "insist",
+            "i’d advise",
+            "why don’t you",
+            "get it",
+            "meeting",
+            "before",
+            "send you",
+            "together",
+            "consult*",
+            "now",
+            "if i were you",
+            "i would advise",
+            "why do not you"
           ]
         }
-      ],
-      "model_answer": "I understand you'd like staff input early. Let's run a walkthrough with test accounts on Wednesday. We can use real accounts once verification confirms that sign-in and cancellation both work as intended.",
-      "min_words": 30
+      ]
     }
   ]
 }

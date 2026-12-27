@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "c1-the-interpreters-pause",
+    "title": "The Interpreter’s Pause",
+    "level": "C1",
+    "summary": "Halfway through a difficult negotiation, an interpreter hears a sentence she would prefer not to have heard.",
+    "content_markdown": "By four in the afternoon they had agreed about the pumps, the pipes and the guarantee, and there remained only the price, which everyone had been stepping around since lunch like a dog asleep in a corridor.\n\nNilufar sat at the corner of the table, a little behind both parties, as she had been taught. She had a glass of water she had not touched and a notebook in which she wrote no words, only arrows, numbers and small signs of her own. After fifteen years she could speak for five minutes from half a page of them. Ask her in the evening what had been discussed and she would have to think. It went through her, she used to tell her daughter, like a train through a station where it doesn’t stop.\n\nMr Halloran’s company made the pumps. He was a large, tired man who had flown in that morning and who said “with the greatest respect” before every sentence that contained none. Across from him sat the two brothers who owned the greenhouse business, Botir, who did the talking, and Sanjar, who did not. Each time a figure was mentioned Botir would turn his pen over once, end to end, and explain why it was impossible.\n\n“Tell them,” said Mr Halloran, “that at this price I’m making them a gift.”\n\nShe told them. Botir turned his pen. He said that his grandfather had taught him to be careful of gifts from people who counted them, and Nilufar put this into English, and Mr Halloran smiled without pleasure.\n\nThen he leaned towards the young engineer beside him and said, not in a whisper, merely in a lower voice, “These people would haggle over their own mother’s funeral.”\n\nThere was a silence of about the length it takes to swallow. It was an ordinary silence; interpreters make them all day, and nobody minds. The engineer studied the table. Botir was looking at Nilufar with polite attention, his eyebrows a little raised, waiting for his half of the conversation.\n\nThere was a rule for this. There were, in fact, two. The first said that you interpret everything that is said in the room, because it is not for you to decide what people are allowed to know. She had repeated it to students. The second was not in any handbook. An older colleague had given it to her at a railway buffet years ago: *you are not a window, my dear, you are a door, and a door may be slow.* At the time she had thought it charming and rather dangerous.\n\nShe turned, not to Botir, but to Mr Halloran.\n\n“I’m sorry,” she said in English, in exactly the voice she had been using all day. “Was that for me to interpret?”\n\nIt took him a moment. She watched the question go in and saw it arrive. The colour rose from his collar. He looked at the brothers, and then, for what she thought was the first time, he looked at her, at the glass of water and the page of arrows.\n\n“No,” he said. “No. Thank you. Would you tell them I’d like five minutes to go through my figures again?”\n\nShe told them. Botir inclined his head. Chairs moved, and Mr Halloran went out to the corridor with his engineer, who shut the door behind them with great care.\n\nFor a while there was only the noise of the street. Nilufar drank some of the water. It was Sanjar who spoke, the silent one, in Uzbek, looking out of the window at a man who was failing to park a van.\n\n“I worked for three years in Leeds,” he said. “In a warehouse. My English was never as good as yours.”\n\nShe put the glass down. Botir, she saw, had stopped turning his pen.\n\n“He will come back with a better price,” Sanjar said. “Ten per cent, I think. I would have asked for five.” He considered the van a little longer. “Our mother is very well, by the way. She’ll like that one.”\n\nMr Halloran offered twelve. Nilufar interpreted the figure, and Botir, turning his pen end to end, explained in a voice of real regret why it was impossible.",
+    "category": "Fiction",
+    "theme": "what an interpreter owes to both sides",
+    "tone": "peach",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short story",
+      "word_count": 703
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What do we learn about the way Nilufar works?",
+        "options": [
+          "She writes down the most important sentences in full.",
+          "She remembers the details of a meeting for a long time.",
+          "She uses private signs that help her to repeat long speeches.",
+          "She prefers to sit where both parties can see her notes."
+        ],
+        "answer_index": 2,
+        "explanation": "Her notes are “only arrows, numbers and small signs of her own”, from which she can speak for five minutes."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the phrase “before every sentence that contained none” tell us about Mr Halloran?",
+        "options": [
+          "His polite expression did not match what he was saying.",
+          "He was too tired to finish most of what he began to say.",
+          "He used the same few words whenever he mentioned a price.",
+          "He was careful not to offend the people he was dealing with."
+        ],
+        "answer_index": 0,
+        "explanation": "He says “with the greatest respect” before sentences in which there is no respect."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Nilufar ask Mr Halloran whether she should interpret his remark?",
+        "options": [
+          "She has not heard clearly enough to be sure of the exact words.",
+          "She wants the two brothers to realise that they have been insulted.",
+          "She hopes that the young engineer will apologise on his behalf.",
+          "She makes him face what he has said without breaking the talks."
+        ],
+        "answer_index": 3,
+        "explanation": "Her question is neutral in tone, but he blushes and withdraws the remark. The meeting can continue."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What is the point of the older colleague’s saying about a door?",
+        "options": [
+          "An interpreter should refuse work that may cause her trouble.",
+          "An interpreter may use her own judgement about how words pass through her.",
+          "An interpreter should make sure that nobody notices her in the room.",
+          "An interpreter must let through everything as fast as it is spoken."
+        ],
+        "answer_index": 1,
+        "explanation": "A window lets everything through at once, but “a door may be slow”. The interpreter has a part in what happens."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does Sanjar’s remark about Leeds reveal?",
+        "options": [
+          "He would like to work with Mr Halloran’s company in England.",
+          "He thinks that Nilufar has made a mistake in her translation.",
+          "He is sorry that he never learned to speak English properly.",
+          "He had understood the insult and Nilufar’s handling of it."
+        ],
+        "answer_index": 3,
+        "explanation": "He understands English, so he heard both the remark and her question. His joke about their mother confirms it."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the last paragraph suggest?",
+        "options": [
+          "The brothers mean to use their advantage to get an even better price.",
+          "Botir has not understood what his brother said while they were waiting.",
+          "Mr Halloran’s offer is lower than the one Sanjar had been expecting.",
+          "The brothers have decided that they no longer want to buy the pumps."
+        ],
+        "answer_index": 0,
+        "explanation": "Twelve per cent is better than Sanjar expected, yet Botir goes through his usual performance and calls it impossible."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "Nilufar follows the first rule exactly as she had taught it to her students.",
+        "answer": "false",
+        "explanation": "The first rule is to interpret everything said in the room. She does not interpret the insult for the brothers."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Mr Halloran had sold pumps to the two brothers before.",
+        "answer": "not_given",
+        "explanation": "He has flown in that morning to negotiate, but the story does not say whether they had dealt with each other earlier."
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Sanjar spoke more than Botir during the first part of the negotiation.",
+        "answer": "false",
+        "explanation": "Botir “did the talking” and Sanjar “did not”."
+      }
+    ]
+  },
+  "children": []
+}

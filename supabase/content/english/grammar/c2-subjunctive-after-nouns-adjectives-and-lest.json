@@ -1,0 +1,186 @@
+{
+  "item": {
+    "title": "The requirement that he be present, lest, and factual insist",
+    "explanation_text": "The base-form subjunctive is best known after verbs such as recommend. The same form follows nouns and adjectives with a similar meaning: “the requirement that every applicant submit two references”, “his insistence that the door stay open”, “It is imperative that she be told.” What matters is the meaning of requiring or urging, and not the word class.\n\nThe form never changes. There is no -s, no past version and no do in the negative: “They asked that he not be named.” The passive is be + past participle: “It is vital that the samples be kept cold.” After a main verb in the past, the subjunctive stays the same: “The rule required that each boat carry a bell.”\n\nSome verbs have two meanings, and the grammar separates them. Insist and suggest take ordinary tenses when they report a fact or an opinion: “He insisted that he was innocent”; “The footprints suggest that she left by the window.” They take the subjunctive when they demand or propose: “He insisted that she leave.”\n\nLest, meaning “so that … not” or “for fear that”, is formal and takes the base form or should: “He spoke quietly lest he wake the child.” The clause is already negative in sense, so do not add not. British writers often choose should, or an ordinary tense in less formal texts, where American writers keep the subjunctive.",
+    "contrast_text": "“The manager insisted that the door was locked” reports what the manager believed to be true. “The manager insisted that the door be locked” reports an order. In the first, the door is already locked; in the second, somebody has to lock it.",
+    "common_error_pattern": "Russian чтобы is followed by a past form, and Uzbek uses an ending such as -ishi kerak, so learners write “the demand that he left” or “it is essential that he must be told”. Must repeats the meaning of essential. With lest, watch for a second negative: “lest he does not wake her” reverses the sense.",
+    "tags": [
+      "c2",
+      "subjunctive",
+      "mandative-clauses",
+      "lest"
+    ],
+    "examples": [
+      {
+        "bad": "The demand that he resigned was ignored.",
+        "good": "The demand that he resign was ignored."
+      },
+      {
+        "bad": "It is crucial that the patient does not be left alone.",
+        "good": "It is crucial that the patient not be left alone."
+      },
+      {
+        "bad": "She hid the letter lest he did not find it.",
+        "good": "She hid the letter lest he find it."
+      },
+      {
+        "bad": "The marks on the snow suggest that a hare cross here at night.",
+        "good": "The marks on the snow suggest that a hare crosses here at night."
+      }
+    ],
+    "slug": "c2-subjunctive-after-nouns-adjectives-and-lest",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 420,
+    "focus_area": "mandative-subjunctive-extended"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Two references",
+      "instructions": "Complete the sentence with the subjunctive form of the verb in brackets.",
+      "prompt_text": "The academy has dropped its requirement that every candidate ___ a photograph with the application. (enclose)",
+      "accepted_answers": [
+        "enclose"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the operation of a crane",
+      "instructions": "Complete the sentence with the passive subjunctive of the verb in brackets. Write two words.",
+      "prompt_text": "It is imperative that the ground ___ before the crane is moved into position. (test)",
+      "accepted_answers": [
+        "be tested"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An order or a belief?",
+      "instructions": "Choose “be” or “was”. The witness was stating what he believed to be true.",
+      "prompt_text": "The witness insisted that the gate ___ open when he walked past it at ten.",
+      "accepted_answers": [
+        "was"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An order or a belief? (2)",
+      "instructions": "Choose “be” or “was”. The conductor was giving an instruction.",
+      "prompt_text": "The conductor insisted that the hall ___ silent before the first note.",
+      "accepted_answers": [
+        "be"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Fear of waking someone",
+      "instructions": "Write one formal word beginning with “l” that means “for fear that”.",
+      "prompt_text": "He carried his shoes up the stairs ___ he wake the lodgers.",
+      "accepted_answers": [
+        "lest"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A repeated obligation",
+      "instructions": "One word repeats the meaning of “essential” and breaks the pattern. Remove it.",
+      "prompt_text": "It is essential that each diver must check a partner’s equipment.",
+      "accepted_answers": [
+        "It is essential that each diver check a partner’s equipment.",
+        "It’s essential that each diver check a partner’s equipment."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "One negative too many",
+      "instructions": "The writer wanted to avoid offending the host. Correct the clause after “lest” so that it says this, using “offend”.",
+      "prompt_text": "She praised the soup lest she did not offend the host.",
+      "accepted_answers": [
+        "She praised the soup lest she offend the host.",
+        "She praised the soup lest she should offend the host."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A request about a name",
+      "instructions": "Rewrite the sentence with a subjunctive clause. Begin with “The donor’s request that” and end with “was respected”. Use “she” and a passive verb.",
+      "prompt_text": "The donor asked not to be named. This request was respected.",
+      "accepted_answers": [
+        "The donor’s request that she not be named was respected."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From fact to order",
+      "instructions": "Rewrite the sentence so that it reports a demand and no longer a belief. Change one verb form.",
+      "prompt_text": "The curator insisted that the lights were dimmed.",
+      "accepted_answers": [
+        "The curator insisted that the lights be dimmed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Fear of losing the way",
+      "instructions": "Rewrite the sentence with “lest” in place of “because they were afraid that” and use “they” + a base form.",
+      "prompt_text": "The hikers marked the trees because they were afraid that they would lose the path.",
+      "accepted_answers": [
+        "The hikers marked the trees lest they lose the path.",
+        "The hikers marked the trees lest they should lose the path."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A strict recommendation",
+      "instructions": "Make one sentence from all the tiles. Begin with “The recommendation”.",
+      "prompt_text": "rejected / be / The recommendation that / was / the mill / demolished",
+      "accepted_answers": [
+        "The recommendation that the mill be demolished was rejected."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The rules of an archive",
+      "instructions": "Rewrite the whole passage in the style of formal regulations. Put each verb in brackets into the subjunctive, active or passive, and change nothing else.",
+      "prompt_text": "It is vital that no manuscript (leave) the reading room. The archive also asks that pens (not use) and that every visitor (wear) gloves.",
+      "accepted_answers": [
+        "It is vital that no manuscript leave the reading room. The archive also asks that pens not be used and that every visitor wear gloves."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Minutes of a tense meeting",
+      "instructions": "Two verb forms after “that” are wrong: one clause reports a demand, and one reports an opinion about a fact. Rewrite the whole passage, correcting only those two verbs.",
+      "prompt_text": "The treasurer demanded that the invoice was withdrawn at once. The supplier insisted that the price be correct when the order was signed. The chair proposed that both sides meet again on Friday.",
+      "accepted_answers": [
+        "The treasurer demanded that the invoice be withdrawn at once. The supplier insisted that the price was correct when the order was signed. The chair proposed that both sides meet again on Friday.",
+        "The treasurer demanded that the invoice be withdrawn at once. The supplier insisted that the price had been correct when the order was signed. The chair proposed that both sides meet again on Friday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.mandative-subjunctive-extended"
+    }
+  ]
+}

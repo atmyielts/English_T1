@@ -23,7 +23,7 @@
         "options": [
           "Separating evidence about the order of events from evidence about their dates",
           "Showing that dated invoices tell researchers less than undated photographs",
-          "Using the age of a green patch to establish when a channel was lined",
+          "Using the age of a green patch to establish the year when a channel was first lined",
           "Finding out why repairs attract different kinds of moss"
         ],
         "answer_index": 0,
@@ -35,10 +35,10 @@
         "skill": "reading.detail",
         "prompt": "What exactly does the undated photograph establish?",
         "options": [
-          "The green patch was absent before the lining was installed.",
-          "The new lining and the green patch were visible together when the picture was taken.",
-          "The lining was installed in 1982.",
-          "The repair crew photographed the channel every year."
+          "The green patch was absent until the lining had been installed.",
+          "The lining and the patch were both visible when it was taken.",
+          "The lining was put in at some point in the course of 1982.",
+          "The repair crew took a picture of the channel every year."
         ],
         "answer_index": 1,
         "explanation": "The photograph shows both features at a moment whose precise date is unknown. It does not show when the green growth began."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why would a dated paint invoice leave part of the history unresolved?",
         "options": [
-          "It could date a painting job without showing how long growth took to cover the painted edge.",
-          "It could identify the photographer but not the people who did the repair.",
-          "An invoice cannot help place an event even when it names the particular work.",
-          "The painted strip was first visible only after the moss had grown over it."
+          "It would not show how long the growth had taken to spread over the painted edge.",
+          "It would name the photographer but not the people who did the repair.",
+          "It would be less reliable than the order of the layers on the wall.",
+          "It would describe work done on the lining instead of the side wall."
         ],
         "answer_index": 0,
         "explanation": "The last paragraph distinguishes placing the painting work from establishing the length of time before later growth."
@@ -64,9 +64,9 @@
         "prompt": "What does “frame the search” mean here?",
         "options": [
           "Know more precisely what evidence to look for",
-          "Choose a frame for the enlarged photograph",
-          "Separate all the paint from the wall",
-          "Put the records in order of their age"
+          "Choose a suitable frame for the enlarged photograph",
+          "Take the paint off the rest of the wall",
+          "Put the old records in the order of their age"
         ],
         "answer_index": 0,
         "explanation": "The layer sequence helps Samir decide which maintenance record to seek, although it does not itself identify the crew or a year."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "Samir found a dated invoice for the paint during the project.",
+        "prompt": "The strip of paint on the side wall was added after 1983.",
         "answer": "not_given",
-        "explanation": "The invoice is posed as a possible additional source in a question. No discovery of such an invoice is reported."
+        "explanation": "The layers show that some moss came before the paint and some after it, but no date is given for the paint."
       },
       {
         "id": "q6",

@@ -1,0 +1,197 @@
+{
+  "item": {
+    "slug": "a2-past-continuous-first-steps",
+    "title": "What were you doing at nine? The past continuous",
+    "level": "A2",
+    "focus_area": "past-continuous",
+    "explanation_text": "Use the past continuous for an action that was already in progress at a moment in the past. It started before that moment and finished after it: “At nine o'clock I was having breakfast.”\n\nMake it with was or were and a verb with -ing: I was working, you were working, she was working, they were working. Watch the spelling of lie: lying. Negatives: “I wasn't sleeping.” “They weren't listening.” Questions: “What were you doing?” “Was it raining?”\n\nIt is useful when you answer the question “What were you doing at that time?” and when you describe a scene: “The sun was shining and children were playing.”\n\nDo not use it for a finished action with a result or a number: “I read two books last week”, not “I was reading two books last week.” And do not use it with verbs such as know, want, like and need: “I knew the answer.”\n\nRussian я читал can mean both I read and I was reading. That is why Russian speakers often use only the past simple. Uzbek speakers have a close match: o‘qiyotgan edim means I was reading.",
+    "contrast_text": "“At eight I was cooking” means the cooking was in progress at eight. “At eight I cooked dinner” means I started and did it then.",
+    "common_error_pattern": "Leaving out was or were (“At nine I sleeping”), or using was with they and we (“they was waiting”). Russian has no extra verb here (в девять я спал), so learners forget it. You need both parts: was or were, and -ing.",
+    "tags": [
+      "A2",
+      "past continuous",
+      "was and were",
+      "-ing form"
+    ],
+    "examples": [
+      {
+        "bad": "At seven I having dinner.",
+        "good": "At seven I was having dinner."
+      },
+      {
+        "bad": "They was waiting outside at noon.",
+        "good": "They were waiting outside at noon."
+      },
+      {
+        "bad": "What you were doing at ten?",
+        "good": "What were you doing at ten?"
+      },
+      {
+        "bad": "I was knowing his name yesterday.",
+        "good": "I knew his name yesterday."
+      }
+    ],
+    "status": "published",
+    "sort_order": 440
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The same time yesterday",
+      "instructions": "Choose the right word.",
+      "prompt_text": "What ___ you doing at this time yesterday? (was / were)",
+      "accepted_answers": [
+        "were"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The answer is gone",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I ___ the answer yesterday, but today I can't remember it. (was knowing / knew)",
+      "accepted_answers": [
+        "knew"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new car",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Last year Jasur ___ a car. It's red and very old. (was buying / bought)",
+      "accepted_answers": [
+        "bought"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Reading in bed",
+      "instructions": "Write the past continuous form of the verb in brackets.",
+      "prompt_text": "At ten o'clock last night I ___ a book in bed. (read)",
+      "accepted_answers": [
+        "was reading"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No answer",
+      "instructions": "Write the past continuous form of the verb in brackets.",
+      "prompt_text": "A: Why didn't you answer at six? B: Sorry, we ___ dinner. (have)",
+      "accepted_answers": [
+        "were having"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Not at home",
+      "instructions": "Write the past continuous form of the words in brackets.",
+      "prompt_text": "At 8 p.m. Lena ___ TV. She was at the gym. (not / watch)",
+      "accepted_answers": [
+        "wasn't watching",
+        "was not watching"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Saturday morning",
+      "instructions": "Complete the short answer.",
+      "prompt_text": "A: Were they working on Saturday morning? B: No, they ___.",
+      "accepted_answers": [
+        "weren't",
+        "were not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Noisy neighbours",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "At midnight my neighbours was singing.",
+      "accepted_answers": [
+        "At midnight my neighbours were singing.",
+        "At midnight my neighbour was singing."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Half past seven",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "What you were doing at half past seven?",
+      "accepted_answers": [
+        "What were you doing at half past seven?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A holiday memory",
+      "instructions": "Correct the past continuous form. Write the whole sentence.",
+      "prompt_text": "This time last week we were lie on the beach.",
+      "accepted_answers": [
+        "This time last week we were lying on the beach."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "On the platform",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "on the platform / standing / I / at seven / was",
+      "accepted_answers": [
+        "I was standing on the platform at seven.",
+        "At seven I was standing on the platform."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the airport",
+      "instructions": "Change this sentence into a yes-or-no question.",
+      "prompt_text": "They were waiting at the airport at six.",
+      "accepted_answers": [
+        "Were they waiting at the airport at six?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Painting day",
+      "instructions": "Look at Farida's plan for yesterday. What was in progress at three? Start with “At three o'clock yesterday Farida”.",
+      "prompt_text": "2:00–4:00: paint the kitchen",
+      "accepted_answers": [
+        "At three o'clock yesterday Farida was painting the kitchen."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Asking a friend",
+      "instructions": "Your friend didn't answer your call at eight last night. Ask about his or her activity at that time. Use the words in brackets.",
+      "prompt_text": "(what / you / do / at eight last night)",
+      "accepted_answers": [
+        "What were you doing at eight last night?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-continuous"
+    }
+  ]
+}

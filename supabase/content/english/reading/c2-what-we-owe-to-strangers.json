@@ -9,17 +9,21 @@
     "theme": "hospitality",
     "tone": "peach",
     "is_hot": false,
-    "metadata": { "genre": "essay", "writing_tone": "reflective", "word_count": 696 },
+    "metadata": {
+      "genre": "essay",
+      "writing_tone": "reflective",
+      "word_count": 696
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "What is the central question the essay explores?",
         "options": [
-          "Whether traditional dishes should be served to tourists",
-          "Whether the moral idea behind hospitality to strangers can still guide us in modern life",
-          "Whether booking platforms are cheaper than staying with families",
-          "Whether Central Asian traditions are better than all others"
+          "Whether hospitality has survived better in Central Asia than in other parts of the world",
+          "Whether the moral idea behind welcoming strangers can still guide us in modern life",
+          "Whether booking platforms offer travellers a better welcome than families once did",
+          "Whether people in large cities have become less kind than their ancestors used to be"
         ],
         "answer_index": 1,
         "explanation": "The writer says hospitality \"encode[s] a serious moral idea\" and asks whether \"our sense of obligation can stretch beyond the circle of those we have chosen\" in modern cities."
@@ -29,10 +33,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer call the idea of hospitality \"radical\"?",
         "options": [
-          "Because it was invented recently",
-          "Because it requires very expensive meals",
-          "Because it treats the lack of any existing relationship as a reason to care for someone",
-          "Because it is opposed by most governments"
+          "Because it began among travellers who had rejected the customs of settled people",
+          "Because it asks hosts to spend more on a guest than they would on themselves",
+          "Because it treats the lack of any earlier bond as a reason to care for someone",
+          "Because it puts the needs of guests above those of a host’s family and friends"
         ],
         "answer_index": 2,
         "explanation": "\"It insists that the very absence of a prior bond is itself a reason for care.\""
@@ -42,10 +46,10 @@
         "skill": "reading.detail",
         "prompt": "What practical reason for hospitality does the writer mention?",
         "options": [
-          "Hosts were paid by the government.",
-          "On long journeys, a traveller refused shelter might not survive, and any host might later be a traveller.",
-          "Guests usually brought valuable gifts.",
-          "It helped families find marriage partners."
+          "Hosts could expect a guest to repay them with news, goods or valuable gifts.",
+          "A traveller’s life might depend on it, and any host might one day have to travel too.",
+          "Families who welcomed many guests were respected and protected by neighbours.",
+          "Travellers who had been refused shelter might return and cause trouble later."
         ],
         "answer_index": 1,
         "explanation": "\"A traveller refused shelter might not survive the night, and a host who turned someone away might one day find himself the traveller.\""
@@ -55,10 +59,10 @@
         "skill": "reading.vocabulary",
         "prompt": "In the section on convenience, \"frictionless\" encounters are ones that are:",
         "options": [
-          "Smooth, quick and free of personal involvement or difficulty",
-          "Warm and emotionally rich",
-          "Dangerous and unpredictable",
-          "Long and formal"
+          "Smooth, quick and free of personal involvement",
+          "Warm at first but soon forgotten by both sides",
+          "Unpredictable and therefore tiring for everyone",
+          "Polite in form but secretly full of irritation"
         ],
         "answer_index": 0,
         "explanation": "The writer describes systems that keep encounters \"brief and frictionless\", such as rating drivers \"without once meeting the other person's eyes\"."
@@ -68,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer include the section \"A demanding inheritance\"?",
         "options": [
-          "To argue that hospitality should be abandoned",
-          "To claim that the past was perfect",
-          "To show that only women should host guests",
-          "To acknowledge the limits and costs of traditional hospitality while still defending its core challenge"
+          "To argue that traditional hospitality depended on conditions that can never return",
+          "To suggest that hosts in the past were less generous than we like to imagine",
+          "To show that a modern city could work only if every household opened its doors",
+          "To admit the limits and costs of the tradition while still defending its challenge"
         ],
         "answer_index": 3,
         "explanation": "The writer admits its burdens \"fell most heavily on the women\" and that \"some boundaries are necessary\", then says \"the old saying contains a challenge that has not expired\"."

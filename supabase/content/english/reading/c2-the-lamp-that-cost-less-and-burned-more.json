@@ -1,0 +1,155 @@
+{
+  "item": {
+    "slug": "c2-the-lamp-that-cost-less-and-burned-more",
+    "title": "The Lamp That Cost Less and Burned More",
+    "level": "C2",
+    "summary": "If better machines save fuel, why do we burn so much? A Victorian argument is tested and partly returned.",
+    "content_markdown": "My grandmother owned one good lamp, and it travelled. It stood on the table while the family ate, moved to the sink for the washing-up, and went upstairs in the hand of whoever was last. My own kitchen has eleven lights let into the ceiling, and each of them turns electricity into light far more efficiently than anything she ever owned. It had not struck me until I counted them that these two facts might be connected.\n\nThe connection was made in 1865 by the English economist William Stanley Jevons. Britain ran on coal, sensible people were worrying about how long it would last, and the usual comfort was that steam engines were getting better: each new design did the same work on less fuel. Jevons replied that this was to get the matter upside down. A better engine made steam power cheaper, and cheap power was taken up by mines and mills that had never been able to afford it. The saving on each job was real. It was swallowed by the number of new jobs. Economy, he argued, was the very thing that had driven consumption up.\n\nLight gives his argument its most startling illustration. The economists Roger Fouquet and Peter Pearson have estimated that in Britain a given quantity of artificial light cost, in the year 2000, less than a three-thousandth of what it had cost in 1800. The average person had not responded by pocketing the difference. He or she was using about six and a half thousand times as much.\n\nThere are people who hear these figures and conclude that efficiency is a trap. Why insulate a loft or redesign a motor, if we shall only spend the proceeds on warmer rooms and longer drives? It is a conclusion with a certain bleak glamour, and it excuses one from going up into the loft.\n\nIt is also a good deal stronger than the evidence. Between 1800 and 2000 the British did not merely get better lamps; they became, on average, some fifteen times richer, moved into towns, stayed longer at school and began to work at night. To credit the lamp with all of that is to mistake a passenger for the driver. When researchers look at the matter at closer range, the effect shrinks. A review published in 2009 of studies of households in rich countries, covering such things as heating and car travel, found that as a rule less than thirty per cent of the expected saving was lost because people used more. That is worth knowing, and worth subtracting. It leaves most of the saving where it was.\n\nBoth sides, then, have facts, and I think they can be made to live together. What matters is whether anyone was going without. In 1800 people sat in the dark because light was dear, and when the price fell a hunger was let loose. Jevons’s mill-owners were hungry in the same sense. But appetites can be satisfied. If my boiler becomes more efficient I may keep the house a degree warmer; I shall not heat it until the candles bend. Nobody washes clean shirts because the machine has become cheap to run. So the question to put to an efficient device is not only how much it saves each time, but who has been waiting for it to become affordable.\n\nThis has a consequence that the loft-avoiders seldom mention. Most of the people still waiting are poor. In a large part of the world, a cheap lamp will not reduce anybody’s electricity bill. It will be used by a child doing homework in a room that used to be dark at seven, and an engineer’s table will record that part of the saving has been “lost”. I should like to meet the person who would tell the child so. There are losses of this kind that we ought to be hoping for.\n\nWhat Jevons is not good for is the use to which he is most often put, as a philosopher of the shrug. He did not think that engines should have been left inefficient. He thought that they had made his country rich, and he feared what would happen when the coal ran short. If we want less to be burned, we shall have to deal sooner or later with the burning: what it costs, what we burn, how much of it we are prepared to allow. Efficiency makes that conversation easier, because it lowers the price of agreeing. It does not hold the conversation for us.\n\nI have switched off nine of the eleven lights to finish this. The two that are left are brighter than anything my grandmother carried up the stairs, and I can’t honestly say that I need both.",
+    "category": "Economics",
+    "theme": "energy efficiency and the rebound effect",
+    "tone": "lime",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "argument with a counter-view",
+      "word_count": 790
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What position does the writer finally take?",
+        "options": [
+          "Efficiency is a trap, since any saving is always followed by greater use.",
+          "Efficiency is worth having, but it cannot by itself limit what is burned.",
+          "Efficiency matters only in rich countries, where needs have been satisfied.",
+          "Efficiency would work if people learned to live as their grandparents did."
+        ],
+        "answer_index": 1,
+        "explanation": "The writer rejects the idea that savings always vanish, yet says that efficiency “does not hold the conversation for us” about burning less."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What, in Jevons’s view, happened when steam engines improved?",
+        "options": [
+          "Owners replaced their machines more often than was necessary.",
+          "Coal became so cheap that people no longer troubled to save it.",
+          "Engineers lost interest in finding other sources of power.",
+          "Steam came to be used in places where it had been too expensive."
+        ],
+        "answer_index": 3,
+        "explanation": "Cheaper power “was taken up by mines and mills that had never been able to afford it”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “a certain bleak glamour” suggest about the conclusion that efficiency is a trap?",
+        "options": [
+          "It is attractive to people who earn their living from coal and oil.",
+          "It is so depressing that few people are willing to accept it.",
+          "It is gloomy, but people take some pleasure in believing it.",
+          "It sounds impressive only because the figures behind it are false."
+        ],
+        "answer_index": 2,
+        "explanation": "The conclusion is pessimistic and yet appealing. It also “excuses one from going up into the loft”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is meant by “to mistake a passenger for the driver”?",
+        "options": [
+          "Better lamps came along with other changes that did more to raise the use of light.",
+          "The price of lamps had fallen because the demand for light was already increasing.",
+          "People who write about lamps know too little about the history of transport.",
+          "The richest households were the first to take advantage of better lighting."
+        ],
+        "answer_index": 0,
+        "explanation": "The British also became richer, moved to towns and worked at night. The lamp accompanied these changes and did not cause them all."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "According to the writer, when is a saving most likely to disappear?",
+        "options": [
+          "When a device is difficult for most people to use correctly",
+          "When people have been doing without something because of its price",
+          "When the government does not explain how the device should be used",
+          "When people already own several machines that do the same job"
+        ],
+        "answer_index": 1,
+        "explanation": "What matters is “whether anyone was going without”. Falling prices then release an unsatisfied need."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer put the word “lost” in quotation marks?",
+        "options": [
+          "To indicate that the engineers’ calculations contain an error",
+          "To show that the word was first used in this way by Jevons",
+          "To suggest that the electricity could be used again elsewhere",
+          "To question whether a benefit to someone should be called a loss"
+        ],
+        "answer_index": 3,
+        "explanation": "The child gains light to work by. The writer adds, “There are losses of this kind that we ought to be hoping for.”"
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "Jevons believed that Britain would have been better off without improved engines.",
+        "answer": "false",
+        "explanation": "He “did not think that engines should have been left inefficient”; he thought they had made the country rich.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Jevons’s book persuaded the British government to limit the use of coal.",
+        "answer": "not_given",
+        "explanation": "The essay explains what Jevons argued and feared, but not how the government responded."
+      },
+      {
+        "id": "q9",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "A comfort turned on its head",
+          "An excuse that outruns the evidence",
+          "What the losses may really mean",
+          "How two sets of facts can both be true",
+          "The first experiments with electric light",
+          "One light then, many now"
+        ],
+        "items": [
+          {
+            "paragraph": 1,
+            "answer_index": 5
+          },
+          {
+            "paragraph": 2,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 6,
+            "answer_index": 3
+          },
+          {
+            "paragraph": 7,
+            "answer_index": 2
+          }
+        ],
+        "explanation": "Paragraph 1 compares the two kitchens, 2 gives Jevons’s reversal of a comforting idea, 6 reconciles the evidence and 7 asks who benefits from a “lost” saving."
+      }
+    ]
+  },
+  "children": []
+}

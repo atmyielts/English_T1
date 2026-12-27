@@ -4,53 +4,73 @@
     "title": "Explain a survey caveat",
     "level": "C1",
     "mission_type": "study",
-    "context_text": "Your student research team surveyed commuters after its university moved several classes online. A committee wants to use the findings to make a campus policy.",
+    "context_text": "Your student research team asked people about their journeys after the university had moved several classes online. A committee wants to use the findings to change the timetable policy.",
     "objective_text": "Distinguish a useful finding from a finding the survey cannot support.",
     "target_grammar": "Concession and hedging with while, suggests, and cannot establish.",
     "target_vocabulary": [
-      "self-selection",
-      "representative",
       "response rate",
+      "estimate",
       "commute",
-      "comparison"
+      "questionnaire",
+      "in person",
+      "representative"
     ],
     "success_conditions": [
-      "Distinguish a useful finding from a finding the survey cannot support.",
-      "Attribute the finding to respondents",
-      "Give the supported amount",
-      "Flag the limited recruitment or coverage",
-      "Propose wider recruitment",
-      "Include students outside the online group"
+      "Say whose answers these are",
+      "Give the figure",
+      "Name one limitation",
+      "Explain what is wrong with the present group",
+      "Suggest reaching more students"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "SURVEY BRIEF\nOf 120 volunteers who answered an open survey, 72 said they spent less time commuting than last term. The invitation was shared through an online-student mailing list. There is no record of how many students saw the invitation and no matched comparison group from the previous term. The committee is deciding whether to keep one weekly online class.",
+      "title": "Read the note to the committee",
+      "instructions": "The committee would like a simple yes. Read the note and work out how far the survey can carry them, and at which point it stops.",
+      "prompt_text": "NOTE TO THE TIMETABLE COMMITTEE\nWhat the commuting survey can and cannot tell you\n\nYou asked whether our survey supports keeping one weekly online class. Here is what we did, so that you can judge for yourselves.\n\nBetween 3 and 14 March we shared a link to an open questionnaire through the mailing list for students who take at least one class online. A hundred and twenty people filled it in. We asked them to compare their weekly commuting time with last term. Seventy-two said it had gone down, thirty-nine said it was about the same and nine said it had gone up.\n\nSome of you have already turned this into “most of our students commute less”. Please don’t. We do not know how many people received the link, because the list is managed by another office and forwarded freely, so we cannot give you a response rate. Nor did we measure anything. These are people’s own estimates of a term that had ended weeks before. And all those who answered had one thing in common: some of their teaching was already online.\n\nThere is a second trap. In the same month the city opened a new bus lane past the north gate. Eleven people mentioned it in the comments box, and several of them were among those whose journeys had become shorter. We had not asked about transport, so we cannot say how many others were affected.\n\nNone of this makes the answers worthless. For a fair number of online students the change was felt in daily life, and the comments are full of detail about children, part-time jobs and sleep. What the survey cannot do is speak for students whose classes are all in person, and they are about two thirds of the university.",
       "target_skill_key": "reading.detail",
-      "estimated_minutes": 3,
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "Which statement is directly supported?",
+          "prompt": "Which statement does the survey directly support?",
           "options": [
-            "Most university students spent less time commuting.",
-            "Moving classes online cut commuting time by 60%.",
-            "Sixty per cent of the volunteers reported spending less time commuting."
+            "Most students at the university now spend less time commuting.",
+            "Sixty per cent of those who answered reported a shorter commute.",
+            "Online classes reduced the average student’s commuting time by 60%."
           ],
-          "answer_index": 2,
-          "explanation": "72 out of 120 respondents is 60%. That percentage describes respondents, and the survey does not measure a 60% reduction in travel time."
+          "answer_index": 1,
+          "explanation": "72 of the 120 people who answered is 60%. The figure describes those people, not the whole university and not the size of the change."
         },
         {
-          "prompt": "What would a second survey most need to address before generalising to all students?",
+          "prompt": "Why do the writers mention the bus lane?",
           "options": [
-            "Recruitment limited to an online-student mailing list",
-            "The committee's name",
-            "Whether there were exactly 120 volunteers"
+            "It may explain some of the shorter journeys",
+            "It made the journey longer for in-person students",
+            "It proves that people did not answer honestly"
           ],
           "answer_index": 0,
-          "explanation": "The recruitment channel may leave out or underrepresent students whose classes are mostly in person."
+          "explanation": "It opened in the same month, and several people whose journeys became shorter mentioned it."
+        },
+        {
+          "prompt": "What do the writers admit about the answers they collected?",
+          "options": [
+            "They leave out the people whose journeys had become longer",
+            "They were collected before any teaching had moved online",
+            "They depend on what people remember about last term"
+          ],
+          "answer_index": 2,
+          "explanation": "“These are people’s own estimates of a term that had ended weeks before.”"
+        },
+        {
+          "prompt": "What would a second survey most need to add?",
+          "options": [
+            "More volunteers from the same mailing list",
+            "Students who have no online classes",
+            "Questions about children and part-time jobs"
+          ],
+          "answer_index": 1,
+          "explanation": "The survey cannot speak for students whose classes are all in person, about two thirds of the university."
         }
       ]
     },
@@ -61,34 +81,58 @@
       "prompt_text": "Committee: Please send wording we can quote accurately.",
       "target_skill_key": "writing.task_completion",
       "estimated_minutes": 6,
-      "goal": "Report the finding and constrain the generalisation.",
+      "goal": "The committee can quote the finding without claiming more than the survey shows.",
       "points": [
         {
-          "label": "Attribute the finding to respondents",
+          "label": "Say whose answers these are",
           "any": [
             "respondent*",
             "volunteer*",
-            "surveyed"
+            "those who answered",
+            "people who answered",
+            "students who answered",
+            "who replied",
+            "who responded",
+            "who took part",
+            "who completed",
+            "participants",
+            "of 120",
+            "120 students",
+            "120 people",
+            "surveyed",
+            "who filled"
           ]
         },
         {
-          "label": "Give the supported amount",
+          "label": "Give the figure",
           "any": [
-            "60%",
-            "60 per cent",
-            "72 of 120",
-            "72 out of 120",
-            "sixty per cent"
+            "60",
+            "sixty",
+            "72",
+            "seventy two",
+            "three in five",
+            "three out of five"
           ]
         },
         {
-          "label": "Flag the limited recruitment or coverage",
+          "label": "Name one limitation",
           "any": [
             "mailing list",
-            "self-selection",
-            "self selection",
+            "online student*",
+            "online class*",
+            "self select*",
             "representativ*",
-            "online students"
+            "represent",
+            "response rate",
+            "in person",
+            "whole university",
+            "all students",
+            "entire university",
+            "generalis*",
+            "generaliz*",
+            "every student",
+            "estimates",
+            "bus lane"
           ]
         }
       ],
@@ -102,26 +146,54 @@
       "prompt_text": "Committee member: Why don't we treat these responses as sufficient evidence?",
       "target_skill_key": "speaking.task_completion",
       "estimated_minutes": 4,
-      "goal": "Propose wider recruitment and connect it to the limitation.",
+      "goal": "The committee member accepts that a wider survey is needed and sees what it would add.",
       "points": [
         {
-          "label": "Propose wider recruitment",
+          "label": "Explain what is wrong with the present group",
           "any": [
-            "sample",
-            "recruit",
-            "invite",
-            "reach",
-            "survey across"
+            "only",
+            "mostly",
+            "mainly",
+            "mailing list",
+            "one group",
+            "online",
+            "not represent*",
+            "doesn't represent",
+            "don't represent",
+            "same kind"
           ]
         },
         {
-          "label": "Include students outside the online group",
+          "label": "Suggest reaching more students",
           "any": [
-            "in-person",
+            "invite",
+            "ask",
+            "sample*",
+            "recruit*",
+            "reach",
+            "survey",
+            "include",
+            "random*",
+            "contact",
+            "send"
+          ]
+        },
+        {
+          "label": "Say which students are missing",
+          "any": [
             "in person",
-            "campus-based",
+            "on campus",
+            "campus",
+            "every faculty",
             "all faculties",
-            "different programmes"
+            "different faculties",
+            "different programmes",
+            "no online",
+            "without online",
+            "other students",
+            "face to face",
+            "the rest",
+            "two thirds"
           ]
         }
       ],

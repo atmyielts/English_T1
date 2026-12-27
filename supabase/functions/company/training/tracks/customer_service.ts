@@ -53,7 +53,7 @@ export const track: Track = {
     },
     {
       code: 'customer_service-rp-slow-internet',
-      title: { en: 'Slow internet every evening', ru: 'Медленный интернет по вечерам', uz: 'Har kecha sekin internet' },
+      title: { en: 'Slow internet every evening', ru: 'Медленный интернет по вечерам', uz: 'Internet har kuni kechqurun sekin' },
       persona: 'Ms. Lee Ji-woo, a Korean software engineer who works from her flat in Yunusabad, Tashkent. Her home internet from Oqim Telecom has been slow every evening for a week and sometimes disconnects during video calls with her team in Seoul. She is polite but stressed and not very technical: she does not know what a WAN port is and needs simple instructions. She follows each step and reports what she sees (power light green, internet light blinking orange). If the agent uses jargon, she asks what it means. She wants a clear solution before her next evening call.',
       learnerRole: 'Technical support agent at Oqim Telecom.',
       setting: 'Oqim Telecom technical support line, Tashkent, 17:30. A restart helps a little, but the line test shows a weak signal on her line. Technicians are available tomorrow between 10:00 and 13:00 or between 14:00 and 18:00.',
@@ -80,7 +80,7 @@ export const track: Track = {
       goal: {
         en: 'Explain the policy, refuse the refund politely with a reason, ask questions to find a possible fault and offer a realistic alternative.',
         ru: 'Объяснить правила, вежливо отказать в возврате с объяснением причины, задать вопросы, чтобы выявить возможную неисправность, и предложить реальную альтернативу.',
-        uz: 'Qoidalarni tushuntirish, sababini aytib, pulni qaytarishni xushmuomalalik bilan rad etish, nosozlikni aniqlash uchun savollar berish va real muqobil yo‘l taklif qilish.',
+        uz: 'Qoidalarni tushuntirish, sababini aytib, pulni qaytarishni xushmuomalalik bilan rad etish, nosozlikni aniqlash uchun savollar berish va amalga oshadigan boshqa yechim taklif qilish.',
       },
       difficulty: 'medium',
       opening: "Hi. I bought headphones from you about three weeks ago and I'd like to return them for a full refund. I'm really not happy with them.",
@@ -113,7 +113,7 @@ export const track: Track = {
     },
     {
       code: 'customer_service-wr-transfer-note',
-      title: { en: 'Handover note for a call transfer', ru: 'Передаточная заметка при переводе звонка', uz: 'Qo‘ng‘iroqni ulashda topshirish eslatmasi' },
+      title: { en: 'Handover note for a call transfer', ru: 'Заметка коллеге при переводе звонка', uz: 'Qo‘ng‘iroqni ulashdan oldin hamkasbga eslatma' },
       kind: 'message',
       situation: {
         en: 'Mr. Ahmed Al-Mansouri, an engineer from the UAE working in Tashkent, calls Oqim Telecom from +998 93 201 77 45. He has a prepaid number in his own name and wants to move to a monthly contract paid by his employer, Desert Star Engineering. He also asks if he can keep his number. You have checked his identity (date of birth confirmed) and his balance (42,000 so‘m). Only the corporate sales team can change the contract type, so you are transferring him to Olga Petrova. Write a short note in the ticket so that Olga can continue without asking him to repeat everything.',
@@ -152,7 +152,7 @@ export const track: Track = {
       situation: {
         en: "Ticket 48213: Ms. Lee Ji-woo (Yunusabad, Tashkent) reported slow evening internet on 20 October. On 28 October a technician replaced her router and cable, and on 29 October second-line support fixed a fault on the line. Today's speed test is normal. Oqim Telecom has added 7 days of free service as a goodwill gesture. Write a follow-up email from Sardor Nazarov, Customer Support: summarise what was done, ask her to confirm that everything works, and explain that the ticket will close automatically in 3 days if she does not reply.",
         ru: 'Заявка 48213: г-жа Ли Джи У (Юнусабад, Ташкент) 20 октября сообщила о медленном интернете по вечерам. 28 октября мастер заменил роутер и кабель, а 29 октября вторая линия поддержки устранила неисправность на линии. Сегодняшний тест скорости в норме. Oqim Telecom в знак доброй воли добавил 7 дней бесплатного обслуживания. Напишите письмо от Сардора Назарова из службы поддержки: кратко опишите, что было сделано, попросите подтвердить, что всё работает, и объясните, что заявка закроется автоматически через 3 дня, если клиентка не ответит.',
-        uz: 'Murojaat 48213: Li Ji U xonim (Yunusobod, Toshkent) 20 oktabrda kechqurunlari internet sekinlashishi haqida xabar berdi. 28 oktabrda usta routeri va kabelni almashtirdi, 29 oktabrda esa ikkinchi liniya yordami liniyadagi nosozlikni bartaraf etdi. Bugungi tezlik testi me’yorda. Oqim Telecom xayrixohlik belgisi sifatida 7 kunlik bepul xizmat qo‘shdi. Qo‘llab-quvvatlash xizmati xodimi Sardor Nazarov nomidan xat yozing: nima qilinganini qisqacha bayon qiling, hammasi ishlayotganini tasdiqlashni so‘rang va javob bo‘lmasa, murojaat 3 kundan keyin avtomatik yopilishini tushuntiring.',
+        uz: 'Murojaat 48213: Li Ji U xonim (Yunusobod, Toshkent) 20 oktabrda kechqurunlari internet sekinlashishi haqida xabar berdi. 28 oktabrda usta routeri va kabelni almashtirdi, 29 oktabrda esa ikkinchi liniya mutaxassislari liniyadagi nosozlikni bartaraf etdi. Bugungi tezlik testi me’yorda. Oqim Telecom uzr o‘rnida 7 kunlik bepul xizmat qo‘shdi. Qo‘llab-quvvatlash xizmati xodimi Sardor Nazarov nomidan xat yozing: nima qilinganini qisqacha bayon qiling, hammasi ishlayotganini tasdiqlashni so‘rang va javob bo‘lmasa, murojaat 3 kundan keyin avtomatik yopilishini tushuntiring.',
       },
       starter: 'Subject: Your internet connection, ticket 48213\n\nDear Ms. Lee,\n\nI am writing to follow up on …\n\nHere is a short summary of what we have done:\n- …\n- …\n\nCould you please …\n\nKind regards,\nSardor Nazarov\nCustomer Support, Oqim Telecom',
       checklist: [
@@ -253,10 +253,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best thing to say.',
           items: [
-            { q: 'You answer the phone at work.', options: ['Yes? Who is it?', 'Thank you for calling Oqim Telecom. My name is Malika. How can I help you?', 'Hello, what do you want?'], answer: 1 },
-            { q: "You didn't hear the caller's name.", options: ["Sorry, I didn't catch your name. Could you repeat it, please?", 'What? Again!', 'Your name is not clear, speak normally.'], answer: 0 },
-            { q: 'You need to check the caller is really the customer.', options: ['Tell me your secrets.', 'Are you really you?', 'For security, could you confirm your date of birth?'], answer: 2 },
-            { q: 'The caller is not the account holder.', options: ['Goodbye.', 'I am sorry, I can only discuss the account with the account holder.', 'OK, no problem, here is the information.'], answer: 1 },
+            { q: 'You answer the phone at work.', options: ["Oqim Telecom, yes, I'm listening. What is your problem today?", 'Hello, this is Malika. Please say your phone number and your date of birth.', 'Thank you for calling Oqim Telecom. My name is Malika. How can I help you?'], answer: 2 },
+            { q: "You didn't hear the caller's name.", options: ["Sorry, I didn't catch your name. Could you repeat it, please?", 'Sorry, you speak too fast. Say your name again, slowly this time.', "Sorry, I can't hear nothing. Repeat me your name, please."], answer: 0 },
+            { q: 'You need to check the caller is really the customer.', options: ['Before we continue, are you really Mr. Cooper?', 'For security, could you confirm your date of birth?', 'For security, could you tell me your PIN?'], answer: 1 },
+            { q: 'The caller is not the account holder.', options: ['No problem. If you know the phone number, I can tell you everything about it.', "I'm sorry, I can only discuss the account with the account holder.", "I'm sorry, but only our manager can talk to people like you."], answer: 1 },
           ],
         },
         {
@@ -369,10 +369,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best thing to say.',
           items: [
-            { q: 'The person the caller wants is in a meeting.', options: ["I'm afraid he isn't available at the moment. Can I take a message?", 'He is busy. Call later.', 'No.'], answer: 0 },
-            { q: 'You are not sure about a letter.', options: ['Which letter, B or what?', 'Is that B for Bravo or P for Papa?', 'Say the letter better.'], answer: 1 },
-            { q: 'The caller said "fifteen" or "fifty". You are not sure.', options: ['OK, fifty.', 'Number again!', 'Sorry, was that fifteen or fifty?'], answer: 2 },
-            { q: 'You finish taking the message.', options: ['Bye.', "I'll make sure she gets your message.", 'Maybe I will tell her.'], answer: 1 },
+            { q: 'The person the caller wants is in a meeting.', options: ["He's in a meeting, so please call again later.", "I'm afraid he doesn't take calls. Here is his private number.", "I'm afraid he isn't available at the moment. Can I take a message?"], answer: 2 },
+            { q: 'You are not sure about a letter.', options: ['Is that B for Bravo or P for Papa?', 'Is that B like Bravo and P like Papa?', 'Is it a big letter or a small one?'], answer: 0 },
+            { q: 'The caller said "fifteen" or "fifty". You are not sure.', options: ['Sorry, was that fifteen or fifty?', "OK, so I'll write fifty, right?", 'Sorry, you said the number wrong.'], answer: 0 },
+            { q: 'You finish taking the message.', options: ["I'll try to tell her if I see her today.", "I'll make sure you get her message.", "I'll make sure she gets your message."], answer: 2 },
           ],
         },
         {
@@ -485,10 +485,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best thing to say.',
           items: [
-            { q: 'You need time to check the account.', options: ['Wait.', 'Would you mind holding for a moment while I check?', 'Hold on, I am busy.'], answer: 1 },
-            { q: 'You come back to the caller after one minute.', options: ['Thank you for holding.', 'You are still there?', 'OK, so.'], answer: 0 },
-            { q: 'The question is for another department.', options: ['Not my job, call another number.', 'I do not know.', "I'm going to transfer you to a colleague in billing."], answer: 2 },
-            { q: 'The caller is worried about repeating the story.', options: ['Yes, you must tell them everything again.', "I'll explain your problem to them, so you won't need to repeat it.", 'Maybe they will know.'], answer: 1 },
+            { q: 'You need time to check the account.', options: ["Hold on, please. I'm very busy right now.", 'Would you mind holding for a moment while I check?', 'Would you mind to hold while I check?'], answer: 1 },
+            { q: 'You come back to the caller after one minute.', options: ['Are you still there?', 'Thank you for holding.', 'Sorry for my holding.'], answer: 1 },
+            { q: 'The question is for another department.', options: ["I'm going to transfer you to a colleague in billing.", 'You need billing, so call their number, please.', "This isn't my department, so I can't do anything for you."], answer: 0 },
+            { q: 'The caller is worried about repeating the story.', options: ['They will ask you a few questions, so please explain it all once more.', "Don't worry, they already know about every problem in our company.", "I'll explain your problem to them, so you won't need to repeat it."], answer: 2 },
           ],
         },
         {
@@ -548,8 +548,8 @@ export const track: Track = {
         template: 'customer_service-wr-transfer-note',
         brief: {
           en: 'Writing: before you transfer Mr. Al-Mansouri to the corporate sales team, write a short handover note for your colleague so he does not need to repeat his story. Include who he is, his number, the identity check, his two requests and what you have already checked.',
-          ru: 'Письмо: перед тем как перевести г-на Аль-Мансури в отдел корпоративных продаж, напишите коллеге короткую передаточную заметку, чтобы клиенту не пришлось всё повторять. Укажите, кто он, его номер, проверку личности, две его просьбы и то, что вы уже проверили.',
-          uz: 'Yozma topshiriq: janob Al-Mansuriyni korporativ savdo bo‘limiga ulashdan oldin hamkasbingiz uchun qisqa topshirish eslatmasini yozing, shunda mijoz voqeani takrorlamaydi. U kimligi, raqami, shaxsi tekshirilgani, ikkita so‘rovi va siz allaqachon nimalarni tekshirganingizni yozing.',
+          ru: 'Письмо: перед тем как перевести г-на Аль-Мансури в отдел корпоративных продаж, напишите коллеге короткую заметку, чтобы клиенту не пришлось всё повторять. Укажите, кто он, его номер, проверку личности, две его просьбы и то, что вы уже проверили.',
+          uz: 'Yozma topshiriq: janob Al-Mansuriyni korporativ savdo bo‘limiga ulashdan oldin hamkasbingiz uchun qisqa eslatma yozing, shunda mijoz voqeani takrorlamaydi. U kimligi, raqami, shaxsi tekshirilgani, ikkita so‘rovi va siz allaqachon nimalarni tekshirganingizni yozing.',
         },
       },
     },
@@ -640,10 +640,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct answer.',
           items: [
-            { q: 'Which word starts a list of steps?', options: ['Finally', 'First', 'After that'], answer: 1 },
-            { q: 'Which word introduces the last step?', options: ['Finally', 'Then', 'First'], answer: 0 },
-            { q: 'The customer is lost in the app. What do you ask?', options: ['Why are you lost?', 'Look harder.', 'Can you see the green button at the bottom?'], answer: 2 },
-            { q: 'What does "Out for delivery" mean?', options: ['The parcel is still abroad.', 'The courier will bring the parcel today.', 'The order was cancelled.'], answer: 1 },
+            { q: 'Which word starts a list of steps?', options: ['After that', 'Finally', 'First'], answer: 2 },
+            { q: 'Which word introduces the last step?', options: ['Finally', 'After that', 'First'], answer: 0 },
+            { q: 'The customer is lost in the app. What do you ask?', options: ['Did you read the instructions before you called us?', 'Can you see the green button at the bottom?', 'Can you find it yourself?'], answer: 1 },
+            { q: 'What does "Out for delivery" mean?', options: ['The parcel is waiting in our Tashkent warehouse.', 'The parcel has been left with a neighbour.', 'The courier will bring the parcel today.'], answer: 2 },
           ],
         },
         {
@@ -696,7 +696,7 @@ export const track: Track = {
       phrases: [
         { en: 'I can hear how frustrating this has been for you.', ru: 'Я понимаю, как сильно вас это расстроило.', uz: 'Bu sizni qanchalik bezor qilganini tushunaman.' },
         { en: "You're right to be upset, and I'm sorry this happened.", ru: 'Вы вправе быть недовольны, и мне жаль, что так получилось.', uz: 'Xafa bo‘lishga haqqingiz bor, bu holat uchun uzr so‘rayman.' },
-        { en: 'Let me make sure I understand the problem correctly.', ru: 'Позвольте уточнить, правильно ли я понимаю проблему.', uz: 'Muammoni to‘g‘ri tushunganimga ishonch hosil qilay.' },
+        { en: 'Let me make sure I understand the problem correctly.', ru: 'Позвольте уточнить, правильно ли я понимаю проблему.', uz: 'Muammoni to‘g‘ri tushundimmi, aniqlab olay.' },
         { en: "I'm going to take care of this personally.", ru: 'Я лично займусь этим вопросом.', uz: 'Bu masalani shaxsan o‘zim hal qilaman.' },
         { en: 'Here is what I can do for you right now.', ru: 'Вот что я могу сделать для вас прямо сейчас.', uz: 'Hozirning o‘zida siz uchun quyidagilarni qila olaman.' },
         { en: 'I understand you want to speak to a manager. Let me first see if I can solve this for you.', ru: 'Понимаю, что вы хотите поговорить с руководителем. Позвольте, я сначала попробую решить вопрос сам.', uz: 'Rahbar bilan gaplashmoqchi ekaningizni tushunaman. Avval o‘zim hal qilib berishga harakat qilay.' },
@@ -743,10 +743,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best response to the angry customer.',
           items: [
-            { q: 'Customer: This is the third time I am calling!', options: ['Please calm down.', 'I am sorry. I can hear how frustrating this has been for you.', 'That is not my fault.'], answer: 1 },
-            { q: 'Customer: I want to speak to a manager!', options: ['I understand. Let me first see if I can solve this for you right now.', 'The manager is busy. Goodbye.', 'Managers do not talk to customers.'], answer: 0 },
-            { q: 'Customer: Why does it take five days?', options: ['Because.', 'I do not know, ask the bank.', 'The bank needs that time to return the money. I will send you a confirmation in writing.'], answer: 2 },
-            { q: 'The customer starts using rude words.', options: ['You are very rude!', 'I want to help you, but I cannot continue if you use that language.', 'Hang up without a word.'], answer: 1 },
+            { q: 'Customer: This is the third time I am calling!', options: ["I'm sorry, but I can't see any calls from you here.", "I'm sorry. I can hear how frustrating this has been for you.", 'Please calm down, and then we can talk.'], answer: 1 },
+            { q: 'Customer: I want to speak to a manager!', options: ['I understand. Let me first see if I can solve this for you right now.', 'I understand, but managers only speak to customers with serious problems.', 'I understand. Please call again tomorrow and ask for the manager by name.'], answer: 0 },
+            { q: 'Customer: Why does it take five days?', options: ["I don't know why, so you should call your bank and ask them about it yourself.", "Five days isn't long. Other customers usually wait for two weeks or more.", "The bank needs that time to return the money. I'll confirm it in writing."], answer: 2 },
+            { q: 'The customer starts using rude words.', options: ["I want to help you, but I can't continue if you use that language.", "If you say that again, I'll close your account and end this call immediately.", "You're the rudest customer I've had today, but I'm listening."], answer: 0 },
           ],
         },
         {
@@ -818,8 +818,8 @@ export const track: Track = {
       title: { en: 'Troubleshooting by phone', ru: 'Решение технических проблем по телефону', uz: 'Texnik muammolarni telefon orqali hal qilish' },
       goal: {
         en: 'By the end you can ask diagnostic questions, guide a customer through checks step by step and book a technician if needed.',
-        ru: 'В конце урока вы сможете задавать диагностические вопросы, шаг за шагом проводить клиента через проверки и при необходимости вызвать мастера.',
-        uz: 'Dars oxirida aniqlovchi savollar berib, mijozni bosqichma-bosqich tekshiruvlardan o‘tkazib, kerak bo‘lsa ustani chaqira olasiz.',
+        ru: 'В конце урока вы сможете задавать диагностические вопросы, помогать клиенту шаг за шагом выполнять проверки и при необходимости вызвать мастера.',
+        uz: 'Dars oxirida muammoni aniqlash uchun savollar berib, mijozga oddiy tekshiruvlarni birma-bir bajartirib, kerak bo‘lsa usta chaqira olasiz.',
       },
       phrases: [
         { en: 'When did the problem start?', ru: 'Когда началась проблема?', uz: 'Muammo qachon boshlandi?' },
@@ -830,7 +830,7 @@ export const track: Track = {
         { en: 'Are you connected by cable or by Wi-Fi?', ru: 'Вы подключены по кабелю или по Wi-Fi?', uz: 'Kabel orqali ulanganmisiz yoki Wi-Fi orqali?' },
         { en: "I'm running a line test from our side now.", ru: 'Я сейчас запускаю проверку линии с нашей стороны.', uz: 'Hozir biz tomondan liniyani tekshiryapman.' },
         { en: 'It looks like the problem is with the line, not your equipment.', ru: 'Похоже, проблема в линии, а не в вашем оборудовании.', uz: 'Muammo uskunangizda emas, liniyada bo‘lsa kerak.' },
-        { en: 'I can book a technician visit for tomorrow between 10 and 1.', ru: 'Я могу записать вас на визит мастера завтра с 10 до 13.', uz: 'Ertaga soat 10 dan 13 gacha ustaning kelishini band qilib qo‘yishim mumkin.' },
+        { en: 'I can book a technician visit for tomorrow between 10 and 1.', ru: 'Я могу записать вас на визит мастера завтра с 10 до 13.', uz: 'Ertaga soat 10 dan 13 gacha bo‘lgan vaqtga usta chaqirib qo‘yishim mumkin.' },
         { en: 'Has the speed improved since you restarted it?', ru: 'Скорость улучшилась после перезагрузки?', uz: 'Qayta yoqqaningizdan keyin tezlik yaxshilandimi?' },
       ],
       words: [
@@ -848,7 +848,7 @@ export const track: Track = {
         setting: {
           en: 'Oqim Telecom technical support, Tashkent. A Korean engineer who works from home says her internet is slow every evening.',
           ru: 'Техническая поддержка Oqim Telecom в Ташкенте. Инженер из Кореи, которая работает из дома, жалуется, что интернет каждый вечер медленный.',
-          uz: 'Toshkentdagi Oqim Telecom texnik yordam xizmati. Uydan ishlaydigan koreyalik muhandis ayol internet har kecha sekinlashishidan shikoyat qilmoqda.',
+          uz: 'Toshkentdagi Oqim Telecom texnik yordam xizmati. Uydan ishlaydigan koreyalik muhandis ayol internet har kuni kechqurun sekinlashishidan shikoyat qilmoqda.',
         },
         lines: [
           { speaker: 'Customer', text: 'Hello. My home internet is very slow, and I have video calls with Seoul every evening.' },
@@ -885,10 +885,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best diagnostic question or instruction.',
           items: [
-            { q: 'You need to know if the problem is constant.', options: ['Is your internet bad?', 'Does it happen all the time or only at certain times of day?', 'Why is it slow?'], answer: 1 },
-            { q: 'The customer is not technical.', options: ['Check the WAN port, the LED status and the DNS.', 'Reboot the CPE.', 'Can you see a small box with lights? It is usually near the TV.'], answer: 2 },
-            { q: 'The line test shows a fault outside the flat.', options: ['It looks like the problem is with the line, not your equipment.', 'Your router is broken, buy a new one.', 'Everything is fine.'], answer: 0 },
-            { q: 'You want to check the result after a restart.', options: ['Is it OK now or not?', 'Has the speed improved since you restarted it?', 'Did you do it?'], answer: 1 },
+            { q: 'You need to know if the problem is constant.', options: ['Are you connected by cable or by Wi-Fi at the moment?', 'Does it happen all the time or only at certain times of day?', 'Is your internet connection bad today?'], answer: 1 },
+            { q: 'The customer is not technical.', options: ['Can you open the router settings and read me the WAN status, please?', "Can you see a small box with lights? It's usually near the TV.", 'Can you ask somebody in your family who knows computers to call us?'], answer: 1 },
+            { q: 'The line test shows a fault outside the flat.', options: ['It looks like the problem is with the line, not your equipment.', 'It looks like your router is old, so you should buy a new one soon.', 'Everything looks fine here, so please restart the router again.'], answer: 0 },
+            { q: 'You want to check the result after a restart.', options: ['Did you restart it exactly as I told you?', 'How long have you had this speed problem?', 'Has the speed improved since you restarted it?'], answer: 2 },
           ],
         },
         {
@@ -933,8 +933,8 @@ export const track: Track = {
         scenario: 'customer_service-rp-slow-internet',
         brief: {
           en: 'Role-play: Ms. Lee says her internet is slow every evening. Ask diagnostic questions, guide her through simple checks one step at a time without jargon, explain the line test result, then book a technician and give a ticket number.',
-          ru: 'Ролевая игра: г-жа Ли говорит, что интернет каждый вечер медленный. Задайте диагностические вопросы, проведите её через простые проверки по одному шагу без профессионального жаргона, объясните результат проверки линии, затем запишите на визит мастера и сообщите номер заявки.',
-          uz: 'Rolli o‘yin: Li xonim interneti har kecha sekinlashishini aytmoqda. Aniqlovchi savollar bering, uni murakkab atamalarsiz oddiy tekshiruvlardan bir qadamdan o‘tkazing, liniya tekshiruvi natijasini tushuntiring, so‘ng ustani chaqiring va murojaat raqamini ayting.',
+          ru: 'Ролевая игра: г-жа Ли говорит, что интернет каждый вечер медленный. Задайте диагностические вопросы, помогите ей по шагам выполнить простые проверки, объясняя без профессионального жаргона, объясните результат проверки линии, затем запишите на визит мастера и сообщите номер заявки.',
+          uz: 'Rolli o‘yin: Li xonim interneti har kuni kechqurun sekinlashishini aytmoqda. Muammoni aniqlash uchun savollar bering, murakkab atamalarsiz, oddiy tekshiruvlarni birma-bir bajarishga yordam bering, liniya tekshiruvi natijasini tushuntiring, so‘ng ustani chaqiring va murojaat raqamini ayting.',
         },
       },
     },
@@ -947,14 +947,14 @@ export const track: Track = {
       goal: {
         en: 'By the end you can explain a refund policy, refuse a request politely and offer a realistic alternative.',
         ru: 'В конце урока вы сможете объяснить правила возврата, вежливо отказать и предложить реальную альтернативу.',
-        uz: 'Dars oxirida pulni qaytarish qoidalarini tushuntirib, so‘rovni xushmuomalalik bilan rad etib, real muqobil yo‘l taklif qila olasiz.',
+        uz: 'Dars oxirida pulni qaytarish qoidalarini tushuntirib, so‘rovni xushmuomalalik bilan rad etib, amalga oshadigan boshqa yechim taklif qila olasiz.',
       },
       phrases: [
         { en: "I completely understand why you'd like a refund.", ru: 'Я прекрасно понимаю, почему вы хотите вернуть деньги.', uz: 'Nega pulni qaytarishni istayotganingizni yaxshi tushunaman.' },
         { en: "Unfortunately, I'm not able to offer a refund in this case.", ru: 'К сожалению, в этом случае я не могу оформить возврат.', uz: 'Afsuski, bu holatda pulni qaytarib bera olmayman.' },
         { en: 'Our policy allows returns within 14 days if the item is unused.', ru: 'По нашим правилам возврат возможен в течение 14 дней, если товаром не пользовались.', uz: 'Qoidalarimizga ko‘ra, mahsulot ishlatilmagan bo‘lsa, uni 14 kun ichida qaytarish mumkin.' },
         { en: 'This is because opened headphones cannot be resold for hygiene reasons.', ru: 'Дело в том, что вскрытые наушники нельзя продать повторно по гигиеническим причинам.', uz: 'Sababi, ochilgan quloqchinlarni gigiyena nuqtai nazaridan qayta sotib bo‘lmaydi.' },
-        { en: 'What I can do is send them for a free warranty repair.', ru: 'Что я могу сделать — это отправить их на бесплатный гарантийный ремонт.', uz: 'Men qila oladigan narsa — ularni bepul kafolatli ta’mirga yuborish.' },
+        { en: 'What I can do is send them for a free warranty repair.', ru: 'Что я могу сделать — это отправить их на бесплатный гарантийный ремонт.', uz: 'Ularni bepul kafolat ta’miriga yuborib berishim mumkin.' },
         { en: 'Would that work for you?', ru: 'Вам это подойдёт?', uz: 'Bu sizga to‘g‘ri keladimi?' },
         { en: "I'm sorry this isn't the answer you were hoping for.", ru: 'Мне жаль, что это не тот ответ, на который вы рассчитывали.', uz: 'Kutganingizdek javob bera olmaganimdan afsusdaman.' },
         { en: 'I can offer you store credit for the full amount.', ru: 'Я могу зачислить всю сумму на ваш баланс в нашем магазине.', uz: 'To‘liq summani do‘konimizdagi balansingizga o‘tkazib berishim mumkin.' },
@@ -967,9 +967,9 @@ export const track: Track = {
         { en: 'warranty', ru: 'гарантия', uz: 'kafolat', note: 'noun; under warranty' },
         { en: 'exchange', ru: 'обмен', uz: 'almashtirish', note: 'noun and verb' },
         { en: 'faulty', ru: 'неисправный, бракованный', uz: 'nosoz', note: 'adjective' },
-        { en: 'store credit', ru: 'баланс в магазине', uz: 'do‘kondagi balans', note: 'noun' },
+        { en: 'store credit', ru: 'баланс в магазине', uz: 'keyingi xarid uchun hisobga o‘tkazilgan pul', note: 'noun' },
         { en: 'exception', ru: 'исключение', uz: 'istisno', note: 'noun; make an exception' },
-        { en: 'proof of purchase', ru: 'подтверждение покупки', uz: 'xarid hujjati', note: 'noun' },
+        { en: 'proof of purchase', ru: 'подтверждение покупки', uz: 'xaridni tasdiqlovchi hujjat', note: 'noun' },
         { en: 'eligible', ru: 'имеющий право', uz: 'talabga javob beradigan', note: 'adjective; eligible for a refund' },
       ],
       dialogue: {
@@ -999,10 +999,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the most professional way to say no.',
           items: [
-            { q: 'A customer wants a refund after 30 days.', options: ['No refunds. Goodbye.', "Unfortunately, I'm not able to offer a refund after 30 days, but let me see what else I can do.", 'You are too late, it is your problem.'], answer: 1 },
-            { q: 'The customer asks why.', options: ['This is because our policy allows returns only within 14 days of delivery.', 'Because I said so.', 'Ask the manager, not me.'], answer: 0 },
-            { q: 'You want to offer an alternative.', options: ['Nothing can be done.', 'You can try another shop.', 'What I can do is offer you store credit for the full amount.'], answer: 2 },
-            { q: 'You want to check if the customer accepts.', options: ['OK?', 'Would that work for you?', 'Take it or leave it.'], answer: 1 },
+            { q: 'A customer wants a refund after 30 days.', options: ['You had enough time to return it, so there is nothing that anybody here can do for you now.', "I'm not allowed to say yes, but call again next week and ask another agent.", "I'm not able to offer a refund after 30 days, but let me see what else I can do."], answer: 2 },
+            { q: 'The customer asks why.', options: ["I don't make the rules here, so please don't ask me why.", 'Our policy allows returns only within 14 days of delivery.', 'Our policy is on the website, and you agreed to it when you ordered.'], answer: 1 },
+            { q: 'You want to offer an alternative.', options: ['What I can do is offer you store credit for the full amount.', 'What you can do is sell it to somebody else.', 'What I can do is explain the policy to you again.'], answer: 0 },
+            { q: 'You want to check if the customer accepts.', options: ['Would that work for you?', "So we're finished, right?", 'Do you have any other choice?'], answer: 0 },
           ],
         },
         {
@@ -1061,7 +1061,7 @@ export const track: Track = {
         brief: {
           en: 'Role-play: Ms. Weber wants a refund for headphones she has used for 20 days. Explain the policy, say no politely with a reason, ask questions to find a possible fault and offer a realistic alternative. Use "Unfortunately, I am not able to …" and "What I can do is …".',
           ru: 'Ролевая игра: г-жа Вебер хочет вернуть деньги за наушники, которыми пользовалась 20 дней. Объясните правила, вежливо откажите с объяснением причины, задайте вопросы, чтобы выявить возможную неисправность, и предложите реальную альтернативу. Используйте «Unfortunately, I am not able to …» и «What I can do is …».',
-          uz: 'Rolli o‘yin: Veber xonim 20 kun ishlatgan quloqchinlari uchun pulini qaytarishni so‘rayapti. Qoidalarni tushuntiring, sababini aytib xushmuomalalik bilan rad eting, nosozlikni aniqlash uchun savollar bering va real muqobil yo‘l taklif qiling. «Unfortunately, I am not able to …» va «What I can do is …» iboralaridan foydalaning.',
+          uz: 'Rolli o‘yin: Veber xonim 20 kun ishlatgan quloqchinlari uchun pulini qaytarishni so‘rayapti. Qoidalarni tushuntiring, sababini aytib xushmuomalalik bilan rad eting, nosozlikni aniqlash uchun savollar bering va amalga oshadigan boshqa yechim taklif qiling. «Unfortunately, I am not able to …» va «What I can do is …» iboralaridan foydalaning.',
         },
       },
     },
@@ -1084,7 +1084,7 @@ export const track: Track = {
         { en: 'Is there anything else I can help you with before I close the ticket?', ru: 'Могу ли я ещё чем-то помочь, прежде чем закрыть заявку?', uz: 'Murojaatni yopishdan oldin yana biror narsada yordam bera olamanmi?' },
         { en: "If the problem comes back, just reply to our email and we'll reopen the ticket.", ru: 'Если проблема повторится, просто ответьте на наше письмо, и мы снова откроем заявку.', uz: 'Agar muammo takrorlansa, xatimizga javob yozing, biz murojaatni qayta ochamiz.' },
         { en: 'I apologise that this took longer than we promised.', ru: 'Приношу извинения, что это заняло больше времени, чем мы обещали.', uz: 'Va’da qilganimizdan ko‘proq vaqt ketgani uchun uzr so‘rayman.' },
-        { en: 'As a goodwill gesture, we have added seven days of free service.', ru: 'В знак доброй воли мы добавили семь дней бесплатного обслуживания.', uz: 'Xayrixohlik belgisi sifatida sizga yetti kunlik bepul xizmat qo‘shdik.' },
+        { en: 'As a goodwill gesture, we have added seven days of free service.', ru: 'В знак доброй воли мы добавили семь дней бесплатного обслуживания.', uz: 'Uzr o‘rnida sizga yetti kunlik bepul xizmat qo‘shdik.' },
         { en: "You'll receive a short survey about this call.", ru: 'Вы получите короткий опрос об этом звонке.', uz: 'Bu qo‘ng‘iroq haqida qisqa so‘rovnoma olasiz.' },
         { en: 'Thank you for your patience while we resolved this.', ru: 'Спасибо за терпение, пока мы решали этот вопрос.', uz: 'Bu masalani hal qilgunimizcha sabr qilganingiz uchun rahmat.' },
       ],
@@ -1093,10 +1093,10 @@ export const track: Track = {
         { en: 'escalate', ru: 'эскалировать, передать выше', uz: 'yuqoriga yo‘naltirmoq', note: 'verb; escalate a case to someone' },
         { en: 'ticket', ru: 'заявка, тикет', uz: 'murojaat (tiket)', note: 'noun; open, close, reopen a ticket' },
         { en: 'resolve', ru: 'решить, урегулировать', uz: 'hal qilmoq', note: 'verb, formal' },
-        { en: 'second-line support', ru: 'вторая линия поддержки', uz: 'ikkinchi liniya yordami', note: 'noun' },
+        { en: 'second-line support', ru: 'вторая линия поддержки', uz: 'ikkinchi liniya mutaxassislari', note: 'noun' },
         { en: 'supervisor', ru: 'руководитель смены', uz: 'smena rahbari', note: 'noun' },
         { en: 'reopen', ru: 'открыть заново', uz: 'qayta ochmoq', note: 'verb' },
-        { en: 'goodwill gesture', ru: 'жест доброй воли', uz: 'xayrixohlik belgisi', note: 'noun' },
+        { en: 'goodwill gesture', ru: 'жест доброй воли', uz: 'uzr o‘rnida beriladigan sovg‘a yoki imtiyoz', note: 'noun' },
         { en: 'survey', ru: 'опрос', uz: 'so‘rovnoma', note: 'noun' },
       ],
       dialogue: {
@@ -1126,10 +1126,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best thing to say.',
           items: [
-            { q: 'You call a customer back after three days.', options: ["Hi, it's me again.", "I'm calling to follow up on your request from Monday.", 'Do you still have the problem or not?'], answer: 1 },
-            { q: 'You cannot solve the problem yourself.', options: ["I've escalated your case to our second-line team. They will contact you within 24 hours.", 'I cannot help, sorry.', 'Call again tomorrow.'], answer: 0 },
-            { q: 'Before you close the ticket, you should …', options: ['close it quickly to save time.', 'ask the customer to write a review.', 'check that everything works and ask if anything else is needed.'], answer: 2 },
-            { q: 'The fix took longer than promised.', options: ['It happens.', 'I apologise that this took longer than we promised.', 'Our technicians are very busy.'], answer: 1 },
+            { q: 'You call a customer back after three days.', options: ["I'm calling because your ticket is still open.", "I'm calling to follow up on your request from Monday.", "I'm calling for ask about your problem."], answer: 1 },
+            { q: 'You cannot solve the problem yourself.', options: ["I've done everything I can. Please wait and see if the problem goes away.", "I've closed your case, but you can open a new one tomorrow if you still need help.", "I've escalated your case to our second line. They'll contact you within 24 hours."], answer: 2 },
+            { q: 'Before you close the ticket, you should …', options: ['check that everything works and ask if anything else is needed.', 'ask the customer to give you a good mark for your work.', "wait one day and close it if the customer doesn't call."], answer: 0 },
+            { q: 'The fix took longer than promised.', options: ['I apologise, but our technicians had more important work this week.', 'It took longer, but it works now.', 'I apologise that this took longer than we promised.'], answer: 2 },
           ],
         },
         {
@@ -1189,7 +1189,7 @@ export const track: Track = {
         brief: {
           en: "Writing: Ms. Lee's problem is now solved. Write a follow-up email: summarise what was done with dates, mention the goodwill gesture, explain what to do if the problem comes back and when the ticket will be closed.",
           ru: 'Письмо: проблема г-жи Ли решена. Напишите письмо по итогам обращения: кратко опишите, что и когда было сделано, упомяните жест доброй воли, объясните, что делать, если проблема повторится, и когда заявка будет закрыта.',
-          uz: 'Yozma topshiriq: Li xonimning muammosi hal qilindi. Unga murojaat yakuni bo‘yicha xat yozing: nima va qachon qilinganini qisqacha bayon qiling, xayrixohlik belgisini eslating, muammo takrorlansa nima qilish kerakligini va murojaat qachon yopilishini tushuntiring.',
+          uz: 'Yozma topshiriq: Li xonimning muammosi hal qilindi. Unga murojaat yakuni bo‘yicha xat yozing: nima va qachon qilinganini qisqacha bayon qiling, uzr o‘rnida berilgan bepul kunlarni eslating, muammo takrorlansa nima qilish kerakligini va murojaat qachon yopilishini tushuntiring.',
         },
       },
     },

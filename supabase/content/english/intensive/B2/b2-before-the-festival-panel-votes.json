@@ -2,11 +2,11 @@
   "slug": "b2-before-the-festival-panel-votes",
   "title": "Before the Festival Panel Votes",
   "level": "B2",
-  "summary": "Separate shortlisting from funding and design a fair decision meeting when readers encounter different evidence.",
+  "summary": "A neighbourhood festival has money for two small events. A puppet workshop did best while the names were still hidden, but now the panel is reading the details. What should they ask before they vote, and should everybody be allowed to vote?",
   "documents": [
     {
       "title": "Instructions for the microgrant panel",
-      "text": "This spring's neighborhood festival can fund two small events. The panel first reads a one-page anonymous version of each proposal. At that stage, use the published criteria: how easy it is for residents to join, how clearly the costs are explained, and whether the event has an indoor plan if it rains. Score each criterion from one to four. The first score creates a shortlist for discussion. It does not decide the winners. Panel members then read a signed follow-up about delivery, with details of staff or materials the event needs. Each panel member must disclose personal involvement with any event after names are visible. Someone who helped prepare a proposal may answer factual questions but must not vote on that proposal. Before discussion, the chair gives people three quiet minutes to write down one reason for their provisional preference and one question. The final vote is based on the merits and the confirmed delivery plan. Keep short notes about changed judgments so an applicant can receive a reason if the decision is queried."
+      "text": "This spring's neighbourhood festival can fund two small events. The panel first reads a one-page anonymous version of each proposal. At that stage, use the published criteria: how easy it is for residents to join, how clearly the costs are explained, and whether the event has an indoor plan if it rains. Score each criterion from one to four. The first score creates a shortlist for discussion. It does not decide the winners. Panel members then read a signed follow-up about delivery, with details of staff or materials the event needs. Each panel member must disclose personal involvement with any event after names are visible. Someone who helped prepare a proposal may answer factual questions but must not vote on that proposal. Before discussion, the chair gives people three quiet minutes to write down one reason for their provisional preference and one question. The final vote is based on the merits and the confirmed delivery plan. Keep short notes about changed judgments so an applicant can receive a reason if the decision is queried."
     },
     {
       "title": "From the chair's comparison sheet",
@@ -20,34 +20,34 @@
     },
     {
       "title": "A call with the puppet group",
-      "text": "Chair: Your follow-up says twelve people can sit at a table downstairs. Could two shorter sessions work?\n\nOrganizer: Two could work if there is no need to reset the room between them. The puppets need to be set out for the next group, so we'd like twelve minutes to do that.\n\nChair: Is there a step-free route to the puppet materials?\n\nOrganizer: The trays are light and can come down with us before people arrive. The only thing we can't bring downstairs is the full backdrop. We could use a plain sheet low enough for younger children to see.\n\nChair: Could someone watching from the side follow the scene with that set-up?\n\nOrganizer: If we leave two spaces at the front for people who need a closer view. That would reduce the number of chairs in rows to ten. May I send you a sketch?\n\nChair: Yes, please include the time for the reset. We will keep the proposal open until the panel receives both answers."
+      "text": "Chair: Your follow-up says twelve people can sit at a table downstairs. Could two shorter sessions work?\n\nOrganiser: Two could work if there is no need to reset the room between them. The puppets need to be set out for the next group, so we'd like twelve minutes to do that.\n\nChair: Is there a step-free route to the puppet materials?\n\nOrganiser: The trays are light and can come down with us before people arrive. The only thing we can't bring downstairs is the full backdrop. We could use a plain sheet low enough for younger children to see.\n\nChair: Could someone watching from the side follow the scene with that set-up?\n\nOrganiser: If we leave two spaces at the front for people who need a closer view. That would reduce the number of chairs in rows to ten. May I send you a sketch?\n\nChair: Yes, please include the time for the reset. We will keep the proposal open until the panel receives both answers."
     }
   ],
   "reading": [
     {
-      "prompt": "1. Why does the chair give members quiet writing time before discussion?",
+      "prompt": "Why does the chair give members quiet writing time before discussion?",
       "options": [
         "They can record an individual reason and question before hearing others.",
         "They can change every score without leaving any note.",
         "They can count the final votes twice without the candidates.",
-        "They can reply to applicants before seeing any signed information."
+        "They can change their anonymous scores after they see who wrote each proposal."
       ],
       "answer": 0,
       "explanation": "The independent pause gives people a chance to formulate judgments before group discussion."
     },
     {
-      "prompt": "1. What does a shortlist score decide?",
+      "prompt": "What does a shortlist score decide?",
       "options": [
         "Which two events receive money automatically",
-        "Which proposals are considered further",
         "Which applicants have to change venue",
+        "Which proposals are considered further",
         "Which panel members will have to abstain"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The shortlist brings events into discussion; the final decision also considers delivery."
     },
     {
-      "prompt": "1. When should a panel member disclose involvement?",
+      "prompt": "When should a panel member disclose involvement?",
       "options": [
         "Before opening any anonymous sheets without reading them",
         "When names can be seen during the signed stage",
@@ -58,9 +58,9 @@
       "explanation": "The rule links disclosure to the time when applicants are identified."
     },
     {
-      "prompt": "2. Why might the first score for the puppet workshop need reconsideration?",
+      "prompt": "Why might the first score for the puppet workshop need reconsideration?",
       "options": [
-        "The workshop was already held without a backstage plan.",
+        "The two age groups cannot use the same room.",
         "The published criteria required identical seats at every event.",
         "A signed report made the materials more expensive in both rooms.",
         "The free venue is less accessible than the downstairs option."
@@ -69,7 +69,7 @@
       "explanation": "The signed follow-up reveals stairs and the extra cost and reduced seating of the accessible room."
     },
     {
-      "prompt": "2. What is the main unresolved question about the print table?",
+      "prompt": "What is the main unresolved question about the print table?",
       "options": [
         "Whether it offers any age groups at all",
         "Whether the upstairs room can fit its materials",
@@ -80,12 +80,12 @@
       "explanation": "The unconfirmed volunteers create a possible delivery problem."
     },
     {
-      "prompt": "2. What kind of fair procedure does the chair propose?",
+      "prompt": "What kind of fair procedure does the chair propose?",
       "options": [
-        "Require both to answer the same logistical question about venue costs.",
+        "Ask both groups the same question about costs and give a point for each clear answer.",
         "Give each group equal time and assess replies against the relevant criterion.",
         "Make the group with fewer anonymous points reply before the other one.",
-        "Share both responses publicly before either organizer can vote."
+        "Share both responses publicly before either organiser can vote."
       ],
       "answer": 1,
       "explanation": "Equal opportunity to clarify can allow different specific questions."
@@ -93,18 +93,18 @@
   ],
   "listening": [
     {
-      "prompt": "1. How is Dalia's factual involvement relevant to the vote?",
+      "prompt": "How does Dalia’s help with the first draft affect her part in the discussion?",
       "options": [
-        "She can vote only if she changes her provisional score.",
+        "She can vote on that proposal, but she cannot explain what the trays are for.",
         "She must leave all discussion, including factual questions.",
-        "She can give the other members the group's new final score.",
+        "She can suggest a new score to the other members.",
         "She can answer questions about the trays but cannot vote on that proposal."
       ],
       "answer": 3,
       "explanation": "The chair separates factual help from the decision on the conflicted proposal."
     },
     {
-      "prompt": "1. Why does the first score stay on the sheet?",
+      "prompt": "Why does the first score stay on the sheet?",
       "options": [
         "It automatically counts as an extra final vote.",
         "It helps explain how the proposal reached discussion.",
@@ -115,18 +115,18 @@
       "explanation": "The chair distinguishes a historical record from final vote counting."
     },
     {
-      "prompt": "1. What does the chair prevent by insisting on the short pause first?",
+      "prompt": "What problem does the chair avoid by taking the quiet minutes first?",
       "options": [
-        "The panel could forget the date when organizers arrive.",
+        "The panel could forget the date when organisers arrive.",
         "Members would have to rescore all candidates in public.",
-        "The three remaining members might close the room too early.",
+        "Members might use up the time that the applicants need for answers.",
         "People may hear others' preferences before forming their own."
       ],
       "answer": 3,
       "explanation": "The instruction is to write reasons and questions before hearing first choices."
     },
     {
-      "prompt": "2. What extra period does the organizer ask for between sessions?",
+      "prompt": "What extra period does the organiser ask for between sessions?",
       "options": [
         "Ten minutes to carry full backdrops",
         "Two minutes to set out all the chairs",
@@ -134,21 +134,21 @@
         "An hour to charge for the room"
       ],
       "answer": 2,
-      "explanation": "The organizer wants twelve minutes to set out materials for the next group."
+      "explanation": "The organiser wants twelve minutes to set out materials for the next group."
     },
     {
-      "prompt": "2. What changes in the event if it moves downstairs?",
+      "prompt": "What changes in the puppet event if it moves downstairs?",
       "options": [
         "A simple low sheet replaces the full backdrop.",
         "The group must cancel the second session.",
-        "The tables hold twenty-four chairs by default.",
+        "The rows will hold twelve chairs instead of ten.",
         "The staff can no longer move trays before visitors arrive."
       ],
       "answer": 0,
       "explanation": "The full backdrop cannot move downstairs, so a plain sheet is suggested."
     },
     {
-      "prompt": "2. What information should the sketch include?",
+      "prompt": "What information should the sketch include?",
       "options": [
         "How the plant group will schedule helpers",
         "How long the room reset takes",
@@ -156,43 +156,43 @@
         "Why the earlier budget was anonymous"
       ],
       "answer": 1,
-      "explanation": "The chair asks the organizer to add reset time to the sketch."
+      "explanation": "The chair asks the organiser to add reset time to the sketch."
     }
   ],
   "grammar": {
-    "focus": "Reporting requests and reasons",
-    "explanation": "Use ask + person + to-infinitive for an action request. Use ask + whether/if with statement word order for a yes/no question. Report a reason with explain + that clause or explain + question word clause. Mention who has to act where it matters.",
+    "focus": "Reporting requests, questions and reasons: asked her to, asked whether, explained why",
+    "explanation": "“Please send a sketch.” She asked me to send a sketch.\n“Is it ready?” She asked whether it was ready.\n“It’s too big.” She explained that it was too big.\n\nRequest: ask + person + to + verb.\nQuestion with a yes or no answer: ask + if or whether + normal word order.\nQuestion with what, why or where: “She asked where it was.”\nReason: explain + that or why + a full sentence part.\n\nUsual mistakes: “She asked where was it” and “She explained me”. We say “She explained it to me.”\n\nIn Russian you say объяснила мне. In English we need to: explained to me.",
     "examples": [
       {
-        "before": "The chair asked the organizer if could two sessions work.",
-        "after": "The chair asked the organizer whether two sessions could work.",
-        "why": "The indirect question uses a subject before the modal, unlike a direct question."
+        "before": "The chair asked the organiser if could two sessions work.",
+        "after": "The chair asked the organiser whether two sessions could work.",
+        "why": "It’s a question with a yes or no answer, so we use whether and normal word order: two sessions could work."
       },
       {
         "before": "They asked that Dalia to leave the vote to the rest.",
         "after": "They asked Dalia to leave the vote to the rest.",
-        "why": "Use ask + person + to-infinitive for a request to act."
+        "why": "It was a request, so we say asked, then Dalia, then to leave. That isn’t needed."
       },
       {
         "before": "They explained us that the first score remained on file.",
         "after": "They explained to us that the first score remained on file.",
-        "why": "Use explain to before the recipient of the explanation."
+        "why": "After explain we need to before the person: explained to us."
       }
     ],
     "questions": [
       {
-        "prompt": "How should the chair report 'Send us a sketch, please'?",
+        "prompt": "“Send us a sketch, please,” said the chair to the organiser. How do you report this?",
         "options": [
-          "The chair asked the organizer sending a sketch.",
-          "The chair asked that the organizer to send a sketch.",
-          "The chair asked to the organizer send a sketch.",
-          "The chair asked the organizer to send a sketch."
+          "The chair asked the organiser sending a sketch.",
+          "The chair asked that the organiser to send a sketch.",
+          "The chair asked to the organiser send a sketch.",
+          "The chair asked the organiser to send a sketch."
         ],
         "answer": 3,
-        "explanation": "Ask is followed by the person and a to-infinitive."
+        "explanation": "For a request we say ask, then the person, then to and the verb."
       },
       {
-        "prompt": "The secretary asked ___ the tray would be on the lower floor.",
+        "prompt": "“Will the tray be on the lower floor?” The secretary asked ___ the tray would be on the lower floor.",
         "options": [
           "whether",
           "that must",
@@ -200,10 +200,10 @@
           "how would"
         ],
         "answer": 0,
-        "explanation": "Whether introduces an indirect yes/no question with statement word order."
+        "explanation": "The question has a yes or no answer, so we use whether."
       },
       {
-        "prompt": "What did the chair explain to the group?",
+        "prompt": "“Why does the earlier score have to stay?” The chair answered this question for the group. Which report is correct?",
         "options": [
           "She explained why did the earlier score have to stay in the record.",
           "She explained that why the earlier score stay on record.",
@@ -211,10 +211,10 @@
           "She explained the group that the score staying there."
         ],
         "answer": 2,
-        "explanation": "The reported question phrase uses statement word order after why."
+        "explanation": "After why, the word order is normal: the score had to stay, not did the score have to stay."
       },
       {
-        "prompt": "Report 'Which room will you need?' as an indirect question.",
+        "prompt": "“Which room will you need?” she said. Which report is correct?",
         "options": [
           "She asked which room they would need.",
           "She asked which room would they need.",
@@ -222,10 +222,10 @@
           "She asked that which room they need."
         ],
         "answer": 0,
-        "explanation": "The subject precedes would in the reported question."
+        "explanation": "In a reported question, the subject comes before would: they would need."
       },
       {
-        "prompt": "Which requests the action rather than reporting a question about willingness?",
+        "prompt": "The chair wanted Dalia to do something: describe the equipment. Which sentence reports this request?",
         "options": [
           "The chair asked whether Dalia would describe the equipment.",
           "The chair asked Dalia to describe the equipment.",
@@ -233,10 +233,10 @@
           "The chair asked if Dalia knew the equipment."
         ],
         "answer": 1,
-        "explanation": "The direct action is encoded with a person followed by to plus the verb."
+        "explanation": "Asked Dalia to describe is a request. The other sentences report questions."
       },
       {
-        "prompt": "The organizer explained ___ the original backdrop was too large for the room.",
+        "prompt": "The organiser explained ___ the original backdrop was too large for the room.",
         "options": [
           "that",
           "to",
@@ -244,10 +244,10 @@
           "of"
         ],
         "answer": 0,
-        "explanation": "A that-clause supplies the content of the explanation."
+        "explanation": "After explained that comes a full sentence with the reason."
       },
       {
-        "prompt": "Report 'Does the new space cost 40 credits?'",
+        "prompt": "“Does the new space cost 40 credits?” she asked. Which report is correct?",
         "options": [
           "She asked if did the new space cost 40 credits.",
           "She asked to the new space cost 40 credits.",
@@ -255,10 +255,10 @@
           "She asked what the new space cost 40 credits."
         ],
         "answer": 2,
-        "explanation": "Use an if-clause and remove direct-question do-support."
+        "explanation": "We use if, and does goes away: the new space cost."
       },
       {
-        "prompt": "Which reports both a request and a reason clearly?",
+        "prompt": "The chair said, “Please wait, Dalia. The first score will remain.” Which report is correct?",
         "options": [
           "The chair asked Dalia wait and explained her that the score remained.",
           "The chair asked that Dalia to wait and explained would the initial score remain.",
@@ -266,10 +266,10 @@
           "The chair asked Dalia to wait and explained that the initial score would remain."
         ],
         "answer": 3,
-        "explanation": "The first verb has an object and infinitive, and the second has a complete content clause."
+        "explanation": "Asked Dalia to wait reports the request, and explained that … would remain reports the information."
       }
     ],
-    "transfer": "Turn a new three-turn exchange into meeting notes: one request for a detail, one question asking about a condition, and one reply that explains a timing limit. Report each as a sentence and check who is responsible for the next step."
+    "transfer": "Write a short conversation of three turns between two organisers. Write both parts: a request, a question and an answer with a reason. Then report it in three sentences. Check that nobody reading your report could ask, “Who has to do that?”"
   },
   "vocabulary": [
     {
@@ -311,7 +311,7 @@
     {
       "word": "cap",
       "meaning": "set an upper limit for a number or amount",
-      "example": "The organizer capped the workshop at eight people.",
+      "example": "The organiser capped the workshop at eight people.",
       "pair": "cap attendance"
     },
     {
@@ -335,7 +335,7 @@
     {
       "word": "step-free",
       "meaning": "possible to reach and use without going up or down steps",
-      "example": "The organizer checked for a step-free route.",
+      "example": "The organiser checked for a step-free route.",
       "pair": "a step-free entrance"
     },
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "A festival panel that has just read both signed applications",
-    "first": "Give a 2–3 minute chair's opening. Separate the anonymous ratings from the final vote, state the conflict procedure, and put one specific, neutral question to each organizer.",
+    "first": "Give a 2–3 minute chair's opening. Separate the anonymous ratings from the final vote, state the conflict procedure, and put one specific, neutral question to each organiser.",
     "change": "A fourth member must leave early. A written note from the plant-print group says one of three helpers can now attend.",
-    "second": "Make a new two-minute opening. State the updated evidence, address how to record participation honestly, and say what part of the decision may need to wait.",
+    "second": "Make a new two-minute opening. State the updated evidence, address how to record participation honestly, and say what part of the decision may need to wait. Listen again and check two things: is it clear who decides, and would both organisers find your words fair?",
     "checklist": [
       "Do not turn a shortlist score into a final result",
       "Describe Dalia's two distinct roles",
@@ -382,7 +382,7 @@
       "Create a two-row decision table with practical uncertainties and facts needed",
       "Draft the quiet-minute notes sheet and one equal response rule",
       "Design a vote record that distinguishes disclosure, factual participation and recorded votes",
-      "Run a two-minute panel opening and revise the record to accommodate the written drawing"
+      "Record the first two minutes of the meeting as the chair. Then change the notes so that the written drawing is included"
     ],
     "checklist": [
       "No proposal is eliminated solely on its first score",

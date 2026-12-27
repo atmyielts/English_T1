@@ -1,0 +1,125 @@
+{
+  "item": {
+    "slug": "a2-an-ice-lolly-by-accident",
+    "title": "An Ice Lolly by Accident",
+    "level": "A2",
+    "summary": "In 1905 a boy forgot his drink outside. Many years later, his mistake had a famous name.",
+    "content_markdown": "The story goes that one evening in 1905, a boy of about eleven called Frank Epperson was making a drink outside his home in California. He mixed water with a sweet powder and used a wooden stick to stir it. Then he went to bed and forgot about it. The cup stayed outside all night.\n\nThat part of California is not usually very cold, but that night it was. In the morning, Frank’s drink was as hard as stone, and the stick was standing in the middle. He pulled the ice out of the cup by the stick and tasted it. It was delicious.\n\nFrank made more of them for his friends, but he didn’t start a business. He was only a child. He grew up, found a job and had a family. About eighteen years later, he began to sell his frozen drinks to the public. He called them “Epsicles”, from his own name and the word “icicle”, a long piece of hanging ice.\n\nHis children didn’t like that name. They called their father “Pop”, so for them this was “Pop’s ’sicle”. Frank listened to them. In the United States, many people still say “Popsicle” for any ice on a stick. In Britain, the same thing is an “ice lolly”.",
+    "category": "History",
+    "theme": "an accidental invention",
+    "tone": "sky",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short article",
+      "word_count": 205
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does the article mainly tell us?",
+        "options": [
+          "Why ice lollies are popular in cold places",
+          "How a boy became rich before he was twelve",
+          "How a forgotten drink became a product",
+          "Why children need less sugar in their drinks"
+        ],
+        "answer_index": 2,
+        "explanation": "Frank forgot a drink in 1905, and years later he sold frozen drinks on sticks."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why did Frank’s drink become hard?",
+        "options": [
+          "The night was unusually cold.",
+          "He used too much sweet powder.",
+          "He put the cup in a cold kitchen.",
+          "He forgot to put water in it."
+        ],
+        "answer_index": 0,
+        "explanation": "That part of California is not usually very cold, but that night it was."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "Frank used a stick to “stir” his drink. “Stir” means…",
+        "options": [
+          "keep something in a cold place",
+          "pour something into a cup",
+          "taste something for the first time",
+          "mix something by moving it round"
+        ],
+        "answer_index": 3,
+        "explanation": "He put powder in the water and mixed them with the stick."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why did the name of the ice change?",
+        "options": [
+          "People in Britain already sold “Epsicles”.",
+          "Frank’s children had their own name for it.",
+          "Nobody in the United States knew the word “ice”.",
+          "Frank did not want to use his friends’ names."
+        ],
+        "answer_index": 1,
+        "explanation": "The children called their father “Pop” and said “Pop’s ’sicle”, and Frank listened to them."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Frank started selling his frozen drinks to the public when he was a child.",
+        "answer": "false",
+        "explanation": "He made some for his friends then, but he began to sell them about eighteen years later."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The first frozen drink had an orange taste.",
+        "answer": "not_given",
+        "explanation": "We read about a sweet powder, but not about its taste."
+      },
+      {
+        "id": "q7",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "A better name from the family",
+          "A drink left outside",
+          "The first ice lollies in Britain",
+          "From a boy’s idea to a business",
+          "A cold surprise in the morning"
+        ],
+        "items": [
+          {
+            "paragraph": 1,
+            "answer_index": 1
+          },
+          {
+            "paragraph": 2,
+            "answer_index": 4
+          },
+          {
+            "paragraph": 3,
+            "answer_index": 3
+          },
+          {
+            "paragraph": 4,
+            "answer_index": 0
+          }
+        ],
+        "explanation": "The paragraphs move from the forgotten drink to the frozen one, then to Frank’s business and finally to the new name."
+      }
+    ]
+  },
+  "children": []
+}

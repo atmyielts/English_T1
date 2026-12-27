@@ -1,0 +1,200 @@
+{
+  "item": {
+    "slug": "a2-want-to-and-want-someone-to",
+    "title": "I want to go, I want her to go",
+    "level": "A2",
+    "focus_area": "verb-plus-to-infinitive",
+    "explanation_text": "After some verbs, the next verb takes to: want, need, hope, plan, decide, learn, promise, forget and would like. “I want to sleep.” “She decided to stay.” “We are planning to move.” The first verb changes for person and time. The verb after to never changes.\n\nFor the negative, put not before to: “We decided not to go.”\n\nTo talk about what another person does, put that person between the verb and to: “I want her to come.” “I need you to help me.” Use me, him, her, us and them here, not I, he, she. You can do this with want, need, ask, tell and would like, but not with hope or decide.\n\nDo not use to after can, must, should and will: “I can swim.”\n\nIn Russian, you say “Я хочу, чтобы ты пришёл”, with a word like that. So “I want that you come” is a very common mistake. In Uzbek, the person has an ending too: kelishingni xohlayman. Remember the English pattern: want + person + to + verb.",
+    "contrast_text": "“I want to cook” means I will do the cooking. “I want you to cook” means you will do it.",
+    "common_error_pattern": "Translating Russian “хочу, чтобы” as want that (“I want that he comes”). English does not use that after want. Put the person after want, then to and the basic verb: “I want him to come.”",
+    "tags": [
+      "A2",
+      "to + verb",
+      "want",
+      "verb patterns"
+    ],
+    "examples": [
+      {
+        "bad": "I want learn English.",
+        "good": "I want to learn English."
+      },
+      {
+        "bad": "I want that you help me.",
+        "good": "I want you to help me."
+      },
+      {
+        "bad": "She needs we to wait.",
+        "good": "She needs us to wait."
+      },
+      {
+        "bad": "He decided to don't buy it.",
+        "good": "He decided not to buy it."
+      },
+      {
+        "bad": "I can to drive.",
+        "good": "I can drive."
+      }
+    ],
+    "status": "published",
+    "sort_order": 510
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Parents and plans",
+      "instructions": "Choose the right words.",
+      "prompt_text": "My parents want ___ a doctor. (me to become / that I become)",
+      "accepted_answers": [
+        "me to become"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Room in the car",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Would you like ___ with us? (coming / to come)",
+      "accepted_answers": [
+        "to come"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A light box",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I can ___ this box alone. (to lift / lift)",
+      "accepted_answers": [
+        "lift"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two hands or four?",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Do you need ___ to help you? (me / I)",
+      "accepted_answers": [
+        "me"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Next year",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "I want ___ Korean next year. (learn)",
+      "accepted_answers": [
+        "to learn"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A big decision",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "She decided ___ the job in Dubai. (take)",
+      "accepted_answers": [
+        "to take"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Too expensive",
+      "instructions": "Write the right form of the words in brackets.",
+      "prompt_text": "The tickets cost too much, so they decided ___. (not / fly)",
+      "accepted_answers": [
+        "not to fly"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The dentist",
+      "instructions": "One word is missing. Write the whole sentence correctly.",
+      "prompt_text": "I forgot call the dentist.",
+      "accepted_answers": [
+        "I forgot to call the dentist."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Meeting friends",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I want that you meet my friends.",
+      "accepted_answers": [
+        "I want you to meet my friends."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A trip in spring",
+      "instructions": "One word is missing. Write the whole sentence correctly.",
+      "prompt_text": "We are planning visit Khiva in spring.",
+      "accepted_answers": [
+        "We are planning to visit Khiva in spring.",
+        "We're planning to visit Khiva in spring."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Before the lesson",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "her / wants / the teacher / come / to / early",
+      "accepted_answers": [
+        "The teacher wants her to come early."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Dirty dishes",
+      "instructions": "Ravshan is your brother. Report what your mother wants. Start with “My mother wants”.",
+      "prompt_text": "My mother says, “Ravshan, please wash the dishes.”",
+      "accepted_answers": [
+        "My mother wants Ravshan to wash the dishes."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A plan for May",
+      "instructions": "Write one sentence about this plan. Start with “I'm planning”.",
+      "prompt_text": "(buy / a bike / in May)",
+      "accepted_answers": [
+        "I'm planning to buy a bike in May.",
+        "I am planning to buy a bike in May."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At a friend's flat",
+      "instructions": "You are ready to go out, but maybe your friend needs more time. Ask what your friend wants from you. Use the words in brackets.",
+      "prompt_text": "(do / you / want / I / wait)",
+      "accepted_answers": [
+        "Do you want me to wait?",
+        "Do you want me to wait for you?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-plus-to-infinitive"
+    }
+  ]
+}

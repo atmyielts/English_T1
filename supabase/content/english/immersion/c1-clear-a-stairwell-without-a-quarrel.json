@@ -1,0 +1,229 @@
+{
+  "item": {
+    "slug": "c1-clear-a-stairwell-without-a-quarrel",
+    "title": "Clear a stairwell without a quarrel",
+    "level": "C1",
+    "mission_type": "problem_solving",
+    "context_text": "You live in a building with twenty-four flats and have recently agreed to be the residents’ contact person. A fire inspection has found that the stairwell is blocked by bicycles, a pram and a cupboard. The management wants everything gone within ten days.",
+    "objective_text": "Get the stairwell cleared in time without shaming anybody or making promises you cannot keep.",
+    "target_vocabulary": [
+      "stairwell",
+      "inspection",
+      "escape route",
+      "obstruct",
+      "at the owner’s expense",
+      "interim",
+      "grievance"
+    ],
+    "cultural_note": "Notices to neighbours often fail because of one word. “Certain residents” sounds like an accusation, and everybody wonders who is meant. “The things on the second floor” says the same without pointing at a person.",
+    "success_conditions": [
+      "Separate the safety rule from old quarrels",
+      "Tell residents what must go, where and by when",
+      "Offer practical help",
+      "Win over a neighbour who feels singled out"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the letter and the messages",
+      "instructions": "The inspection has given the building ten days, and the chat has already turned into an argument about something else. Separate the safety problem from the old quarrels, and look for an offer that everybody has overlooked.",
+      "estimated_minutes": 6,
+      "prompt_text": "FROM THE BUILDING MANAGEMENT\nFollowing the fire inspection of 3 October, all objects must be removed from the stairwell by 13 October. The stairs are the only escape route for the upper floors. In smoke, people feel their way along the wall, and a pram that everyone walks round by day becomes a trap by night. Whatever is still there on the 14th will be collected and stored at the owner’s expense.\nWe are aware that the building has no bicycle room. The former laundry in the basement can be used as an interim solution. It has a lock and holds about ten bicycles. It has no lift and nine steep steps.\n\nFROM THE RESIDENTS’ CHAT\nFlat 5: Finally! I’ve been saying this about certain people’s cupboards for years.\nFlat 17: If that means me, the cupboard was here before you were. And who leaves wet umbrellas everywhere?\nFlat 11: I’m on the fourth floor with a six-month-old baby. I can’t carry a pram up eighty stairs, and I certainly can’t carry it down to a cellar. What am I supposed to do?\nFlat 8: I’d give up a corner of my hall for the pram. I’m on the ground floor. Nobody has asked me.\nFlat 20: Do we have to pay for this laundry room?\nFlat 5: Some of us pay for our own storage and always have.\n\nFROM YOUR OWN NOTES\nFourteen bicycles in all. At least three have flat tyres and haven’t moved since the spring; no idea whose they are.\nMr Sattorov (Flat 17) is seventy-eight and lives alone. The cupboard contains his late wife’s books. He told me so on the stairs, not in the chat.\nThe management says the laundry is free until the end of the year. After that nobody knows.",
+      "questions": [
+        {
+          "prompt": "What does the management’s example of the pram explain?",
+          "options": [
+            "Why the inspection was carried out at night",
+            "Why families should live on the lower floors",
+            "Why objects that seem harmless are dangerous in a fire"
+          ],
+          "answer_index": 2,
+          "explanation": "By day everyone walks round it. In smoke people feel their way along the wall, and it “becomes a trap”."
+        },
+        {
+          "prompt": "Why does the laundry not solve the whole problem?",
+          "options": [
+            "It is too small and hard to reach with a pram",
+            "It will be locked at night and at weekends",
+            "It has been promised to the resident of Flat 5"
+          ],
+          "answer_index": 0,
+          "explanation": "It holds about ten of the fourteen bicycles, and there are nine steep steps and no lift."
+        },
+        {
+          "prompt": "What do your notes tell you that the chat does not?",
+          "options": [
+            "Why Mr Sattorov has quarrelled with the management",
+            "Why Mr Sattorov finds it hard to part with the cupboard",
+            "Why Mr Sattorov would like to move to another flat"
+          ],
+          "answer_index": 1,
+          "explanation": "It contains his late wife’s books, and he mentioned this only in private."
+        },
+        {
+          "prompt": "Which offer has so far been overlooked?",
+          "options": [
+            "The one to pay for storage",
+            "The one to look for the owners of the bicycles",
+            "The one to keep the pram on the ground floor"
+          ],
+          "answer_index": 2,
+          "explanation": "Flat 8 would give up a corner of the hall. “Nobody has asked me.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write the notice for the front door",
+      "instructions": "Say what has to go and by when, and give the reason in one sentence. Explain where bicycles can go and what happens to those without an owner. Offer help. Do not name or hint at any resident, and do not promise anything beyond the end of the year.",
+      "prompt_text": "NOTICE TO ALL RESIDENTS",
+      "estimated_minutes": 9,
+      "min_words": 70,
+      "goal": "Every resident knows what to do by 13 October, and nobody feels accused in public.",
+      "model_answer": "Dear neighbours, after the fire inspection the stairs have to be completely clear by 13 October. They are the only way out for the upper floors, and in smoke even a small object is dangerous. Bicycles can go into the old laundry in the basement. It is free until the end of the year; we do not know yet what happens after that. There is room for about ten, so please put a label with your flat number on yours. Bicycles without a label will be collected by the management on the 14th. If you need help with something heavy, ring my bell. A few of us will be carrying things on Saturday at ten.",
+      "points": [
+        {
+          "label": "Give the deadline",
+          "any": [
+            "13",
+            "thirteenth",
+            "14",
+            "14th",
+            "13th",
+            "ten days"
+          ]
+        },
+        {
+          "label": "Give the reason",
+          "any": [
+            "fire",
+            "smoke",
+            "escape",
+            "way out",
+            "safety",
+            "emergency",
+            "dangerous",
+            "danger",
+            "inspection"
+          ]
+        },
+        {
+          "label": "Say where bicycles can go",
+          "any": [
+            "laundry",
+            "basement",
+            "cellar"
+          ]
+        },
+        {
+          "label": "Deal with things that have no owner",
+          "any": [
+            "label*",
+            "owner*",
+            "nobody claims",
+            "no name",
+            "without a name",
+            "unclaimed",
+            "flat number",
+            "belong*",
+            "whose",
+            "tag",
+            "not marked"
+          ]
+        },
+        {
+          "label": "Offer help",
+          "any": [
+            "help",
+            "carry",
+            "carrying",
+            "ring my bell",
+            "let me know",
+            "call me",
+            "knock",
+            "talk to me",
+            "hands",
+            "write to me",
+            "come and see me"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Speak to Mr Sattorov",
+      "instructions": "You are standing at his door. Do not talk about the chat. Take his feelings seriously, explain why the rule applies to everybody, and offer a solution for the books that respects what they mean to him.",
+      "prompt_text": "Mr Sattorov: So they’ve sent you to tell me to throw away my wife’s books.",
+      "estimated_minutes": 4,
+      "min_words": 35,
+      "goal": "He feels respected, accepts that the cupboard must move and can choose what happens to the books.",
+      "model_answer": "No, Mr Sattorov, nobody wants you to throw them away. I know what they mean to you. But the stairs have to be clear by the thirteenth, for all twenty-four flats, because of the danger of smoke. Could we carry the books into your flat on Saturday, and look for a shelf together? The cupboard could go to the basement until we find a better place.",
+      "points": [
+        {
+          "label": "Explain that the rule applies to everybody",
+          "any": [
+            "everybody",
+            "everyone",
+            "all of us",
+            "all twenty four",
+            "every flat",
+            "fire",
+            "smoke",
+            "way out",
+            "inspection",
+            "safety",
+            "thirteenth",
+            "13",
+            "the bicycles too",
+            "all the flats",
+            "inspectors",
+            "my own",
+            "everything",
+            "the stairs",
+            "each of us",
+            "the rule",
+            "whole building",
+            "bicycle*",
+            "pram",
+            "escape*",
+            "same for"
+          ]
+        },
+        {
+          "label": "Offer a solution for the books",
+          "any": [
+            "your flat",
+            "inside",
+            "shelf",
+            "shelves",
+            "basement",
+            "laundry",
+            "boxes",
+            "together",
+            "help you",
+            "your living room",
+            "library",
+            "keep them",
+            "dry place",
+            "my flat",
+            "my cellar",
+            "cellar",
+            "space",
+            "room for",
+            "move them",
+            "bring them",
+            "school",
+            "carry*",
+            "pack*",
+            "box",
+            "store",
+            "a place",
+            "find a",
+            "help*"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@
         "prompt": "Why did the school change its way of weighing waste?",
         "options": [
           "Pupils put less food in the bins on the first day.",
-          "The first bags mixed food with items that the kitchen was not trying to measure.",
+          "The first bags held drinks as well as food.",
           "The school wanted to count bottles of drinking water instead of food.",
           "The kitchen discovered that its scale could not work after lunch."
         ],
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “prevent waste” mean in this article?",
         "options": [
-          "Stop edible food from being left over in the first place",
+          "Stop food from being left over in the first place",
           "Change the words on the signs",
           "Find out who should move the bins",
-          "Put heavier rubbish into a different container"
+          "Put heavier rubbish into a separate container at lunch"
         ],
         "answer_index": 0,
         "explanation": "The kitchen wants to make choices that result in less food being left, before pupils sort it at the bins."

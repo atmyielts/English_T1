@@ -1,0 +1,210 @@
+{
+  "item": {
+    "slug": "a1-telling-the-time",
+    "title": "Half past, quarter to: telling the time",
+    "level": "A1",
+    "focus_area": "telling-the-time",
+    "explanation_text": "Ask “What time is it?” or “What's the time?” Begin your answer with it's: “It's five o'clock.” Use o'clock only for exact hours.\n\nFrom minute 1 to minute 30, say the minutes and past: 6:10 is “ten past six”, 6:15 is “a quarter past six”, 6:30 is “half past six”. After minute 30, look at the next hour and use to: 6:40 is “twenty to seven”, 6:45 is “a quarter to seven”. Say minutes with other numbers: 6:07 is “seven minutes past six”.\n\nYou can also read the numbers: 6:10 is “six ten” and 6:45 is “six forty-five”. Everyone understands this, and it is a good choice when you are not sure.\n\nTo say when something happens, use at: “The lesson starts at half past nine.” Do not use at in the answer to “What time is it?”\n\nBe careful if you speak Russian. In Russian, 7:30 is “half of the eighth” (половина восьмого). In English, it is half past seven, because you look back at the hour that has passed. Uzbek yetti yarim is closer: you also say the hour seven.",
+    "contrast_text": "“It's half past three” tells the time now. “The film is at half past three” tells when the film starts.",
+    "common_error_pattern": "Saying the next hour with half (“half past eight” for 7:30), because Russian counts towards the next hour. English half past looks back: 7:30 is half past seven. Also use at, not in, for a time: “at nine o'clock”.",
+    "tags": [
+      "A1",
+      "time",
+      "past and to",
+      "daily life"
+    ],
+    "examples": [
+      {
+        "bad": "It's 7:30. It's half past eight.",
+        "good": "It's 7:30. It's half past seven."
+      },
+      {
+        "bad": "The shop opens in nine o'clock.",
+        "good": "The shop opens at nine o'clock."
+      },
+      {
+        "bad": "What time it is?",
+        "good": "What time is it?"
+      },
+      {
+        "bad": "It's ten fifteen o'clock.",
+        "good": "It's a quarter past ten."
+      }
+    ],
+    "status": "published",
+    "sort_order": 460
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "On the kitchen clock",
+      "instructions": "Look at the time and choose the right word.",
+      "prompt_text": "7:45. It's a quarter ___ eight. (past / to)",
+      "accepted_answers": [
+        "to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Early morning",
+      "instructions": "Look at the time and choose the right word.",
+      "prompt_text": "6:10. It's ten ___ six. (past / to)",
+      "accepted_answers": [
+        "past"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Which hour?",
+      "instructions": "Look at the time and choose the right word.",
+      "prompt_text": "8:30. It's half past ___. (nine / eight)",
+      "accepted_answers": [
+        "eight"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the cinema",
+      "instructions": "Choose the right word.",
+      "prompt_text": "The film starts ___ half past six. (in / at / on)",
+      "accepted_answers": [
+        "at"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Four thirty",
+      "instructions": "Look at the time and write one word.",
+      "prompt_text": "4:30. It's ___ past four.",
+      "accepted_answers": [
+        "half"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Nearly there",
+      "instructions": "Look at the time and write one word.",
+      "prompt_text": "2:50. It's ten to ___.",
+      "accepted_answers": [
+        "three"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An exact hour",
+      "instructions": "Look at the time and write one word.",
+      "prompt_text": "9:00. It's nine ___.",
+      "accepted_answers": [
+        "o'clock"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the street",
+      "instructions": "Write one word.",
+      "prompt_text": "A: Excuse me, ___ time is it? B: It's one o'clock.",
+      "accepted_answers": [
+        "what"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The first lesson",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "The lesson starts in nine o'clock.",
+      "accepted_answers": [
+        "The lesson starts at nine.",
+        "The lesson starts at nine o'clock."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A flat battery",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Excuse me, what time it is?",
+      "accepted_answers": [
+        "Excuse me, what time is it?",
+        "what time is it?",
+        "Excuse me, what is the time?",
+        "what is the time?",
+        "Excuse me, what's the time?",
+        "what's the time?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "An early swim",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "at / opens / a quarter / the pool / seven / to",
+      "accepted_answers": [
+        "The pool opens at a quarter to seven."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Say it with past",
+      "instructions": "Say the same time with past. Start with It's.",
+      "prompt_text": "It's six fifteen.",
+      "accepted_answers": [
+        "It's a quarter past six.",
+        "It's quarter past six.",
+        "It is a quarter past six.",
+        "It is quarter past six.",
+        "It's fifteen minutes past six.",
+        "It's fifteen past six.",
+        "It is fifteen minutes past six.",
+        "It is fifteen past six."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Say it with to",
+      "instructions": "Say the same time with to. Start with It's.",
+      "prompt_text": "It's eleven forty.",
+      "accepted_answers": [
+        "It's twenty minutes to twelve.",
+        "It's twenty to twelve.",
+        "It is twenty minutes to twelve.",
+        "It is twenty to twelve."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The bus",
+      "instructions": "Answer the question. Start with The bus. Write the time in words with past.",
+      "prompt_text": "What time does the bus leave? (10:05)",
+      "accepted_answers": [
+        "The bus leaves at five minutes past ten.",
+        "The bus leaves at five past ten."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.telling-the-time"
+    }
+  ]
+}

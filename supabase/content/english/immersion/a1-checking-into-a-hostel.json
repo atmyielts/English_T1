@@ -44,11 +44,11 @@
         {
           "prompt": "Where is breakfast?",
           "options": [
-            "In your room",
             "In the kitchen",
+            "In your room",
             "In a café"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The booking says breakfast is \"in the kitchen\"."
         }
       ],
@@ -105,10 +105,10 @@
           "prompt": "What is your room number?",
           "options": [
             "Two",
-            "Six",
-            "Ten"
+            "Ten",
+            "Six"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The receptionist says \"You are in room six\"."
         },
         {
@@ -129,7 +129,7 @@
     },
     {
       "title": "Text your friend",
-      "instructions": "Your friend Dilnoza is coming to the hostel later. Write a message. Tell her your room number and the breakfast time.",
+      "instructions": "You are in room six, on the second floor. Your friend Dilnoza is coming to the hostel later. Write a message. Tell her your room number and the breakfast time.",
       "prompt_text": "Dilnoza: I'm at the bus station now. Where are you?",
       "estimated_minutes": 3,
       "target_skill_key": "writing.task_completion",

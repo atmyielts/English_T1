@@ -1,0 +1,185 @@
+{
+  "item": {
+    "title": "On the wall hung a map; so great was the noise",
+    "explanation_text": "Inversion after negative words uses an auxiliary: “Never have I seen …”. The patterns here are different. The whole verb moves in front of the subject, with no do.\n\nAfter a phrase of place or direction, a verb of position or movement can precede a new, usually long subject: “On the wall hung a faded map of the region.” “Behind the mill runs a stream.” The verb agrees with the noun that follows it: “In the corner were two chairs.” The effect is that of a camera, which shows the place first and then what is in it. The pattern suits verbs such as be, stand, lie, sit, hang, come and run. It does not work with an object (“On the wall hung she a map” is impossible), with a negative verb, or in ordinary questions.\n\nShort adverbs such as down, up, in, out, away, here and there work similarly in lively narrative: “Down came the rain.” If the subject is a pronoun, there is no inversion: “Down it came”, “Here she is.”\n\nSo + adjective and such can also open a sentence, usually with be and a that-clause: “So great was the noise that nobody heard the bell.” “Such was his fame that children copied his walk.” Comparatives and participles do the same when they link back to the previous sentence: “Even more surprising was the reply.” “Attached is a copy of the lease.” “Attached is” is ordinary in business emails; the others belong to careful or literary writing.",
+    "contrast_text": "“Into the room walked the bride’s grandfather” holds back the person until the end. “The bride’s grandfather walked into the room” starts from him. “Rarely did he walk into that room” contains a negative adverb and therefore needs did.",
+    "common_error_pattern": "Russian and Uzbek allow free word order, so the order itself seems natural to learners; the errors are in the details. They add did (“On the hill did stand a tower”), invert a pronoun (“Down came it”), or make the verb agree with the place: “In the boxes was three medals.”",
+    "tags": [
+      "c2",
+      "inversion",
+      "narrative-style",
+      "information-structure"
+    ],
+    "examples": [
+      {
+        "bad": "On the hill did stand a ruined tower.",
+        "good": "On the hill stood a ruined tower."
+      },
+      {
+        "bad": "Away ran he before we could speak.",
+        "good": "Away he ran before we could speak."
+      },
+      {
+        "bad": "Under the bed was two suitcases.",
+        "good": "Under the bed were two suitcases."
+      },
+      {
+        "bad": "So great the demand was that the shop closed early.",
+        "good": "So great was the demand that the shop closed early."
+      }
+    ],
+    "slug": "c2-place-and-degree-inversion",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 450,
+    "focus_area": "full-inversion"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Behind the curtain",
+      "instructions": "Complete the sentence with the correct past form of the verb in brackets.",
+      "prompt_text": "Behind the curtain ___ a small boy with a torch in his hand. (stand)",
+      "accepted_answers": [
+        "stood"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Agreement",
+      "instructions": "Choose “was” or “were”.",
+      "prompt_text": "At the bottom of the trunk ___ three medals and a lock of hair.",
+      "accepted_answers": [
+        "were"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Pronoun or noun?",
+      "instructions": "Choose “came it” or “it came”.",
+      "prompt_text": "We had waited for the thunder all evening, and down ___ at last, straight above the roof.",
+      "accepted_answers": [
+        "it came"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A famous walk",
+      "instructions": "Write one word that means “so great”.",
+      "prompt_text": "___ was his fame that strangers asked him to sign their bread wrappers.",
+      "accepted_answers": [
+        "such"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "fill",
+      "title": "With a letter",
+      "instructions": "Complete the opening of a formal email with the past participle of the verb in brackets.",
+      "prompt_text": "___ is a copy of the certificate you asked for. (attach)",
+      "accepted_answers": [
+        "attached"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An unnecessary auxiliary",
+      "instructions": "This inversion needs no auxiliary. Rewrite the sentence with one past verb.",
+      "prompt_text": "Across the square did march a brass band.",
+      "accepted_answers": [
+        "Across the square marched a brass band."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "So quiet",
+      "instructions": "The subject and the verb are in the wrong order. Correct them.",
+      "prompt_text": "So quiet the street was that we could hear the river.",
+      "accepted_answers": [
+        "So quiet was the street that we could hear the river."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Place first",
+      "instructions": "Rewrite the sentence. Begin with “On the top shelf” and do not use “there”.",
+      "prompt_text": "A row of glass jars stood on the top shelf.",
+      "accepted_answers": [
+        "On the top shelf stood a row of glass jars."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Degree first",
+      "instructions": "Rewrite the sentence. Begin with “So” and keep the that-clause.",
+      "prompt_text": "The heat was so intense that the tar melted.",
+      "accepted_answers": [
+        "So intense was the heat that the tar melted."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Link to the sentence before",
+      "instructions": "Rewrite the second sentence. Begin with “Even stranger”. Write only the second sentence.",
+      "prompt_text": "The first letter was unsigned. The second letter was even stranger.",
+      "accepted_answers": [
+        "Even stranger was the second letter.",
+        "Even stranger was the second.",
+        "Even stranger was the second one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A visitor at midnight",
+      "instructions": "Make one sentence from all the tiles. Begin with “Out of”.",
+      "prompt_text": "a fox / the fog / Out of / three cubs / with / trotted",
+      "accepted_answers": [
+        "Out of the fog trotted a fox with three cubs."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The opening of a story",
+      "instructions": "Rewrite the whole passage. Begin each sentence with the phrase of place or direction that it contains, and invert the subject and verb where English requires it.",
+      "prompt_text": "A single lamp burned in the window. Two bicycles lay beside the gate. She ran up the steps.",
+      "accepted_answers": [
+        "In the window burned a single lamp. Beside the gate lay two bicycles. Up the steps she ran.",
+        "In the window burnt a single lamp. Beside the gate lay two bicycles. Up the steps she ran."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A town chronicle",
+      "instructions": "Rewrite the passage in a more literary style. Begin the first sentence with “Such”, and begin the second with “Among the crowd”. Keep the other words.",
+      "prompt_text": "The crush was such that the gates bent. A photographer from the capital stood among the crowd.",
+      "accepted_answers": [
+        "Such was the crush that the gates bent. Among the crowd stood a photographer from the capital."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.full-inversion"
+    }
+  ]
+}

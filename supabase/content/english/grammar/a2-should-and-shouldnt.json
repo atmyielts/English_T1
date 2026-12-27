@@ -1,0 +1,197 @@
+{
+  "item": {
+    "slug": "a2-should-and-shouldnt",
+    "title": "You should rest: giving advice with should",
+    "level": "A2",
+    "focus_area": "should-for-advice",
+    "explanation_text": "Use should to say that something is a good idea, and shouldn't to say that it is a bad idea: “You should sleep more.” “You shouldn't skip breakfast.”\n\nShould is the same for every person, with no -s. The next verb is basic, without to: “He should call his mother.” In a question, should goes before the person: “Should I wait?” “What should we do?” Do not use do or does.\n\nAdvice sounds kinder when you begin with I think or maybe: “I think you should talk to her.” To give negative advice, English speakers usually say “I don't think you should go”, not “I think you shouldn't go”, but both are correct.\n\nShould is not a rule. For a law or a rule at work, use have to or must: “You have to stop at a red light.”\n\nIn Uzbek, kerak covers both strong rules and friendly advice, and Russian должен is also stronger than should. So “You must drink more water” may sound like an order to an English speaker. If you only want to help a friend, choose should.",
+    "contrast_text": "“You should take a taxi” is friendly advice; the other person decides. “You have to take a taxi” means there is no other way.",
+    "common_error_pattern": "Adding to (“You should to rest”) or making the negative with don't (“You don't should go”). In Russian a basic verb follows должен, and learners translate it as to rest. After should, use the verb alone, and say shouldn't for the negative.",
+    "tags": [
+      "A2",
+      "should",
+      "advice",
+      "modal verbs"
+    ],
+    "examples": [
+      {
+        "bad": "You should to see a doctor.",
+        "good": "You should see a doctor."
+      },
+      {
+        "bad": "He shoulds eat more fruit.",
+        "good": "He should eat more fruit."
+      },
+      {
+        "bad": "You don't should drive so fast.",
+        "good": "You shouldn't drive so fast."
+      },
+      {
+        "bad": "What I should do?",
+        "good": "What should I do?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 460
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Tired eyes",
+      "instructions": "Choose the right word.",
+      "prompt_text": "You look tired. You ___ go to bed early tonight. (should / shouldn't)",
+      "accepted_answers": [
+        "should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Crossing the road",
+      "instructions": "Choose the right word.",
+      "prompt_text": "You ___ look at your phone while you cross the road. (shouldn't / should)",
+      "accepted_answers": [
+        "shouldn't"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A bad cough",
+      "instructions": "Choose the right form.",
+      "prompt_text": "He should ___ a doctor about that cough. (to see / see / sees)",
+      "accepted_answers": [
+        "see"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After an argument",
+      "instructions": "Choose the right words.",
+      "prompt_text": "I think you ___ say sorry to her. (should to / should)",
+      "accepted_answers": [
+        "should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A job interview",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I have an interview tomorrow. What ___ I wear? (should / am)",
+      "accepted_answers": [
+        "should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Friday evening",
+      "instructions": "Complete the short answer.",
+      "prompt_text": "A: Should we book a table? B: Yes, we ___. It's always full on Fridays.",
+      "accepted_answers": [
+        "should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Toothache",
+      "instructions": "Give advice with should and the verb in brackets.",
+      "prompt_text": "A: My tooth hurts. B: You ___ to the dentist. (go)",
+      "accepted_answers": [
+        "should go"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Hot weather",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "You should to drink more water.",
+      "accepted_answers": [
+        "You should drink more water."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too many sweets",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "She don't should eat so many sweets.",
+      "accepted_answers": [
+        "She shouldn't eat so many sweets.",
+        "She should not eat so many sweets."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Moving day",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Where I should put these boxes?",
+      "accepted_answers": [
+        "Where should I put these boxes?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "No sleep",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "so late / you / shouldn't / coffee / drink",
+      "accepted_answers": [
+        "You shouldn't drink coffee so late."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Work on a computer",
+      "instructions": "Give the same advice with should. Start with You.",
+      "prompt_text": "It's a good idea to save your files often.",
+      "accepted_answers": [
+        "You should save your files often.",
+        "You should often save your files."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "In a busy café",
+      "instructions": "Give the same advice in one sentence. Start with “You shouldn't”.",
+      "prompt_text": "It's a bad idea to leave your bag on the chair.",
+      "accepted_answers": [
+        "You shouldn't leave your bag on the chair.",
+        "You should not leave your bag on the chair."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A weak battery",
+      "instructions": "Give your friend advice. Start with “I think” and use the words in brackets.",
+      "prompt_text": "Friend: “My phone dies by lunchtime every day.” (you / buy / a new battery)",
+      "accepted_answers": [
+        "I think that you should buy a new battery.",
+        "I think you should buy a new battery."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.should-for-advice"
+    }
+  ]
+}

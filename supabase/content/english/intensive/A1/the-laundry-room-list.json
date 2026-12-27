@@ -2,425 +2,477 @@
   "slug": "the-laundry-room-list",
   "title": "The laundry room list",
   "level": "A1",
-  "summary": "You are Mina. You need one washer and a rail for your wet clothes. Read the evening list and the notice on the wall. Use two short updates to check the new times. Check who can use the room, help a visitor find the right things, and put a lost sock in the right basket.",
+  "summary": "Mina is a new student, and she wants to wash her clothes. Read her story and the rules in the laundry room. Use can and can’t to talk about rules and to ask for things. Then make your own rules and help a new student.",
   "documents": [
     {
-      "title": "Today's printed laundry list",
-      "text": "Evening list\n6:00 to 6:30 — Mina\n6:30 to 7:00 — Leo\n7:00 to 7:30 — Eva\n\nFind your name before you start. There is one washer. There is a drying rail by the window. At the start of your time, put your clothes in the washer. Then take them out and hang them on the rail before your time ends. This list says you can wash a large blanket. It also says you can use the pegs in the cup by the window. The note at the bottom says everyone's wet things can stay on the rail until 8:00. Keep the floor clear."
+      "title": "Mina’s first week",
+      "text": "My name is Mina. I am eighteen, and this is my first week at university. I live in a big house with sixty other students. My room is small, but it has a big window.\n\nAt home my mother washes our clothes. Here I do it myself! The laundry room is next to the kitchen. There are two washing machines and only one dryer. I can’t use them now because other people’s clothes are in them.\n\nThere is a list on the door. You write your name next to a time, and then the machine is yours for one hour. I write “Mina, 7 o’clock”. Then I go to the kitchen and drink tea with my new friend, Leo. He is from Brazil, and he can cook!"
     },
     {
-      "title": "Laundry room wall notice",
-      "text": "Please read the blue notes on this notice. They are for today. There are three changes to the printed list. First blue note. You can wash clothes and small towels. You can't wash a large blanket today. Second blue note. The cup is empty. Bring your own pegs if you need them. Third blue note. Only Eva's things can stay on the rail after her wash time. Mina and Leo, take your things off the rail at the end of your own time. Eva, take your things home by 8:00. There are two baskets by the door. The one marked LOST CLOTHES is for things you find. The basket marked PEGS is for pegs."
+      "title": "Rules for the laundry room",
+      "text": "LAUNDRY ROOM\nOpen from 7 in the morning to 10 at night\n\nYou can:\n• use one machine for one hour\n• write your name on the list for today or tomorrow\n• put your wet clothes on the balcony when it is sunny\n• read or do your homework here\n\nYou can’t:\n• write your name two times on the same day\n• leave your clothes in the machine\n• wash shoes in the machine\n• play loud music\n\nYou can’t find your sock? Look in the blue box under the table.\nIs a machine broken? Call Mrs Olimova in Room 1."
     }
   ],
   "recordings": [
     {
-      "title": "Leo's voice message to Mina",
-      "text": "Hi, Mina. It's Leo. I have a new time for the washer tonight. Eva and I are changing places. Eva has my old time, from six thirty to seven. I have her old time, from seven to seven thirty. Your time is still six to six thirty. I'll come to the room at seven. Please put a line through my name and Eva's name on the printed list and write our names in the new places. I have a small towel to wash. I can take it home wet at seven thirty. I'll bring two pegs from home."
+      "title": "Leo’s voice message",
+      "text": "Hi, Mina, it’s Leo. I’m in the laundry room. My clothes are ready, so my machine is free now. It’s the one on the left. You can’t use the one on the right. It’s broken, and there is water on the floor! Can you bring some soap powder, please? I don’t have any for my next wash, and the shop is closed now. Oh, and it’s sunny today, so you can put your clothes on the balcony. You don’t need the dryer. I’m going to the kitchen after this. I’m making rice and beans. You can eat with me. See you!"
     },
     {
-      "title": "Eva and Sam at the laundry door",
-      "text": "Sam: Hi, Eva. I'm coming to see Mina tonight. I can get here at seven fifteen. Is that a good time to pick up your bag, too?\nEva: Please come for my bag between seven forty-five and eight. It's a green bag. I'll put it on the bench by the door at seven forty-five.\nSam: OK. Do I take your clothes off the rail?\nEva: Thanks, but I'll do that. I'll take my things off the rail at seven forty-five. Then I'll go home. If you find one blue sock under the bench, please put it in LOST CLOTHES. I don't know whose sock it is.\nSam: Green bag from the bench. Blue sock into LOST CLOTHES. Got it."
+      "title": "Whose sock is this?",
+      "text": "Mina: Excuse me. Is this your sock?\nSam: No, it isn’t. My socks are all black.\nMina: It’s a nice sock. It’s red, with white cats on it.\nSam: Ha! Can I see it? Oh, I know this sock. It’s Leo’s!\nMina: Really? Leo has cat socks?\nSam: Yes, he loves cats. He has five pairs.\nMina: Can you give it to him, please?\nSam: Sorry, I can’t. I have a class now. But you can put it in the blue box.\nMina: OK. Or I can go to the kitchen. He’s there now.\nSam: Good idea. And can you ask him for some rice for me?"
     }
   ],
   "reading": [
     {
-      "prompt": "Look at the names and times in Today's printed laundry list. Who is next after Mina on the printed list?",
+      "prompt": "Read “Mina’s first week”. Where does Mina live now?",
       "options": [
-        "Eva",
-        "Sam",
-        "Mina again",
-        "Leo"
-      ],
-      "answer": 3,
-      "explanation": "Leo is on the next line, from 6:30 to 7:00."
-    },
-    {
-      "prompt": "Read Today's printed laundry list again. Where can Mina find the drying rail?",
-      "options": [
-        "By the door",
-        "By the window",
-        "By the bench",
-        "By the baskets"
-      ],
-      "answer": 1,
-      "explanation": "The list puts the drying rail by the window."
-    },
-    {
-      "prompt": "In Today's printed laundry list, which two jobs does Mina do in this order during her time?",
-      "options": [
-        "Hang her clothes, then wash them",
-        "Wash her clothes, then put them in a basket",
-        "Wash her clothes, then hang them on the rail",
-        "Hang her clothes, then clear the floor"
-      ],
-      "answer": 2,
-      "explanation": "The list says to start with the washer and hang the clothes before the time ends."
-    },
-    {
-      "prompt": "Why does Laundry room wall notice tell you to read the blue notes?",
-      "options": [
-        "They give three changes for today.",
-        "They show how the washer works.",
-        "They give the names on tomorrow's list.",
-        "They show where to sit and wait."
+        "In a house with other students",
+        "In a flat with Leo’s family",
+        "In a small hotel",
+        "At home with her mother"
       ],
       "answer": 0,
-      "explanation": "The notice says the blue notes give three changes to the printed list."
+      "explanation": "She lives in a big house with sixty other students."
     },
     {
-      "prompt": "Read the first two blue notes in Laundry room wall notice. What can Mina bring and use today?",
+      "prompt": "What is new for Mina?",
       "options": [
-        "A large blanket and her own pegs",
-        "A small towel and pegs from the cup",
-        "A large blanket and pegs from the cup",
-        "A small towel and her own pegs"
-      ],
-      "answer": 3,
-      "explanation": "The notice allows small towels and says to bring your own pegs."
-    },
-    {
-      "prompt": "Use Laundry room wall notice and Mina's 6:00 to 6:30 time in Today's printed laundry list. When must Mina take her things off the rail?",
-      "options": [
-        "At 6:00, when her time starts",
-        "At 6:30, when her time ends",
-        "At 7:30, when the last printed time ends",
-        "At 8:00, when Eva must take her things home"
-      ],
-      "answer": 1,
-      "explanation": "The notice tells Mina to clear the rail at the end of her own time, which is 6:30."
-    },
-    {
-      "prompt": "Read the last part of Laundry room wall notice. Which basket is for a sock you find?",
-      "options": [
-        "The basket marked PEGS",
-        "The washer",
-        "The basket marked LOST CLOTHES",
-        "The cup by the window"
+        "She has a very big room.",
+        "She drinks tea with her mother.",
+        "She washes her clothes herself.",
+        "She cooks for sixty people."
       ],
       "answer": 2,
-      "explanation": "The notice says the LOST CLOTHES basket is for things you find."
+      "explanation": "At home her mother washes the clothes. Here Mina does it herself."
+    },
+    {
+      "prompt": "Why can’t Mina use the machines now?",
+      "options": [
+        "She doesn’t have any soap.",
+        "The machines are very old.",
+        "Other people’s clothes are in them.",
+        "The laundry room is closed."
+      ],
+      "answer": 2,
+      "explanation": "She can’t use them because other people’s clothes are in them."
+    },
+    {
+      "prompt": "Mina writes “Mina, 7 o’clock”. How long can she use the machine?",
+      "options": [
+        "All evening",
+        "For seven hours",
+        "For two hours",
+        "For one hour"
+      ],
+      "answer": 3,
+      "explanation": "When your name is on the list, the machine is yours for one hour."
+    },
+    {
+      "prompt": "What do we know about Leo?",
+      "options": [
+        "He can cook.",
+        "He works in the laundry room.",
+        "He is Mina’s teacher.",
+        "He is from Spain."
+      ],
+      "answer": 0,
+      "explanation": "Mina says, “He is from Brazil, and he can cook!”"
+    },
+    {
+      "prompt": "Read “Rules for the laundry room”. It is 11 at night. Can you wash your clothes?",
+      "options": [
+        "No, there is loud music then.",
+        "Yes, the room is always open.",
+        "Yes, but only for one hour.",
+        "No, the room is closed."
+      ],
+      "answer": 3,
+      "explanation": "The room is open from 7 in the morning to 10 at night."
+    },
+    {
+      "prompt": "Which of these is OK?",
+      "options": [
+        "Writing your name two times for today",
+        "Doing your homework in the laundry room",
+        "Leaving your clothes in the machine",
+        "Washing your sports shoes in the machine"
+      ],
+      "answer": 1,
+      "explanation": "The rules say you can read or do your homework here."
+    },
+    {
+      "prompt": "One of your socks isn’t there. What do you do?",
+      "options": [
+        "Write it on the list",
+        "Look in the blue box",
+        "Look on the balcony",
+        "Call Mrs Olimova"
+      ],
+      "answer": 1,
+      "explanation": "The sign says, “Look in the blue box under the table.”"
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Leo's voice message to Mina. Why does Leo want Mina to change the list?",
+      "prompt": "Listen to “Leo’s voice message”. Why does Leo call Mina?",
       "options": [
-        "Mina needs a longer time.",
-        "Leo and Eva are changing places.",
-        "Leo wants to wash a blanket.",
-        "Eva is bringing a new washer."
+        "He can’t find the laundry room.",
+        "A machine is free for her.",
+        "Her clothes are ready.",
+        "He wants to wash her clothes."
       ],
       "answer": 1,
-      "explanation": "Leo says he and Eva are changing places and asks Mina to write their names in the new places."
+      "explanation": "Leo says his machine is free now, so Mina can use it."
     },
     {
-      "prompt": "Listen again to Leo's voice message to Mina. Where should Mina write Eva's name?",
+      "prompt": "Which machine can Mina use?",
       "options": [
-        "From 6:00 to 6:30",
-        "From 7:00 to 7:30",
-        "From 7:30 to 8:00",
-        "From 6:30 to 7:00"
-      ],
-      "answer": 3,
-      "explanation": "Leo says Eva has his old time, from six thirty to seven."
-    },
-    {
-      "prompt": "In Leo's voice message to Mina, when does Leo say he will come to the room?",
-      "options": [
-        "At 7:00",
-        "At 6:00",
-        "At 7:30",
-        "At 6:30"
-      ],
-      "answer": 0,
-      "explanation": "Leo says he will come at seven and take his towel home at seven thirty."
-    },
-    {
-      "prompt": "In Leo's voice message to Mina, what does Leo say he will bring from home?",
-      "options": [
-        "A green bag",
-        "A large blanket",
-        "Two pegs",
-        "Two baskets"
+        "The one on the right",
+        "The new one",
+        "The one on the left",
+        "The one in the kitchen"
       ],
       "answer": 2,
-      "explanation": "At the end of the message, Leo says he will bring two pegs from home."
+      "explanation": "The machine on the left is OK. The one on the right is broken."
     },
     {
-      "prompt": "In Eva and Sam at the laundry door, when can Sam get to the building to see Mina?",
+      "prompt": "What does Leo ask Mina to bring?",
       "options": [
-        "At 7:45",
-        "At 7:15",
-        "At 8:00",
-        "At 6:30"
+        "Rice and beans",
+        "Some water",
+        "Soap powder",
+        "A blue box"
       ],
-      "answer": 1,
-      "explanation": "Sam says he can get there at seven fifteen when he comes to see Mina."
+      "answer": 2,
+      "explanation": "He says, “Can you bring some soap powder, please?”"
     },
     {
-      "prompt": "Listen again to Eva and Sam at the laundry door. Which note gives the place and time for Sam to pick up the bag?",
+      "prompt": "Why doesn’t Mina need the dryer?",
       "options": [
-        "By the window between 7:45 and 8:00",
-        "On the bench between 7:15 and 7:30",
-        "Under the bench between 7:30 and 7:45",
-        "On the bench between 7:45 and 8:00"
+        "Her clothes are not wet.",
+        "Leo needs it now.",
+        "It is broken.",
+        "It is sunny today."
       ],
       "answer": 3,
-      "explanation": "Eva asks Sam to come between seven forty-five and eight and says the bag will be on the bench."
+      "explanation": "It’s sunny, so she can put her clothes on the balcony."
     },
     {
-      "prompt": "In Eva and Sam at the laundry door, what does Eva ask Sam to do if he finds the blue sock?",
+      "prompt": "Listen to “Whose sock is this?” What is on the sock?",
       "options": [
-        "Put it in LOST CLOTHES.",
-        "Put it in the green bag.",
-        "Leave it under the bench.",
-        "Hang it on the rail."
+        "Cats",
+        "Flowers",
+        "Dogs",
+        "A name"
       ],
       "answer": 0,
-      "explanation": "Eva says to put the blue sock in LOST CLOTHES if Sam finds it."
+      "explanation": "Mina says it is red with white cats on it."
+    },
+    {
+      "prompt": "How does Sam know it isn’t his sock?",
+      "options": [
+        "He doesn’t wear socks.",
+        "His socks are all black.",
+        "His name is not on it.",
+        "It is too small for him."
+      ],
+      "answer": 1,
+      "explanation": "Sam says, “My socks are all black.”"
+    },
+    {
+      "prompt": "Why can’t Sam give the sock to Leo?",
+      "options": [
+        "He doesn’t know Leo.",
+        "He wants to keep it.",
+        "He is in the kitchen.",
+        "He has a class now."
+      ],
+      "answer": 3,
+      "explanation": "Sam says, “Sorry, I can’t. I have a class now.”"
+    },
+    {
+      "prompt": "Where is Leo now?",
+      "options": [
+        "In the kitchen",
+        "On the balcony",
+        "In class",
+        "In his room"
+      ],
+      "answer": 0,
+      "explanation": "Mina says she can go to the kitchen because Leo is there."
     }
   ],
   "grammar": {
-    "focus": "Can and can't for permission, only for a limit, and then for the next step",
-    "explanation": "Use can to say a person is free to do something. Use can't when a rule says no. Put can or can't before the action word. Say can wash or can't wash. The action word stays the same with I, you, or she. Use only to show a limit. In 'Only Eva can leave clothes on the rail,' Eva is the one person with permission. In 'You can wash only small towels,' small towels are the limit. Use then to show the next action. Read each rule and ask what is OK, who can do it, and what comes next.",
+    "focus": "Can and can’t",
+    "explanation": "Use can and can’t to talk about rules: “You can read here.” “You can’t play loud music.”\n\nUse them to talk about what a person knows how to do: “Leo can cook.” “I can’t swim.”\n\nCan is the same for everyone: I can, you can, he can, she can, we can, they can. There is no s.\n\nThe next verb has no to: “You can use this machine.”\n\nQuestions start with can: “Can I use this machine?” “Yes, you can.” “No, you can’t.”\n\nWe also ask for help with can: “Can you help me, please?”",
     "examples": [
       {
-        "before": "Mina can to use the washer at six.",
-        "after": "Mina can use the washer at six.",
-        "why": "Put use right after can."
+        "before": "Leo cans cook.",
+        "after": "Leo can cook.",
+        "why": "Can never has an s."
       },
       {
-        "before": "You can wash a large blanket today.",
-        "after": "You can't wash a large blanket today.",
-        "why": "The blue note says no to large blankets today."
+        "before": "You can to use this machine.",
+        "after": "You can use this machine.",
+        "why": "After can there is no to."
       },
       {
-        "before": "Eva can leave her things on the rail after her time.",
-        "after": "Only Eva can leave her things on the rail after her time.",
-        "why": "Only before Eva shows that she is the one person with permission."
+        "before": "You don’t can wash shoes here.",
+        "after": "You can’t wash shoes here.",
+        "why": "The negative is can’t."
       },
       {
-        "before": "First take your things off the rail. Then wash them.",
-        "after": "First wash your things. Then hang them on the rail.",
-        "why": "Then introduces the next job. The washer comes before the rail."
+        "before": "Do I can open the window?",
+        "after": "Can I open the window?",
+        "why": "The question starts with can."
       }
     ],
     "questions": [
       {
-        "prompt": "Which correct sentence gives permission to wash a T-shirt?",
+        "prompt": "The rule says: no loud music. Which sentence is right?",
         "options": [
-          "You can't wash a T-shirt here.",
-          "You can washing a T-shirt here.",
-          "You can wash a T-shirt here.",
-          "You can wash a towel here."
+          "You can play loud music here.",
+          "Can you play loud music here?",
+          "You can’t play loud music here.",
+          "You play loud music here."
         ],
         "answer": 2,
-        "explanation": "Can wash gives permission and puts the action word after can."
+        "explanation": "No means you can’t do it."
       },
       {
-        "prompt": "A sign says 'No shoes in the washer.' Which message follows the sign?",
+        "prompt": "“My brother ___ swim very well.”",
         "options": [
-          "You can't wash shoes in the washer.",
-          "You can wash shoes in the washer.",
-          "Only shoes can go in the washer.",
-          "First put your shoes in the washer."
-        ],
-        "answer": 0,
-        "explanation": "Can't wash tells people that the rule says no to washing shoes."
-      },
-      {
-        "prompt": "Nora has the key. The room rule lets just Nora open the door. Which sentence says that?",
-        "options": [
-          "Nora can only open the door.",
-          "Nora can't open the door.",
-          "Nora and Dan can open the door.",
-          "Only Nora can open the door."
-        ],
-        "answer": 3,
-        "explanation": "Only before Nora shows she is the one person who can open the door."
-      },
-      {
-        "prompt": "Kim must close the washer door before she presses Start. Which note gives the steps in order?",
-        "options": [
-          "Press Start. Then close the door.",
-          "Close the door. Then press Start.",
-          "Only press Start.",
-          "You can't close the door."
+          "is can",
+          "can",
+          "cans",
+          "can to"
         ],
         "answer": 1,
-        "explanation": "The note puts closing the door first and pressing Start after then."
+        "explanation": "Can is the same for he, she and I."
       },
       {
-        "prompt": "The basket is for socks. Shirts and towels go in another basket. Which label gives the limit?",
+        "prompt": "“You can ___ your name on the list.”",
         "options": [
-          "Only socks go in this basket.",
-          "Socks can't go in this basket.",
-          "Socks and shirts can go in this basket.",
-          "Put towels in this basket first."
+          "writes",
+          "write",
+          "writing",
+          "to write"
         ],
-        "answer": 0,
-        "explanation": "Only socks sets the limit and leaves shirts and towels for the other basket."
+        "answer": 1,
+        "explanation": "After can, the verb has no to and no s."
       },
       {
-        "prompt": "Ben asks, 'Can I use this peg?' You need the peg for your towel. Which reply clearly says no?",
+        "prompt": "You want to open the window. What do you ask?",
         "options": [
-          "Yes, you can use it.",
-          "You can use it after I take it home.",
-          "No, you can't use it. I need it now.",
-          "First use it. Then give it to me."
+          "Do I can open the window?",
+          "Can I to open the window?",
+          "I can open the window?",
+          "Can I open the window?"
+        ],
+        "answer": 3,
+        "explanation": "The question starts with can, and then we say I and the verb."
+      },
+      {
+        "prompt": "“Can Mina use the machine on the right?” “No, she ___.”",
+        "options": [
+          "isn’t",
+          "doesn’t",
+          "can’t",
+          "can"
         ],
         "answer": 2,
-        "explanation": "No, you can't use it answers Ben's question and says the peg is in use."
+        "explanation": "The question has can, so the short answer is No, she can’t."
       },
       {
-        "prompt": "Lena can put a bag on the bench at 5:00. The bench is free for her bag until 5:15. Which note adds the pickup as the next step?",
+        "prompt": "You need help with your bag. What do you say?",
         "options": [
-          "Pick up the bag by 5:15. Then put it on the bench at 5:00.",
-          "Put the bag on the bench at 5:00. Then pick it up by 5:15.",
-          "Only put the bag on the bench at 5:00.",
-          "You can't put the bag on the bench at 5:00."
-        ],
-        "answer": 1,
-        "explanation": "The note puts the bag on the bench first and uses then to show when to pick it up."
-      },
-      {
-        "prompt": "Ali asks what he can use in the room. He has permission to use the rail. The washer is busy. Which reply answers both points?",
-        "options": [
-          "You can use the washer and the rail.",
-          "You can't use the rail or the washer.",
-          "First use the washer. Then use the rail.",
-          "You can use the rail. You can't use the washer now."
+          "Can I help you, please?",
+          "You can’t help me, please.",
+          "Do you help me can, please?",
+          "Can you help me, please?"
         ],
         "answer": 3,
-        "explanation": "Can gives permission for the rail, and can't says the washer is unavailable now."
+        "explanation": "You ask another person for help: Can you help me?"
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "She can’t come today.",
+          "She doesn’t can come today.",
+          "She can’t comes today.",
+          "She can’t to come today."
+        ],
+        "answer": 0,
+        "explanation": "After can’t we use the verb with no to and no s."
+      },
+      {
+        "prompt": "“The shop is closed, so we ___ buy any milk.”",
+        "options": [
+          "can’t",
+          "can",
+          "aren’t",
+          "don’t can"
+        ],
+        "answer": 0,
+        "explanation": "The shop is closed. It is not possible to buy milk."
+      },
+      {
+        "prompt": "“I ___ speak English and Uzbek, but I ___ speak Chinese.”",
+        "options": [
+          "can’t / can’t",
+          "can / can’t",
+          "can / can",
+          "cans / can’t"
+        ],
+        "answer": 1,
+        "explanation": "But shows a difference: yes for two languages, no for one."
+      },
+      {
+        "prompt": "The sign says: “Phones OK. No food.” What can you do here?",
+        "options": [
+          "I can use my phone, but I can’t eat.",
+          "I can use my phone, and I can eat.",
+          "I can eat, but I can’t use my phone.",
+          "I can’t use my phone, and I can’t eat."
+        ],
+        "answer": 0,
+        "explanation": "OK means you can. No means you can’t."
       }
     ],
-    "transfer": "Write a three-line card for a neighbor. In this practice room, only Jo can use the rail at 5:00. A visitor can use the bench. The visitor first takes a bag off the bench and then shuts the door. Give the rule and the two steps. Underline can, only, and then. Read the card once and check who can use each place and which action comes first."
+    "transfer": "Think of three places: your classroom, a library and a bus. Write one sentence with can and one with can’t for each place. For example: “On a bus, you can listen to music. You can’t ___.” Then write two questions a new person can ask: “Can I ___ here?” Answer them."
   },
   "vocabulary": [
     {
-      "word": "washer",
+      "word": "wash",
+      "meaning": "make something clean with water",
+      "example": "I wash my hair in the evening.",
+      "pair": "wash your clothes"
+    },
+    {
+      "word": "washing machine",
       "meaning": "a machine that washes clothes",
-      "example": "My jeans are in the washer.",
-      "pair": "fill the washer"
+      "example": "Our washing machine is in the bathroom.",
+      "pair": "use the washing machine"
     },
     {
-      "word": "drying rail",
-      "meaning": "a bar where wet clothes can dry",
-      "example": "I put my wet shirt on the drying rail.",
-      "pair": "a wall-mounted drying rail"
+      "word": "list",
+      "meaning": "names or things, one under another",
+      "example": "Milk is on my shopping list.",
+      "pair": "write a list"
     },
     {
-      "word": "peg",
-      "meaning": "a small clip that holds clothes in place",
-      "example": "I need one more peg for this sock.",
-      "pair": "a wooden peg"
+      "word": "balcony",
+      "meaning": "a place outside your window on a high floor",
+      "example": "My mother has flowers on the balcony.",
+      "pair": "on the balcony"
     },
     {
-      "word": "blanket",
-      "meaning": "a thick cover that keeps you warm",
-      "example": "I put a blanket on my bed.",
-      "pair": "a warm blanket"
+      "word": "wet",
+      "meaning": "with water on it",
+      "example": "My hair is wet after the pool.",
+      "pair": "wet clothes"
     },
     {
-      "word": "towel",
-      "meaning": "a cloth you use to dry your body or hands",
-      "example": "I dry my hands with a towel.",
-      "pair": "fold a towel"
+      "word": "loud",
+      "meaning": "not quiet",
+      "example": "The music in this café is too loud.",
+      "pair": "loud music"
     },
     {
-      "word": "notice",
-      "meaning": "a short written message for people to read",
-      "example": "There is a notice on the door.",
-      "pair": "put up a notice"
+      "word": "leave",
+      "meaning": "not take something with you",
+      "example": "Don’t leave your bag on the bus.",
+      "pair": "leave your clothes"
     },
     {
-      "word": "change places",
-      "meaning": "take each other's place",
-      "example": "Dan and I change places so he can sit by the window.",
-      "pair": "change places with a friend"
+      "word": "broken",
+      "meaning": "it doesn’t work",
+      "example": "The lift is broken, so I walk up.",
+      "pair": "a broken machine"
     },
     {
-      "word": "take off",
-      "meaning": "remove something from a place",
-      "example": "Please take your coat off the chair.",
-      "pair": "take the lid off"
+      "word": "sock",
+      "meaning": "you wear it on your foot, in your shoe",
+      "example": "I have a hole in my sock.",
+      "pair": "a pair of socks"
     },
     {
-      "word": "pick up",
-      "meaning": "go and get something",
-      "example": "I pick up my keys from the front desk.",
-      "pair": "pick up a package"
+      "word": "homework",
+      "meaning": "work for school that you do at home",
+      "example": "I do my homework after dinner.",
+      "pair": "do your homework"
     },
     {
-      "word": "bench",
-      "meaning": "a long seat for two or more people",
-      "example": "We sit on a bench in the park.",
-      "pair": "a park bench"
+      "word": "free",
+      "meaning": "nobody uses it now",
+      "example": "Is this chair free?",
+      "pair": "a free machine"
     },
     {
-      "word": "basket",
-      "meaning": "an open container for carrying or keeping things",
-      "example": "The clean shirts are in the basket.",
-      "pair": "a laundry basket"
-    },
-    {
-      "word": "by eight",
-      "meaning": "at eight or before eight",
-      "example": "Please call me by eight tonight.",
-      "pair": "be home by eight"
+      "word": "sunny",
+      "meaning": "with a lot of sun",
+      "example": "It’s sunny, so let’s go to the park.",
+      "pair": "a sunny day"
     }
   ],
   "speaking": {
-    "audience": "Leo, the neighbor who is changing his washer time",
-    "first": "Read today's printed laundry list. Leo and Eva are swapping times. Eva now has 6:30 to 7:00. Leo now has 7:00 to 7:30. Mina still has 6:00 to 6:30. Make two small lists on paper, one for the printed names and times and one for the new names and times. Circle your own time in both lists. Then record a short reply in three parts. Say hello and give Leo his time. Pause and give Eva's time. Pause and tell Leo when you can use the washer. Use can once.",
-    "change": "Leo sends one more message. He can still come at 7:00, but he has a large blanket with him. He also has one small towel in his bag.",
-    "second": "Check the first blue note on the wall notice. Record your reply again in short parts. Keep Leo's time and Eva's time. Tell Leo what he can't wash and what he can wash tonight. Listen to both replies and check that the new item rule is easy to hear.",
+    "audience": "Marta, a new student in your house",
+    "first": "Marta wants to wash her clothes. Show her the laundry room. Tell her when it is open, how to use the list, and three rules. Use can and can’t. Say six short sentences. You can start: “Hi, Marta! This is the laundry room. You can ___.”",
+    "change": "One machine is broken today, and the list is full. Marta has only one clean T-shirt, and she has a sports class tomorrow morning.",
+    "second": "Help Marta. Tell her about the broken machine. Give her two ideas: “You can ___, or you can ___.” Then ask her a question. For example, you can help her wash one T-shirt by hand, or she can wash her clothes early in the morning.",
     "checklist": [
-      "I speak to Leo by name.",
-      "I give Leo 7:00 to 7:30 and Eva 6:30 to 7:00.",
-      "I give my own 6:00 to 6:30 time in the first reply.",
-      "I use can't for the blanket and can for the small towel in the second reply.",
-      "I pause between the short parts."
+      "I say when the room is open.",
+      "I use can and can’t for the rules.",
+      "The second time, I give two ideas.",
+      "My ideas help Marta before her class.",
+      "I don’t say “can to”."
     ]
   },
   "writing": {
-    "audience": "Sam, a visitor who comes to see Mina",
-    "first": "Sam arrives at 7:15. Eva leaves a green bag on the bench by the door for him to pick up between 7:45 and 8:00. If he finds a blue sock under the bench, it goes in LOST CLOTHES. On scrap paper, sort the times into arriving and picking up. Then make a picture card for Sam. Draw the door, the bench, the green bag and the LOST CLOTHES basket. Add a blue sock under the bench. Use arrows and 25 to 45 words across four or five short lines. Give the arrival time, the pickup time and place, and the sock step. Label the sock arrow with a short instruction starting “If you find the blue sock”.",
-    "change": "Sam now arrives at 7:40. Eva puts the green bag on the same bench at 7:45, but the bag pickup must finish by 7:55 tonight.",
-    "second": "Make a clean second card. Change the arrival time and the end of the bag pickup time. Keep the green bag, the bench, the 7:45 start and the sock step. Use 'then' on one line to show what Sam does after he arrives. Follow your arrows with a finger to check the order.",
+    "audience": "New people in your home, school or club",
+    "first": "Write rules for one place you know: your room, your kitchen, a sports club or a classroom. Write a title. Write two lines with “You can” and three lines with “You can’t”. Write about 30 to 40 words.",
+    "change": "A new student writes to you: “Hello! I am new. Can I bring a friend? Can we eat there? What time does it open?”",
+    "second": "Write a friendly answer to the new student. Answer the three questions. Give one more rule and say why: “You can’t ___ because ___.” Write about 40 to 50 words.",
     "checklist": [
-      "I use pictures, arrows and four or five short lines with 25 to 45 words.",
-      "My second card shows arrival at 7:40 and bag pickup from 7:45 to 7:55.",
-      "My green bag is on the bench by the door.",
-      "Both cards tell Sam what to do if he finds the blue sock.",
-      "My line with then puts bag pickup after arrival."
+      "My rules have a title.",
+      "I use can and can’t with no to.",
+      "I answer all three questions.",
+      "I give a reason with because.",
+      "My answer is friendly."
     ]
   },
   "immersion": {
-    "role": "Mina, a tenant who needs to wash a shirt and a small towel",
-    "goal": "Make a laundry plan you can follow from the door to the washer, the rail and the lost clothes basket. Leave a short note by the evening list so Leo and Eva can see the two new names.",
+    "role": "One of the two machines is broken, and four students need clean clothes today. You help Mrs Olimova.",
+    "goal": "Make a list for four students so that everyone can wash their clothes this evening.",
     "constraints": [
-      "Use the washer once, during Mina's 6:00 to 6:30 time.",
-      "Wash one shirt and one small towel. Leave the large blanket at home.",
-      "Use your own pegs. The cup by the window is empty.",
-      "Take all your things off the rail by 6:30. Only Eva can leave her things on the rail after her time.",
-      "Leo and Eva are swapping times. Put Eva at 6:30 to 7:00 and Leo at 7:00 to 7:30 on your updated list."
+      "The room is free from 6 to 10 this evening.",
+      "One machine works. Each person can have it for one hour.",
+      "Leo works until 8. Mina goes to bed at 9. Sam has a class from 6 to 7. Kate is free all evening.",
+      "Nobody can use the room after 10."
     ],
-    "change": "A new note on the rail says you can use it only from 6:20 tonight. Your wash ends at 6:15. You have a clean blue tub for wet clothes. At 6:15 you also see one blue sock that is not yours under the bench.",
+    "change": "Kate calls. There is tea on her bed, and she needs clean sheets tonight! But she is in town now. She can come to the laundry room at 7 or later.",
     "deliverables": [
-      "Draw a new evening list with all three names and time windows. Below it, write one short line that says whose things can stay on the rail after their wash time.",
-      "Make a four-line plan for 6:00, 6:15, 6:20 and 6:30. Show when you wash, where your wet clothes wait, when you hang them with your own pegs and when you take them home.",
-      "Draw the bench and both named baskets. Label each basket and draw one arrow to show where you put the lost blue sock."
+      "A list with four times and four names",
+      "A message to one student: tell him or her the time and one rule",
+      "A note on the door about the broken machine",
+      "A kind message to Kate about her sheets"
     ],
     "checklist": [
-      "My list gives Mina 6:00 to 6:30, Eva 6:30 to 7:00 and Leo 7:00 to 7:30.",
-      "My note uses only to show who can keep things on the rail after their wash time.",
-      "My shirt and small towel go in the blue tub at 6:15 and onto the rail at 6:20.",
-      "My plan uses my own pegs and takes my things home at 6:30.",
-      "My sock arrow ends at LOST CLOTHES.",
-      "I read my plan in time order and use then once to say the next step."
+      "Leo’s time is 8 or 9 o’clock.",
+      "Mina finishes before she goes to bed.",
+      "Sam is not on the list at 6.",
+      "After the call, Kate’s time is 7 or later.",
+      "I use can and can’t in my messages."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Who washes the clothes in your home? Say two sentences. Step 2. Read Mina’s story. In the first box, write three things that are new for her. Step 3. Read the rules. Write two things you can do and two things you can’t do. Step 4. Answer the questions. In the second box, write one rule and the question it helps you with. Step 5. Look at the rules again. Which one is most important for you? Why? Step 6. In the last box, write four sentences for Mina’s mother: where Mina lives, who her friend is, and how she washes her clothes.",
+    "listening": "Step 1. Listen to Leo. Is his message good news or bad news? Step 2. Listen again. In the first box, write the words left and right and one word about each machine. Step 3. Listen to Mina and Sam. Draw the sock! Step 4. Answer the questions. Step 5. Write two questions with can from the talk in the second box. Check them with the text. Step 6. Read the talk aloud as Mina and as Sam. In the last box, write what Mina says to Leo in the kitchen.",
+    "grammar": "Step 1. Read the rule. Say three things you can do and three things you can’t do. Step 2. Find four sentences with can or can’t in the rules for the laundry room. Step 3. Do the questions. In the first box, write rule or knows how to for three questions. Step 4. Write about your three places in the second box. Step 5. Make two of your sentences into questions. Write them with short answers in the last box. Say them aloud. Listen: can is short, but can’t is long.",
+    "vocabulary": "Step 1. Look at the words. Which ones do you see in your home? Write them in the first box. Step 2. Open the cards and check. Step 3. In the second box, write six sentences about you: “I can’t study with loud music.” Step 4. Find four words in the rules. Step 5. In the last box, write a message to a friend: your washing machine is broken! Use six words. Step 6. Close the cards. Say each word with its partner: wash your clothes, a wet ___, loud ___.",
+    "speaking": "Step 1. Choose three rules. In the first box, write one word for each rule. Step 2. Talk to Marta. Record it. Step 3. Listen. Can Marta hear can and can’t? Write one thing to change in the second box. Step 4. Open the new situation. What does Marta need before tomorrow? Think of two ideas. Talk to her again. Step 5. In the last box, write your best idea in one sentence. Say it slowly, then say it fast.",
+    "writing": "Step 1. Choose your place. In the first box, write three things people do there and two problems. Step 2. Write your rules in the second box. Short sentences are good on a sign. Step 3. Read the rules. Are they friendly? Step 4. Open the new situation. Find the three questions. Answer them one by one in the last box. Step 5. Check: is there a to after can? Take it out. Then read your answer aloud.",
+    "immersion": "Step 1. Read about the four students. In the first box, write a good time and a bad time for each one. Step 2. Make the list for 6, 7, 8 and 9 o’clock in the second box. Step 3. Check it. Is everyone OK? Step 4. Open the new situation. Is Kate’s time good now? Change the list if you need to. Step 5. In the last box, write the note for the door and the message to Kate. Be kind: it is a bad day for her."
   }
 }

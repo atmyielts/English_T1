@@ -2,25 +2,25 @@
   "slug": "c1-the-box-with-room-to-spare",
   "title": "The Box with Room to Spare",
   "level": "C1",
-  "summary": "Write packing specifications that preserve a cooperative’s pottery while letting receivers unpack it reliably.\n\nReading: Trace three observed states of the same crate, from acceptance through unpacking to empty return. List which parts could move and quote evidence for the relevant movement. Mark the disputed timing and design one drawing position that could remove the ambiguity.\n\nVocabulary: Label a sketch using component words, then write five phrases naming the state of each component at a particular stage. Reconstruct the labels from a clean sketch and mark the difference between condition, size and position.",
+  "summary": "A pottery cooperative has a new crate for its bowls. The first two journeys went well, but after the third, a buyer found two chips. The potters remember one thing and the market another. What can each of them really know, and what should change now?\n\nReading: Read the circular and the notes from the market. Write down what happened to the crate, step by step, and who saw each step. Put a question mark where nobody can be sure.\n\nVocabulary: Draw the crate and use words from the list to name its parts. Then write three short instructions for somebody who has never opened one before, in the order in which they’ll need them.",
   "documents": [
     {
       "title": "Workshop circular: a new returnable crate",
-      "text": "The Sand River cooperative sends glazed bowls to markets in three nearby towns. We have replaced single-use dividers with a crate holding up to twenty-four small bowls. The handles fold flat and the lid can be secured with a paper seal. Our first two dispatches arrived intact. A third buyer reported two chips and said the lid was undamaged when the driver brought it to the desk. The empty crate came back with an unbroken central divider and a removable end piece folded below the base.\n\nWe cannot tell from the crate alone when the piece folded. The loading sheet says the driver accepted twenty-four bowls. It does not say whether the end piece was upright at that time. One potter remembers pressing on it when closing the lid. Another says it would have been impossible to see from where he stood. Rather than giving one interpretation to the buyer, we plan to ask her to describe unpacking from the moment the seal was cut.\n\nPending that account, the workshop will ship at most twenty bowls per crate, with the last section blocked by a full spacer. We have made no change to the returns instructions. Carrying the empty crate by its front handle must leave all dividers inside."
+      "text": "The Sand River cooperative sends glazed bowls to markets in three nearby towns. We have replaced single-use dividers with a crate holding up to twenty-four small bowls. The handles fold flat and the lid can be secured with a paper seal. Our first two dispatches arrived intact. A third buyer reported two chips and said the lid was undamaged when the driver brought it to the desk. The empty crate came back with an unbroken central divider and a removable end piece folded below the base.\n\nWe cannot tell from the crate alone when the piece folded. The loading sheet says the driver accepted twenty-four bowls. It does not say whether the end piece was upright at that time. One potter remembers pressing on it when closing the lid. Another says it would have been impossible to see from where he stood. Rather than giving one interpretation to the buyer, we plan to ask her to describe unpacking from the moment the seal was cut.\n\nPending that account, the workshop will ship at most twenty bowls per crate, with the last section blocked by a full spacer. We have made no change to the returns instructions. All dividers must stay inside when the crate is carried by its front handle."
     },
     {
       "title": "Market partner’s receiving notes",
-      "text": "At the market the crate was placed on a half-width counter. It looked like the replacement container we had been expecting, except that a strip at the near end said ‘lift here’. I assumed the packing sections would stay in the box when I lifted the strip. One corner did stay. The rest lifted at an angle and the bowls slid together. I put the pieces down again immediately. When we took the bowls out one at a time, two rims already had pale marks.\n\nThe job could be done safely here if we knew the sequence. I would not give an unpacker a single instruction to ‘remove the insert’. That can refer to the spacers or the tray. Start with a direction to put the whole crate on the wide table, even if it weighs more than is comfortable for one person. Then show which piece can come out while the bowls are still inside. I would test the wording with someone who has not worked in your shop.\n\nPlease send us a drawing of the folded end piece. It may match what I lifted, but I cannot identify it from your description. Once I know the parts, I can say which of them we moved."
+      "text": "At the market the crate was placed on a half-width counter. It looked like the replacement container we had been expecting, except that a strip at the near end said ‘lift here’. I assumed the packing sections would stay in the box when I lifted the strip. One corner did stay. The rest lifted at an angle and the bowls slid together. I put the pieces down again immediately. When we took the bowls out one at a time, two rims already had pale marks.\n\nThe job could be done safely here if we knew the sequence. I would not give an unpacker a single instruction to ‘remove the insert’. That can refer to the spacers or the tray. Start with a direction to lift the whole crate onto the wide table with a second person, because it is too heavy for one. Then show which piece can come out while the bowls are still inside. I would test the wording with someone who has not worked in your shop.\n\nPlease send us a drawing of the folded end piece. It may match what I lifted, but I cannot identify it from your description. Once I know the parts, I can say which of them we moved."
     }
   ],
   "recordings": [
     {
       "title": "Conversation during a test unpacking",
-      "text": "Nico: I thought twenty bowls meant one less per row. This sheet shows a solid spacer all the way across the final section.\n\nZara: Yes. The empty space would let pieces slide without that spacer. Stand the crate on the wide bench and keep the divider in when you take bowls out.\n\nNico: The tab says lift here. I’m going to lift this end.\n\nZara: Stop there. That tab belongs to the empty crate. It folds the support in so the crate can stand flat. It should be hidden under the lid during unpacking.\n\nNico: If I don't know that, there's an obvious arrow and nothing else. Can we put the first direction across the lid before I get to see the tab?\n\nZara: Cut the seal after putting the crate flat. Then take each bowl out before folding the tab. Which of those needs a drawing?\n\nNico: I want to know what flat means if there’s a little stand by the counter. I can follow a drawing of the feet on the same bench.\n\nZara: Good. Let's ask somebody to try with nothing except that drawing and the new label."
+      "text": "Nico: I thought twenty bowls meant one less per row. This sheet shows a solid spacer all the way across the final section.\n\nZara: Yes. The empty space would let pieces slide without that spacer. Stand the crate on the wide bench and keep the divider in when you take bowls out.\n\nNico: The tab says lift here. I’m going to lift this end.\n\nZara: Stop there. That tab belongs to the empty crate. It folds the support in so the crate can stand flat. It should stay covered until the bowls are out.\n\nNico: If I don't know that, there's an obvious arrow and nothing else. Can we put the first direction across the lid before I get to see the tab?\n\nZara: Cut the seal after putting the crate flat. Then take each bowl out before folding the tab. Which of those needs a drawing?\n\nNico: I want to know what flat means if there’s a little stand by the counter. I can follow a drawing of the feet on the same bench.\n\nZara: Good. Let's ask somebody to try with nothing except that drawing and the new label."
     },
     {
       "title": "A carrier talks through a collection problem",
-      "text": "The first round of empty crates was supposed to return with the afternoon truck. At the market, staff stacked the crates with the front handles facing the wall. I turned those around that I could. One handle was holding a paper token to show which group had sent it. When the lid was closed the token slipped through and knocked a divider upright. The crate would not sit flush on the one below. We did not lose anything, but the volume was suddenly larger than the space I had been given.\n\nI asked the market to label the side that remains visible after turning it. That would let me know where it comes from while I check only the handle. An instruction to ‘fold all pieces down’ would be too general, because some of the dividers are designed to stay upright even in an empty crate. Give me a picture of a crate ready to stack.\n\nI cannot ask a buyer to dismantle it for collection. It is easy to lose the small parts when the truck comes late and people have put the workbench away. We should keep one set of instructions for removing bowls, and a much shorter one for the person who only has to close and stack an empty crate."
+      "text": "The first round of empty crates was supposed to return with the afternoon truck. At the market, staff stacked the crates with the front handles facing the wall. I turned those around that I could. One handle was holding a paper token to show which group had sent it. When the lid was closed the token slipped through and knocked a divider upright. The crate would not sit flush on the one below. We did not lose anything, but the volume was suddenly larger than the space I had been given.\n\nI asked the market to label the side that remains visible after turning it. That would let me know where it comes from while I check only the handle. An instruction to ‘fold all pieces down’ would be too general, because some of the dividers are designed to stay upright even in an empty crate. Give me a picture of a crate ready to stack.\n\nSo please leave the dividers and the small parts inside the empty crate, because we need all of them back. I cannot ask a buyer to dismantle it for collection. It is easy to lose the small parts when the truck comes late and people have put the workbench away. We should keep one set of instructions for removing bowls, and a much shorter one for the person who only has to close and stack an empty crate."
     }
   ],
   "reading": [
@@ -40,7 +40,7 @@
       "options": [
         "Fill it with a full spacer and carry at most twenty bowls.",
         "Fill it with four more bowls than before.",
-        "Remove the divider and leave the space open.",
+        "Leave it empty, so that the crate weighs less when it is carried.",
         "Replace spacers with an additional paper seal."
       ],
       "answer": 0,
@@ -52,7 +52,7 @@
         "A spacer turned sideways after the bowls came out.",
         "One corner stayed in place when the other parts came up.",
         "The driver pushed it from below the counter.",
-        "The handle opened after it was safely unloaded."
+        "The wide table was not level under the near end of the crate."
       ],
       "answer": 1,
       "explanation": "She describes uneven motion and bowls then sliding."
@@ -83,7 +83,7 @@
       "prompt": "Which conclusion is warranted from both accounts?",
       "options": [
         "The driver saw all the bowls collide.",
-        "The buyer definitely caused both chips.",
+        "The chips must have been made at the market, because the lid was undamaged when the crate arrived.",
         "The workshop loaded an unsafe crate knowingly.",
         "A packing label could have contributed to the chip event, while timing still needs evidence."
       ],
@@ -97,7 +97,7 @@
       "options": [
         "He expected an additional layer of bowls.",
         "He expected to receive empty crates only.",
-        "He thought all dividers had to be removed.",
+        "He believed that the final section would be left empty instead of being filled.",
         "He expected fewer bowls in each row rather than an entire blocked section."
       ],
       "answer": 3,
@@ -145,13 +145,13 @@
         "Dividers and small components required for return"
       ],
       "answer": 3,
-      "explanation": "The carrier discourages dismantling because it puts parts at risk of loss."
+      "explanation": "The carrier asks people to leave the dividers and the small parts inside, because all of them are needed again."
     },
     {
       "prompt": "What requirement links both recordings?",
       "options": [
         "Drivers can remove all inserts regardless of load.",
-        "The same broad instruction is safest for every role.",
+        "One short instruction should cover both unpacking and stacking, to avoid confusion.",
         "Different actions need directions located where the relevant user sees them.",
         "Every person should test a crate before buying bowls."
       ],
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Comparatives and limited quantities",
-    "explanation": "At most caps a quantity; at least sets a floor. Fewer counts separate items and less often describes an amount, space or time. A negative comparative can change the direction of an instruction. Identify the relevant dimension before writing shorter or higher.",
+    "focus": "Limits and amounts: at most, at least, fewer, less",
+    "explanation": "“A crate may hold at most twenty bowls.”\nNineteen is fine, and twenty is fine. Twenty-one is too many.\n\nAt most gives the highest number. At least gives the lowest: “at least twelve centimetres” means twelve or more. “No heavier than sixteen kilos” means sixteen or less.\n\nFewer goes with things we count: fewer bowls, fewer boxes. Less goes with things we don’t count: less space, less time. With weights and distances we also say less: “less than sixteen kilos”.\n\nMany people say “less boxes” in everyday speech, but in careful writing use fewer.\n\nUsual mistake: mixing up “more than twenty” and “at least twenty”. At least twenty includes twenty. More than twenty doesn’t.\n\nRussian меньше and Uzbek kamroq work for both fewer and less, so ask yourself: can I count it?",
     "examples": [
       {
         "before": "Carry exactly twenty bowls or fewer.",
         "after": "Carry at most twenty bowls.",
-        "why": "The cap allows any safe lower number."
+        "why": "Exactly and or fewer don’t go together. At most means twenty or any smaller number."
       },
       {
         "before": "The platform needs fewer space.",
         "after": "The platform needs less space.",
-        "why": "Space here is an uncounted amount."
+        "why": "We don’t count space, so we say less space. Fewer is for things like bowls."
       },
       {
         "before": "Do not use a table no wider than the base.",
         "after": "Use a table at least as wide as the base.",
-        "why": "A direct lower bound is easier to interpret than nested negation."
+        "why": "Two negatives make a rule hard to follow. The new rule says directly which table is right. It also allows a table of exactly the same width."
       }
     ],
     "questions": [
       {
-        "prompt": "Which expresses a maximum of twenty rather than a required total?",
+        "prompt": "You can put eighteen, nineteen or twenty bowls in a crate, but not twenty-one. Which rule says this?",
         "options": [
           "A crate must contain more than twenty bowls.",
           "A crate must contain exactly twenty bowls.",
@@ -189,10 +189,10 @@
           "A crate must contain at least twenty bowls."
         ],
         "answer": 2,
-        "explanation": "At most sets a ceiling inclusive of twenty."
+        "explanation": "At most twenty means twenty or fewer."
       },
       {
-        "prompt": "Which talks about individual removable components?",
+        "prompt": "The old crate had six loose inserts, and the new version has two. Which sentence is correct?",
         "options": [
           "This version has fewer loose inserts.",
           "This version has less loose inserts.",
@@ -200,10 +200,10 @@
           "This version has fewest volume."
         ],
         "answer": 0,
-        "explanation": "Inserts are countable units."
+        "explanation": "We can count inserts, so we say fewer. Less goes with things we don’t count, such as space."
       },
       {
-        "prompt": "Which expresses reduced uncounted volume?",
+        "prompt": "The new stack takes up a smaller part of the truck. Which sentence says this correctly?",
         "options": [
           "The new stack needs fewer room on the truck.",
           "The new stack has the least crates compared to this crate.",
@@ -211,32 +211,32 @@
           "The new stack needs less room on the truck."
         ],
         "answer": 3,
-        "explanation": "Room is a mass noun in this sense."
+        "explanation": "Here room means space. We don’t count it, so we say less room."
       },
       {
-        "prompt": "A safe counter reaches at least twelve centimetres past the base. Which fits?",
+        "prompt": "The rule says, “The counter must reach at least twelve centimetres past the base.” Who has understood it?",
         "options": [
-          "A counter with twelve centimetres to spare meets the stated minimum.",
-          "Eleven meets the specified minimum.",
-          "Twelve is too much because the extra room must be exactly eleven.",
-          "Fifteen exceeds the permissible maximum of twelve."
+          "Ana: “Twelve centimetres is enough, and so is fifteen.”",
+          "Ben: “Eleven centimetres is enough.”",
+          "Cara: “Twelve centimetres is too much. It has to be eleven.”",
+          "Dan: “Fifteen centimetres is wrong. Twelve is the maximum.”"
         ],
         "answer": 0,
-        "explanation": "At least is inclusive and supplies no upper limit."
+        "explanation": "At least twelve means twelve or more. It gives no maximum."
       },
       {
-        "prompt": "Which is equivalent to ‘boxes must be no heavier than sixteen kilos’?",
+        "prompt": "“Boxes must be no heavier than sixteen kilos.” Which sentence means the same?",
         "options": [
           "A box must weigh sixteen kilos or more.",
           "A box may weigh sixteen kilos or less.",
           "A box must weigh over sixteen kilos.",
-          "A box must weigh less than sixteen except when it weighs less than fifteen."
+          "A box must weigh less than sixteen kilos, never exactly sixteen."
         ],
         "answer": 1,
-        "explanation": "No heavier than specifies an inclusive upper bound."
+        "explanation": "No heavier than sixteen allows sixteen and everything below it."
       },
       {
-        "prompt": "Which labels a single comparison without exaggeration?",
+        "prompt": "You folded the foot of one crate and put it beside another crate. Which sentence compares the two correctly?",
         "options": [
           "With the foot folded, this is the most low of any crate ever.",
           "With the foot folded, this crate is lower than the other one.",
@@ -244,10 +244,10 @@
           "With the foot folded, this crate is lowest than a spare crate."
         ],
         "answer": 1,
-        "explanation": "The comparative identifies the action and actual comparator."
+        "explanation": "For two things we use lower than. Lowest is for three or more."
       },
       {
-        "prompt": "A requirement says ‘Leave an opening wider than the handle.’ Which passes?",
+        "prompt": "The rule says, “Leave an opening wider than the handle.” Which opening follows the rule?",
         "options": [
           "An opening one centimetre narrower than the handle.",
           "An opening with walls higher than the handle.",
@@ -255,10 +255,10 @@
           "An opening equal to the handle’s width."
         ],
         "answer": 2,
-        "explanation": "Wider than excludes equality and compares widths."
+        "explanation": "Wider than means that the same width is not enough, and height doesn’t matter here."
       },
       {
-        "prompt": "Which explains the opposite effects on two quantities?",
+        "prompt": "Without the spacer, more bowls fit into the crate, but they can slide more easily. Which sentence says this correctly?",
         "options": [
           "Removing the spacer gives fewer capacity but leaves least protection from slide.",
           "Removing the spacer gives more protection and no capacity remains by definition.",
@@ -266,10 +266,10 @@
           "Removing the spacer gives more capacity but leaves less protection from sliding."
         ],
         "answer": 3,
-        "explanation": "More capacity and less protection refer to different dimensions."
+        "explanation": "There is more of one thing, capacity, and less of another, protection. We don’t count either of them."
       }
     ],
-    "transfer": "Define a container of your choice with two minimums, two maximums and a compact illustration. Ask a partner to name one borderline example that passes and one that does not."
+    "transfer": "Choose a box, a bag or a shelf and write its rules: two with at least and two with at most. Add a small drawing. Then measure three real things at home. Find one that only just fits your rules and one that only just doesn’t."
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "Buyer who handles the crate for the first time",
-    "first": "Talk a buyer through mock unpacking using household objects. Give the first action before the buyer sees the tab; let the person tell you what they think the remaining arrow means.",
+    "first": "Record directions for a buyer who is unpacking the crate for the first time. Use a box and some cups from your kitchen. Give the first direction before you mention the tab. Then look only at the arrow. Write down two things that somebody could think it means, and answer both of them.",
     "change": "The buyer has a narrow counter and cannot lift a full crate without help.",
-    "second": "Demonstrate a fresh workflow for receiving, unpacking and returning the box. Include a decision to delay rather than asking the buyer to improvise.",
+    "second": "Demonstrate a fresh workflow for receiving, unpacking and returning the box. Include a decision to delay rather than asking the buyer to improvise. Record your directions. The next day, follow them with a real box and do only what you hear. Check two things: did you ever have to guess, and did you know when to stop?",
     "checklist": [
       "Give separate conditions for a loaded and empty crate.",
       "Use one inclusive bound correctly.",

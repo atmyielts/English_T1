@@ -1,0 +1,203 @@
+{
+  "item": {
+    "slug": "b1-much-better-a-bit-cheaper",
+    "title": "Much better, a bit cheaper: how big is the difference?",
+    "level": "B1",
+    "focus_area": "comparatives-with-much-and-a-bit",
+    "explanation_text": "A comparative says that two things are different. A small word before it says how different. For a big difference, use much, a lot or far: “much cheaper”, “a lot more interesting”, “far better”. For a small difference, use a bit, a little or slightly: “a bit warmer”, “slightly more expensive”.\n\nThe comparative itself does not change. Short adjectives keep -er, longer ones keep more, and irregular ones stay irregular: better, worse, further. You can also use less: “This chair is much less comfortable.”\n\nVery does not go with a comparative. Say “very cheap” but “much cheaper”.\n\nWith nouns, look at the noun. Use much more with things you cannot count and many more with plurals: “much more time”, “many more people”. A lot more works with both.\n\nTo show that something keeps changing, repeat the comparative: “It's getting colder and colder.”\n\nIn Uzbek, ancha goes before a comparative, and in Russian you use гораздо or намного. Both are easy to match with much. The mistakes come when learners start from juda or очень (“very better”), or when they mark the comparison twice (“more better”), because more feels like Russian более.",
+    "contrast_text": "“My flat is a bit bigger than yours” – perhaps one small room more. “My flat is much bigger than yours” – you see the difference as soon as you walk in.",
+    "common_error_pattern": "Using very before a comparative (“very better”) or marking the comparison twice (“more cheaper”). Very goes with the simple adjective: very cheap. With a comparative, use much, far or a lot: much cheaper.",
+    "tags": [
+      "B1",
+      "comparatives",
+      "degree",
+      "comparison"
+    ],
+    "examples": [
+      {
+        "bad": "This café is very better.",
+        "good": "This café is much better."
+      },
+      {
+        "bad": "My bag is more heavier than yours.",
+        "good": "My bag is much heavier than yours."
+      },
+      {
+        "bad": "There were much more cars today.",
+        "good": "There were many more cars today."
+      },
+      {
+        "bad": "Today is a bit cold than yesterday.",
+        "good": "Today is a bit colder than yesterday."
+      }
+    ],
+    "status": "published",
+    "sort_order": 520
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Half the time",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Take this road. It's ___ shorter, so you need only half the time. (very / much)",
+      "accepted_answers": [
+        "much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One degree",
+      "instructions": "Choose the right words.",
+      "prompt_text": "It's 20 degrees today, and yesterday it was 19. It's ___ warmer. (far / a bit)",
+      "accepted_answers": [
+        "a bit"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the festival",
+      "instructions": "Choose the right word.",
+      "prompt_text": "There were ___ more people than last year. (much / many)",
+      "accepted_answers": [
+        "many"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Hard seats",
+      "instructions": "Choose the right word.",
+      "prompt_text": "The seats are hard and the bus shakes. It's far ___ comfortable than the train. (more / less)",
+      "accepted_answers": [
+        "less"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a rest",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "Yesterday was awful, but I feel much ___ today. (good)",
+      "accepted_answers": [
+        "better"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two bags",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "Your bag is a little ___ than mine. What's in it? (heavy)",
+      "accepted_answers": [
+        "heavier"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two books",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "I finished the second book in a day. It was far ___ than the first. (interesting)",
+      "accepted_answers": [
+        "more interesting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An upgrade",
+      "instructions": "One word is wrong. Write the whole sentence correctly.",
+      "prompt_text": "The new phone is very better than the old one.",
+      "accepted_answers": [
+        "The new phone is much better than the old one.",
+        "The new phone is far better than the old one.",
+        "The new phone is a lot better than the old one.",
+        "The new phone is even better than the old one.",
+        "The new phone is a bit better than the old one.",
+        "The new phone is a little better than the old one.",
+        "The new phone is slightly better than the old one.",
+        "The new phone is way better than the old one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "By plane",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "Flying is much more faster than driving.",
+      "accepted_answers": [
+        "Flying is much faster than driving."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Languages at home",
+      "instructions": "One word is wrong. Write the whole sentence correctly.",
+      "prompt_text": "Her Turkish is a bit gooder than mine.",
+      "accepted_answers": [
+        "Her Turkish is a bit better than mine."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Two hotels",
+      "instructions": "Put the words in the right order. Start with “This hotel”.",
+      "prompt_text": "a lot / expensive / more / is / than / this hotel / that one",
+      "accepted_answers": [
+        "This hotel is a lot more expensive than that one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Dinner at home",
+      "instructions": "Show that the difference is big. Add one word to this sentence.",
+      "prompt_text": "Cooking at home is cheaper than eating out.",
+      "accepted_answers": [
+        "Cooking at home is much cheaper than eating out.",
+        "Cooking at home is far cheaper than eating out."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two ways to travel",
+      "instructions": "Compare the two. Start with “The train is”, and use much and the word in brackets.",
+      "prompt_text": "The bus takes nine hours. The train takes two hours. (fast)",
+      "accepted_answers": [
+        "The train is much faster than the bus.",
+        "The train is much faster."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two brothers",
+      "instructions": "Compare the two. Start with “Sardor is”, and use a bit and the word in brackets.",
+      "prompt_text": "Sardor is 181 cm. Temur is 179 cm. (tall)",
+      "accepted_answers": [
+        "Sardor is a bit taller than Temur.",
+        "Sardor is a bit taller."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparatives-with-much-and-a-bit"
+    }
+  ]
+}

@@ -2,447 +2,477 @@
   "slug": "checking-the-shared-fridge",
   "title": "Checking the shared fridge",
   "level": "A1",
-  "summary": "You help at a building games evening. Read the fridge rules and a setup checklist. Work out how to get enough labels. Use some and any to talk about boxes, lids and paper labels. Then make a new shelf plan when the top shelf is full.",
+  "summary": "Four students live in one flat and use one fridge. Read a message from Diyor and the note on the fridge door. Talk about food with some and any, write a shopping list, and make a plan for the fridge shelves.",
   "documents": [
     {
-      "title": "Fridge Label Key",
-      "text": "There are three shelves in the shared fridge. The top shelf is for blue boxes. The middle shelf is for green boxes. The bottom shelf is for white boxes. Write the person's name on every paper label. For a closed box, put the paper label on the lid. For an open box, put the paper label on the front. The name must be easy to see. One person can have two boxes. Make one label for each box. If you move a box to a new shelf, move the box with its label. The label stays on the box."
+      "title": "Diyor and the fridge",
+      "text": "I live in a flat with three other students. Our rooms are small, but the kitchen is big and there is one fridge for all of us.\n\nIt is seven o’clock in the evening and I am hungry. I open the fridge. There are some eggs on my shelf, but there isn’t any butter. There is some milk, but it is old. Yuck! There are two tomatoes and some cheese.\n\nOn the next shelf there is a big chocolate cake. It looks very good! But there is a small piece of paper on the box: “This cake is for Jasur’s birthday. Please don’t eat it! Aziza.” So I close the box and I make eggs with tomatoes and cheese. It is a good dinner."
     },
     {
-      "title": "Friday Setup Checklist",
-      "text": "Games evening starts at 7:00. At 6:00, bring the four boxes from the big table by the window to the small table by the fridge. Ana has two blue boxes. One is open and one is closed. Ben has one closed green box. Jo has one open white box. Count the paper labels before you start. Put the labels on the boxes first. Then put the boxes on their shelves. At 6:20, look for loose lids on the table. Put loose lids in the yellow box under the sink. It says LOST LIDS on the front. The yellow box stays under the sink. At 6:30, check that you can read the name on each of the four labels."
+      "title": "The note on the fridge door",
+      "text": "HELLO, FLAT 12!\n\nThis is our fridge. Please read these rules.\n\n1. Everyone has one shelf. Diyor: top shelf. Aziza: second shelf. Jasur: third shelf. Emma: bottom shelf.\n2. The milk, the butter and the eggs in the door are for everyone.\n3. Write your name on your food.\n4. Is your food old? Put it in the bin on Friday evening.\n5. Clean your shelf on Saturday.\n\nWe need some things for this week: some butter, some milk and some apples. We don’t need any bread. There is a lot in the cupboard!\n\nThank you!\nEmma"
     }
   ],
   "recordings": [
     {
-      "title": "Maya's Message",
-      "text": "Hi, it's Maya. I'm in the games room now. The fridge is next to the door. I put two paper labels on the small table by the fridge. They are blank. There aren't any more labels on that table. There is a pen next to the labels. The four boxes for tonight are on the big table by the window now. At six, take them to the small table by the fridge so you can label them. I can help you with the blue boxes then. I have to leave the games room at six ten. If you need me, come to the big table before I leave."
+      "title": "Aziza asks Diyor",
+      "text": "Aziza: Diyor, are you at the shop?\nDiyor: Yes, I am. What do we need?\nAziza: We need some milk and some butter.\nDiyor: OK. Do we have any apples?\nAziza: No, we don’t have any fruit. Buy some apples, please.\nDiyor: How many?\nAziza: Six is good. And we need some juice for Jasur’s birthday.\nDiyor: Orange juice or apple juice?\nAziza: Orange juice. He doesn’t like apple juice.\nDiyor: OK. Do we need any eggs?\nAziza: No, there are ten eggs in the fridge.\nDiyor: Great. I’m home in twenty minutes."
     },
     {
-      "title": "Leo at the Desk",
-      "text": "Hi, I'm Leo. This is the welcome desk in the hall. Are you here for the games evening? I have some extra paper labels in the desk drawer. There are six. Would you like some labels? You can take two now. I need the other four for the games tables. I can also bring your two labels to the fridge at six fifteen. Just tell me which you want. There aren't any spare pens at this desk. There is a pen in a blue cup here. Please leave it in the cup. It's for people who write their names when they come in."
+      "title": "Emma’s message on Friday",
+      "text": "Hi, everyone, it’s Emma. It’s Friday, so it’s time to look in the fridge. I’m on the bus, so can you do it, please? Diyor, there is some old milk on your shelf. Please put it in the bin. Jasur, there is some rice in a blue box. Is it yours? There isn’t any name on it. Aziza, your cake box is empty now, so we don’t need it. And who has my yogurt? There are only two on my shelf, and I had four! It’s OK, I’m not angry. But please buy some new ones. See you at eight. Bye!"
     }
   ],
   "reading": [
     {
-      "prompt": "In Fridge Label Key, where do green boxes go?",
+      "prompt": "Read “Diyor and the fridge”. Why does Diyor open the fridge?",
       "options": [
-        "On the top shelf",
-        "On the bottom shelf",
-        "On the middle shelf",
-        "On the table by the fridge"
-      ],
-      "answer": 2,
-      "explanation": "The key says the middle shelf is for green boxes."
-    },
-    {
-      "prompt": "In Fridge Label Key, what do you write on every label?",
-      "options": [
-        "The person's name",
-        "The colour of the box",
-        "The shelf number",
-        "The time of the games"
-      ],
-      "answer": 0,
-      "explanation": "The key asks you to write the person's name on every paper label."
-    },
-    {
-      "prompt": "Use Fridge Label Key. Sam has two white boxes. One is open and one is closed. Where do you put the labels?",
-      "options": [
-        "Both on the fronts",
-        "Both on the lids",
-        "One on the shelf and one on a lid",
-        "One on the open box's front and one on the closed box's lid"
+        "He needs some milk for tea.",
+        "He wants to clean it.",
+        "He has food for Aziza.",
+        "He wants to eat."
       ],
       "answer": 3,
-      "explanation": "Each box gets a label, and the key gives a different place for open and closed boxes."
+      "explanation": "Diyor says, “I am hungry.” Then he opens the fridge."
     },
     {
-      "prompt": "In Fridge Label Key, which rule helps you if a box goes to another shelf?",
+      "prompt": "How many students live in the flat?",
       "options": [
-        "Write a new name each time.",
-        "Keep the label on the box.",
-        "Leave the label on the old shelf.",
-        "Put the old label on the table."
+        "Two",
+        "Four",
+        "Three",
+        "Five"
       ],
       "answer": 1,
-      "explanation": "The last rule says the label stays on the box when it moves."
+      "explanation": "Diyor lives with three other students. Diyor and three more is four."
     },
     {
-      "prompt": "Use Friday Setup Checklist. Which box does Jo have?",
+      "prompt": "What is the problem with the milk?",
       "options": [
-        "An open blue box",
-        "A closed green box",
-        "A closed white box",
-        "An open white box"
+        "It is very hot.",
+        "It is old.",
+        "It is in the cupboard.",
+        "It is Aziza’s."
       ],
-      "answer": 3,
-      "explanation": "The checklist says Jo has one white box and it is open."
+      "answer": 1,
+      "explanation": "Diyor says, “There is some milk, but it is old.”"
     },
     {
-      "prompt": "In Friday Setup Checklist, what do you do just before you put the boxes on their shelves?",
+      "prompt": "Why doesn’t Diyor eat the cake?",
       "options": [
-        "Check that all four names are easy to read.",
-        "Look for loose lids on the table.",
-        "Put the labels on the boxes.",
-        "Put the yellow box under the sink."
+        "It is old and dry.",
+        "The box is empty.",
+        "It is for Jasur’s birthday.",
+        "He doesn’t like chocolate."
       ],
       "answer": 2,
-      "explanation": "The checklist says to put the labels on first and then put the boxes on their shelves."
+      "explanation": "Aziza’s paper says the cake is for Jasur’s birthday."
     },
     {
-      "prompt": "Use Friday Setup Checklist. At 6:20 you find a lid on the table. You do not know whose it is. Where does it go?",
+      "prompt": "What does Diyor have for dinner?",
       "options": [
-        "In the yellow box under the sink",
-        "On Ana's open blue box",
-        "On the bottom fridge shelf",
-        "In Jo's white box"
+        "Eggs, tomatoes and cheese",
+        "Cake and milk",
+        "Tomatoes and rice",
+        "Eggs, bread and butter"
       ],
       "answer": 0,
-      "explanation": "At 6:20 you look for loose lids and put them in the yellow box under the sink."
+      "explanation": "He makes eggs with tomatoes and cheese."
     },
     {
-      "prompt": "In Friday Setup Checklist, what is the 6:30 check for?",
+      "prompt": "Read “The note on the fridge door”. You find some cheese on the bottom shelf. Whose is it?",
       "options": [
-        "To see if the games have started",
-        "To see if you can read the names",
-        "To see if the paper labels are blank",
-        "To see if there are loose lids on the table"
+        "Jasur’s",
+        "Aziza’s",
+        "Diyor’s",
+        "Emma’s"
       ],
-      "answer": 1,
-      "explanation": "At 6:30, the checklist asks you to read the name on each of the four labels."
+      "answer": 3,
+      "explanation": "The bottom shelf is Emma’s shelf."
+    },
+    {
+      "prompt": "Jasur wants an egg from the fridge door. Can he take it?",
+      "options": [
+        "Yes, but only on Friday evening.",
+        "No, the eggs in the door are old.",
+        "Yes, those eggs are for everyone.",
+        "No, the eggs are only for Emma."
+      ],
+      "answer": 2,
+      "explanation": "Rule 2 says the eggs in the door are for everyone."
+    },
+    {
+      "prompt": "What don’t they need this week?",
+      "options": [
+        "Bread",
+        "Butter",
+        "Milk",
+        "Apples"
+      ],
+      "answer": 0,
+      "explanation": "Emma writes, “We don’t need any bread.” There is a lot in the cupboard."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Maya's Message. Where are the two blank labels?",
+      "prompt": "Listen to “Aziza asks Diyor”. Where is Diyor?",
       "options": [
-        "On the big table by the window",
-        "In the fridge by the door",
-        "In a drawer at the welcome desk",
-        "On the small table by the fridge"
+        "On the bus",
+        "At school",
+        "In the kitchen",
+        "At the shop"
       ],
       "answer": 3,
-      "explanation": "Maya says she put two blank paper labels on the small table by the fridge."
+      "explanation": "Aziza asks, “Are you at the shop?” He says yes."
     },
     {
-      "prompt": "Listen to Maya's Message. You want to take the four boxes to the fridge at six. Where do you get them?",
+      "prompt": "What fruit does Diyor buy?",
       "options": [
-        "From the small table by the fridge",
-        "From the big table by the window",
-        "From the bottom fridge shelf",
-        "From under the sink"
-      ],
-      "answer": 1,
-      "explanation": "Maya says the four boxes are on the big table by the window before you move them."
-    },
-    {
-      "prompt": "In Maya's Message, why does Maya tell you to come to the big table before 6:10 if you need her?",
-      "options": [
-        "The games start there at 6:10.",
-        "She brings more labels at 6:10.",
-        "She leaves the games room at 6:10.",
-        "The fridge opens at 6:10."
-      ],
-      "answer": 2,
-      "explanation": "Maya says she has to leave the games room at 6:10."
-    },
-    {
-      "prompt": "Listen to Maya's Message. Which job does Maya offer to help with?",
-      "options": [
-        "Working with the blue boxes",
-        "Looking for loose lids",
-        "Writing names at the desk",
-        "Bringing extra labels from the hall"
+        "Six apples",
+        "Six oranges",
+        "Two oranges",
+        "Ten apples"
       ],
       "answer": 0,
-      "explanation": "Maya says she can help you with the blue boxes at six."
+      "explanation": "Aziza asks for some apples and says, “Six is good.”"
     },
     {
-      "prompt": "Listen to Leo at the Desk. How many labels can you take from Leo now?",
+      "prompt": "What does Jasur not like?",
       "options": [
-        "One",
-        "Two",
-        "Four",
-        "Six"
+        "Milk",
+        "Orange juice",
+        "Apple juice",
+        "Butter"
       ],
-      "answer": 1,
-      "explanation": "Leo has six labels and says you can take two now."
+      "answer": 2,
+      "explanation": "Aziza says, “He doesn’t like apple juice.”"
     },
     {
-      "prompt": "Use Leo at the Desk. You want Leo to bring the labels. Where and when can he bring them?",
+      "prompt": "Why don’t they need any eggs?",
       "options": [
-        "To the welcome desk at 6:15",
-        "To the fridge at 6:00",
-        "To the window at 6:10",
-        "To the fridge at 6:15"
+        "There are ten in the fridge.",
+        "The shop has no eggs.",
+        "Emma has some eggs in her bag.",
+        "Nobody likes eggs."
+      ],
+      "answer": 0,
+      "explanation": "Aziza says there are ten eggs in the fridge."
+    },
+    {
+      "prompt": "Which is Diyor’s shopping list?",
+      "options": [
+        "Milk, butter, bread, apple juice",
+        "Butter, apples, apple juice, eggs",
+        "Milk, eggs, apples, orange juice",
+        "Milk, butter, apples, orange juice"
       ],
       "answer": 3,
-      "explanation": "Leo offers to bring your two labels to the fridge at 6:15."
+      "explanation": "Aziza asks for milk, butter, apples and orange juice."
     },
     {
-      "prompt": "In Leo at the Desk, why does Leo need four of the six labels?",
+      "prompt": "Listen to “Emma’s message on Friday”. Where is Emma?",
       "options": [
-        "They are for the games tables.",
-        "They are for the fridge boxes.",
-        "They are for the cups at the desk.",
-        "They are for the doors in the hall."
+        "In the kitchen",
+        "On the bus",
+        "In her room",
+        "At a shop"
       ],
-      "answer": 0,
-      "explanation": "Leo says you can have two and the other four are for the games tables."
+      "answer": 1,
+      "explanation": "Emma says, “I’m on the bus.”"
     },
     {
-      "prompt": "Use Leo at the Desk. You need a pen for the fridge. What does Leo say to do with the pen in the blue cup?",
+      "prompt": "What is in the blue box?",
       "options": [
-        "Take it with the labels.",
-        "Put it in the desk drawer.",
-        "Leave it in the cup.",
-        "Bring it to the fridge at 6:15."
+        "Milk",
+        "Yogurt",
+        "Rice",
+        "Cake"
       ],
       "answer": 2,
-      "explanation": "Leo asks you to leave the pen in the cup because people use it at the desk."
+      "explanation": "Emma asks Jasur about some rice in a blue box."
+    },
+    {
+      "prompt": "What does Emma want people to buy?",
+      "options": [
+        "Rice",
+        "Yogurt",
+        "A new box",
+        "A cake"
+      ],
+      "answer": 1,
+      "explanation": "Two of Emma’s yogurts are not there. She asks for some new ones."
     }
   ],
   "grammar": {
-    "focus": "Some and any with labels, boxes and pens",
-    "explanation": "Use some when you say you have things, but you do not say how many. Say, 'I have some labels.' Use any when you ask if things are there. Say, 'Are there any labels on the table?' You can answer, 'Yes, there are some.' If there are zero, use not and any. Say, 'There aren't any labels on the table.' Use some when you offer things to someone. Say, 'Would you like some labels?' You have labels and you want to give them. Read the offer, question and negative examples above aloud. Circle some or any in each one.",
+    "focus": "Some and any with food",
+    "explanation": "Use some in positive sentences: “There is some milk.” “There are some eggs.”\n\nUse any in negative sentences: “There isn’t any butter.” “We don’t have any apples.”\n\nUse any in most questions: “Do we have any cheese?” “Are there any tomatoes?”\n\nLook at is and are. Things we can’t count, like milk, rice and butter, go with is: “There is some rice.” Two or more things we can count go with are: “There are some eggs.”",
     "examples": [
       {
-        "before": "I have any pens in my bag.",
-        "after": "I have some pens in my bag.",
-        "why": "You say there are pens in your bag."
+        "before": "There is any milk in the fridge.",
+        "after": "There is some milk in the fridge.",
+        "why": "This is a positive sentence, so we say some."
       },
       {
-        "before": "Are there some boxes under the table?",
-        "after": "Are there any boxes under the table?",
-        "why": "You do not know if there are boxes there. This is a check."
+        "before": "We don’t have some apples.",
+        "after": "We don’t have any apples.",
+        "why": "Don’t have is negative, so we say any."
       },
       {
-        "before": "There aren't some lids on the table.",
-        "after": "There aren't any lids on the table.",
-        "why": "There are zero lids on the table. Use any with aren't."
+        "before": "Do you have some eggs? I don’t know.",
+        "after": "Do you have any eggs? I don’t know.",
+        "why": "This is a question, and I don’t know the answer. We say any."
       },
       {
-        "before": "Would you like any paper labels?",
-        "after": "Would you like some paper labels?",
-        "why": "You have labels in your hand and you are offering them."
+        "before": "There is some tomatoes on my shelf.",
+        "after": "There are some tomatoes on my shelf.",
+        "why": "Tomatoes are two or more things, so we use are."
       }
     ],
     "questions": [
       {
-        "prompt": "You see three spare pens in your bag. Tell your team what you have.",
+        "prompt": "Which sentence is about food you have?",
         "options": [
-          "I don't have any spare pens.",
-          "Do I have any spare pens?",
-          "I have some spare pens.",
-          "I have any spare pens."
+          "I don’t have any cheese.",
+          "Is there any cheese?",
+          "There is some cheese.",
+          "There isn’t any cheese."
         ],
         "answer": 2,
-        "explanation": "You have spare pens, so use some to tell the team."
+        "explanation": "There is some cheese means the cheese is there."
       },
       {
-        "prompt": "You cannot see inside the box. Ask if there are labels inside.",
+        "prompt": "“There isn’t ___ butter.”",
         "options": [
-          "Are there any labels in the box?",
-          "There aren't any labels in the box.",
-          "Would you like some labels from the box?",
-          "There are some labels in the box."
-        ],
-        "answer": 0,
-        "explanation": "Use any to ask whether the box has labels inside."
-      },
-      {
-        "prompt": "Your bag is empty. Tell Leo about the paper in your bag.",
-        "options": [
-          "I have some paper in my bag.",
-          "Do you have any paper in your bag?",
-          "Would you like some paper from my bag?",
-          "I don't have any paper in my bag."
+          "a",
+          "some",
+          "two",
+          "any"
         ],
         "answer": 3,
-        "explanation": "The bag is empty, so use don't have any paper."
+        "explanation": "Isn’t is negative, so we say any."
       },
       {
-        "prompt": "You have spare erasers in your hand. Offer them to a volunteer.",
+        "prompt": "“We need ___ apples for the cake.”",
         "options": [
-          "Do you have any erasers?",
-          "Would you like some erasers?",
-          "You don't have any erasers.",
-          "I don't have any erasers."
+          "some",
+          "a",
+          "any",
+          "an"
+        ],
+        "answer": 0,
+        "explanation": "This is a positive sentence, and apples are two or more things."
+      },
+      {
+        "prompt": "“Do we have ___ juice?”",
+        "options": [
+          "an",
+          "two",
+          "many",
+          "any"
+        ],
+        "answer": 3,
+        "explanation": "This is a question about juice, and we can’t count juice."
+      },
+      {
+        "prompt": "“There ___ some eggs in the door.”",
+        "options": [
+          "are",
+          "be",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "explanation": "Eggs are two or more things, so we use are."
+      },
+      {
+        "prompt": "“There ___ some rice in the blue box.”",
+        "options": [
+          "are",
+          "have",
+          "am",
+          "is"
+        ],
+        "answer": 3,
+        "explanation": "We can’t count rice, so we use is."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "I don’t have some bread.",
+          "I don’t have any bread.",
+          "I have any bread.",
+          "I not have any bread."
         ],
         "answer": 1,
-        "explanation": "Would you like some is a way to offer things you have."
+        "explanation": "After don’t have we say any."
       },
       {
-        "prompt": "Maya asks, 'Are there any chairs in the hall?' You see five chairs there. Choose the answer.",
+        "prompt": "A: “Are there any bananas?” B: “No, there ___.”",
         "options": [
-          "No, there aren't any.",
-          "Would you like some?",
-          "Yes, there are some.",
-          "Are there any in the hall?"
+          "isn’t",
+          "are",
+          "aren’t",
+          "don’t"
         ],
         "answer": 2,
-        "explanation": "You see chairs in the hall, so answer yes and use some."
+        "explanation": "The question starts with Are there, so the short answer is No, there aren’t."
       },
       {
-        "prompt": "There are zero cups on the desk. Things may be in the drawer, but you can't see inside. What can you say about the desk?",
+        "prompt": "You look in the fridge. There is milk, but no yogurt. What do you say?",
         "options": [
-          "There are some cups on the desk.",
-          "There aren't any cups in the drawer.",
-          "There aren't some cups on the desk.",
-          "There aren't any cups on the desk."
-        ],
-        "answer": 3,
-        "explanation": "Zero cups on the desk means there aren't any there."
-      },
-      {
-        "prompt": "You have blank cards. You don't know if Leo has tape. Which two lines tell him about the cards and ask about the tape?",
-        "options": [
-          "I have some blank cards. Do you have any tape?",
-          "I have any blank cards. Do you have any tape?",
-          "I don't have any cards. Would you like some tape?",
-          "Do you have any cards? I have some tape."
-        ],
-        "answer": 0,
-        "explanation": "Use some for the cards you have and any to ask about tape."
-      },
-      {
-        "prompt": "You have a few clips to give away. There are zero rubber bands in your bag. Which two lines offer the clips and tell Leo about the rubber bands?",
-        "options": [
-          "Are there any clips? I have some rubber bands.",
-          "Would you like some clips? I don't have any rubber bands.",
-          "Would you like some rubber bands? I don't have any clips.",
-          "I don't have any clips. Do you have any rubber bands?"
+          "There are some milk, but there aren’t some yogurt.",
+          "There’s some milk, but there isn’t any yogurt.",
+          "There’s any milk, but there isn’t some yogurt.",
+          "There isn’t any milk, but there’s some yogurt."
         ],
         "answer": 1,
-        "explanation": "Use some to offer the clips and don't have any for the missing rubber bands."
+        "explanation": "The milk is there: some. The yogurt is not there: any."
+      },
+      {
+        "prompt": "Your friend asks, “Is there any tea?” There is tea in the cupboard. What do you say?",
+        "options": [
+          "Yes, there is some in the cupboard.",
+          "Yes, there is any in the cupboard.",
+          "Yes, there are any in the cupboard.",
+          "No, there isn’t any in the cupboard."
+        ],
+        "answer": 0,
+        "explanation": "The answer is positive, so we say some. We can’t count tea, so we say is."
       }
     ],
-    "transfer": "You are at the games table. You have three spare score sheets and zero pencils. You do not know if there are clips in the drawer. Write an offer, a line about the pencils and a question about the clips. Read them aloud. Check that some is in your offer and any is in your question and your negative line."
+    "transfer": "Open your fridge or a cupboard with food. Write three sentences with some: “There is some ___.” “There are some ___.” Write two sentences with any: “There isn’t any ___.” “There aren’t any ___.” Then write one question to your family: “Do we need any ___?”"
   },
   "vocabulary": [
     {
-      "word": "shared",
-      "meaning": "for more than one person to use",
-      "example": "We use a shared washing machine.",
-      "pair": "a shared kitchen"
+      "word": "fridge",
+      "meaning": "a cold box in the kitchen for food",
+      "example": "Put the fish in the fridge, please.",
+      "pair": "in the fridge"
+    },
+    {
+      "word": "flat",
+      "meaning": "a home with rooms in a big building",
+      "example": "My aunt’s flat is on the third floor.",
+      "pair": "a small flat"
     },
     {
       "word": "shelf",
-      "meaning": "a flat place where you put things",
-      "example": "My books are on a shelf near the bed.",
-      "pair": "the middle shelf"
+      "meaning": "a flat place for things, one above another",
+      "example": "My books are on the top shelf.",
+      "pair": "the bottom shelf"
     },
     {
-      "word": "lid",
-      "meaning": "the top that covers a box or pot",
-      "example": "I put the lid on the pot.",
-      "pair": "a jar lid"
+      "word": "butter",
+      "meaning": "soft yellow food; you put it on bread",
+      "example": "I like bread with butter and honey.",
+      "pair": "some butter"
     },
     {
-      "word": "label",
-      "meaning": "a small piece of paper that tells you what something is or whose it is",
-      "example": "The label on my bag says Kim.",
-      "pair": "a name label"
+      "word": "cheese",
+      "meaning": "yellow or white food that people make from milk",
+      "example": "Can I have some cheese in my sandwich?",
+      "pair": "a piece of cheese"
     },
     {
-      "word": "blank",
-      "meaning": "with nothing written or drawn on it",
-      "example": "Please draw your house on this blank page.",
-      "pair": "a blank card"
+      "word": "hungry",
+      "meaning": "you want to eat",
+      "example": "The children are hungry after school.",
+      "pair": "very hungry"
     },
     {
-      "word": "closed",
-      "meaning": "shut or not open",
-      "example": "The window is closed today.",
-      "pair": "a closed drawer"
+      "word": "empty",
+      "meaning": "with nothing inside",
+      "example": "My cup is empty. Is there any tea?",
+      "pair": "an empty box"
     },
     {
-      "word": "loose",
-      "meaning": "free and easy to move",
-      "example": "I found a loose button in my coat pocket.",
-      "pair": "a loose lid"
+      "word": "bin",
+      "meaning": "you put old paper and old food in it",
+      "example": "This banana is black. Put it in the bin.",
+      "pair": "in the bin"
     },
     {
-      "word": "under",
-      "meaning": "below something",
-      "example": "My shoes are under the bed.",
-      "pair": "under the table"
+      "word": "cupboard",
+      "meaning": "a place with doors for food, plates or clothes",
+      "example": "The rice is in the cupboard.",
+      "pair": "open the cupboard"
     },
     {
-      "word": "drawer",
-      "meaning": "a box in a desk or cupboard that you pull out",
-      "example": "I keep my keys in the kitchen drawer.",
-      "pair": "open a drawer"
+      "word": "birthday",
+      "meaning": "the day when you are one year older",
+      "example": "My birthday is in May.",
+      "pair": "a birthday cake"
     },
     {
-      "word": "spare",
-      "meaning": "extra and ready to use if needed",
-      "example": "I carry a spare key in my bag.",
-      "pair": "a spare pen"
+      "word": "rule",
+      "meaning": "it tells you what you can and can’t do",
+      "example": "The first rule is: be on time.",
+      "pair": "read the rules"
     },
     {
-      "word": "bring",
-      "meaning": "take something to the person or place you are going to",
-      "example": "Please bring your cup to the table.",
-      "pair": "bring a chair"
-    },
-    {
-      "word": "easy to see",
-      "meaning": "clear when you look at it",
-      "example": "The big black numbers are easy to see from the door.",
-      "pair": "make the sign easy to see"
+      "word": "everyone",
+      "meaning": "all the people",
+      "example": "Everyone in my family likes rice.",
+      "pair": "for everyone"
     }
   ],
   "speaking": {
-    "audience": "Leo, the volunteer at the welcome desk",
-    "first": "Maya left two blank labels and a pen on the small table by the fridge. Leo has six spare labels in the desk drawer. You can take two now, or he can bring two to the fridge at 6:15. Read the Friday Setup Checklist and the Fridge Label Key. Make a note of how many labels you have and how many you need for the four boxes. Play both parts or record your lines with a pause after each one. Say where you found the labels. Ask, 'Do you have any spare labels?' Then use Leo's offer to ask him to bring two. Finish by saying which box you can label first and where the label goes.",
-    "change": "Leo has two labels for you, but he must stay at the desk at 6:15. He can bring the two paper labels to the small table by the fridge at 6:25.",
-    "second": "Do the talk again in short turns. When Leo gives the new time, say the new time and place back to him. Keep your request for two labels and your line about the first box. End by saying how many boxes can have names before Leo comes.",
+    "audience": "Your friend. You are at home and your friend is at the shop.",
+    "first": "Your friend calls and asks, “What do we need?” Look in your fridge at home, or look at the note in the text. Say what you have and what you need. Say five or six sentences: “We have some ___. We don’t have any ___. Please buy some ___.” Say how many.",
+    "change": "Your friend says, “I only have a little money today. I can buy three things.” And two people come to your home for dinner tonight.",
+    "second": "Talk to your friend again. Choose three things for dinner. Say why you need each thing: “Buy some eggs. I can make ___.” Say thank you and ask, “When are you home?”",
     "checklist": [
-      "I ask about spare labels with any.",
-      "I ask Leo to bring exactly two paper labels.",
-      "In my second talk, I say 6:25 and the small table by the fridge.",
-      "I say where the label goes on my first box.",
-      "I say that I can label two boxes before Leo comes."
+      "I use some and any.",
+      "I say how many or how much.",
+      "The second time, I ask for only three things.",
+      "I say what I can cook with them.",
+      "I say thank you and ask a question."
     ]
   },
   "writing": {
-    "audience": "Maya, who helps at first, and Leo, who takes over at 6:15",
-    "first": "Read Fridge Label Key and Friday Setup Checklist. Make four paper name labels, one for each box. On your screen, write each name on its own line and add a placement note beside it. Use short cues such as 'open blue box, front, top shelf'. Write one more line for loose lids. Aim for 25–45 words across the five lines.",
-    "change": "At 6:10, a bag of games takes up the whole top shelf. The middle shelf has room for Ben's box and both blue boxes. Jo's space on the bottom shelf is free.",
-    "second": "Write your five lines again for Leo. Change the shelf in both of Ana's placement notes. Keep all four names, the box colours and the places where you put the labels on the boxes. Keep the loose-lid line. Read just your new lines and check that Leo can place every box.",
+    "audience": "The people in your home",
+    "first": "Write a note for the fridge door. Tell people three things: what is in the fridge, what you need, and one rule. Start with “Hello, everyone!” Use some and any. Write about 30 to 40 words.",
+    "change": "It is your mother’s or your friend’s birthday tomorrow. There is a cake in the fridge, and nobody can eat it today. You also need some juice.",
+    "second": "Write a new note. Tell people about the cake and the birthday. Ask one person to buy the juice. Say please. Write about 40 to 50 words.",
     "checklist": [
-      "I have five lines and 25–45 words.",
-      "I have two lines for Ana, one for Ben and one for Jo.",
-      "Open boxes have labels on the front and closed boxes have labels on the lid.",
-      "The new note puts both blue boxes and the green box on the middle shelf.",
-      "Jo's box goes on the bottom shelf and loose lids go in the yellow box under the sink."
+      "I write who the note is for.",
+      "I use some and any the right way.",
+      "The new note says whose birthday it is.",
+      "I ask one person to buy juice.",
+      "I write my name at the end."
     ]
   },
   "immersion": {
-    "role": "The fridge volunteer on a new games evening",
-    "goal": "Get four boxes ready by 6:30. Make a shelf plan, write four paper name labels and leave a short note so the next volunteer can find the boxes and the lost lids.",
+    "role": "You live in Flat 12. Every Friday one person cleans the fridge, and today it is your turn.",
+    "goal": "Make a plan for the four shelves and labels that everyone in the flat can follow.",
     "constraints": [
-      "Use the same four boxes from Friday Setup Checklist. Sort them by colour and by open or closed before you write.",
-      "Start with the shelf colours in Fridge Label Key. Write a first plan with one line for each shelf.",
-      "You have one pen and four blank paper labels on the small table by the fridge.",
-      "Write only the person's name on each label. On your screen, show where each label goes beside the name.",
-      "At 6:20 you find one loose lid on the table. Put it in the yellow LOST LIDS box under the sink."
+      "Everyone has one shelf: Diyor, Aziza, Jasur and Emma.",
+      "The milk, the butter and the eggs are for everyone. They go in the door.",
+      "This is the food now: Diyor’s cheese, Aziza’s fish, Jasur’s rice, Emma’s apples, six eggs, some milk, and a yogurt with no name.",
+      "Every box needs a label with a name and a day."
     ],
-    "change": "At 6:12, a games bag fills the top shelf. The middle shelf has room for two boxes in all. The bottom shelf also has room for two boxes in all. Ben's green box and Jo's white box must stay on their usual shelves. Both blue boxes need new places.",
+    "change": "Emma’s sister, Kate, is here for three days. Kate and Emma use one shelf together. She has some soup and some fruit. The yogurt is Jasur’s.",
     "deliverables": [
-      "Write a new three-line shelf plan. Give the colour and name for every box on the middle and bottom shelves. Say what is on the top shelf. Use open or closed to show which blue box goes where.",
-      "Write four label entries with the name and a separate placement note for each. Put the two Ana entries in the same order as in your new shelf plan.",
-      "Leave a three-line note for the next volunteer. Say there aren't any boxes on the top shelf, say where the two blue boxes are, and say where you put the loose lid."
+      "A plan of the fridge: four shelves and the door, with the food in the right place",
+      "Four labels with a name, the food and a day",
+      "A message of three or four sentences to Kate about the fridge",
+      "A list of two things the flat needs to buy"
     ],
     "checklist": [
-      "My first plan uses the original shelf colours.",
-      "My new plan has two boxes on the middle shelf and two on the bottom shelf.",
-      "Ben is on the middle shelf and Jo is on the bottom shelf in the new plan.",
-      "I can point to one blue box on each shelf with space and tell which blue box is open.",
-      "Each label name matches its box, and I use the front for open boxes and the lid for closed boxes.",
-      "My note uses aren't any and gives the yellow box location under the sink."
+      "The eggs and the milk are in the door.",
+      "Kate’s soup and fruit are on the bottom shelf.",
+      "The yogurt is on the third shelf with Jasur’s name.",
+      "Kate can understand my message. It has short sentences.",
+      "I use some or any two times."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. What is in your fridge today? Say five things. Step 2. Read Diyor’s story. In the first box, make two lists: “There is or there are” and “There isn’t any”. Step 3. Read the note on the door. Write the four names and their shelves. Step 4. Answer the questions. In the second box, write one question that was difficult. Copy the sentence from the text that helps you. Step 5. Read the story again. Are the milk and the cake good for dinner? Why not? Step 6. In the last box, write four sentences about the fridge in Flat 12 for a new student.",
+    "listening": "Step 1. Listen to Aziza and Diyor. Don’t read. Who is at the shop? Who is at home? Step 2. Listen again and write the shopping list in the first box. Step 3. Listen to Emma. Write the names you hear and one food for each name. Step 4. Answer the questions. Step 5. Write two questions from the first talk in the second box. Open the text and check. Step 6. Read Diyor’s part aloud with the recording. In the last box, write what each person needs to do.",
+    "grammar": "Step 1. Read the rule. Make three small cards: + (yes), - (no) and ? (question). Step 2. Look at Diyor’s story. Find two sentences with some and one with any. Which card is each sentence? Step 3. Do the questions. In the first box, write +, - or ? for three of them. Step 4. Look in your fridge and write your six sentences in the second box. Step 5. Change two sentences from + to -. Write them in the last box. Read them aloud.",
+    "vocabulary": "Step 1. Cover the meanings. Say what each word is. Write the new ones in the first box. Step 2. Open the cards. Say the word and its partner two times: “butter, some butter”. Step 3. In the second box, write six sentences about food you like and don’t like. Step 4. Find four words in the note on the fridge door. Step 5. In the last box, write a talk between two people in a kitchen. One is hungry and the fridge is empty! Use six words. Step 6. Close the cards and write the words you remember.",
+    "speaking": "Step 1. Open your fridge or think of it. In the first box, write two lists: we have, we need. Step 2. Say it to your friend and record it. Step 3. Listen. Do you hear some and any? In the second box, write one sentence to change. Step 4. Open the new situation. Choose three things and one easy dinner. Say it again. Step 5. In the last box, write the dinner and the three things. Now say it one more time and don’t look.",
+    "writing": "Step 1. Who reads your note? What do you need? Write three ideas in the first box. Step 2. Write the note in the second box. Emma’s note can help you, but use your own food. Step 3. Read it. Is it friendly? Step 4. Open the new situation and write the new note in the last box. Step 5. Look at every some and any. Is the sentence positive, negative or a question? Change one thing to make the note better.",
+    "immersion": "Step 1. Read the food list. In the first box, write who has what. Step 2. Draw the fridge on paper: four shelves and a door. Put the food in it. Step 3. In the second box, write your plan and your labels. Step 4. Open the new situation. Where does Kate’s food go? Change the plan. Step 5. In the last box, write the message to Kate and the shopping list. Read the message as Kate. Is it clear?"
   }
 }

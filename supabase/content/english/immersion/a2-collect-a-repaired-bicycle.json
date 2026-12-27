@@ -1,111 +1,218 @@
 {
   "item": {
     "slug": "a2-collect-a-repaired-bicycle",
-    "title": "Collect a repaired bicycle",
+    "title": "You broke a borrowed bicycle",
     "level": "A2",
     "mission_type": "service",
-    "context_text": "A shop has fixed the back brake on your bicycle. You need to arrange collection without missing work.",
-    "objective_text": "Explain who will collect the bicycle and how they can identify it.",
-    "target_grammar": "Will for arrangements. Could I for a polite question.",
+    "context_text": "Your neighbour, Mr Rahimov, is visiting his daughter. He lent you his old blue bicycle for the week. Yesterday a cat ran across the street, and you rode into a wall. You are fine. The cat is fine. The front wheel is not. The bicycle is at the workshop now, and Mr Rahimov comes home tomorrow evening.",
+    "objective_text": "Tell the owner the truth, let him decide about the repair and give the workshop the right order.",
+    "target_grammar": "Past simple for what happened; which … would you like? for a choice.",
     "target_vocabulary": [
+      "to lend",
+      "wheel",
       "brake",
-      "collect",
-      "receipt",
-      "repair",
-      "counter"
+      "workshop",
+      "used (second-hand)",
+      "to share",
+      "accident"
     ],
     "success_conditions": [
-      "Explain who will collect the bicycle and how they can identify it.",
-      "Give repair number 284",
-      "Give the 75,000 som balance",
-      "Identify the repair",
-      "Ask about the back brake"
-    ]
+      "Understand the two repairs",
+      "Tell the truth and say sorry",
+      "Ask the owner to choose",
+      "Give the workshop clear instructions"
+    ],
+    "cultural_note": "If you break something that isn’t yours, tell the owner before he or she sees it. First say what happened, then say sorry, then say what you will do. Don’t hide the price."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "CYCLE WORKSHOP\nYour bicycle is ready. Collection on Friday is from noon to 6 pm. Saturday collection is before 11 am. Someone else can collect it for you with the repair number. Your number is 284. Please pay the 75,000 som balance at the counter.",
-      "target_skill_key": "reading.detail",
+      "title": "Read the message from the workshop",
+      "instructions": "Jonas has looked at the bicycle. Find out what the choices are and why he doesn’t want to start yet.",
       "estimated_minutes": 3,
+      "prompt_text": "Hello,\n\nI’ve looked at the blue bicycle. I can’t repair the front wheel, so it needs another one. You have two choices:\n\n1. A new wheel for 45 euros. I have to order it. It will be here on Monday.\n2. A used wheel in good condition for 20 euros. I have one here, and I can do it today.\n\nBut there’s something else. This bicycle was made in 1978, and almost everything on it is original: the lamp, the bell, even the seat. Some people really love these old things, and they want the right parts. So please ask the owner first. I won’t touch it before I hear from you.\n\nI need your answer by noon tomorrow.\nJonas, Cycle Workshop",
       "questions": [
         {
-          "prompt": "What does your brother need to collect the bicycle for you?",
+          "prompt": "Why does Jonas want you to ask the owner?",
           "options": [
-            "Your old ticket for the bus",
-            "The bicycle's colour",
-            "Repair number 284"
+            "The owner has to pay for it",
+            "The repair is very expensive",
+            "The bicycle is old and special"
           ],
           "answer_index": 2,
-          "explanation": "The notice says a different person can collect it using the repair number, which is 284."
+          "explanation": "Almost everything is original, and “some people really love these old things”."
         },
         {
-          "prompt": "Which time works if your brother can go only on Saturday?",
+          "prompt": "Mr Rahimov comes home tomorrow. Which wheel can be on the bicycle by then?",
           "options": [
-            "10:30 am",
-            "11:30 am",
-            "5:00 pm"
+            "The new one",
+            "The used one",
+            "Both of them"
+          ],
+          "answer_index": 1,
+          "explanation": "Jonas can put the used wheel on today. The new one comes on Monday."
+        },
+        {
+          "prompt": "What will Jonas do today if nobody writes to him?",
+          "options": [
+            "He will do nothing",
+            "He will use the cheaper wheel",
+            "He will order the new wheel"
           ],
           "answer_index": 0,
-          "explanation": "The Saturday window ends at 11 am. The Friday hours do not apply."
+          "explanation": "“I won’t touch it before I hear from you.”"
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the collection details",
-      "instructions": "Ask your brother to collect it on Saturday. Give him the number and confirm the amount to pay.",
-      "prompt_text": "Brother: I can go first thing on Saturday. What do I need?",
-      "target_skill_key": "writing.task_completion",
-      "estimated_minutes": 4,
-      "goal": "Send the repair number and the balance.",
+      "title": "Tell Mr Rahimov",
+      "instructions": "Tell him the truth. Say what happened, say sorry and say that you will pay. Then explain the two wheels and ask him which one he wants.",
+      "prompt_text": "Mr Rahimov: Hello from the seaside! How are you? And how is my old friend, the blue one?",
+      "estimated_minutes": 5,
+      "min_words": 30,
+      "goal": "Mr Rahimov knows the truth and can choose the wheel himself.",
+      "model_answer": "Dear Mr Rahimov, I have bad news. Yesterday I had a small accident with your bicycle and broke the front wheel. I’m very sorry. The workshop can put on a new wheel for 45 euros or a used one for 20. I’ll pay for it, of course. Which one would you like?",
       "points": [
         {
-          "label": "Give repair number 284",
+          "label": "Say what happened",
           "any": [
-            "284",
-            "two eight four"
+            "accident",
+            "wall",
+            "broke*",
+            "wheel",
+            "cat",
+            "fell",
+            "hit",
+            "crash*",
+            "damage*"
           ]
         },
         {
-          "label": "Give the 75,000 som balance",
+          "label": "Say sorry",
           "any": [
-            "75,000",
-            "75000",
-            "75 000",
-            "seventy-five thousand"
+            "sorry",
+            "apolog*",
+            "my fault",
+            "my mistake"
+          ]
+        },
+        {
+          "label": "Say that you will pay",
+          "any": [
+            "pay",
+            "my money",
+            "i’ll buy",
+            "i will buy",
+            "cost you nothing",
+            "you don’t need to",
+            "you do not need to"
+          ]
+        },
+        {
+          "label": "Ask him to choose",
+          "any": [
+            "which",
+            "new",
+            "used",
+            "second hand",
+            "would you like",
+            "do you want",
+            "prefer",
+            "choose",
+            "decide",
+            "45",
+            "20"
           ]
         }
-      ],
-      "model_answer": "Thanks! Can you get my bike before 11 on Saturday? The repair number is 284. There is 75,000 som to pay at the counter."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read his answer",
+      "instructions": "He answers in the evening. Read the message slowly. What is important to him?",
+      "estimated_minutes": 3,
+      "prompt_text": "My dear neighbour,\n\nFirst things first: are you all right? A wheel is only a wheel.\n\nMy wife rode this bicycle to work for thirty years. When I heard it in the street, I put the kettle on for tea. So yes, it’s an old friend. Please take the used wheel. A shiny new one would look like a gold tooth.\n\nAnd you won’t pay for all of it. The front brake was weak, I knew that, and I forgot to tell you. So we share: ten euros for you and ten for me. Ask the workshop to look at the brake as well, please. I’ll pay for that part.\n\nBring the bicycle on Sunday, and I’ll tell you about the time when I rode it into a river.\n\nR. Rahimov",
+      "questions": [
+        {
+          "prompt": "What does Mr Rahimov ask about first?",
+          "options": [
+            "The price of the repair",
+            "You",
+            "The bicycle"
+          ],
+          "answer_index": 1,
+          "explanation": "His first question is “Are you all right?”"
+        },
+        {
+          "prompt": "Why was the sound of the bicycle special to him?",
+          "options": [
+            "It meant that it was time for work",
+            "It meant that the brake was weak",
+            "It meant that his wife was coming home"
+          ],
+          "answer_index": 2,
+          "explanation": "When he heard it in the street, he made tea for his wife."
+        },
+        {
+          "prompt": "Why does he want to pay half of the price for the wheel?",
+          "options": [
+            "He didn’t tell you about the brake",
+            "He has more money than you",
+            "He wanted the cheaper wheel"
+          ],
+          "answer_index": 0,
+          "explanation": "“The front brake was weak, I knew that, and I forgot to tell you.”"
+        }
+      ]
     },
     {
       "kind": "speak",
-      "title": "Check which brake was repaired",
-      "instructions": "You are at the counter. Give the repair number and ask whether the back brake was fixed.",
-      "prompt_text": "Mechanic: What can I do for you?",
-      "target_skill_key": "speaking.task_completion",
+      "title": "Go to the workshop",
+      "instructions": "Tell Jonas which wheel the owner wants. Ask him to check the front brake too. Then ask one question, for example about the time or the price.",
+      "prompt_text": "Jonas: Hello again! Have you heard from the owner?",
       "estimated_minutes": 3,
-      "goal": "Identify the bicycle and check the completed work.",
+      "min_words": 18,
+      "goal": "Jonas knows exactly what to do, and you know when to come back.",
+      "model_answer": "Yes, I have. He’d like the used wheel, please. Could you also check the front brake? He says that it’s weak. When can I collect the bicycle?",
       "points": [
         {
-          "label": "Identify the repair",
+          "label": "Say which wheel",
           "any": [
-            "284",
-            "two eight four"
+            "used",
+            "second hand",
+            "twenty",
+            "20",
+            "old one",
+            "old wheel",
+            "not the new",
+            "cheaper"
           ]
         },
         {
-          "label": "Ask about the back brake",
+          "label": "Ask him to check the brake",
           "any": [
-            "back brake",
-            "rear brake"
+            "brake",
+            "brakes"
+          ]
+        },
+        {
+          "label": "Ask a question",
+          "any": [
+            "when",
+            "how much",
+            "how long",
+            "what time",
+            "can i",
+            "could you",
+            "can you",
+            "is it",
+            "will it",
+            "do i",
+            "when’s"
           ]
         }
-      ],
-      "model_answer": "I'm collecting the bike for repair number 284. Could you tell me if you fixed the back brake?"
+      ]
     }
   ]
 }

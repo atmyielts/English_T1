@@ -2,11 +2,11 @@
   "slug": "b1-a-radio-show-in-two-rooms",
   "title": "A Radio Show in Two Rooms",
   "level": "B1",
-  "summary": "Organize a school radio recording when a quiet room and a large room offer different advantages.",
+  "summary": "The radio club wants to record a story about a mouse in an empty theatre. They have two rooms, ninety minutes and a long list of voices, doors and footsteps. What should they record in each room, and in what order?",
   "documents": [
     {
       "title": "Note from the radio club",
-      "text": "This month's school radio program includes a five-minute story about a mouse in an empty theater. The script includes three kinds of sound: voices, doors, and footsteps. We are planning to record the four actors in Studio A on Tuesday between three and four. Two people can read at the same microphone if they stand on different sides of the desk. Please turn pages only when nobody is speaking. Studio A is too small for the wooden boards we use to make footsteps. The drama room has space for the boards and several types of doors. You can book it from four to four thirty, but a volleyball practice starts next door at four fifteen. The balls can be heard through the wall. Start with the soft sounds, then try the louder door closes if you still need them. Keep the three types of sound in separate folders so we can change the order later. Upload the files by six on Wednesday. Sara will add the opening music herself on Thursday."
+      "text": "This month's school radio programme includes a five-minute story about a mouse in an empty theatre. The script includes three kinds of sound: voices, doors, and footsteps. We are planning to record the four actors in Studio A on Tuesday between three and four. Two people can read at the same microphone if they stand on different sides of the desk. Please turn pages only when nobody is speaking. Studio A is too small for the wooden boards we use to make footsteps. The drama room has space for the boards and several types of doors. You can book it from four to four thirty, but a volleyball practice starts next door at four fifteen. The balls can be heard through the wall. Start with the soft sounds, then try the louder door closes if you still need them. Keep the three types of sound in separate folders so we can change the order later. Upload the files by six on Wednesday. Sara will add the opening music herself on Thursday."
     },
     {
       "title": "A report from last month's editor",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why is Studio A unsuitable for the footstep boards?",
+      "prompt": "Why is Studio A unsuitable for the footstep boards?",
       "options": [
         "The actors need to share a desk.",
         "Its microphone is made only for music.",
@@ -36,10 +36,10 @@
       "explanation": "The notice directly gives the room's size as the problem."
     },
     {
-      "prompt": "1. Why should the group record soft sounds before 4:15?",
+      "prompt": "According to the radio club’s note, why should the group record soft sounds before 4:15?",
       "options": [
         "The doors become louder after that time.",
-        "The boards must be returned by 4:15.",
+        "The drama room must be empty by 4:15.",
         "Noise from a sports practice may cover them later.",
         "The editor uploads the footsteps first."
       ],
@@ -47,18 +47,18 @@
       "explanation": "Volleyball begins next door at 4:15 and can be heard in the drama room."
     },
     {
-      "prompt": "1. When does Sara need to add her part?",
+      "prompt": "When will Sara add the opening music?",
       "options": [
         "By six on Wednesday",
-        "On Thursday",
+        "Before the actors arrive",
         "At the end of Tuesday's session",
-        "Before the actors arrive"
+        "On Thursday"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The upload is due Wednesday; Sara adds music Thursday."
     },
     {
-      "prompt": "2. What prevented the editor from fixing the noisy door easily?",
+      "prompt": "What prevented the editor from fixing the noisy door easily?",
       "options": [
         "The door and voice were recorded together.",
         "The door file was lost among six others.",
@@ -69,7 +69,7 @@
       "explanation": "Adjusting the shared recording affected both sounds."
     },
     {
-      "prompt": "2. What does the writer suggest adding to the file name?",
+      "prompt": "What does last month’s editor suggest adding to a file name?",
       "options": [
         "A detail about the place or action",
         "The number of actors speaking",
@@ -80,7 +80,7 @@
       "explanation": "The sample names give both a location and an action."
     },
     {
-      "prompt": "2. What does the editor suggest for the final line?",
+      "prompt": "What does last month’s editor suggest for the final line?",
       "options": [
         "Use the loudest door sound before it.",
         "Have the actors read it twice into the same file.",
@@ -93,18 +93,18 @@
   ],
   "listening": [
     {
-      "prompt": "1. What does Arman suggest for the first part of the booking?",
+      "prompt": "What does Arman suggest for the first part of the booking?",
       "options": [
         "Read the scene at the top of the stairs first.",
-        "Record the sections without his character.",
-        "Delay the program until after class.",
-        "Move everyone to the drama room."
+        "Move everyone to the drama room.",
+        "Delay the programme until after class.",
+        "Record the sections without his character."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "His delayed arrival leaves time for parts where the mouse is alone."
     },
     {
-      "prompt": "1. Why does Arman want to record the last scene with Ana?",
+      "prompt": "Why does Arman want to record the last scene with Ana?",
       "options": [
         "She needs to time her laugh around his speech.",
         "She is the only person with the room number.",
@@ -115,7 +115,7 @@
       "explanation": "He describes a pause where Ana's character has to start laughing."
     },
     {
-      "prompt": "1. What will Arman bring?",
+      "prompt": "What will Arman bring?",
       "options": [
         "The extra microphone from class",
         "The files from the old ending",
@@ -126,18 +126,18 @@
       "explanation": "He offers to bring the new script."
     },
     {
-      "prompt": "2. Why does Leon change how he opens the stage door?",
+      "prompt": "Why does Leon change how he opens the stage door?",
       "options": [
         "It will avoid making a loud closing sound next door.",
         "He wants movement without the sound of the lock.",
-        "The microphone needs the stage door to face a different way.",
+        "The script says that the mouse uses a different door.",
         "The script calls for the mouse to lock the door."
       ],
       "answer": 1,
       "explanation": "The door is already open in the story, so the lock sound is wrong."
     },
     {
-      "prompt": "2. Why do they choose the quieter existing recording?",
+      "prompt": "Why do they choose the quieter existing recording?",
       "options": [
         "The editor told them the door should be silent.",
         "A new take would include the sounds of volleyball.",
@@ -148,7 +148,7 @@
       "explanation": "Once the balls can be heard, the clean quiet recording is preferable."
     },
     {
-      "prompt": "2. Which sound did Ana already save earlier?",
+      "prompt": "Which sound did Ana already save earlier?",
       "options": [
         "The stage door turning in its lock",
         "The ball hitting the floor",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Suggestions and requests with can and could",
-    "explanation": "Can and could take a base verb. Use could to offer one possible plan or ask politely. Use can to describe what is possible now or to make a straightforward request.",
+    "focus": "Asking politely and giving ideas: can and could",
+    "explanation": "“Could you open the door, please?” This is a polite question.\n“We could record it tomorrow.” This is an idea. Nobody has to do it.\n“I can come at three.” It is possible for me.\n\nAfter can and could, use the plain verb: could you open, she can come. There is no to and no s.\n\nThe negative is can’t: “I can’t come at four.”\n\nUsual mistake: “She can to come” or “She cans come”. Say “She can come.”\n\nCan you …? is fine with friends. Could you …? is a little more polite.",
     "examples": [
       {
         "before": "Could you to hold the handle down?",
         "after": "Could you hold the handle down?",
-        "why": "The verb after could does not take to."
+        "why": "After could you we use the plain verb, with no to: hold."
       },
       {
         "before": "She can records at four.",
         "after": "She can record at four.",
-        "why": "Use the base verb after can even with she."
+        "why": "After can the verb has no s, even with she: record."
       },
       {
         "before": "We could moving the microphone.",
         "after": "We could move the microphone.",
-        "why": "Could takes move, not moving."
+        "why": "After could we use the plain verb, not the -ing form: move."
       }
     ],
     "questions": [
@@ -189,10 +189,10 @@
           "recorded"
         ],
         "answer": 2,
-        "explanation": "Record is the base form after could."
+        "explanation": "After could we use the plain verb: record."
       },
       {
-        "prompt": "Which is a polite request to Ana?",
+        "prompt": "You want Ana to read a line again. Which question is polite and correct?",
         "options": [
           "Could you read that line again?",
           "You could reading that line again?",
@@ -200,7 +200,7 @@
           "Can to read that line again?"
         ],
         "answer": 0,
-        "explanation": "Could you plus a base verb makes a request."
+        "explanation": "Could you and the plain verb read make a polite question."
       },
       {
         "prompt": "I can ___ at three thirty.",
@@ -211,10 +211,10 @@
           "arrived"
         ],
         "answer": 0,
-        "explanation": "Can takes arrive after any subject."
+        "explanation": "After can we use the plain verb: arrive."
       },
       {
-        "prompt": "Choose the reply that offers a possible solution.",
+        "prompt": "The door sound is too loud. Which sentence gives a possible answer to the problem?",
         "options": [
           "We could putting the door in a separate file.",
           "Do we could put the sound away?",
@@ -222,7 +222,7 @@
           "We can to move the sound to a separate file."
         ],
         "answer": 2,
-        "explanation": "Could with put offers one workable idea."
+        "explanation": "We could and the plain verb put give an idea."
       },
       {
         "prompt": "The editor can turn up the quiet door, but she ___ change two sounds separately in one file.",
@@ -233,10 +233,10 @@
           "not can"
         ],
         "answer": 0,
-        "explanation": "Can't followed by the base verb is the negative form."
+        "explanation": "The negative of can is can’t, and the plain verb follows it."
       },
       {
-        "prompt": "Which question asks whether the second room is available?",
+        "prompt": "You need the drama room at four. Which question is correct?",
         "options": [
           "Can we use the drama room at four?",
           "Do we can use the drama room at four?",
@@ -244,7 +244,7 @@
           "Can we using the drama room at four?"
         ],
         "answer": 0,
-        "explanation": "The question starts with Can plus the subject and base verb."
+        "explanation": "The question begins with can, then the subject we, then the plain verb use."
       },
       {
         "prompt": "If the floor is noisy, we ___ the door we recorded earlier.",
@@ -255,10 +255,10 @@
           "could to use"
         ],
         "answer": 1,
-        "explanation": "This modal and base verb make a suggestion."
+        "explanation": "After could we use the plain verb: use."
       },
       {
-        "prompt": "Turn 'move the microphone closer' into a polite request.",
+        "prompt": "“Move the microphone closer.” How do you say this in a polite way?",
         "options": [
           "Could move you the microphone closer?",
           "Could you move the microphone closer?",
@@ -266,10 +266,10 @@
           "Could you be move the microphone closer?"
         ],
         "answer": 1,
-        "explanation": "Put the subject between Could and move."
+        "explanation": "Could comes first, then you, then the plain verb move."
       }
     ],
-    "transfer": "Write and then role-play a six-line call between an actor and the editor. Ask two polite questions, offer two possible plans, and include one thing the editor can do and one they cannot."
+    "transfer": "Write a phone call of six lines between an actor and an editor. Write both sides. Use two polite questions, two ideas with could, and one sentence with can’t. Then record it in two voices and check: is there a plain verb after every can and could?"
   },
   "vocabulary": [
     {
@@ -287,7 +287,7 @@
     {
       "word": "scene",
       "meaning": "one part of a story or performance",
-      "example": "The next scene takes place in a theater.",
+      "example": "The next scene takes place in a theatre.",
       "pair": "the opening scene"
     },
     {
@@ -349,7 +349,7 @@
     "audience": "Actors who have not planned a recording before",
     "first": "Use the two written sources to prepare and give a two-minute recording plan for Tuesday. Assign room, time and sounds. Make two polite requests and explain why the editor needs separate files.",
     "change": "Arman texts that he can only arrive at 3:50, and Ana has to leave at 4:00.",
-    "second": "Give a 90-second revised call. Explain what happens before Arman arrives, use the ten minutes with both actors, and move one optional action out of that slot.",
+    "second": "Give a 90-second revised call. Explain what happens before Arman arrives, use the ten minutes with both actors, and move one optional action out of that slot. Record it and listen again. Check two things: are both new times right, and is each request polite?",
     "checklist": [
       "State two accurate times",
       "Keep the final scene as a joint recording",
@@ -358,12 +358,12 @@
     ]
   },
   "writing": {
-    "audience": "Sara, the program editor",
+    "audience": "Sara, the programme editor",
     "first": "Write a 130–160 word handover. List the three folders, two useful sample file names, the order for recording the doors and steps, and what Sara can expect by Wednesday.",
     "change": "You discover that the only new recording of the stage door caught a quiet ball sound at the end. The earlier quiet door is still clean.",
     "second": "Write a 90–110 word message to Leon asking him to revise the upload plan. Explain which file to use, what he must rename or check, and what to tell Sara.",
     "checklist": [
-      "Use file names someone else can recognize",
+      "Use file names someone else can recognise",
       "Give a deadline",
       "Explain why you picked the recording",
       "Make the new request politely"
@@ -379,7 +379,7 @@
     ],
     "change": "The studio recorder can now save only three more files. The editor can record alternative footsteps on Wednesday.",
     "deliverables": [
-      "Make a timed three-scene running order you can explain aloud",
+      "Make a running order with times for the three scenes, and record yourself explaining it",
       "Sketch a folder list and name six effects or voice files",
       "Choose the three studio takes and explain what you defer or combine",
       "Send the editor a short handover with what is still missing"

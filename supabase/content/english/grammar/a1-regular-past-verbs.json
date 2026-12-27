@@ -1,0 +1,200 @@
+{
+  "item": {
+    "slug": "a1-regular-past-verbs",
+    "title": "Yesterday I worked: regular verbs in the past",
+    "level": "A1",
+    "focus_area": "past-simple-regular",
+    "explanation_text": "For a finished action in the past, many English verbs add -ed: work, worked; call, called. The form is the same for every person: I worked, she worked, they worked.\n\nCheck the spelling. Verbs that end in -e add only -d: live, lived. Verbs that end in a consonant and -y change -y to -ied: study, studied. But if there is a vowel before -y, keep it: play, played. Some short verbs double the last letter: stop, stopped.\n\nUse time words with the past: yesterday, last week, last night, two days ago, in 2020. Ago comes after the time: “two years ago”.\n\nMany common verbs do not add -ed. Go becomes went and have becomes had. You learn these one by one. After didn't, do not use -ed: “I didn't work.”\n\nDo not put was before a verb with -ed to say what someone did. “I was worked yesterday” is wrong. Learners do this because they know that was means “past”. But the -ed already shows the past, just like the Uzbek ending -dim in ishladim. Say “I worked yesterday.”",
+    "contrast_text": "“I work here” is true now. “I worked here in 2021” is finished.",
+    "common_error_pattern": "Adding was to a past verb (“I was watched TV”), or using the present form with yesterday (“Yesterday I watch TV”). The -ed ending already does the whole job, as -dim does in Uzbek. Say “I watched TV.”",
+    "tags": [
+      "A1",
+      "past simple",
+      "-ed",
+      "spelling"
+    ],
+    "examples": [
+      {
+        "bad": "I was cleaned my room yesterday.",
+        "good": "I cleaned my room yesterday."
+      },
+      {
+        "bad": "Last night she call me.",
+        "good": "Last night she called me."
+      },
+      {
+        "bad": "He studyed at our school.",
+        "good": "He studied at our school."
+      },
+      {
+        "bad": "We arrived ago two hours.",
+        "good": "We arrived two hours ago."
+      }
+    ],
+    "status": "published",
+    "sort_order": 520
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A phone call",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Sardor ___ me last night. (calls / called)",
+      "accepted_answers": [
+        "called"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After school",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I finished school two years ___. (last / ago / before)",
+      "accepted_answers": [
+        "ago"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Saturday jobs",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "Yesterday I ___ my room. (clean)",
+      "accepted_answers": [
+        "cleaned"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An old address",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "We ___ near the stadium in 2019. (live)",
+      "accepted_answers": [
+        "lived"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Red light",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "The bus ___ at the red light two minutes ago. (stop)",
+      "accepted_answers": [
+        "stopped"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the exam",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "She ___ for her exam last weekend. (study)",
+      "accepted_answers": [
+        "studied"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the yard",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "The children ___ in the yard last night. (play)",
+      "accepted_answers": [
+        "played"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Calling home",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "He was called his mother yesterday.",
+      "accepted_answers": [
+        "He called his mother yesterday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A new recipe",
+      "instructions": "Find the spelling mistake and write the whole sentence correctly.",
+      "prompt_text": "She tryed a new recipe last Sunday.",
+      "accepted_answers": [
+        "She tried a new recipe last Sunday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A long walk",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Last Friday we walk home from the theatre.",
+      "accepted_answers": [
+        "Last Friday we walked home from the theatre."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A school trip",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "last / we / month / the museum / visited",
+      "accepted_answers": [
+        "We visited the museum last month.",
+        "Last month we visited the museum."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "My way to work",
+      "instructions": "Change the sentence to the past. Start with Yesterday.",
+      "prompt_text": "I walk to work and listen to music.",
+      "accepted_answers": [
+        "Yesterday I walked to work and listened to music.",
+        "Yesterday I walked to work and I listened to music."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Bad weather",
+      "instructions": "Change the sentence to the past. Start with Last night.",
+      "prompt_text": "It rains in the mountains.",
+      "accepted_answers": [
+        "Last night it rained in the mountains."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Nilufar's evening",
+      "instructions": "Answer the question. Start with She and use and.",
+      "prompt_text": "What did Nilufar do after work? (cook dinner / wash the dishes)",
+      "accepted_answers": [
+        "She cooked dinner and she washed the dishes.",
+        "She cooked dinner and she washed the dishes after work.",
+        "She cooked dinner and then washed the dishes.",
+        "She cooked dinner and then washed the dishes after work.",
+        "She cooked dinner and washed the dishes.",
+        "She cooked dinner and washed the dishes after work."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-regular"
+    }
+  ]
+}

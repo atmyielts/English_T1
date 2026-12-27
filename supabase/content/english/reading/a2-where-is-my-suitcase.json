@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "a2-where-is-my-suitcase",
+    "title": "Where Is My Suitcase?",
+    "level": "A2",
+    "summary": "Doston’s green suitcase is missing, and his sister’s wedding is only a week away.",
+    "content_markdown": "**To:** Lost Bags Office\n\n**Subject:** One suitcase missing\n\nDear Sir or Madam,\n\nI flew from Istanbul to Tashkent on 3 May with two suitcases. The grey one arrived, but the green one didn’t. I waited until there were no more bags. Then I filled in a form at your desk. The woman there told me to call the next day. I have called three times, but nobody answers.\n\nThe green suitcase has a broken wheel and a yellow ribbon on the handle. My sister’s wedding shoes are inside, and the wedding is on 10 May! Please tell me where my bag is.\n\nDoston Aliyev\n\n**From:** Lost Bags Office\n\n**Subject:** Good news\n\nDear Mr Aliyev,\n\nWe are sorry about the calls. Our phones were not working this week. We have found your suitcase. Its paper label came off in Istanbul, so nobody knew where to send it. Then a worker read your form and noticed the ribbon.\n\nThe bag will arrive tonight, 6 May. Our driver can bring it to your home tomorrow between nine and twelve. You don’t have to pay, but please show him your passport.\n\nHere is an idea for your next trip: put a second label with your name inside the suitcase.\n\nLost Bags Office",
+    "category": "Travel",
+    "theme": "lost luggage",
+    "tone": "peach",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "emails",
+      "word_count": 208
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "Why does Doston write his email?",
+        "options": [
+          "To say thank you to a woman at a desk",
+          "To change the day of his flight home",
+          "To buy new shoes for his sister",
+          "To ask for help with a missing bag"
+        ],
+        "answer_index": 3,
+        "explanation": "His green suitcase did not arrive, and he writes, “Please tell me where my bag is.”"
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why did nobody at the office answer his calls?",
+        "options": [
+          "Doston called the wrong number.",
+          "There was a problem with the phones.",
+          "The office was closed for a wedding.",
+          "The workers were looking for his bag."
+        ],
+        "answer_index": 1,
+        "explanation": "The office writes, “Our phones were not working this week.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "How did the worker know that the bag was Doston’s?",
+        "options": [
+          "It had a paper label.",
+          "His name was inside it.",
+          "It had a yellow ribbon.",
+          "His passport was in it."
+        ],
+        "answer_index": 2,
+        "explanation": "The label came off, but the worker read the form and noticed the ribbon."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“Its paper label came off” means that the label…",
+        "options": [
+          "was not on the bag any more",
+          "had the wrong name on it",
+          "was too old to read",
+          "was inside the suitcase"
+        ],
+        "answer_index": 0,
+        "explanation": "Without the label, nobody knew where to send the bag."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why is it a good idea to put a second label inside a suitcase?",
+        "options": [
+          "The bag will arrive before the other bags.",
+          "The owner will not have to show a passport.",
+          "Workers will not need to open the suitcase.",
+          "People can find the owner if the first label is lost."
+        ],
+        "answer_index": 3,
+        "explanation": "Doston’s bag lost its only label. With a name inside, workers can still learn whose bag it is."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Both of Doston’s suitcases were missing.",
+        "answer": "false",
+        "explanation": "The grey one arrived. Only the green one was missing."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Doston can have his suitcase before the wedding.",
+        "answer": "true",
+        "explanation": "The driver can bring it on 7 May, and the wedding is on 10 May."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The wheel of the suitcase broke during the flight.",
+        "answer": "not_given",
+        "explanation": "Doston writes that the suitcase has a broken wheel, but he does not say when it broke."
+      }
+    ]
+  },
+  "children": []
+}

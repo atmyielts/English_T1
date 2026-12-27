@@ -45,21 +45,21 @@
         {
           "prompt": "What does the note suggest?",
           "options": [
-            "Roaming is free for all customers",
             "You can only be charged if data roaming was switched on",
-            "Charges cannot be reviewed"
+            "Roaming is switched on for every customer who travels",
+            "A charge can’t be reviewed after it appears on the statement"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Roaming charges apply when data roaming is switched on in your phone settings.\""
         },
         {
           "prompt": "How long do you have to ask for a review?",
           "options": [
             "7 days",
-            "30 days from the statement date",
-            "Until the next bill"
+            "Until the next bill",
+            "30 days from the statement date"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Within 30 days of the statement date.\""
         }
       ],
@@ -90,11 +90,11 @@
         {
           "prompt": "What are your two options?",
           "options": [
-            "A full refund or a new phone",
             "A 50% refund now or a formal written review",
-            "A discount next month or a new SIM card"
+            "A full refund next month or a new, cheaper plan",
+            "A 50% discount on the next bill or a new SIM"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "She offers \"a fifty per cent goodwill refund today\" or \"a formal complaint in writing\"."
         }
       ],
@@ -105,7 +105,7 @@
     },
     {
       "title": "Write a formal complaint",
-      "instructions": "You decide not to accept the 50% offer. Write a formal complaint to the billing team: explain the situation, say why you think the charge is unfair, and state the outcome you expect.",
+      "instructions": "The company says that roaming was switched on again on 5 April, probably by an automatic phone update. It has offered you half of the money back, and you don’t want to accept that. Write a formal complaint to the billing team. Explain the situation, say why you think the charge is unfair, name the evidence that you are sending (for example, a photo of your settings from before the trip), and say exactly what you expect.",
       "prompt_text": "To: Billing Team\nSubject: Request for review — April statement",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",
@@ -138,29 +138,61 @@
             "no text",
             "no message",
             "didn't",
-            "did not"
+            "did not",
+            "nobody told",
+            "no one told",
+            "nobody informed",
+            "never told",
+            "not my",
+            "wasn’t mine",
+            "not mine",
+            "don’t think it’s",
+            "not right",
+            "without telling",
+            "not fair",
+            "not know",
+            "don’t think it is",
+            "do not think it’s"
           ]
         },
         {
           "label": "state the outcome you expect",
           "any": [
-            "full refund",
             "refund",
             "remove",
             "cancel",
             "waive",
             "credit",
-            "reimburs*"
+            "reimburs*",
+            "off my bill",
+            "take the whole",
+            "whole amount",
+            "full amount",
+            "in full",
+            "pay back",
+            "money back",
+            "all of the money",
+            "correct my bill",
+            "delete",
+            "withdraw"
           ]
         },
         {
           "label": "refer to evidence",
           "any": [
-            "attached",
             "screenshot",
             "evidence",
             "records",
-            "settings"
+            "settings",
+            "attach*",
+            "photo*",
+            "proof",
+            "picture*",
+            "enclos*",
+            "copy",
+            "screen shot",
+            "show* that",
+            "sending you"
           ]
         }
       ],

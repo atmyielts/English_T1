@@ -7,7 +7,7 @@ export const track = buildTrack({
   summary: [
     "English for medical representatives and pharmacy managers: visiting pharmacies, describing products, booking doctors, taking orders, presenting data honestly, answering objections, reporting side effects and working with foreign partners. Products are fictional.",
     "Английский для медицинских представителей и менеджеров аптек: визиты в аптеки, описание препаратов, запись к врачам, заказы, честное представление данных, ответы на возражения, сообщения о побочных эффектах и работа с иностранными партнёрами. Препараты вымышленные.",
-    "Tibbiy vakillar va dorixona menejerlari uchun ingliz tili: dorixonaga tashrif, mahsulotni tavsiflash, shifokor bilan uchrashuv, buyurtmalar, ma’lumotlarni halol taqdim etish, e’tirozlarga javob, nojo‘ya ta’sirlarni xabar qilish va xorijiy hamkorlar bilan ishlash. Mahsulotlar to‘qima."
+    "Tibbiy vakillar va dorixona menejerlari uchun ingliz tili: dorixonaga tashrif, mahsulotni tavsiflash, shifokor bilan uchrashuv, buyurtmalar, ma’lumotlarni halol taqdim etish, e’tirozlarga javob, nojo‘ya ta’sirlarni xabar qilish va xorijiy hamkorlar bilan ishlash. Mahsulotlar xayoliy."
   ],
   scenarios: [
     {
@@ -49,7 +49,7 @@ export const track = buildTrack({
       persona: "Ms. Dilorom Yuldasheva, the head of procurement at a fictional regional hospital. She has an offer from a cheaper generic supplier for fictional Amoxel and asks for a 20 percent discount and 90 days to pay. She's tough but reasonable, and values reliable supply.",
       learner: "Key account manager at Shifo Trade",
       setting: "A negotiation meeting. You can offer up to 8 percent for a 12-month volume commitment, and 60 days to pay. Your strengths are reliable delivery, cold chain and local stock.",
-      goal: ["Understand her needs, show value beyond price, trade any discount for commitment and summarise the terms.", "Выясните её потребности, покажите ценность помимо цены, обменяйте скидку на обязательства и подведите итоги.", "Ehtiyojlarini aniqlang, narxdan tashqari qiymatni ko‘rsating, chegirmani majburiyatga almashing va shartlarni jamlang."],
+      goal: ["Understand her needs, show value beyond price, trade any discount for commitment and summarise the terms.", "Выясните её потребности, покажите ценность помимо цены, обменяйте скидку на обязательства и подведите итоги.", "Ehtiyojlarini aniqlang, narxdan tashqari qiymatni ko‘rsating, chegirma evaziga majburiyat so‘rang va shartlarni jamlang."],
       difficulty: 'hard',
       opening: "Your product is fine, but I have a generic supplier offering twenty percent less. And I need ninety days to pay. Can you match that?",
       check: ["Asks questions before offering", "Explains value without attacking the competitor", "Makes conditional offers", "Summarises the final terms"],
@@ -80,7 +80,7 @@ export const track = buildTrack({
     {
       slug: 'monthly-report', kind: 'report',
       title: ['A monthly report to a foreign partner', 'Ежемесячный отчёт иностранному партнёру', 'Xorijiy hamkorga oylik hisobot'],
-      situation: ["Write a short monthly report to your European partner: Vitafort D sales in Uzbekistan were 8,200 boxes (target 8,000). Cardiprol was 1,100 boxes (target 1,500) because of late registration of the new pack. A new private hospital chain has started ordering. Stock is enough for six weeks.", "Напишите короткий ежемесячный отчёт европейскому партнёру: продажи Vitafort D в Узбекистане — 8200 упаковок (цель 8000). Cardiprol — 1100 (цель 1500) из-за поздней регистрации новой упаковки. Новая сеть частных больниц начала заказывать. Запасов хватит на шесть недель.", "Yevropalik hamkorga qisqa oylik hisobot yozing: O‘zbekistonda Vitafort D savdosi 8200 quti (maqsad 8000). Cardiprol 1100 quti (maqsad 1500), yangi qadoqning kech ro‘yxatga olinishi sababli. Yangi xususiy shifoxonalar tarmog‘i buyurtma bera boshladi. Zaxira olti haftaga yetadi."],
+      situation: ["Write a short monthly report to your European partner: Vitafort D sales in Uzbekistan were 8,200 boxes (target 8,000). Cardiprol was 1,100 boxes (target 1,500) because of late registration of the new pack. A new private hospital chain has started ordering. Stock is enough for six weeks.", "Напишите короткий ежемесячный отчёт европейскому партнёру: продажи Vitafort D в Узбекистане — 8200 упаковок (цель 8000). Cardiprol — 1100 (цель 1500) из-за поздней регистрации новой упаковки. Новая сеть частных больниц начала заказывать. Запасов хватит на шесть недель.", "Yevropalik hamkorga qisqa oylik hisobot yozing: O‘zbekistonda Vitafort D savdosi 8200 quti (reja — 8000). Cardiprol 1100 quti (reja — 1500), yangi qadoqning kech ro‘yxatga olinishi sababli. Yangi xususiy shifoxonalar tarmog‘i buyurtma bera boshladi. Zaxira olti haftaga yetadi."],
       starter: "Monthly report: Uzbekistan\n\nSummary:\nSales against target:\nReasons:\nMarket news:\nStock:\nNext month:",
       check: ["Gives results against target", "Explains the reason for the shortfall", "Includes market news and stock", "Has clear next actions"],
     },
@@ -91,7 +91,7 @@ export const track = buildTrack({
       title: ['Visiting a pharmacy', 'Визит в аптеку', 'Dorixonaga tashrif'],
       goal: ["By the end you can introduce yourself at a pharmacy and ask about stock and needs.", "В конце урока вы сможете представиться в аптеке и спросить об остатках и потребностях.", "Dars oxirida dorixonada o‘zingizni tanishtira olasiz va zaxira hamda ehtiyojlar haqida so‘raysiz."],
       phrases: [
-        ["I'm from Shifo Trade, a medicine distributor.", "Я из Shifo Trade, дистрибьютора лекарств.", "Men dori tarqatuvchi Shifo Trade kompaniyasidanman."],
+        ["I'm from Shifo Trade, a medicine distributor.", "Я из Shifo Trade, дистрибьютора лекарств.", "Men dori vositalari distribyutori — Shifo Trade kompaniyasidanman."],
         ["Do you have a few minutes?", "У вас есть несколько минут?", "Bir necha daqiqa vaqtingiz bormi?"],
         ["How much of this do you have left?", "Сколько этого у вас осталось?", "Bundan qancha qoldi?"],
         ["Customers often ask for this.", "Покупатели часто об этом спрашивают.", "Xaridorlar buni tez-tez so‘raydi."],
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["order", "заказ", "buyurtma"],
         ["distributor", "дистрибьютор", "distribyutor"],
       ],
-      setting: ["A pharmacy in Samarkand. An account manager from fictional Shifo Trade visits.", "Аптека в Самарканде. Приходит менеджер вымышленной компании Shifo Trade.", "Samarqanddagi dorixona. To‘qima Shifo Trade menejeri tashrif buyurdi."],
+      setting: ["A pharmacy in Samarkand. An account manager from fictional Shifo Trade visits.", "Аптека в Самарканде. Приходит менеджер вымышленной компании Shifo Trade.", "Samarqanddagi dorixona. Xayoliy Shifo Trade menejeri tashrif buyurdi."],
       who: ['Account manager', 'Pharmacist'],
       lines: [
         "Good morning. My name is Farrukh. I'm from Shifo Trade, a medicine distributor. Do you have a few minutes?",
@@ -127,9 +127,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you say who you are?", ["I sell things.", "I'm from Shifo Trade, a medicine distributor.", "Do you want my medicine?"], 1],
-          ["What is stock?", ["Goods that a shop has now", "A doctor's room", "A bank card"], 0],
-          ["Choose the correct question.", ["How much you have left of this?", "How much left you have?", "How much of this do you have left?"], 2],
+          ["How do you say who you are?", ["I'm from Shifo Trade, a medicine distributor.", "I'm here to sell you something very good.", "I'm Farrukh, and you need to order more vitamins."], 0],
+          ["What is stock?", ['Goods that a shop has ordered', 'Goods that customers have paid for', 'Goods that a shop has now'], 2],
+          ["Choose the correct question.", ['How much of this you have left?', 'How much of this do you have left?', 'How many of this have you left it?'], 1],
         ),
         gap(["minutes", "left", "boxes", "order", "deliver"],
           ["Do you have a few ___?", "minutes"],
@@ -178,7 +178,7 @@ export const track = buildTrack({
         ["expiry date", "срок годности", "yaroqlilik muddati"],
         ["store", "хранить", "saqlamoq"],
       ],
-      setting: ["A new pharmacist asks a rep about two fictional products.", "Новая фармацевт спрашивает представителя о двух вымышленных препаратах.", "Yangi farmatsevt vakildan ikki to‘qima mahsulot haqida so‘ramoqda."],
+      setting: ["A new pharmacist asks a rep about two fictional products.", "Новая фармацевт спрашивает представителя о двух вымышленных препаратах.", "Yangi farmatsevt vakildan ikki xayoliy mahsulot haqida so‘ramoqda."],
       who: ['Pharmacist', 'Representative'],
       lines: [
         "Hello. Can you tell me about this Amoxel? What forms do you have?",
@@ -194,9 +194,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["A customer asks about treatment. What should a rep say?", ["Take two a day.", "For questions about treatment, please ask a doctor.", "This will cure you."], 1],
-          ["What is a prescription?", ["A doctor's written order for medicine", "A price list", "A pharmacy shop"], 0],
-          ["Where do you find the expiry date?", ["On the invoice only", "Online only", "On the box"], 2],
+          ["A customer asks about treatment. What should a rep say?", ['For questions about treatment, please ask a doctor.', "It's usually one capsule, but he can take two if he's tall.", 'For a child, half of the adult dose is always fine.'], 0],
+          ["What is a prescription?", ['A leaflet inside a box of medicine', "A doctor's written order for medicine", 'A list of medicines in a pharmacy'], 1],
+          ["Where do you find the expiry date?", ['On the invoice', 'On the price list', 'On the box'], 2],
         ),
         gap(["contains", "store", "expiry", "prescription", "doctor"],
           ["Each tablet ___ five hundred milligrams.", "contains", "has"],
@@ -263,9 +263,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which request is polite and clear?", ["I must see the doctor today.", "Could I make an appointment with Dr Mirzaev?", "Tell the doctor to call me."], 1],
-          ["Why say 'only five minutes'?", ["To show you respect his time", "Because it is a rule", "To make him angry"], 0],
-          ["The receptionist says he is busy. What's best?", ["Call him again in ten minutes.", "Go straight to his office.", "Ask when he usually sees representatives."], 2],
+          ["Which request is polite and clear?", ['Could you tell Dr Mirzaev that he must call me?', 'Could I make an appointment with Dr Mirzaev?', "Is Dr Mirzaev there? I'm coming up now."], 1],
+          ["Why say 'only five minutes'?", ['To show that you respect his time', 'To make the receptionist hurry up', 'To avoid questions about the study'], 0],
+          ["The receptionist says he is busy. What's best?", ['Wait outside his office until he comes out', 'Ask the receptionist to give him the results', 'Ask when he usually sees representatives'], 2],
         ),
         gap(["appointment", "time", "usually", "convenient", "check"],
           ["Could I make an ___ with Dr Mirzaev?", "appointment"],
@@ -297,12 +297,12 @@ export const track = buildTrack({
       phrases: [
         ["What quantity would you like?", "Какое количество вам нужно?", "Qancha miqdorda kerak?"],
         ["Orders over fifty boxes get a five percent discount.", "На заказы от пятидесяти упаковок действует скидка пять процентов.", "Ellik qutidan ortiq buyurtmalarga besh foiz chegirma."],
-        ["We're out of stock until next week.", "До следующей недели товара нет в наличии.", "Kelgusi haftagacha mavjud emas."],
+        ["We're out of stock until next week.", "До следующей недели товара нет в наличии.", "Kelgusi haftagacha omborimizda yo‘q."],
         ["I can offer you a part delivery today.", "Я могу предложить вам частичную доставку сегодня.", "Bugun qisman yetkazib berishni taklif qila olaman."],
-        ["This vaccine must be kept between two and eight degrees.", "Эту вакцину нужно хранить при температуре от двух до восьми градусов.", "Bu vaksina ikkidan sakkiz darajagacha saqlanishi kerak."],
+        ["This vaccine must be kept between two and eight degrees.", "Эту вакцину нужно хранить при температуре от двух до восьми градусов.", "Bu vaksina ikki darajadan sakkiz darajagacha haroratda saqlanishi kerak."],
         ["Please check the temperature on arrival.", "Пожалуйста, проверьте температуру при приёмке.", "Yetib kelganda haroratni tekshiring."],
         ["The batch number is on the invoice.", "Номер партии указан в счёте.", "Partiya raqami hisob-fakturada ko‘rsatilgan."],
-        ["I'm sorry, this batch was recalled, so we'll replace it.", "К сожалению, эта партия отозвана, поэтому мы её заменим.", "Kechirasiz, bu partiya qaytarib olindi, shuning uchun almashtiramiz."],
+        ["I'm sorry, this batch was recalled, so we'll replace it.", "К сожалению, эта партия отозвана, поэтому мы её заменим.", "Kechirasiz, bu partiya sotuvdan qaytarib olingan, shuning uchun almashtirib beramiz."],
       ],
       words: [
         ["batch", "партия", "partiya"],
@@ -310,7 +310,7 @@ export const track = buildTrack({
         ["fridge", "холодильник", "muzlatgich"],
         ["vaccine", "вакцина", "vaksina"],
         ["invoice", "счёт-фактура", "hisob-faktura"],
-        ["credit note", "кредитовое авизо", "kredit xati"],
+        ["credit note", "кредит-нота", "kredit-nota"],
         ["recall", "отзыв партии", "qaytarib olish"],
         ["warehouse", "склад", "ombor"],
       ],
@@ -332,9 +332,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Why is the vaccine carried in a cold box?", ["It's cheaper.", "It must stay between two and eight degrees.", "It looks better."], 1],
-          ["What is a batch?", ["A group of a product made at the same time", "A shipping company", "A pharmacy manager"], 0],
-          ["You have only part of an order. What can you offer?", ["Nothing", "A different company", "A part delivery today"], 2],
+          ["Why is the vaccine carried in a cold box?", ['It must be frozen before it is delivered.', 'It must arrive earlier than the vitamins.', 'It must stay between two and eight degrees.'], 2],
+          ["What is a batch?", ['Products ordered by the same pharmacy', 'Products made at the same time', 'Products delivered in the same cold box'], 1],
+          ["You have only part of an order. What can you offer?", ['A part delivery tomorrow', 'A discount next year', 'A different product'], 0],
         ),
         gap(["quantity", "discount", "stock", "part", "temperature"],
           ["What ___ would you like?", "quantity"],
@@ -371,7 +371,7 @@ export const track = buildTrack({
         ["I don't have that data, but I can ask our medical team.", "У меня нет таких данных, но я могу спросить нашу медицинскую команду.", "Menda bu ma’lumot yo‘q, ammo tibbiy jamoamizdan so‘rashim mumkin."],
         ["I can only talk about approved uses.", "Я могу говорить только об утверждённых показаниях.", "Faqat tasdiqlangan qo‘llanish haqida gapira olaman."],
         ["Would you consider it for your next suitable patient?", "Вы рассмотрите его для следующего подходящего пациента?", "Keyingi mos bemor uchun ko‘rib chiqasizmi?"],
-        ["When could I come back to hear your experience?", "Когда я могу вернуться, чтобы узнать о вашем опыте?", "Tajribangizni eshitish uchun qachon qaytib kelsam bo‘ladi?"],
+        ["When could I come back to hear your experience?", "Когда я могу вернуться, чтобы узнать о вашем опыте?", "Fikringizni eshitish uchun yana qachon kelsam bo‘ladi?"],
       ],
       words: [
         ["clinical trial", "клиническое исследование", "klinik tadqiqot"],
@@ -379,7 +379,7 @@ export const track = buildTrack({
         ["efficacy", "эффективность", "samaradorlik"],
         ["side effect", "побочный эффект", "nojo‘ya ta’sir"],
         ["off-label", "вне утверждённых показаний", "tasdiqlanmagan qo‘llanish"],
-        ["indication", "показание", "ko‘rsatma"],
+        ["indication", "показание", "qo‘llashga ko‘rsatma"],
         ["evidence", "доказательство", "dalil"],
         ["guideline", "клиническая рекомендация", "klinik tavsiya"],
       ],
@@ -401,9 +401,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["The doctor asks about an unapproved use. What do you say?", ["Yes, it works very well.", "I can only talk about approved uses, but our medical team can answer you.", "Everyone uses it for that."], 1],
-          ["What is 'off-label' use?", ["Use that isn't in the approved information", "A cheap version", "A new box"], 0],
-          ["Which is honest about data?", ["It's the best drug in the world.", "It has no risks.", "Only a small group in the study was over seventy."], 2],
+          ["The doctor asks about an unapproved use. What do you say?", ["I've heard that too, and some doctors already use it for heart failure.", "It isn't approved, but I can leave you a few boxes to try with patients.", 'I can only talk about approved uses, but our medical team can contact you.'], 2],
+          ["What is 'off-label' use?", ["Use that isn't in the approved information", 'Use of a cheaper copy of the medicine', 'Use without reading the patient leaflet'], 0],
+          ["Which is honest about data?", ["It worked for everybody, so age isn't important.", 'Only a small group in the study was over seventy.', "The study was very large, and there's nothing else to know."], 1],
         ),
         gap(["hardest", "lowered", "approved", "effects", "data"],
           ["Which patients do you find ___ to treat?", "hardest"],
@@ -438,7 +438,7 @@ export const track = buildTrack({
         ["Besides price, what matters most to you?", "Что для вас важнее всего помимо цены?", "Narxdan tashqari siz uchun nima eng muhim?"],
         ["We've had no supply shortages in the past year.", "За последний год у нас не было перебоев с поставками.", "O‘tgan yil davomida yetkazishda uzilish bo‘lmadi."],
         ["We keep local stock, so you get it within two days.", "У нас местный запас, поэтому вы получите товар за два дня.", "Mahalliy zaxiramiz bor, shuning uchun ikki kunda olasiz."],
-        ["If you commit to twelve months, I can offer eight percent.", "Если вы возьмёте обязательство на двенадцать месяцев, могу предложить восемь процентов.", "O‘n ikki oyga majburiyat olsangiz, sakkiz foiz taklif qila olaman."],
+        ["If you commit to twelve months, I can offer eight percent.", "Если вы возьмёте обязательство на двенадцать месяцев, могу предложить восемь процентов.", "O‘n ikki oylik shartnoma tuzsangiz, sakkiz foiz chegirma bera olaman."],
         ["I can't comment on another company's product.", "Я не могу комментировать продукт другой компании.", "Boshqa kompaniya mahsulotiga izoh bera olmayman."],
         ["Let me summarise what we've agreed.", "Давайте подведём итог договорённостей.", "Kelishganlarimizni jamlab aytay."],
       ],
@@ -470,9 +470,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["The buyer mentions a lower price. What should you do first?", ["Lower your price at once.", "Ask more about the other offer and her needs.", "Criticise the competitor."], 1],
-          ["What is a generic medicine?", ["A copy of a medicine after the patent ends", "A vitamin", "An unsafe medicine"], 0],
-          ["Which is a conditional offer?", ["Here's a discount.", "We never give discounts.", "If you commit to twelve months, I can offer eight percent."], 2],
+          ["The buyer mentions a lower price. What should you do first?", ['Ask more about the other offer and her needs', 'Offer the same price before she leaves', 'Explain why the other product is worse'], 0],
+          ["What is a generic medicine?", ['A medicine that is sold without a prescription', 'A copy of a medicine after the patent ends', 'A medicine that has not been approved yet'], 1],
+          ["Which is a conditional offer?", ["I can offer eight percent now, and we'll talk about the rest later.", 'We offered eight percent to another hospital last year.', 'If you commit to twelve months, I can offer eight percent.'], 2],
         ),
         gap(["important", "besides", "stock", "commit", "comment"],
           ["I understand that price is ___ for you.", "important"],
@@ -495,7 +495,7 @@ export const track = buildTrack({
           ["shortage", "not enough of something"],
         ),
       ],
-      mission: ['rp', 'hospital-negotiation', ["Role-play: a hospital asks for 20 percent off. Show your value, trade any discount for a commitment and summarise.", "Ролевая игра: больница просит скидку 20 процентов. Покажите ценность, обменяйте скидку на обязательство и подведите итог.", "Rolli o‘yin: shifoxona 20 foiz chegirma so‘ramoqda. Qiymatni ko‘rsating, chegirmani majburiyatga almashing va jamlang."]],
+      mission: ['rp', 'hospital-negotiation', ["Role-play: a hospital asks for 20 percent off. Show your value, trade any discount for a commitment and summarise.", "Ролевая игра: больница просит скидку 20 процентов. Покажите ценность, обменяйте скидку на обязательство и подведите итог.", "Rolli o‘yin: shifoxona 20 foiz chegirma so‘ramoqda. Qiymatni ko‘rsating, chegirma evaziga majburiyat so‘rang va jamlang."]],
     },
     {
       id: 'p3', level: 'b2',
@@ -539,9 +539,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What must a rep do with a side-effect report?", ["Keep it private.", "Report it to the safety team quickly.", "Tell the patient to stop."], 1],
-          ["Why doesn't the rep tell her to stop taking it?", ["Reps can't give medical advice.", "He doesn't care.", "It's a sales rule."], 0],
-          ["Which statement follows compliance rules?", ["I'll give you a phone for prescribing it.", "This cures everything.", "All promotional materials must be approved first."], 2],
+          ["What must a rep do with a side-effect report?", ['Report it to the safety team quickly', 'Wait until a second patient has it', 'Send it with the next monthly report'], 0],
+          ["Why doesn't the rep tell her to stop taking it?", ['The rash is a normal side effect.', "Reps can't give medical advice.", "He doesn't know the patient's name."], 1],
+          ["Which statement follows compliance rules?", ['We can show new materials while we wait for approval.', 'Doctors can keep a gift if nobody else sees it.', 'All promotional materials must be approved first.'], 2],
         ),
         gap(["report", "batch", "advice", "contact", "approved"],
           ["I need to ___ this within twenty-four hours.", "report"],
@@ -571,9 +571,9 @@ export const track = buildTrack({
       title: ['Working with foreign partners', 'Работа с иностранными партнёрами', 'Xorijiy hamkorlar bilan ishlash'],
       goal: ["By the end you can report the market, forecast demand and discuss registration with a foreign partner.", "В конце урока вы сможете докладывать о рынке, прогнозировать спрос и обсуждать регистрацию с иностранным партнёром.", "Dars oxirida bozor haqida hisobot bera olasiz, talabni prognoz qilasiz va xorijiy hamkor bilan ro‘yxatga olishni muhokama qilasiz."],
       phrases: [
-        ["Sales were slightly above target this quarter.", "В этом квартале продажи были немного выше плана.", "Bu chorakda savdo maqsaddan biroz yuqori bo‘ldi."],
-        ["Cardiprol fell short because registration of the new pack was late.", "Cardiprol не добрал из-за поздней регистрации новой упаковки.", "Yangi qadoq kech ro‘yxatga olingani uchun Cardiprol maqsadga yetmadi."],
-        ["Our forecast for next quarter is ten thousand boxes.", "Наш прогноз на следующий квартал — десять тысяч упаковок.", "Keyingi chorak prognozimiz — o‘n ming quti."],
+        ["Sales were slightly above target this quarter.", "В этом квартале продажи были немного выше плана.", "Bu chorakda savdo rejadan biroz yuqori bo‘ldi."],
+        ["Cardiprol fell short because registration of the new pack was late.", "Cardiprol не выполнил план из-за поздней регистрации новой упаковки.", "Yangi qadoq kech ro‘yxatga olingani uchun Cardiprol rejani bajarmadi."],
+        ["Our forecast for next quarter is two thousand boxes.", "Наш прогноз на следующий квартал — две тысячи упаковок.", "Keyingi chorak prognozimiz — ikki ming quti."],
         ["We need the documents for the health ministry by March.", "Нам нужны документы для Минздрава до марта.", "Sog‘liqni saqlash vazirligi uchun hujjatlar martgacha kerak."],
         ["Could you send the updated certificate of analysis?", "Пришлите, пожалуйста, обновлённый сертификат анализа.", "Yangilangan tahlil sertifikatini yubora olasizmi?"],
         ["A new hospital chain has started ordering.", "Новая сеть больниц начала делать заказы.", "Yangi shifoxonalar tarmog‘i buyurtma bera boshladi."],
@@ -608,14 +608,14 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence explains a shortfall?", ["We did it.", "Cardiprol fell short because registration was late.", "Everything was fine."], 1],
-          ["What is a forecast?", ["An estimate of future results", "A type of medicine", "A contract"], 0],
-          ["What does 'market share' mean?", ["Shares you can buy", "A share of profit", "Your part of all sales in a market"], 2],
+          ["Which sentence explains a shortfall?", ['Cardiprol sold eleven hundred boxes in this quarter.', 'Cardiprol should reach two thousand boxes next quarter.', 'Cardiprol fell short because registration was late.'], 2],
+          ["What is a forecast?", ['An estimate of future results', "A report on last quarter's sales", 'A target set by head office'], 0],
+          ["What does 'market share' mean?", ['The growth of your sales in one year', 'Your part of all sales in a market', 'The number of pharmacies in a market'], 1],
         ),
         gap(["above", "short", "forecast", "stock", "certificate"],
           ["Sales were slightly ___ target.", "above"],
           ["Cardiprol fell ___ because registration was late.", "short"],
-          ["Our ___ for next quarter is ten thousand boxes.", "forecast"],
+          ["Our ___ for next quarter is two thousand boxes.", "forecast"],
           ["We have enough ___ for six weeks.", "stock"],
           ["Could you send the updated ___ of analysis?", "certificate"],
         ),

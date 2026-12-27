@@ -45,10 +45,10 @@
           "prompt": "How long is the taxi ride?",
           "options": [
             "About 13 minutes",
-            "About 30 minutes",
-            "About 1 hour"
+            "About 1 hour",
+            "About 30 minutes"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"From the airport: about 30 minutes by taxi.\""
         }
       ],
@@ -99,21 +99,21 @@
         {
           "prompt": "How can you pay?",
           "options": [
-            "Only in cash",
             "By card in the taxi",
+            "Only in cash",
             "At the hotel"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The driver says \"You can pay by card in the taxi.\""
         },
         {
           "prompt": "What does the driver say about the traffic?",
           "options": [
             "There is a lot of traffic",
-            "There is not much traffic",
-            "The road is closed"
+            "The road is closed",
+            "There is not much traffic"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "He says \"there is not much traffic\"."
         }
       ],
@@ -140,7 +140,18 @@
             "good",
             "yes",
             "all right",
-            "alright"
+            "alright",
+            "i’m ok",
+            "i am ok",
+            "i’m okay",
+            "i am okay",
+            "everything is ok",
+            "everything’s ok",
+            "no problem",
+            "great",
+            "don’t worry",
+            "all ok",
+            "do not worry"
           ]
         },
         {
@@ -157,7 +168,14 @@
             "thirty",
             "half an hour",
             "minutes",
-            "soon"
+            "soon",
+            "10 pm",
+            "at ten",
+            "half past",
+            "in an hour",
+            "at nine",
+            "quarter",
+            "o’clock"
           ]
         }
       ],

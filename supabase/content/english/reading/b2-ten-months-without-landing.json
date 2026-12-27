@@ -1,0 +1,138 @@
+{
+  "item": {
+    "slug": "b2-ten-months-without-landing",
+    "title": "Ten Months without Landing",
+    "level": "B2",
+    "summary": "A tiny recording device answered an old question about swifts and raised a new one about sleep.",
+    "content_markdown": "In late summer the common swift leaves the gap under a roof in northern Europe where it has been raising its young, and sets off for Africa. It will be back in about ten months. For a long time, people who studied swifts found something odd about those months. The birds were often seen hunting insects over the forests south of the Sahara, but nobody could find the places where they came down to rest.\n\nOne possible answer was that they did not come down. It sounded unlikely, and it was hard to test, because no one can follow a small dark bird across two continents. A team at Lund University in Sweden decided to let the birds collect the evidence themselves. The researchers fitted adult swifts with tiny devices that recorded movement. A bird beating its wings produces one pattern and a bird hanging on a wall produces another. Some of the devices also measured light, and since the length of the day depends on where you are, this gave a rough idea of each bird’s position. Nothing was sent back by radio. The team had to wait until the same birds returned to the same nests, and then catch them again.\n\nThe results, published in 2016, showed that during the ten months between breeding seasons the swifts had spent more than 99 per cent of their time in the air. Several had landed for short spells. A few gave no sign of having touched anything solid from the day they left the nest until the day they came back to it.\n\nThere was a further difference between the two groups. The birds that never landed had grown new wing feathers during the winter; most of those that had come down had not. The team suggested that a bird in poor condition might both fail to replace its feathers and need to stop now and then. That would make landing a sign of trouble rather than an ordinary habit, although the figures alone cannot prove it.\n\nThen there is the question everyone asks. When do they sleep? The honest reply is that nobody knows. Around dawn and dusk swifts climb to a great height and afterwards drift slowly down, and it is possible that they doze on the way. The idea is less strange than it seems. Frigatebirds, which are large seabirds, have been shown to sleep in the air in bursts of a few seconds. But that was discovered by recording the activity of their brains, and nobody has yet made such a recording from a flying swift.\n\nIf the birds are as free of the ground as this suggests, they have still not escaped it completely. An egg cannot be laid in the air. Once a year every breeding pair needs a dark hole in something that stays still, and for most European swifts that means a hole in one of our buildings.",
+    "category": "Science",
+    "theme": "the flight of the common swift",
+    "tone": "mint",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "science report",
+      "word_count": 486
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why did the researchers have to wait for the birds to come back?",
+        "options": [
+          "The signal was too weak to reach Sweden from Africa.",
+          "The information was stored on the devices themselves.",
+          "The birds had to be watched while they were resting.",
+          "The light measurements could be made only in summer."
+        ],
+        "answer_index": 1,
+        "explanation": "Nothing was sent by radio, so the devices had to be recovered from the birds before anything could be read."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What did the study establish?",
+        "options": [
+          "Swifts travel to parts of Africa where nobody had seen them before.",
+          "Swifts sleep in the air while they are drifting down from a height.",
+          "Swifts that stay in the air live longer than those that come down.",
+          "Swifts can spend almost all the time between breeding seasons in flight."
+        ],
+        "answer_index": 3,
+        "explanation": "The birds were in the air for more than 99 per cent of the ten months. Sleep in flight remains only a possibility."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the team’s explanation suggest about the birds that landed?",
+        "options": [
+          "They may have come down because they were not in good health.",
+          "They may have been too young to fly for so many months.",
+          "They may have lost their feathers because they had landed.",
+          "They may have found better places to feed than the others."
+        ],
+        "answer_index": 0,
+        "explanation": "The team thought poor condition might cause both the lack of new feathers and the need to stop."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "In the third paragraph, what does “spells” mean?",
+        "options": [
+          "Changes in the weather",
+          "Groups of tired birds",
+          "Periods of time",
+          "Distances travelled"
+        ],
+        "answer_index": 2,
+        "explanation": "The birds had landed “for short spells”, that is, for short periods."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer mention frigatebirds?",
+        "options": [
+          "To show how the sleep of swifts was finally recorded",
+          "To argue that larger birds need less rest than small ones",
+          "To explain why some birds prefer the sea to the land",
+          "To show that sleeping in flight is possible for a bird"
+        ],
+        "answer_index": 3,
+        "explanation": "Frigatebirds have been shown to sleep in the air, which makes the idea about swifts “less strange than it seems”."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Every bird in the study stayed in the air for the whole ten months.",
+        "answer": "false",
+        "explanation": "Several landed for short spells; only a few gave no sign of landing."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The birds carrying devices returned later than other swifts did.",
+        "answer": "not_given",
+        "explanation": "The passage says the same birds returned to the same nests, but does not compare their timing with that of other swifts."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer believes swifts still depend on something solid for part of their lives.",
+        "answer": "true",
+        "explanation": "The last paragraph says every breeding pair needs a hole “in something that stays still”.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Around dawn and ___ the birds climb to a great height. The light measurements gave a rough idea of each bird’s ___.",
+        "answers": [
+          [
+            "dusk"
+          ],
+          [
+            "position"
+          ]
+        ],
+        "word_bank": [
+          "position",
+          "noon",
+          "dusk",
+          "weight"
+        ],
+        "explanation": "The fifth paragraph gives the two times of day, and the second explains what the light measurements were for."
+      }
+    ]
+  },
+  "children": []
+}

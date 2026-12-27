@@ -23,7 +23,7 @@
         "options": [
           "Callers reached the last names too early.",
           "The list gave members the name of the cleaner instead of the organiser.",
-          "The group could pass the news on without knowing whether every person had received enough information.",
+          "It did not show who had received the full news.",
           "People could only call a number if they were already in the hall."
         ],
         "answer_index": 2,
@@ -50,7 +50,7 @@
         "prompt": "How will the new record help the organiser?",
         "options": [
           "It shows which members no longer attend drawing sessions.",
-          "It makes it easier to work out which people still need a confirmation.",
+          "It shows which people still need to be contacted.",
           "It means the organiser can stop writing the address in a note.",
           "It finds out who brought the first message to the cleaner."
         ],
@@ -66,7 +66,7 @@
           "Known to have received the wrong address",
           "Originally absent from the telephone list",
           "Unable to send a message to the organiser",
-          "Still lacking proof that the information reached them"
+          "Not yet known to have heard the news"
         ],
         "answer_index": 3,
         "explanation": "A name is unconfirmed if a caller could leave news but could not check that the person heard it."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage gives the replacement room’s full street address.",
+        "prompt": "The replacement room is in Market Street.",
         "answer": "not_given",
         "explanation": "Its location is described as across the square, but a street address is never supplied."
       },

@@ -1,0 +1,188 @@
+{
+  "item": {
+    "title": "The same message in two registers",
+    "explanation_text": "Register is carried by grammar as much as by vocabulary. When you move a message from informal to formal, several changes usually go together. Verbs become nouns (“they refused” → “their refusal”). The person disappears behind a passive or an impersonal it. If becomes a noun phrase or an inversion (“in the event of”, “should you”). Phrasal verbs give way to single verbs: put off → postpone, look into → investigate, find out → discover. Contractions and dashes go, and relative pronouns stay.\n\nMoving the other way needs the same skill. A letter that says “Failure to return the form will result in cancellation” is clearer to most people as “If you don’t return the form, we’ll cancel your place.” Put the people back as subjects, turn nouns into verbs, and use short linkers.\n\nThe danger is mixture. One formal phrase in a friendly message sounds cold or comic, and one slang word in a contract damages trust. Choose a level and keep it to the end.\n\nFormal does not mean long. “At this moment in time” is longer than “now” but no more formal. “Prior to” and “commence” add stiffness and no precision, so good editors often prefer before and start even in official texts. Politeness is also separate: a formal sentence can be rude, and “Could you give me a hand?” is informal and polite.",
+    "contrast_text": "“Your request has been refused” is formal and hides the person who decided. “We have refused your request” is formal and names the decision-maker. “Sorry, we can’t do that” is informal and personal. The facts are the same; the relationship with the reader changes.",
+    "common_error_pattern": "Learners often meet formal words in lists and use them everywhere: “I commenced my breakfast.” Russian official style also favours chains of nouns, which produces “for the purpose of the carrying out of repair”. In English, one nominalisation per clause is usually enough.",
+    "tags": [
+      "c2",
+      "register",
+      "formal-style",
+      "editing"
+    ],
+    "examples": [
+      {
+        "bad": "Dear Sir, I am writing to enquire about the vacancy. Hope you’re good!",
+        "good": "Dear Sir, I am writing to enquire about the vacancy. I look forward to your reply."
+      },
+      {
+        "bad": "Hey Lola, I regret to inform you that I shall be five minutes late.",
+        "good": "Hey Lola, sorry, I’ll be five minutes late."
+      },
+      {
+        "bad": "The committee looked into the complaint and it was, like, totally false.",
+        "good": "The committee investigated the complaint and found it to be entirely false."
+      },
+      {
+        "bad": "At this moment in time the library is in a state of closure.",
+        "good": "The library is currently closed."
+      }
+    ],
+    "slug": "c2-moving-between-registers",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 480,
+    "focus_area": "register-shift"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "From phrasal verb to formal verb",
+      "instructions": "Complete the formal version with one verb that means “put off”. It begins with “p”.",
+      "prompt_text": "Informal: They’ve put off the match. Formal: The match has been ___.",
+      "accepted_answers": [
+        "postponed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "fill",
+      "title": "From formal to friendly",
+      "instructions": "Complete the friendly version with two words that mean “investigate”. The second is “into”.",
+      "prompt_text": "Formal: We shall investigate the matter. Friendly: We’ll ___ it.",
+      "accepted_answers": [
+        "look into"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A formal condition",
+      "instructions": "Complete the formal version with one word at the beginning.",
+      "prompt_text": "Neutral: If you require a receipt, please ask at the desk. Formal: ___ you require a receipt, please ask at the desk.",
+      "accepted_answers": [
+        "should"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "fill",
+      "title": "From verb to noun",
+      "instructions": "Complete the formal version with a noun formed from the verb “arrive”.",
+      "prompt_text": "Informal: When you get here, show your passport. Formal: On ___, please present your passport.",
+      "accepted_answers": [
+        "arrival"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Which level?",
+      "instructions": "Choose “children” or “kids”.",
+      "prompt_text": "Regulation 4: ___ under twelve must be accompanied by an adult at all times.",
+      "accepted_answers": [
+        "children"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "One word too casual",
+      "instructions": "The notice is formal, except for one phrase. Replace “a bunch of” with a formal expression that begins with “a number”.",
+      "prompt_text": "The museum has received a bunch of enquiries concerning the exhibition.",
+      "accepted_answers": [
+        "The museum has received a number of enquiries concerning the exhibition."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "One word too stiff",
+      "instructions": "The message is to a close friend. Replace the one formal verb with the everyday verb “start”.",
+      "prompt_text": "Come round at six and we’ll commence dinner without your brother.",
+      "accepted_answers": [
+        "Come round at six and we’ll start dinner without your brother."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Hide the person",
+      "instructions": "Rewrite the message as a formal notice. Use the passive, begin with “Your parcel” and leave out “we”.",
+      "prompt_text": "We’ve sent your parcel to the depot.",
+      "accepted_answers": [
+        "Your parcel has been sent to the depot."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Bring the people back",
+      "instructions": "Rewrite the formal rule as a friendly sentence. Begin with “If you don’t pay” and use “we’ll cancel your booking”.",
+      "prompt_text": "Failure to pay by Friday will result in cancellation of your booking.",
+      "accepted_answers": [
+        "If you don’t pay by Friday, we’ll cancel your booking.",
+        "If you do not pay by Friday, we will cancel your booking.",
+        "If you don’t pay by Friday, we will cancel your booking.",
+        "If you do not pay by Friday, we’ll cancel your booking."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Turn the clause into a noun phrase",
+      "instructions": "Rewrite the sentence in a more formal way. Begin with “The refusal of” and use “the owner” and “to negotiate”. End with “surprised us”.",
+      "prompt_text": "The owner wouldn’t negotiate, and this surprised us.",
+      "accepted_answers": [
+        "The refusal of the owner to negotiate surprised us."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "The end of a formal letter",
+      "instructions": "Make the closing sentence of a formal letter from all the tiles.",
+      "prompt_text": "to provide / Please / should / do not hesitate / any further information / to contact us / you wish",
+      "accepted_answers": [
+        "Please do not hesitate to contact us should you wish to provide any further information.",
+        "Should you wish to provide any further information, please do not hesitate to contact us."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An email to an airline",
+      "instructions": "Rewrite the whole message so that it is formal throughout. Replace “I want to know” with “I would like to know”, “get my money back” with “obtain a refund”, and “ASAP” with “as soon as possible”.",
+      "prompt_text": "Flight 306 was cancelled last night. I want to know whether I can get my money back. Please reply ASAP.",
+      "accepted_answers": [
+        "Flight 306 was cancelled last night. I would like to know whether I can obtain a refund. Please reply as soon as possible.",
+        "Flight 306 was cancelled last night. I’d like to know whether I can obtain a refund. Please reply as soon as possible.",
+        "Flight 306 was cancelled last night. I should like to know whether I can obtain a refund. Please reply as soon as possible."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A notice that people will read",
+      "instructions": "Rewrite the notice in plain English, using the words given for each part: “use” for “make use of”, “before” for “prior to”, and “because of repairs” for “due to the carrying out of repairs”. Keep the other words.",
+      "prompt_text": "Residents are asked to make use of the side entrance on Monday due to the carrying out of repairs. Please collect your post prior to nine.",
+      "accepted_answers": [
+        "Residents are asked to use the side entrance on Monday because of repairs. Please collect your post before nine."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.register-shift"
+    }
+  ]
+}

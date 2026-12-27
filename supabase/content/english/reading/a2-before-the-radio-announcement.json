@@ -51,7 +51,7 @@
         "options": [
           "To give Taj time to plan a different race",
           "To check that the paper draft had no spelling mistakes",
-          "To hear which information someone might remember without reading it",
+          "To find out what a listener would remember",
           "To decide which club first used the gate"
         ],
         "answer_index": 2,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "Taj says how many boats will take part in the race.",
+        "prompt": "Ten boats will take part in the race.",
         "answer": "not_given",
         "explanation": "The interview gives the entrance details but no number of boats."
       },

@@ -1,0 +1,196 @@
+{
+  "item": {
+    "slug": "a2-have-to-and-had-to",
+    "title": "I have to, she has to, we had to",
+    "level": "A2",
+    "focus_area": "have-to",
+    "explanation_text": "Use have to for something that is necessary because of a rule, a job or a situation: “I have to wear a uniform.” “She has to get up at five.”\n\nHave to behaves like a normal verb. Use has to with he, she and it. Make questions and negatives with do, does and did: “Do you have to pay?” “Does he have to work today?” “We didn't have to wait.” After to, use the basic verb.\n\nFor the past, use had to for every person: “The lift was broken, so I had to walk.” Must has no past form, so had to does that job for both.\n\nBe careful with the negative. “You don't have to come” means it is not necessary; you can choose. It does not mean “Don't come.” For something that is not allowed, say “You mustn't” or “You can't.”\n\nRussian uses должен, надо and нужно, and Uzbek uses kerak. None of these change like a verb with do. So learners ask “Have you to go?” or forget to: “I have go now.” Learn have to as one piece, and add do for the question.",
+    "contrast_text": "“You don't have to pay” means it is free, but nobody stops you if you want to give money. “You mustn't pay here” means paying here is not allowed.",
+    "common_error_pattern": "Forgetting to (“I have go”), or making the question without do (“Have you to go?”). Uzbek kerak and Russian надо stay the same in every sentence, so the extra parts are easy to miss. Say “I have to go” and “Do you have to go?”",
+    "tags": [
+      "A2",
+      "have to",
+      "rules",
+      "past"
+    ],
+    "examples": [
+      {
+        "bad": "I have go now.",
+        "good": "I have to go now."
+      },
+      {
+        "bad": "My brother have to work on Sunday.",
+        "good": "My brother has to work on Sunday."
+      },
+      {
+        "bad": "Have you to wear a tie?",
+        "good": "Do you have to wear a tie?"
+      },
+      {
+        "bad": "Yesterday I must stay late.",
+        "good": "Yesterday I had to stay late."
+      }
+    ],
+    "status": "published",
+    "sort_order": 450
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Night work",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Nurses sometimes ___ work at night. (have to / has to)",
+      "accepted_answers": [
+        "have to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An early start",
+      "instructions": "Choose the right form.",
+      "prompt_text": "My sister ___ be at work at six. (have to / has to)",
+      "accepted_answers": [
+        "has to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Booking a room",
+      "instructions": "Choose the right word.",
+      "prompt_text": "___ I have to pay now, or can I pay later? (Am / Do / Have)",
+      "accepted_answers": [
+        "Do"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A public holiday",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Tomorrow is a holiday, so you ___ get up early. (don't have to / have to)",
+      "accepted_answers": [
+        "don't have to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the clinic",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Did you ___ wait long at the clinic? (had to / have to)",
+      "accepted_answers": [
+        "have to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Five floors",
+      "instructions": "Write the right form of have to.",
+      "prompt_text": "The lift was broken yesterday, so we ___ carry everything up the stairs.",
+      "accepted_answers": [
+        "had to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A free museum",
+      "instructions": "Write the negative past form of have to.",
+      "prompt_text": "The museum was free last Sunday, so we ___ buy tickets.",
+      "accepted_answers": [
+        "didn't have to",
+        "did not have to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "School clothes",
+      "instructions": "One word is missing. Write the whole sentence correctly.",
+      "prompt_text": "I have wear a uniform at school.",
+      "accepted_answers": [
+        "I have to wear a uniform at school."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Business trips",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Does he has to travel for his job?",
+      "accepted_answers": [
+        "Does he have to travel for his job?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A late finish",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Last night I must finish my project.",
+      "accepted_answers": [
+        "Last night I had to finish my project."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "At a friend's door",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "to / have / do / shoes / our / we / take / off",
+      "accepted_answers": [
+        "Do we have to take our shoes off?",
+        "Do we have to take off our shoes?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the doctor's",
+      "instructions": "Change the sentence to the past. Start with Yesterday.",
+      "prompt_text": "She has to wait for the doctor.",
+      "accepted_answers": [
+        "Yesterday she had to wait for the doctor."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "First day at work",
+      "instructions": "You start a new job tomorrow. Ask your manager if this is necessary. Use the words in brackets with have to.",
+      "prompt_text": "(I / wear / a tie)",
+      "accepted_answers": [
+        "Do I have to wear a tie?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Free delivery",
+      "instructions": "Say that this is not necessary. Start with You and use have to.",
+      "prompt_text": "Delivery is free. (pay / for it)",
+      "accepted_answers": [
+        "You don't have to pay for it.",
+        "You do not have to pay for it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.have-to"
+    }
+  ]
+}

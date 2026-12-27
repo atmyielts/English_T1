@@ -50,9 +50,9 @@
         "prompt": "What does “transferred” mean in the third paragraph?",
         "options": [
           "Changed from their usual session to the early one",
-          "Took a friend to a different gallery",
-          "Sent comments to another member of staff",
-          "Moved from one exhibition room to another"
+          "Left for a different gallery with a friend",
+          "Sent their comments to another member of staff",
+          "Moved from one exhibition room to another as it got noisy"
         ],
         "answer_index": 0,
         "explanation": "These visitors normally came at the ordinary time and moved their visit to the early hour."
@@ -63,10 +63,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the gallery state when normal sound returns?",
         "options": [
-          "It helps visitors plan around a condition that affected whether they could come.",
-          "It needs to measure how many visitors read the website.",
-          "It wants to tell early visitors they must leave before other people arrive.",
-          "It wants to prove that sound levels are lower throughout the day."
+          "It lets people plan around something that affects their visit.",
+          "It needs to find out how many of its visitors read the website.",
+          "It wants early visitors to leave before the other people arrive.",
+          "It has to show that sound levels are lower throughout the day."
         ],
         "answer_index": 0,
         "explanation": "Unpredictable noise had discouraged some visitors. Giving the time of the change helps them plan."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The trial included a separate comparison that isolated the effect of the earlier start from the effect of the quieter conditions.",
+        "prompt": "Visitors paid less to enter during the early hour than at other times.",
         "answer": "not_given",
-        "explanation": "The text presents the two effects as an open question and reports attendance and interview findings. It does not report a trial varying the two features separately."
+        "explanation": "The passage describes the sound, the lighting and the opening time of the quiet visit, but not the price."
       },
       {
         "id": "q6",

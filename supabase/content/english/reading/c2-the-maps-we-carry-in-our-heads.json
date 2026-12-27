@@ -9,17 +9,21 @@
     "theme": "cities and navigation",
     "tone": "sand",
     "is_hot": false,
-    "metadata": { "genre": "essay", "writing_tone": "reflective", "word_count": 694 },
+    "metadata": {
+      "genre": "essay",
+      "writing_tone": "reflective",
+      "word_count": 694
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "Which statement best captures the essay's main idea?",
         "options": [
-          "Navigation apps should be banned in historic cities.",
-          "Mental maps are more accurate than digital maps.",
-          "Personal mental maps give us a meaningful relationship with places, which may weaken if we rely entirely on navigation apps.",
-          "Psychologists have proved that apps damage the brain."
+          "Navigation apps give people a false sense of a city and are best avoided by visitors.",
+          "Mental maps are more reliable than digital ones because they are built by experience.",
+          "Our own mental maps tie us to places, and we may stop making new ones if we never need them.",
+          "Long-time residents resent the changes that have made their old landmarks disappear."
         ],
         "answer_index": 2,
         "explanation": "The writer contrasts the app's \"impersonal\" knowledge with mental maps \"saturated with meaning\" and warns that \"by never needing them, we will stop drawing new ones\"."
@@ -29,10 +33,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the resident look at the visitor \"with mild pity\" in the first paragraph?",
         "options": [
-          "Because the visitor is clearly lost and tired",
-          "Because, for her, the old landmarks still exist in her mental map, and she finds the objection beside the point",
-          "Because the visitor does not speak the local language",
-          "Because she knows the bakery will reopen soon"
+          "Because the visitor is so clearly tired and has been walking the wrong way",
+          "Because the old landmarks are still real to her and the objection misses the point",
+          "Because the visitor has trusted a phone instead of asking somebody for directions",
+          "Because she knows that the bakery and the tree will be replaced before very long"
         ],
         "answer_index": 1,
         "explanation": "\"In her head, the bakery and the tree are still there, and they will remain so long after the city has moved on.\""
@@ -42,10 +46,10 @@
         "skill": "reading.detail",
         "prompt": "What, according to the writer, do mental maps mainly record?",
         "options": [
-          "Where things happened to us",
-          "The exact distances between buildings",
-          "Official street names",
-          "The shortest route between two points"
+          "Where things have happened to us",
+          "How far apart buildings are",
+          "What the streets are officially called",
+          "Which route between two points is shortest"
         ],
         "answer_index": 0,
         "explanation": "\"They record not where things are but where things happened to us.\""
@@ -55,10 +59,10 @@
         "skill": "reading.inference",
         "prompt": "How does the writer treat the benefits of navigation apps?",
         "options": [
-          "The writer dismisses them as unimportant.",
-          "The writer ignores them completely.",
-          "The writer claims they outweigh every disadvantage.",
-          "The writer acknowledges them fairly before raising concerns, calling pure lament \"slightly lazy\"."
+          "The writer mentions them only in order to show that they are trivial.",
+          "The writer leaves them for the reader to work out from the examples.",
+          "The writer claims that they outweigh any loss of our sense of direction.",
+          "The writer grants them fairly and then goes on to raise a concern."
         ],
         "answer_index": 3,
         "explanation": "\"It would be easy, and slightly lazy, to lament this as a straightforward loss. Navigation apps have opened cities to people...\""
@@ -68,10 +72,10 @@
         "skill": "reading.vocabulary",
         "prompt": "In the final paragraph, \"idiosyncratic landmarks\" are landmarks that are:",
         "options": [
-          "Officially recognised by the city",
+          "Officially recognised by the city authorities",
           "Peculiar to the individual who describes them",
-          "Too far away to be useful",
-          "Shown on every tourist map"
+          "Too far away from the route to be of any use",
+          "Familiar to visitors from pictures and guides"
         ],
         "answer_index": 1,
         "explanation": "The stranger offers her own personal reference points, like \"the bakery, the tree, the smell of bread\", which are particular to her."

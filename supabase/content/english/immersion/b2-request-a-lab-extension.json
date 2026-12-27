@@ -1,133 +1,225 @@
 {
   "item": {
     "slug": "b2-request-a-lab-extension",
-    "title": "Request a lab report extension",
+    "title": "The Wednesday that never happened",
     "level": "B2",
     "mission_type": "study",
-    "context_text": "A shared plant-growth experiment lost a day of readings after a lab closure. Your group needs to submit clear work with a limited set of observations.",
-    "objective_text": "Request a specific extension and accurately explain which evidence is missing.",
-    "target_grammar": "Although, because, and if for clear concessions and realistic alternatives.",
+    "context_text": "You’re writing a lab report on plant growth with Samir and Lena. For ten days one of you had to measure the seedlings every morning. The report is due tomorrow at five. Tonight you noticed that there’s a measurement for Wednesday of last week, and on that day the lab was closed.",
+    "objective_text": "React to a friend’s dishonest shortcut, and ask a tutor for more time without hiding the reason.",
     "target_vocabulary": [
-      "observation",
-      "closure",
-      "extension",
-      "partial data",
-      "limitation"
+      "measurement",
+      "gap",
+      "to make something up",
+      "scholarship",
+      "to own up",
+      "deadline",
+      "to put somebody in a difficult position"
     ],
     "success_conditions": [
-      "Request a specific extension and accurately explain which evidence is missing.",
-      "Identify the missing Wednesday observations",
-      "Ask for Monday",
-      "Describe a concrete completion step",
-      "Keep the Friday deadline",
-      "Report available readings",
-      "Disclose missing data"
-    ]
+      "Compare the possible consequences",
+      "Tell Samir what you think and what you will not do",
+      "Offer him a way out",
+      "Ask the tutor for more time and give a true reason"
+    ],
+    "cultural_note": "If you find out that a colleague has cheated, speak to them before you speak to anybody else, and give them a chance to put it right. But say clearly what you won’t do."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "COURSE ANNOUNCEMENT\nThe plant-growth report is due Friday at 17:00. Keskin Lab was closed on Wednesday; results from other days are still available. A group may submit available observations with one paragraph on the missing data. To request until Monday at 17:00, contact the tutor before Thursday at noon with a reason and a schedule for completing the report.",
-      "target_skill_key": "reading.detail",
-      "estimated_minutes": 3,
+      "title": "Read the table, the rules and the chat",
+      "instructions": "The number looks quite harmless. Find out why it isn’t, and what the rules say about people who own up in time.",
+      "estimated_minutes": 5,
+      "prompt_text": "THE TABLE FOR LAST WEEK (HEIGHT IN MILLIMETRES)\nMonday 41 / Tuesday 44 / Wednesday 47 / Thursday 49 / Friday 53\nNote from the building: the lab was closed all day last Wednesday because of work on the electricity.\n\nFROM THE COURSE GUIDE\nA missing measurement isn’t a mistake. If you say that it’s missing and explain why, you won’t lose any marks.\nIf data has been made up, nobody in the group gets marks for the report, and the case goes to the dean. If a group reports it before the report has been marked, there’s no penalty.\nYou can get up to three more days if you ask before the deadline and give a reason.\n\nLENA, THIS AFTERNOON\nThe table looks great, you two! I’ve written the whole discussion about how evenly the plants grew from Tuesday to Thursday. I can’t wait to hand this in.\n\nCHAT WITH SAMIR\nYou: Where does the 47 come from? The lab was closed.\nSamir: It’s between 44 and 49. What else could it have been? The plants didn’t know the lab was closed.\nYou: But nobody measured it.\nSamir: Listen. If I lose marks in this course, I lose my scholarship, and then I’m going home. It’s ONE number. It doesn’t change the result at all.\nYou: Does Lena know?\nSamir: No. And please don’t tell her. She’d go straight to Dr Hale.\nSamir: You’ve got the file. Just hand it in. Please.",
       "questions": [
         {
-          "prompt": "Which statement about the evidence is justified?",
+          "prompt": "Why is Samir’s number so hard to notice?",
           "options": [
-            "Wednesday's observations are missing; other days can still be analysed.",
-            "The closure invalidates the observations collected before Wednesday.",
-            "The group must estimate Wednesday's values and report them as measured."
+            "It fits well between the other values",
+            "It’s written in a different place",
+            "It’s higher than the number for Thursday"
           ],
           "answer_index": 0,
-          "explanation": "The announcement says only Wednesday was affected and allows the group to report the remaining observations."
+          "explanation": "47 lies between 44 and 49, so it looks like an ordinary measurement."
         },
         {
-          "prompt": "What will make the extension request complete?",
+          "prompt": "What would have happened if the group had simply left Wednesday empty?",
           "options": [
-            "Contact the lab after Friday with a copy of the report.",
-            "Email the tutor before Thursday noon with the reason and a completion plan.",
-            "Wait until Monday to present a full set of observations."
+            "The report would have gone to the dean",
+            "Nothing, provided that they had given the reason",
+            "They would have lost some of their marks"
           ],
           "answer_index": 1,
-          "explanation": "The tutor needs both a reason and a schedule before the Thursday cutoff."
+          "explanation": "“If you say that it’s missing and explain why, you won’t lose any marks.”"
+        },
+        {
+          "prompt": "Why does Samir’s plan put Lena at risk as well?",
+          "options": [
+            "She would have to do the measurements again",
+            "She has already told Dr Hale about it",
+            "The whole group would lose its marks"
+          ],
+          "answer_index": 2,
+          "explanation": "If data has been made up, “nobody in the group gets marks for the report”."
+        },
+        {
+          "prompt": "What’s the strongest argument you can give Samir?",
+          "options": [
+            "The plants grew more slowly than he thought",
+            "The scholarship is safer if he owns up now",
+            "Dr Hale will never find the invented number"
+          ],
+          "answer_index": 1,
+          "explanation": "Before the report is marked there’s no penalty. If it’s found later, he loses exactly what he’s afraid of losing."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Make a specific request",
-      "instructions": "Write to the tutor. Say what was lost, request the stated new deadline, and give one practical next step.",
-      "prompt_text": "Tutor: Please describe why your group needs extra time and how you will use it.",
-      "target_skill_key": "writing.task_completion",
-      "estimated_minutes": 6,
-      "goal": "Request Monday at 17:00 with an accurate reason and timeline.",
+      "title": "Answer Samir",
+      "instructions": "Tell him what you’re not going to do, and why it’s also in his own interest. Show him the way out: what the rules say, what you can write instead of the number, and what should happen with Lena.",
+      "prompt_text": "Samir: Are you still there? Have you handed it in?",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "Samir knows that you won’t hand in the invented number, and that owning up will save him.",
+      "model_answer": "No, and I won’t do it with that number in it. I know what the scholarship means to you, and that’s exactly why. If somebody finds out later, all three of us get nothing, and it goes to the dean. If we report it now, there’s no penalty at all. Let’s take out the 47 and write that the lab was closed. A gap costs us nothing. And we have to tell Lena, because it’s her report too. I’ll ask Dr Hale for more time.",
       "points": [
         {
-          "label": "Identify the missing Wednesday observations",
+          "label": "Say what you won’t do",
           "any": [
-            "Wednesday",
-            "midweek readings"
+            "won’t",
+            "will not",
+            "can’t",
+            "cannot",
+            "not going to",
+            "no",
+            "refuse",
+            "don’t want to",
+            "i haven’t",
+            "can not",
+            "do not want to",
+            "i have not"
           ]
         },
         {
-          "label": "Ask for Monday",
+          "label": "Say why it is in his own interest",
           "any": [
-            "Monday"
+            "dean",
+            "scholarship",
+            "costs everything",
+            "costs nothing",
+            "no marks",
+            "zero",
+            "no penalty",
+            "penalty",
+            "nobody gets",
+            "find out",
+            "finds out",
+            "lose",
+            "risk*",
+            "all three",
+            "whole group",
+            "worse",
+            "in trouble",
+            "punish*"
           ]
         },
         {
-          "label": "Describe a concrete completion step",
+          "label": "Say what to do with the number",
           "any": [
-            "analyse",
-            "analyze",
-            "draft",
-            "review",
-            "compare",
-            "write up"
+            "take out",
+            "take it out",
+            "remove",
+            "delete",
+            "gap",
+            "empty",
+            "leave it",
+            "missing",
+            "closed",
+            "cross out",
+            "instead of",
+            "correct",
+            "blank",
+            "without the",
+            "explain why"
+          ]
+        },
+        {
+          "label": "Say what should happen with Lena",
+          "any": [
+            "lena"
           ]
         }
-      ],
-      "model_answer": "Dear Dr Aliyeva, could we submit the report by 17:00 on Monday? We have no readings from Wednesday because the lab was closed. Our group will analyse the remaining data by Saturday and review the limitations paragraph together on Sunday. Thank you for considering our request."
+      ]
     },
     {
       "kind": "speak",
-      "title": "Agree on a fallback plan",
-      "instructions": "Explain what the group should submit if the request is declined. Clarify how you will handle the gap.",
-      "prompt_text": "Teammate: What should we do if the tutor says no?",
-      "target_skill_key": "speaking.task_completion",
-      "estimated_minutes": 4,
-      "goal": "Explain how to submit on Friday without overstating the evidence.",
+      "title": "Speak to Dr Hale",
+      "instructions": "The next morning all three of you agree. The report is due at five today, and it’s Friday. Speak to your tutor before the deadline. Tell her about last Wednesday openly, but as a group. Ask for more time until Monday, and say what you’ll use it for.",
+      "prompt_text": "Dr Hale: Good morning! You look tired, all of you. Is the report ready?",
+      "estimated_minutes": 3,
+      "min_words": 42,
+      "goal": "Dr Hale knows the truth, and she can say yes because the request is precise.",
+      "model_answer": "Nearly, but we have to correct something first. In our table there was a value for Wednesday, although the lab was closed. We didn’t measure it. We’ve taken it out now, and we wanted you to know before you read anything. Could we hand in the report on Monday? We have to calculate the averages again, and we’d like to rewrite the discussion.",
       "points": [
         {
-          "label": "Keep the Friday deadline",
+          "label": "Be open about Wednesday",
           "any": [
-            "Friday",
-            "original deadline"
+            "wednesday",
+            "lab was closed",
+            "not measured",
+            "didn’t measure",
+            "made up",
+            "invented",
+            "wrong number",
+            "wrong value",
+            "not real",
+            "no measurement",
+            "estimate*",
+            "guess*",
+            "made a mistake",
+            "wasn’t measured",
+            "did not measure"
           ]
         },
         {
-          "label": "Report available readings",
+          "label": "Ask for more time",
           "any": [
-            "available",
-            "remaining",
-            "other days",
-            "what we collected"
+            "monday",
+            "more time",
+            "extension",
+            "extra days",
+            "three days",
+            "two days",
+            "later",
+            "weekend",
+            "extra time",
+            "longer",
+            "a few days",
+            "deadline"
           ]
         },
         {
-          "label": "Disclose missing data",
+          "label": "Say what you will use the time for",
           "any": [
-            "missing",
-            "gap",
-            "limitation",
-            "Wednesday"
+            "calculat*",
+            "average*",
+            "rewrite",
+            "write again",
+            "correct*",
+            "graph",
+            "table",
+            "check",
+            "discussion",
+            "explain",
+            "results",
+            "do again",
+            "redo",
+            "change the",
+            "repair",
+            "fix"
           ]
         }
-      ],
-      "model_answer": "We'll submit on Friday using the readings we actually collected. We should explain the Wednesday gap and say that our comparison is based on the remaining days.",
-      "min_words": 24
+      ]
     }
   ]
 }

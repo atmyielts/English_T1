@@ -1,111 +1,181 @@
 {
   "item": {
     "slug": "b2-organise-a-permitted-film-screening",
-    "title": "Organise a permitted film screening",
+    "title": "Minute thirty-eight",
     "level": "B2",
     "mission_type": "study",
-    "context_text": "A student society wants to share a short documentary. The permission you received covers particular uses.",
-    "objective_text": "Plan an accessible screening that fits the filmmaker’s permission.",
+    "context_text": "Your film club has permission to show The Last Furnace, a documentary about the closing of a steelworks. Several people in the film still live in your town. Three days before the screening your classmate Kamola writes to you. Her father is one of them.",
+    "objective_text": "Deal with a request that you can’t simply fulfil, and give the person concerned a real choice.",
     "target_vocabulary": [
+      "documentary",
       "permission",
-      "screening",
-      "caption",
-      "excerpt",
-      "unlisted"
+      "steelworks",
+      "debt",
+      "to consent to",
+      "to cut a scene",
+      "dignity"
     ],
     "success_conditions": [
-      "Plan an accessible screening that fits the filmmaker’s permission."
-    ]
+      "Know what the licence allows",
+      "Understand why the club is divided",
+      "Answer Kamola honestly",
+      "Ask her father without pushing him"
+    ],
+    "cultural_note": "People who worry about somebody often ask others to decide for him. It’s respectful to go one step further and ask the person himself. He may be ashamed, and he may just as well be proud."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "FILMMAKER'S PERMISSION\nYou may show the documentary once to an in-person audience of up to sixty, free of charge. A caption file can be emailed for use at the event. Posting the full film online, even on an unlisted link, needs a separate licence. You may post a trailer of up to forty seconds using the official clip. The hall seats fifty-five and several attendees have asked about captions.",
-      "estimated_minutes": 4,
+      "title": "Read the licence and the messages",
+      "instructions": "You can’t do everything that people want from you. Find out which wishes the licence rules out, and which question nobody has asked yet.",
+      "estimated_minutes": 5,
+      "prompt_text": "FROM THE LICENCE\nYou may show The Last Furnace once, on 14 May, to an audience of up to 60. No entrance fee. The film must be shown complete, without cuts and without a break. If you don’t want to show it after all, please let us know by 13 May.\nAna Duarte, director\n\nKAMOLA\nI’ve only just watched the film. In minute 38 there’s my father. He’s standing in our old kitchen, and he’s talking about the debts and crying. I was six. I didn’t even know that he’d said all that to a camera. He works in the canteen now, everybody in our school knows him! They buy their soup from him! Please, can’t you leave that part out? It’s only two minutes.\n\nELYOR, FILM CLUB\nPoor Kamola. But it’s the best scene in the whole film. When he talks about switching off the lights for the last time, you understand what a factory really is. Without it we’d be showing pictures of machines. And he agreed to it eleven years ago, didn’t he?\n\nSITORA, FILM CLUB\nHe agreed to be seen by strangers. He didn’t agree to be seen by five hundred people who say “Hello, Mr Yusuf” to him every day. I’m not against the film. But we’re all talking about him as if he couldn’t speak. I’d start by asking him.",
       "questions": [
         {
-          "prompt": "Which online use is already allowed?",
+          "prompt": "Why can’t you do what Kamola asks for?",
           "options": [
-            "Posting the full film as an unlisted link",
-            "Sharing the official trailer within forty seconds",
-            "Selling access to a recorded screening"
+            "The scene is too long to be cut out",
+            "The licence doesn’t allow any changes",
+            "The director can’t be reached before the 14th"
           ],
           "answer_index": 1,
-          "explanation": "The permission explicitly allows the official short clip and treats the full film separately."
+          "explanation": "“The film must be shown complete, without cuts and without a break.”"
         },
         {
-          "prompt": "What should the society request for accessibility?",
+          "prompt": "What does Kamola seem to be most afraid of?",
           "options": [
-            "The caption file",
-            "A higher online resolution",
-            "A second in-person showing"
+            "People will look at her father differently",
+            "Her father will lose his job in the canteen",
+            "She will remember the time in the old kitchen"
           ],
           "answer_index": 0,
-          "explanation": "The filmmaker offers the caption file for the event."
+          "explanation": "“Everybody in our school knows him! They buy their soup from him!”"
+        },
+        {
+          "prompt": "What’s the weak point in Elyor’s last argument?",
+          "options": [
+            "Mr Yusuf never agreed to be filmed",
+            "The scene isn’t as good as he says",
+            "The situation is different from eleven years ago"
+          ],
+          "answer_index": 2,
+          "explanation": "As Sitora says, he agreed to be seen by strangers, and now it’s people who meet him every day."
+        },
+        {
+          "prompt": "Until when can the club still decide not to show the film?",
+          "options": [
+            "Until the beginning of the film",
+            "Until the day before the screening",
+            "Until minute thirty-eight"
+          ],
+          "answer_index": 1,
+          "explanation": "The screening is on 14 May, and the director has to be told by 13 May."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the screening plan",
-      "prompt_text": "Committee: Can we put the film online afterwards and announce captions?",
-      "instructions": "State what the permission covers, offer an allowed online option, and say how you will get captions.",
-      "goal": "Set realistic expectations before advertising.",
-      "estimated_minutes": 5,
-      "min_words": 41,
-      "model_answer": "We can hold one in-person screening in the hall. To make it accessible, I'll request the caption file and test it before the event. Posting the full film needs a separate licence, so our online announcement should use the official trailer within forty seconds.",
+      "title": "Answer Kamola",
+      "instructions": "She’s hoping for a yes. Tell her why you can’t cut the scene, but don’t leave it at that. Say who should be asked and by whom, and what you’ll do if he doesn’t want the film to be shown.",
+      "prompt_text": "Kamola: Please say something. I can’t think about anything else.",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "Kamola knows that nothing will happen against her father’s will.",
+      "model_answer": "Dear Kamola, I’m glad that you wrote to me. I can’t cut the scene, because we’re only allowed to show the complete film. But we can decide not to show it at all, and we have until the 13th. I think your father should decide that, not you and not us. Would you like to speak to him first, or shall I do it? If he says no, we’ll cancel the evening, and nobody will hear the reason.",
       "points": [
         {
-          "label": "State the one in-person showing",
+          "label": "Say why you can’t cut the scene",
           "any": [
-            "one in-person",
-            "once",
-            "single screening"
-          ]
-        },
-        {
-          "label": "Name a separate online licence",
-          "any": [
+            "can’t cut",
+            "cannot cut",
+            "not allowed",
+            "complete",
             "licence",
             "license",
-            "separate permission"
+            "permission",
+            "whole film",
+            "without cuts",
+            "director",
+            "can’t leave",
+            "cannot leave",
+            "not possible",
+            "rules",
+            "contract",
+            "can not cut",
+            "can not leave"
           ]
         },
         {
-          "label": "Request captions",
+          "label": "Say who should be asked",
           "any": [
-            "caption file",
-            "captions"
+            "your father",
+            "your dad",
+            "ask him",
+            "talk to him",
+            "speak to him",
+            "he should",
+            "his decision",
+            "mr yusuf",
+            "him"
+          ]
+        },
+        {
+          "label": "Say what happens if he says no",
+          "any": [
+            "if he",
+            "cancel*",
+            "won’t show",
+            "will not show",
+            "not show",
+            "another film",
+            "other film",
+            "different film",
+            "no screening",
+            "don’t show"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Respond to an unlisted-link suggestion",
-      "prompt_text": "Volunteer: What if we upload it without making the link searchable?",
-      "instructions": "Explain the restriction and give a permitted alternative.",
-      "goal": "Explain the boundary clearly and respectfully.",
+      "title": "Speak to Mr Yusuf",
+      "instructions": "Kamola would like you to do it. You go to the canteen after three, when it’s empty. Tell Mr Yusuf what you’re planning and which scene it’s about. Make it clear that he can say no. Don’t persuade him.",
+      "prompt_text": "Mr Yusuf: Come in, come in! The soup’s finished, but there’s bread. You look as if you had bad news.",
       "estimated_minutes": 3,
-      "min_words": 25,
-      "model_answer": "Even an unlisted link would still be an online upload of the full film, so we need a separate licence. We can share the official short trailer now.",
+      "min_words": 42,
+      "goal": "Mr Yusuf knows exactly what will be shown and to whom, and he can say no without having to explain.",
+      "model_answer": "Not bad news, Mr Yusuf, a question. Our film club would like to show The Last Furnace on Tuesday, to about sixty students. You’re in it. There’s the scene in your kitchen, where you talk about the debts. We can’t cut anything out. So we want to know what you think. If you’d rather not, we’ll show something else, and you don’t have to give us a reason.",
       "points": [
         {
-          "label": "Identify the full upload restriction",
+          "label": "Tell him about the plan",
           "any": [
-            "full film",
-            "licence",
-            "license",
-            "permission"
+            "film",
+            "documentary",
+            "last furnace",
+            "screening",
+            "show",
+            "steelworks",
+            "factory"
           ]
         },
         {
-          "label": "Give the trailer alternative",
+          "label": "Say which scene it is about",
           "any": [
-            "trailer",
-            "official clip"
+            "scene",
+            "kitchen",
+            "debts",
+            "debt",
+            "crying",
+            "cry",
+            "cried",
+            "tears",
+            "you talk*",
+            "you speak",
+            "you’re in it",
+            "you are in it",
+            "minute",
+            "the part",
+            "lights"
           ]
         }
       ]

@@ -1,0 +1,207 @@
+{
+  "item": {
+    "slug": "b1-just-already-yet-still",
+    "title": "Just, already, yet, still",
+    "level": "B1",
+    "focus_area": "just-already-yet-still",
+    "explanation_text": "These four small words show how you feel about time.\n\nJust means a very short time ago: “I've just made tea.” Already means earlier than someone expects: “Don't cook. I've already eaten.” Both usually go between have or has and the past participle.\n\nYet means up to now. Use it in negatives and questions, at the end: “I haven't finished yet.” “Have you called her yet?” It says that you expect the thing to happen.\n\nStill means that a situation continues. With most verbs it goes in the middle: “He still lives with his parents.” “Is she still working?” Still goes after be: “He is still here.” In a negative sentence, it goes before haven't or hasn't, and you sound surprised or annoyed: “He still hasn't paid me!”\n\nIn American English, people often use the past simple here: “I already ate.” In British English and in most exams, the present perfect is the usual choice.\n\nIn Russian, ещё means both yet and still (ещё не пришёл; ещё спит), and Uzbek hali does the same (hali kelmadi; hali uxlayapti). So the two words get mixed: “I haven't still finished” or “He is yet sleeping.” Think of the place in the sentence: yet at the end of a negative, still before the negative or in the middle of a positive.",
+    "contrast_text": "“She hasn't arrived yet” – we are waiting, and it is normal. “She still hasn't arrived” – we have waited a long time, and we are not happy.",
+    "common_error_pattern": "Mixing yet and still (“He is yet sleeping”, “I haven't still done it”), because Russian ещё and Uzbek hali cover both. Put yet at the end of a negative or a question. Use still for something that continues: “He is still sleeping.”",
+    "tags": [
+      "B1",
+      "present perfect",
+      "already and yet",
+      "still"
+    ],
+    "examples": [
+      {
+        "bad": "I haven't already done my homework.",
+        "good": "I haven't done my homework yet."
+      },
+      {
+        "bad": "He is yet sleeping.",
+        "good": "He is still sleeping."
+      },
+      {
+        "bad": "She has finished just her lunch.",
+        "good": "She has just finished her lunch."
+      },
+      {
+        "bad": "Did you have finished yet?",
+        "good": "Have you finished yet?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 530
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The kitchen is clean",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Don't wash the dishes. I've ___ done it. (already / yet)",
+      "accepted_answers": [
+        "already"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One day before the trip",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I haven't packed my suitcase ___. (already / yet)",
+      "accepted_answers": [
+        "yet"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Wet floor",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Be careful! I've ___ washed the floor, and it's wet. (just / yet)",
+      "accepted_answers": [
+        "just"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Eleven o'clock",
+      "instructions": "Choose the right word.",
+      "prompt_text": "It's eleven o'clock and he ___ hasn't called. He promised to call at nine! (yet / still)",
+      "accepted_answers": [
+        "still"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Your brother",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Is your brother ___ living in Moscow, or did he come back? (still / yet)",
+      "accepted_answers": [
+        "still"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Are you hungry?",
+      "instructions": "Make a present perfect question with the words in brackets.",
+      "prompt_text": "It's two o'clock. ___ lunch yet? (you / have)",
+      "accepted_answers": [
+        "Have you had"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the airport",
+      "instructions": "Use the present perfect of the verb with the other word in brackets.",
+      "prompt_text": "The plane ___. Look, the first passengers are coming out! (land / just)",
+      "accepted_answers": [
+        "has just landed",
+        "'s just landed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A film for tonight",
+      "instructions": "The speaker wants to see the film. One word is wrong, and its place is wrong too. Write the whole sentence correctly.",
+      "prompt_text": "I haven't already seen that film.",
+      "accepted_answers": [
+        "I haven't seen that film yet.",
+        "I have not seen that film yet.",
+        "I still haven't seen that film.",
+        "I still have not seen that film.",
+        "I haven't yet seen that film.",
+        "I have not yet seen that film."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Before the party",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Did the guests have arrived yet?",
+      "accepted_answers": [
+        "Have the guests arrived yet?",
+        "Did the guests arrive yet?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Time to go home",
+      "instructions": "One word is wrong. Write the whole sentence correctly.",
+      "prompt_text": "She has yet finished her work, so she can go home.",
+      "accepted_answers": [
+        "She has already finished her work, so she can go home.",
+        "She has just finished her work, so she can go home.",
+        "She has now finished her work, so she can go home.",
+        "She's already finished her work, so she can go home.",
+        "She's just finished her work, so she can go home.",
+        "She's now finished her work, so she can go home."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Too late!",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "left / the bus / just / has",
+      "accepted_answers": [
+        "The bus has just left."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A minute ago",
+      "instructions": "Say the same thing with the present perfect and just.",
+      "prompt_text": "I finished my exam a minute ago.",
+      "accepted_answers": [
+        "I've just finished my exam.",
+        "I have just finished my exam."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No answer",
+      "instructions": "You are annoyed. Say the same thing with still.",
+      "prompt_text": "She hasn't answered my message yet.",
+      "accepted_answers": [
+        "She still hasn't answered my message.",
+        "She still has not answered my message."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A concert",
+      "instructions": "You want to go to a concert with your friend. Ask about the tickets. Use the words in brackets in the present perfect.",
+      "prompt_text": "(you / buy / the tickets / yet)",
+      "accepted_answers": [
+        "Have you bought the tickets yet?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.just-already-yet-still"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     "slug": "b1-first-week-in-a-remote-team",
     "title": "Your first week in a remote team",
     "level": "B1",
-    "context_text": "You have just started a remote job as a junior web developer for a small software company in Europe. You work from Tashkent, and the whole team communicates in English.",
+    "context_text": "Your name is Timur, and you have just started a remote job as a junior web developer for a small software company in Europe. You work from Tashkent, and the whole team communicates in English.",
     "objective_text": "Understand how the team works, introduce yourself, and give your first stand-up update.",
     "mission_type": "workplace",
     "target_grammar": "past simple, present perfect and future for updates (Yesterday I set up… I've found… Today I'm going to…)",
@@ -35,11 +35,11 @@
         {
           "prompt": "What should you say at stand-up?",
           "options": [
-            "Only your problems",
-            "Yesterday's work, today's plan and any problems",
-            "A summary of the whole week"
+            "Only the problems that stop you from finishing a task",
+            "A summary of your whole first week",
+            "Yesterday’s work, today’s plan and any problems"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Say what you did yesterday, what you'll do today, and any problems.\""
         },
         {
@@ -122,7 +122,9 @@
             "can't wait",
             "happy to",
             "glad to",
-            "learn"
+            "learn",
+            "cannot wait",
+            "can not wait"
           ]
         }
       ],
@@ -142,10 +144,10 @@
           "prompt": "Where does the contact form problem happen?",
           "options": [
             "Only on computers",
-            "Only on mobile phones",
-            "On all devices"
+            "On all devices",
+            "Only on mobile phones"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The contact form problem only happens on mobile phones, not on computers.\""
         },
         {
@@ -216,7 +218,8 @@
             "issue",
             "help",
             "don't know",
-            "who can"
+            "who can",
+            "do not know"
           ]
         }
       ],

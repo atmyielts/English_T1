@@ -21,7 +21,7 @@
         "skill": "reading.main_idea",
         "prompt": "What does the writer gain from the visit?",
         "options": [
-          "A method for comparing observations after they have been made",
+          "A method for comparing two observations",
           "A promise to return every Saturday",
           "A way to predict when clouds will clear",
           "A list of names for every light in the photograph"
@@ -36,7 +36,7 @@
         "prompt": "Why did Mara take the group into a room?",
         "options": [
           "The outside temperature had made the pictures wet.",
-          "She did not want the group to spend the visit waiting in the cloud.",
+          "She did not want them to spend the visit waiting.",
           "The table was too heavy to move outside.",
           "A new telescope was already being used there."
         ],
@@ -50,8 +50,8 @@
         "prompt": "Why were the matching print sizes important?",
         "options": [
           "The original first picture was too dark to read.",
-          "The group needed photographs that could fit in a bag.",
-          "A size difference could make the change in position look different from what it was.",
+          "The sheet of paper could only cover the smaller picture.",
+          "A different size could make the movement look wrong.",
           "A larger image would identify the light immediately."
         ],
         "answer_index": 2,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The article gives the size of the telescope inside the dome.",
+        "prompt": "The telescope is two metres long.",
         "answer": "not_given",
         "explanation": "The visit mentions the telescope and the closed dome, but no dimensions are given."
       },

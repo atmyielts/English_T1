@@ -1,0 +1,198 @@
+{
+  "item": {
+    "title": "Four past tenses in one story",
+    "explanation_text": "A story normally moves forward in the past simple: each new verb is the next event. “The lift stopped, the lights went out and somebody laughed.” The other past tenses step away from that line. The past continuous shows what was already in progress when an event happened: “I was typing when the screen went black.” The past perfect (had + past participle) goes back to something finished earlier: “I had saved the file, so nothing was lost.” The past perfect continuous (had been + -ing) goes back to an activity that continued up to that moment or had just stopped, and it often explains what people could see: “His shoes were wet because he had been walking in the snow.”\n\nGo back only when the order is not already clear. If you tell events in the order they happened, the past simple is enough: “We drove to Khiva, found a guest house and slept for ten hours.” After one or two past perfect verbs have opened a flashback, writers often return to the past simple. Verbs that describe states, such as know, own and be, do not normally take the continuous form: say “I had known her for years”, not “I had been knowing her”.",
+    "contrast_text": "“When the guests arrived, we cooked dinner” means that cooking started after they came. “When the guests arrived, we were cooking dinner” puts their arrival in the middle of the cooking. “When the guests arrived, we had cooked dinner” means that the food was ready.",
+    "common_error_pattern": "Russian and Uzbek can show an earlier action with a word such as “уже” or “allaqachon” and an ordinary past verb, so learners often write “the train already left ten minutes earlier”. English needs had left. The opposite error is using had for every verb in a story that is already in time order.",
+    "tags": [
+      "b2",
+      "narrative-tenses",
+      "past-perfect-continuous",
+      "storytelling"
+    ],
+    "examples": [
+      {
+        "bad": "By the time I found my ticket, the guard already checked our carriage.",
+        "good": "By the time I found my ticket, the guard had already checked our carriage."
+      },
+      {
+        "bad": "Her hands were blue because she was painting the fence since breakfast.",
+        "good": "Her hands were blue because she had been painting the fence since breakfast."
+      },
+      {
+        "bad": "I had opened the door, had seen the cat and had called my sister.",
+        "good": "I opened the door, saw the cat and called my sister."
+      },
+      {
+        "bad": "When they started university together, they had been knowing each other for ten years.",
+        "good": "When they started university together, they had known each other for ten years."
+      }
+    ],
+    "slug": "b2-narrative-tenses-in-one-story",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 420,
+    "focus_area": "narrative-tenses"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The bus and the phone",
+      "instructions": "Put the verb in brackets into the correct past tense.",
+      "prompt_text": "By the time I noticed that my phone was missing, the bus ___ the stop and was out of sight. (leave)",
+      "accepted_answers": [
+        "had left"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Red eyes in the kitchen",
+      "instructions": "Put the verb in brackets into the past perfect simple or the past perfect continuous. The sentence explains what people could see.",
+      "prompt_text": "Madina’s eyes were red because she ___ onions for the plov all morning. (cut)",
+      "accepted_answers": [
+        "had been cutting",
+        "’d been cutting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the traffic lights",
+      "instructions": "Put the verb in brackets into the correct past tense. The cyclist interrupted something that was in progress.",
+      "prompt_text": "I ___ for the green light when a cyclist tapped on my window. (wait)",
+      "accepted_answers": [
+        "was waiting",
+        "had been waiting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Keys from a stranger",
+      "instructions": "Put the verb in brackets into the correct past tense. These events happened one after another.",
+      "prompt_text": "The lift doors opened, a man in a grey coat stepped out, and without a word he ___ me a set of keys. (hand)",
+      "accepted_answers": [
+        "handed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Old friends",
+      "instructions": "Put the verb in brackets into the correct past tense.",
+      "prompt_text": "Before they opened the workshop together, they ___ each other for twelve years. (know)",
+      "accepted_answers": [
+        "had known",
+        "’d known"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too late for the train",
+      "instructions": "One verb is in the wrong tense. Rewrite the sentence correctly and keep all the other words.",
+      "prompt_text": "When I reached the platform, the train already left ten minutes earlier.",
+      "accepted_answers": [
+        "When I reached the platform, the train had already left ten minutes earlier.",
+        "When I reached the platform, the train had left already ten minutes earlier."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A long day of revision",
+      "instructions": "The studying had gone on without a stop until that moment. Correct the verb phrase, keeping study in a continuous form.",
+      "prompt_text": "Temur had a headache because he was studying since six o’clock.",
+      "accepted_answers": [
+        "Temur had a headache because he had been studying since six o’clock.",
+        "Temur had a headache because he’d been studying since six o’clock."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A trip told in order",
+      "instructions": "These events are told in the order they happened. Change both past perfect verbs to a simpler tense and keep the other words.",
+      "prompt_text": "Last summer we had driven to Khiva, had rented bicycles and explored the old town.",
+      "accepted_answers": [
+        "Last summer we drove to Khiva, rented bicycles and explored the old town."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The shop was shut",
+      "instructions": "Join the two facts in one sentence. Begin with “When we got to the shop,” and refer to the shop as “it”. Use a form of “close” that shows which event came first, and leave out the clock times.",
+      "prompt_text": "The shop closed at six. We got to the shop at half past six.",
+      "accepted_answers": [
+        "When we got to the shop, it had already closed.",
+        "When we got to the shop, it had closed.",
+        "When we got to the shop, it’d already closed.",
+        "When we got to the shop, it’d closed.",
+        "When we got to the shop, it had closed already.",
+        "When we got to the shop, it had already been closed.",
+        "When we got to the shop, it had been closed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The missing passport",
+      "instructions": "Join the two sentences with “before”. Begin with “Laziz” and use a form that stresses how long the search went on.",
+      "prompt_text": "Laziz looked for his passport for an hour. Then he found it in the car.",
+      "accepted_answers": [
+        "Laziz had been looking for his passport for an hour before he found it in the car.",
+        "Laziz had been looking for his passport for an hour before finding it in the car."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "After the rain",
+      "instructions": "Make one sentence from all the tiles. Begin with “The rain”.",
+      "prompt_text": "set off / had / when we / The rain / already / stopped",
+      "accepted_answers": [
+        "The rain had already stopped when we set off.",
+        "The rain had stopped already when we set off."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The wallet on the pavement",
+      "instructions": "Rewrite the whole passage. Put each verb in brackets into the correct past tense and change nothing else.",
+      "prompt_text": "I (walk) home when I (notice) a wallet on the pavement. Somebody (drop) it only a minute earlier, and it (be) still warm.",
+      "accepted_answers": [
+        "I was walking home when I noticed a wallet on the pavement. Somebody had dropped it only a minute earlier, and it was still warm."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Start with the last event",
+      "instructions": "Rewrite the passage as one sentence that starts with the last event. Begin with “Kamola phoned her brother because her laptop” and put both earlier events in the past perfect.",
+      "prompt_text": "Kamola’s laptop froze. She lost two pages of notes. Then she phoned her brother.",
+      "accepted_answers": [
+        "Kamola phoned her brother because her laptop had frozen and she had lost two pages of notes.",
+        "Kamola phoned her brother because her laptop had frozen and she’d lost two pages of notes.",
+        "Kamola phoned her brother because her laptop had frozen and had lost two pages of notes.",
+        "Kamola phoned her brother because her laptop had frozen and lost two pages of notes."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-tenses"
+    }
+  ]
+}

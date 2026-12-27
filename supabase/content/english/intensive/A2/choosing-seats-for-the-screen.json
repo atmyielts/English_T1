@@ -1,425 +1,478 @@
 {
   "slug": "choosing-seats-for-the-screen",
-  "title": "Choosing seats for the screen",
+  "title": "Choosing seats at the cinema",
   "level": "A2",
-  "summary": "A community theatre is holding a film-caption practice night. Compare a seat-row card with a booking message to work out sightlines and ticket deadlines. Suggest seats for two adult learners and revise your choices when the seating changes.",
+  "summary": "Four friends want to see a film together, but everyone likes a different seat. Read advice from the cinema and the friends’ messages. Use too and enough to talk about problems. Then talk about what two people want and find seats that work for both.",
   "documents": [
     {
-      "title": "Seat-row card",
-      "text": "This card shows which seats were available before the desk received Maya’s request. Read this card from the screen to the back wall. Row A is nearest the screen. Captions appear at the bottom of the screen and may feel too close there. Row B is behind A. B1 is beside the left aisle, and B2 is next to it, one seat in. Both are open to book. Row C is behind B. C1 and C2 are in the middle of the row and have a clear view of the bottom of the screen. Both are open to book. C3 is at the right end of that row. It is reserved and has more space in front. Row D is last. D1 and D2 are beside the back door, but the captions look smaller from there."
+      "title": "How to choose a good seat",
+      "text": "STAR CINEMA: HOW TO CHOOSE A GOOD SEAT\n\nYou have your popcorn and your ticket. But where should you sit?\n\nThe front rows (A to C) are cheap, and they are great for children who want to feel inside the film. But the screen is very big, and your neck can hurt after an hour. If you need to read the words at the bottom of the screen, these rows are too close.\n\nThe middle rows (D to G) are the best ones for most people. You are far enough from the screen to see all of it, and the sound is best here too. These seats cost a little more, and they sell out quickly at the weekend.\n\nThe back rows (H to K) are quiet. They are good if you don’t like loud sound. Tall people like them because nobody is sitting behind them.\n\nDo you have long legs, or do you go out often? Choose a seat at the end of a row, next to the stairs. Are you coming with a wheelchair? There are four places in row E, and a friend can sit next to you for free."
     },
     {
-      "title": "Booking reply",
-      "text": "Hi Maya, thanks for asking about Friday’s film-caption practice night. I can hold B1 and C1 in your name. You can pick up the tickets at the front desk from 6:10 to 6:25. After 6:25, we can offer those seats to someone else. Please tell us by 6:00 if you only need one ticket. The hall opens at 6:15, and the short film starts at 6:40. You asked about C3 too. We keep that seat for a separate request list until 6:35. At 6:35, ask us at the desk. We can offer it only if it is still free. See you Friday, Jo"
+      "title": "Four friends and a film",
+      "text": "Malika: Hi! Who wants to see The Last Train on Saturday? It’s at 6:30. We need four seats.\nJasur: Me! But not at the front, please. Last time it was too close, and I had a headache.\nEmma: I’m coming too. My Uzbek isn’t good enough yet, so I need to read the English words at the bottom. I can’t sit behind a tall person.\nTimur: Hello! I’m a tall person. Sorry, Emma!\nMalika: Ha! Then Timur can’t sit in front of Emma. What about row K, at the back?\nEmma: It’s too far for me. I forgot my glasses in London, and the words are small.\nTimur: I need a seat at the end. My legs are too long for the middle, and I have to answer my phone if my mother calls.\nMalika: OK, let me look. In row F there are four seats together: 9, 10, 11 and 12. Number 12 is next to the stairs.\nJasur: Perfect. How much are they?\nMalika: Forty thousand each. Row C is only twenty-five.\nJasur: I have enough money for row F. My head is more important!"
     }
   ],
   "recordings": [
     {
-      "title": "A walk from the hall door",
-      "text": "I’m Lina, one of the volunteers. Come in through the main hall door. You’ll be on the right side of the room, level with row C. From there, turn left and walk along the back of row C to reach the left aisle. Use that aisle to get to B1. You can see the whole screen from B1, but you look across it from the side. In the middle of row C, you can look straight at the screen. The captions are at the bottom. Now look behind you. The back door is beside row D. You can leave through it after the film. Please use the main hall door to come in tonight."
+      "title": "Malika calls the cinema",
+      "text": "Man: Star Cinema, how can I help?\nMalika: Hello. I’d like four seats for The Last Train on Saturday at half past six, please. Row F, nine to twelve.\nMan: One moment. Oh, I’m sorry. Someone took number nine a minute ago. I have ten, eleven and twelve.\nMalika: Oh no! Three seats aren’t enough. There are four of us.\nMan: I can give you three in row F and one in row E, just in front. It’s number eleven.\nMalika: Hmm. One of my friends is tall, and another one needs to see the words on the screen.\nMan: Then put the tall one at the end of row F, and your other friend in row E. Nobody will be in front of her. The seat in front, in row D, is broken, so we don’t sell it.\nMalika: That’s a great idea! And is the film very loud?\nMan: It’s a train film, so it’s quite loud. But row F is far enough from the speakers.\nMalika: OK. I’ll take them. Can I pay by card?\nMan: Of course. Please come fifteen minutes early."
     },
     {
-      "title": "A call about two seat lists",
-      "text": "Hello, this is Sam at the theatre desk. You asked if arriving at 6:30 is early enough to pick up the tickets in Maya’s name. Those seats are on our booking list. We keep them for you until 6:25. If you come at 6:30, ask what’s free, because we may have given them to someone else. We also have a separate request list for C3. At 6:35, we check that list. If nobody on it still needs C3, we can offer the seat at the desk. You can’t pick up a ticket for C3 before that check. If you’re running late, come to the desk first. The film starts at 6:40."
+      "title": "Jasur talks after the film",
+      "text": "Hi, Dad, it’s Jasur. We’re out of the cinema, and I’m waiting for the bus. The film was great! It’s about a driver who has to stop a train in the snow. But it was too long. Two hours and forty minutes! I was hungry after the first hour. I had some popcorn, but it wasn’t enough, so I ate Emma’s too.\n\nOur seats were good. I sat between Malika and Timur, and this time I didn’t get a headache. Emma was in the row in front of us, but she was happy because she could read every word. Poor Timur! His mother called him three times. The third time, he didn’t come back for twenty minutes, and he missed the end of the film. Now he’s asking us, “What happened to the train?” and nobody wants to tell him.\n\nNext time we’re going to choose a shorter film, and Timur is going to leave his phone at home! I’ll be home at about ten. Is there any soup?"
     }
   ],
   "reading": [
     {
-      "prompt": "On the Seat-row card, how are the rows put in order?",
+      "prompt": "Read “How to choose a good seat”. Who are the front rows good for?",
       "options": [
-        "From the left aisle to the right end",
-        "From the busiest row to the quietest",
-        "From the screen to the back wall",
-        "From the back door to the screen"
+        "People who need to read the words",
+        "People who like quiet films",
+        "Tall people with long legs",
+        "Children who want a big picture"
+      ],
+      "answer": 3,
+      "explanation": "The text says the front rows are great for children who want to feel inside the film."
+    },
+    {
+      "prompt": "What is the problem with rows A to C?",
+      "options": [
+        "Tall people sit there.",
+        "The seats are expensive.",
+        "Your neck can hurt.",
+        "The sound is too quiet."
       ],
       "answer": 2,
-      "explanation": "The first line tells you to start at the screen and read toward the back wall."
+      "explanation": "The screen is very big and close, so your neck can hurt after an hour."
     },
     {
-      "prompt": "Which plan in words matches the Seat-row card?",
+      "prompt": "Why should you buy middle seats early at the weekend?",
       "options": [
-        "Screen, then A, B, C, D. B1 is by the left aisle.",
-        "Screen, then A, C, B, D. B1 is by the left aisle.",
-        "Screen, then A, B, C, D. B2 is by the left aisle.",
-        "Screen, then B, A, C, D. B1 is by the left aisle."
-      ],
-      "answer": 0,
-      "explanation": "A is nearest the screen, B and C come next, and B1 touches the left aisle."
-    },
-    {
-      "prompt": "According to the Seat-row card, which seat could you book for someone who wants the middle of a row and a clear view of the captions?",
-      "options": [
-        "B1",
-        "D2",
-        "C3",
-        "C2"
+        "The film starts earlier.",
+        "They are cheaper then.",
+        "They are only for children.",
+        "They sell out quickly."
       ],
       "answer": 3,
-      "explanation": "C2 is open to book and sits in the middle with a clear view of the screen’s bottom."
+      "explanation": "The text says they sell out quickly at the weekend."
     },
     {
-      "prompt": "On the Seat-row card, which two seats are next to each other, with one at the left aisle and one a seat in?",
+      "prompt": "Read “Four friends and a film”. Why doesn’t Jasur want to sit at the front?",
       "options": [
-        "C1 and C2",
-        "B1 and B2",
-        "D1 and D2",
-        "C2 and C3"
+        "He doesn’t have enough money.",
+        "He had a headache last time.",
+        "He is too tall.",
+        "He forgot his glasses."
       ],
       "answer": 1,
-      "explanation": "The card puts B1 beside the left aisle and B2 next to B1, one seat in."
+      "explanation": "He says, “Last time it was too close, and I had a headache.”"
     },
     {
-      "prompt": "According to the Booking reply, which plan lets Maya collect both held tickets before the hall opens?",
+      "prompt": "Why is row K bad for Emma?",
       "options": [
-        "Go to the front desk at 6:05.",
-        "Go to the front desk at 6:12.",
-        "Go to the front desk at 6:20.",
-        "Go to the front desk at 6:30."
-      ],
-      "answer": 1,
-      "explanation": "Ticket pickup begins at 6:10, and the hall opens at 6:15, so 6:12 fits both details."
-    },
-    {
-      "prompt": "Which request does Jo make in the Booking reply if Maya only needs one ticket?",
-      "options": [
-        "Ask for C3 at 6:35.",
-        "Pick up the ticket by 6:10.",
-        "Come to the hall as soon as it opens.",
-        "Tell the theatre by 6:00."
-      ],
-      "answer": 3,
-      "explanation": "Jo asks Maya to tell the theatre by 6:00 if she only needs one ticket."
-    },
-    {
-      "prompt": "What is Jo doing in the last part of the Booking reply?",
-      "options": [
-        "Explaining when Maya can ask about C3",
-        "Giving Maya directions to C3",
-        "Offering to hold C3 in Maya’s name",
-        "Asking Maya to choose a seat by 6:15"
+        "She can’t read the words from there.",
+        "Her legs are too long for it.",
+        "She doesn’t like quiet places.",
+        "It is too expensive for her."
       ],
       "answer": 0,
-      "explanation": "Jo says Maya can ask about C3 at 6:35 and get it only if it is free."
+      "explanation": "Row K is too far. She doesn’t have her glasses, and the words are small."
+    },
+    {
+      "prompt": "Which seat should Timur take?",
+      "options": [
+        "Number 11",
+        "Number 9",
+        "Number 12",
+        "Number 10"
+      ],
+      "answer": 2,
+      "explanation": "Timur needs a seat at the end. Number 12 is next to the stairs."
+    },
+    {
+      "prompt": "Use both texts. Why is row F a good choice for the group?",
+      "options": [
+        "It is the cheapest row in the cinema.",
+        "It is not too close and not too far.",
+        "It has places for wheelchairs.",
+        "It is the quietest row."
+      ],
+      "answer": 1,
+      "explanation": "Row F is a middle row. It is far enough for Jasur and close enough for Emma."
+    },
+    {
+      "prompt": "What does Jasur mean when he says, “My head is more important”?",
+      "options": [
+        "He will pay more for a better seat.",
+        "He wants to stay at home and rest.",
+        "He thinks the film will be boring.",
+        "He needs to buy some medicine."
+      ],
+      "answer": 0,
+      "explanation": "Row F costs more, but Jasur doesn’t want another headache."
     }
   ],
   "listening": [
     {
-      "prompt": "In A walk from the hall door, where are you just after you enter through the main hall door?",
+      "prompt": "Listen to “Malika calls the cinema”. What is the problem?",
       "options": [
-        "On the left side, level with row B",
-        "At the front, beside row A",
-        "On the right side, level with row C",
-        "At the back, beside row D"
-      ],
-      "answer": 2,
-      "explanation": "Lina says you are on the right side, level with row C, when you come in."
-    },
-    {
-      "prompt": "Which plan in words matches the way to B1 in A walk from the hall door?",
-      "options": [
-        "From the main hall door, go behind row C to the left aisle, then follow it to B1.",
-        "From the main hall door, go behind row C to the right aisle, then follow it to B1.",
-        "From the main hall door, go behind row D to the left aisle, then follow it to B1.",
-        "From the back door, go behind row C to the left aisle, then follow it to B1."
+        "One of the seats is gone.",
+        "The film starts later.",
+        "She can’t pay by card.",
+        "Row F is closed."
       ],
       "answer": 0,
-      "explanation": "Lina starts at the main hall door and goes behind row C to the left aisle."
+      "explanation": "Someone took number nine, so there are only three seats in row F."
     },
     {
-      "prompt": "In A walk from the hall door, Lina compares B1 with the middle of row C. Where would you sit to look straight at the screen?",
+      "prompt": "Where will Emma sit?",
       "options": [
-        "B1",
-        "The right end of row C",
-        "Beside the back door",
-        "The middle of row C"
+        "In row F, at the end",
+        "In row F, in the middle",
+        "In row E",
+        "In a wheelchair place"
+      ],
+      "answer": 2,
+      "explanation": "The friend who needs to see the words sits in row E."
+    },
+    {
+      "prompt": "Why is that seat good for Emma?",
+      "options": [
+        "It is next to Timur.",
+        "It is near the stairs.",
+        "It is cheaper than row F.",
+        "Nobody is in front of her."
       ],
       "answer": 3,
-      "explanation": "Lina says you look across the screen from B1 and straight at it from the middle of C."
+      "explanation": "The seat in front of her is broken and empty, so she can see the words."
     },
     {
-      "prompt": "How does Lina explain the back door in A walk from the hall door?",
+      "prompt": "What does Malika ask about the film?",
       "options": [
-        "It is where you collect tickets before the film.",
-        "It is a way to leave after the film.",
-        "It is the door everyone uses to come in.",
-        "It is the place to wait for a seat in row C."
+        "If it is sad",
+        "If it is loud",
+        "If it is long",
+        "If it is new"
       ],
       "answer": 1,
-      "explanation": "Lina points out the door beside row D and says you can leave through it after the film."
+      "explanation": "She asks, “And is the film very loud?”"
     },
     {
-      "prompt": "In A call about two seat lists, what does Sam say to do if you arrive at 6:30 for Maya’s tickets?",
+      "prompt": "Listen to “Jasur talks after the film”. What didn’t Jasur like?",
       "options": [
-        "Go straight to the seats held for Maya.",
-        "Wait at the hall door until 6:35.",
-        "Ask at the desk which seats are still free.",
-        "Pick up Maya’s tickets when the film starts."
-      ],
-      "answer": 2,
-      "explanation": "Sam says the booking hold ends at 6:25, so those seats may be gone at 6:30."
-    },
-    {
-      "prompt": "According to A call about two seat lists, when can Sam first offer C3 to someone who is not on the request list?",
-      "options": [
-        "At 6:25, if Maya misses her ticket pickup",
-        "At 6:30, if someone asks at the desk",
-        "At 6:40, after the film has started",
-        "At 6:35, if nobody on the list still needs it"
+        "The story was boring.",
+        "The seats were bad.",
+        "The film was too loud.",
+        "The film was too long."
       ],
       "answer": 3,
-      "explanation": "Sam checks the request list at 6:35 and can offer C3 only if nobody there still needs it."
+      "explanation": "He says the film was great, but it was too long."
     },
     {
-      "prompt": "What is Sam mainly explaining in A call about two seat lists?",
+      "prompt": "What did Jasur do when he was hungry?",
       "options": [
-        "When the booking hold ends and when visitors can ask about C3",
-        "Why people in row D may find the captions small",
-        "Which door to use if you get to the hall late",
-        "Which seats you can book together in the same row"
+        "He ate Emma’s popcorn too.",
+        "He left the cinema early.",
+        "He asked Timur for food.",
+        "He went home for some soup."
       ],
       "answer": 0,
-      "explanation": "Sam explains the 6:25 booking deadline and then describes a separate 6:35 check for C3."
+      "explanation": "His popcorn wasn’t enough, so he ate Emma’s too."
+    },
+    {
+      "prompt": "Why did Timur miss the end?",
+      "options": [
+        "He was buying popcorn.",
+        "He was asleep.",
+        "He was on the phone.",
+        "He went home early."
+      ],
+      "answer": 2,
+      "explanation": "His mother called three times. The third time, he was out for twenty minutes."
+    },
+    {
+      "prompt": "What are the friends going to do next time?",
+      "options": [
+        "Sit in the back row",
+        "Choose a shorter film",
+        "Go without Timur",
+        "Go on a different day"
+      ],
+      "answer": 1,
+      "explanation": "Jasur says, “Next time we’re going to choose a shorter film.”"
     }
   ],
   "grammar": {
-    "focus": "Too before an adjective, enough after an adjective, and enough before a noun",
-    "explanation": "Use too before an adjective when something causes a problem. These letters are too small means that the person has trouble reading them. Use adjective + enough when something meets a need. The letters are big enough means that the person can read them. With not, you can describe a problem another way. The letters aren’t big enough tells us that they need to be bigger. When you talk about an amount or a number, put enough before the noun. We have enough time means we have the time we need. We have enough seats means everyone can sit. Circle the word that comes after enough or just before it. Is it a thing you can count or measure, or a word that describes something?",
+    "focus": "Too and enough",
+    "explanation": "Too means more than is good. Put it before an adjective: “This seat is too close.” It shows a problem, so it is different from very: “The film is very long, and I love it.” “The film is too long. I want to go home.”\n\nEnough means as much as you need. Put it after an adjective: “The room is big enough.” “I’m not tall enough.”\n\nPut enough before a noun: “enough money”, “enough seats”.\n\nYou can add for a person or to and a verb: “too loud for me”, “old enough to drive”, “enough time to eat”.",
     "examples": [
       {
-        "before": "The print is small too for me to read.",
-        "after": "The print is too small for me to read.",
-        "why": "Put too before small to show that the size causes a problem."
+        "before": "The front row is too much close.",
+        "after": "The front row is too close.",
+        "why": "Before an adjective we say too, not too much."
       },
       {
-        "before": "The light is enough bright to read this card.",
-        "after": "The light is bright enough to read this card.",
-        "why": "Put enough after bright to say the light meets your need."
+        "before": "I am not enough tall.",
+        "after": "I am not tall enough.",
+        "why": "Enough goes after an adjective."
       },
       {
-        "before": "We have chairs enough for both visitors.",
-        "after": "We have enough chairs for both visitors.",
-        "why": "In this everyday sentence, put enough before the plural noun chairs."
+        "before": "We don’t have money enough.",
+        "after": "We don’t have enough money.",
+        "why": "Enough goes before a noun."
       },
       {
-        "before": "This shelf isn’t enough low for me to reach.",
-        "after": "This shelf isn’t low enough for me to reach.",
-        "why": "Put enough after low, even when you use isn’t."
+        "before": "This cake is too delicious! I love it.",
+        "after": "This cake is very delicious! I love it.",
+        "why": "There is no problem here, so we say very."
       }
     ],
     "questions": [
       {
-        "prompt": "You cannot read the poster because the letters are very small. What do you say?",
+        "prompt": "“I can’t drink this tea. It’s ___.”",
         "options": [
-          "The letters are enough small to read.",
-          "The letters are small too to read.",
-          "The letters are too small to read.",
-          "The letters are small enough to read."
-        ],
-        "answer": 2,
-        "explanation": "Too goes before small and shows that the size makes reading difficult."
-      },
-      {
-        "prompt": "There are three people and three chairs. What do you tell the person bringing chairs?",
-        "options": [
-          "We have enough chairs for everyone.",
-          "We don’t have enough chairs for everyone.",
-          "We have enough tables for everyone.",
-          "We have too few chairs for everyone."
+          "too hot",
+          "enough hot",
+          "hot too",
+          "hot enough"
         ],
         "answer": 0,
-        "explanation": "Three chairs meet the group’s need, and enough goes before the noun chairs."
+        "explanation": "There is a problem, so we say too hot."
       },
       {
-        "prompt": "You can easily hear your friend at the café now. Which sentence says why?",
+        "prompt": "“She’s only twelve, so she can’t drive. She isn’t ___.”",
         "options": [
-          "It’s too loud for us to talk here.",
-          "It’s quiet too for us to talk here.",
-          "It’s enough quiet for us to talk here.",
-          "It’s quiet enough for us to talk here."
-        ],
-        "answer": 3,
-        "explanation": "Enough goes after quiet because the café now lets you talk easily."
-      },
-      {
-        "prompt": "Your bag won’t fit because the shelf is narrow. Complete the message. That shelf isn’t ___ for my bag.",
-        "options": [
-          "enough wide",
-          "wide enough",
-          "too wide",
-          "narrow enough"
-        ],
-        "answer": 1,
-        "explanation": "Wide enough means having the width you need, and isn’t shows that the shelf lacks it."
-      },
-      {
-        "prompt": "The bus leaves in ten minutes. The walk takes two minutes. Complete the message. We have ___ to walk to the stop.",
-        "options": [
-          "enough room",
-          "too little time",
-          "enough seats",
-          "enough time"
-        ],
-        "answer": 3,
-        "explanation": "Enough comes before time, and ten minutes gives you the two minutes you need."
-      },
-      {
-        "prompt": "The soup burns your mouth, so you put it down. Which sentence explains what you do?",
-        "options": [
-          "The soup is cool enough to eat.",
-          "The soup is too hot to eat.",
-          "The soup is enough hot to eat.",
-          "The soup is hot enough to serve."
-        ],
-        "answer": 1,
-        "explanation": "Too goes before hot and says the heat stops you from eating the soup."
-      },
-      {
-        "prompt": "Five adults need a place to sit and only four seats are free. Which note fits?",
-        "options": [
-          "There aren’t enough seats for the group.",
-          "There are enough seats for the group.",
-          "The seats aren’t close enough for the group.",
-          "The seats are too low for the group."
+          "old enough",
+          "old too",
+          "too old",
+          "enough old"
         ],
         "answer": 0,
-        "explanation": "Four is fewer than five, so use aren’t enough before the noun seats."
+        "explanation": "She needs to be older. Enough goes after the adjective old."
       },
       {
-        "prompt": "You need a better photo because this one is dark and you can’t read the sign. Which request explains the problem?",
+        "prompt": "“We have ___ chairs for everybody. Come in and sit down!”",
         "options": [
-          "Could you send another photo? This one is bright enough.",
-          "Could you send another photo? This one is dark enough.",
-          "Could you send another photo? This one is too dark.",
-          "Could you send another photo? This one is dark too to read."
+          "too",
+          "not enough",
+          "enough",
+          "very"
         ],
         "answer": 2,
-        "explanation": "Too dark puts too before the adjective and explains why you need a better photo."
+        "explanation": "Everybody can sit, so the number is right."
+      },
+      {
+        "prompt": "“This jacket is ___ expensive. I only have a little money.”",
+        "options": [
+          "too much",
+          "too",
+          "much",
+          "enough"
+        ],
+        "answer": 1,
+        "explanation": "Before an adjective we use too."
+      },
+      {
+        "prompt": "Which sentence shows a problem?",
+        "options": [
+          "The music is loud enough.",
+          "The music is too loud.",
+          "The music is quite loud.",
+          "The music is very nice."
+        ],
+        "answer": 1,
+        "explanation": "Too loud means louder than is good."
+      },
+      {
+        "prompt": "“The table isn’t ___ for eight people. We need another one.”",
+        "options": [
+          "enough big",
+          "too big",
+          "too small",
+          "big enough"
+        ],
+        "answer": 3,
+        "explanation": "Eight people can’t sit there. Not big enough means too small."
+      },
+      {
+        "prompt": "“Do you have ___ to help me now?”",
+        "options": [
+          "too time",
+          "enough of time",
+          "enough time",
+          "time enough of"
+        ],
+        "answer": 2,
+        "explanation": "Enough goes before the noun time."
+      },
+      {
+        "prompt": "“The box is too heavy.” Which sentence has the same meaning?",
+        "options": [
+          "The box isn’t heavy enough.",
+          "The box is very light.",
+          "The box is light enough.",
+          "The box isn’t light enough."
+        ],
+        "answer": 3,
+        "explanation": "Too heavy and not light enough mean the same."
+      },
+      {
+        "prompt": "“It’s too dark ___ here.”",
+        "options": [
+          "to read",
+          "reading",
+          "read",
+          "for read"
+        ],
+        "answer": 0,
+        "explanation": "After too and an adjective, we can say to and a verb."
+      },
+      {
+        "prompt": "“This film is too long ___ my little brother, but he’s old ___ to understand it.”",
+        "options": [
+          "for / too",
+          "enough / for",
+          "to / enough",
+          "for / enough"
+        ],
+        "answer": 3,
+        "explanation": "Too long for a person. Old enough to do something."
       }
     ],
-    "transfer": "A volunteer puts a sign near the hall door. From the desk, you cannot read the small letters. You have two sheets of paper and need one for a new sign. Write a note explaining the problem and what you can do. Use too, adjective + enough and enough + noun. Underline the three phrases and check their word order."
+    "transfer": "Think of your bedroom, your classroom or your phone. Write three problems with too: “The desk is too ___ for me.” Then say the same three problems with not … enough: “The desk isn’t ___ enough.” Finally, write two sentences about good things: “There is enough ___ to ___.”"
   },
   "vocabulary": [
     {
-      "word": "caption",
-      "meaning": "words on a screen that show what people say or what you can hear",
-      "example": "I turned on the captions while the baby slept.",
-      "pair": "read the captions"
+      "word": "screen",
+      "meaning": "the flat part where you see a film or a picture",
+      "example": "The screen of my phone is broken.",
+      "pair": "a big screen"
     },
     {
       "word": "row",
-      "meaning": "a line of seats or things",
-      "example": "We sat in the second row for the school play.",
-      "pair": "front row"
+      "meaning": "a line of seats or people",
+      "example": "We sat in the second row.",
+      "pair": "in the front row"
     },
     {
-      "word": "aisle",
-      "meaning": "a space you can walk along between seats or shelves",
-      "example": "I left my basket in the aisle while I looked at the bread.",
-      "pair": "walk down the aisle"
+      "word": "neck",
+      "meaning": "the part of your body under your head",
+      "example": "I slept badly, and my neck hurts.",
+      "pair": "a long neck"
     },
     {
-      "word": "clear view",
-      "meaning": "a view that lets you see something well",
-      "example": "From the kitchen window we have a clear view of the garden.",
-      "pair": "a clear view of the stage"
+      "word": "headache",
+      "meaning": "when your head hurts",
+      "example": "Loud music gives me a headache.",
+      "pair": "have a headache"
     },
     {
-      "word": "level with",
-      "meaning": "at the same height or at the same point along a space",
-      "example": "Stop when the front of the car is level with the gate.",
-      "pair": "stand level with the window"
+      "word": "sell out",
+      "meaning": "when there are no more tickets or things to buy",
+      "example": "The tickets sell out in one hour.",
+      "pair": "sell out quickly"
     },
     {
-      "word": "at the end of",
-      "meaning": "at the last part of a line, street or other space",
-      "example": "We waited at the end of the street for the taxi.",
-      "pair": "at the end of the corridor"
+      "word": "wheelchair",
+      "meaning": "a chair with wheels for a person who can’t walk",
+      "example": "My uncle uses a wheelchair.",
+      "pair": "use a wheelchair"
     },
     {
-      "word": "hold",
-      "meaning": "keep something for someone for a short time",
-      "example": "Can you hold this table for us until seven?",
-      "pair": "hold a seat"
+      "word": "at the end",
+      "meaning": "in the last place",
+      "example": "Our house is at the end of the street.",
+      "pair": "at the end of the row"
     },
     {
-      "word": "reserved",
-      "meaning": "kept for a person or group",
-      "example": "This parking space is reserved for hotel guests.",
-      "pair": "a reserved table"
+      "word": "together",
+      "meaning": "with each other",
+      "example": "We always eat dinner together.",
+      "pair": "sit together"
     },
     {
-      "word": "pick up",
-      "meaning": "go and get something or someone",
-      "example": "I’ll pick up my coat from the cleaner’s on the way home.",
-      "pair": "pick up a parcel"
+      "word": "quite",
+      "meaning": "a little, but not very",
+      "example": "It’s quite cold. Take a coat.",
+      "pair": "quite loud"
     },
     {
-      "word": "front desk",
-      "meaning": "the place near the entrance where staff help visitors",
-      "example": "I left my room key at the front desk.",
-      "pair": "check in at the front desk"
+      "word": "miss",
+      "meaning": "not see or not catch something",
+      "example": "Hurry! We’ll miss the bus.",
+      "pair": "miss the end"
     },
     {
-      "word": "still free",
-      "meaning": "available now because nobody has taken or booked it",
-      "example": "Is the chair by the window still free?",
-      "pair": "a table that’s still free"
+      "word": "far",
+      "meaning": "a long way",
+      "example": "The station is far from my house.",
+      "pair": "too far"
     },
     {
-      "word": "run late",
-      "meaning": "be behind the time you planned",
-      "example": "I’m running late, so I’ll meet you inside the café.",
-      "pair": "run a little late"
+      "word": "glasses",
+      "meaning": "you wear them to see better",
+      "example": "I need glasses for reading.",
+      "pair": "wear glasses"
     }
   ],
   "speaking": {
-    "audience": "Maya and Leon, two adults coming to the film-caption practice night",
-    "first": "Maya wants to sit beside an aisle. Leon wants to look straight at the screen and read the captions. Reread the seat-row card and the booking reply. Make two short notes, one for each person, with a seat and a reason. Say your suggestions in two connected turns. The front desk holds both tickets from 6:10 to 6:25. Use the main hall door to enter. The back door beside row D is for leaving after the film. End by explaining when to collect the tickets and where to go in. Try a second take if a seat or time is hard to hear.",
-    "change": "At 6:12 on Friday, a sign at the front desk says the left aisle beside row B is closed. B1 and B2 are out of use. C3 is now taken for the evening. The volunteer can move Maya’s ticket to D1, which is beside the right aisle near the back door.",
-    "second": "Give Maya a new seat and explain how the view from there is different. Keep Leon’s original seat and the pickup deadline. Say which door they should use to come in. Finish with a polite question to Maya about the new seat. Record or say the whole update again after checking the details.",
+    "audience": "Two friends who are going to the cinema with you",
+    "first": "Your friend Anna has bad eyes and wants to sit close. Your friend Bek gets a headache near the screen and has long legs. You can buy three seats: row B in the middle, row E at the end or row J at the back. Talk about what each person wants. Use too and enough. Say which row you choose and why. Speak for about 45 seconds.",
+    "change": "Row E sells out while you are talking. Now you have two choices: two seats in row D and one in row G for today, or three seats together in row E tomorrow. Bek has a football game tomorrow until five. The film starts at six.",
+    "second": "Speak to your friends again. Say what happened. Compare the two choices: one good point and one problem for each. Give your idea, and ask Anna and Bek if they agree.",
     "checklist": [
-      "I give each person a seat and a reason in my first take.",
-      "In my update, I offer Maya D1 and keep Leon in C1.",
-      "I explain that the captions look smaller from D1.",
-      "I say to pick up the tickets by 6:25 and enter through the main hall door.",
-      "I say one or two sentences with too or enough and end with a polite question."
+      "I say what Anna needs and what Bek needs.",
+      "I use too before an adjective and enough after it.",
+      "I explain why my choice works for both.",
+      "In the second talk, I give a good point and a problem for each choice.",
+      "I ask my friends if they agree."
     ]
   },
   "writing": {
-    "audience": "The front desk volunteer who will prepare the two tickets",
-    "first": "Write a 50–90-word seating note in Maya’s name so the volunteer can get the right tickets ready. Use the seat-row card and booking reply. First sort your notes into three groups: seats, reason for each seat, and pickup plan. Maya plans to collect both tickets at 6:20. Ask politely for B1 for Maya and C1 for Leon, and give one reason for each choice.",
-    "change": "At 6:12 on Friday, the desk puts up a new sign. The left aisle beside row B is closed, and B1 and B2 are out of use. C3 is taken for the evening. D1 by the right aisle is free, and the desk can move Maya’s ticket there for the same 6:20 pickup.",
-    "second": "Rewrite the note in 50–90 words. Ask for D1 in place of B1. Keep C1 for Leon, Maya’s name on the booking and the 6:20 pickup. Say why D1 fits Maya’s aisle preference, and ask the volunteer to confirm both seat numbers. Reread the note as if you were getting the tickets ready.",
+    "audience": "Friends who want to go out with you",
+    "first": "Choose a film, a football match or a concert. Write a message to two friends. Say what it is, when it is and which seats you want to buy. Say why other seats are too far, too expensive or not good enough. Write 60 to 80 words.",
+    "change": "One friend writes: “I really want to come, but the ticket is too expensive for me. I only have half of the money. And it finishes too late for my last bus.”",
+    "second": "Write a kind answer. Suggest a cheaper seat, a different day or another way to help. Find an answer for the journey home too. Don’t make your friend feel bad about the money. Write 60 to 80 words.",
     "checklist": [
-      "The updated note has Maya’s booking name, two seat numbers and the 6:20 pickup time.",
-      "I ask for D1 for Maya and keep C1 for Leon.",
-      "I give a clear reason for each seat.",
-      "I use too or enough in a sentence about a real seating need.",
-      "I ask politely for confirmation and check that the final note is 50–90 words."
+      "I use too and enough two times each in the two messages.",
+      "I say why I choose these seats.",
+      "I give an idea for the ticket and an idea for the journey.",
+      "My answer is kind.",
+      "I ask a question at the end."
     ]
   },
   "immersion": {
-    "role": "A front desk volunteer on a separate practice night, helping two walk-ins who have no booking",
-    "goal": "Use the seat-row card and both hold rules to make a short desk notice and a ticket slip for two visitors who arrive together at 6:30 and want to sit together.",
+    "role": "You work at Star Cinema on Saturday evening.",
+    "goal": "Find seats for three groups for the film at 6:30, so that everyone can see and nobody is unhappy.",
     "constraints": [
-      "Both visitors want seats next to each other. One wants to read the captions from near the middle if possible.",
-      "Use this desk update as your starting point. At 6:30, B1 and B2 are free. C1 and C2 are waiting for two other visitors until 6:34. All other seats apart from C3 are taken.",
-      "The desk can hold B1 and B2 for these two visitors while they wait until 6:34.",
-      "Apply the two original rules. Maya’s booking hold ended at 6:25, and the request list for C3 is checked at 6:35.",
-      "Use the main hall door for entry. The film starts at 6:40."
+      "These seats are free: C4, C5, C6, E1 (a wheelchair place), E2, G7, G8, G9 and K1, K2.",
+      "Mr and Mrs Lee: he uses a wheelchair, and she wants to sit next to him.",
+      "Three students: they don’t have enough money for row G. Rows C and K cost 25,000 a seat, and row G costs 40,000. They have 80,000 together.",
+      "A mother with two small children: the children don’t like loud sound, and they often need the toilet."
     ],
-    "change": "At 6:34, the other visitors collect C1 and C2. B1 and B2 are still available for the walk-in visitors. Then, at 6:35, nobody on the request list needs C3. It has a clear view from the right end, but the seat next to it is taken.",
+    "change": "The mother says, “My son can’t see over the people in front of him. He isn’t tall enough!” The cinema has two high cushions for children, but only for rows G to K. And one of the students has a neck problem.",
     "deliverables": [
-      "Make a three-line desk note for 6:30, 6:34 and 6:35. For each time, say which seats the two visitors can take together and what has changed.",
-      "Write a 50–70-word notice to read to the two visitors after the 6:35 check. Offer the pair, explain the view from the side and explain what would happen if one person took C3. Use too or enough at least once.",
-      "Make one ticket slip with both final seat numbers, the entry door and the film start time."
+      "A seat plan with a name and a reason for each group",
+      "A short talk with the mother about her son",
+      "Two choices for the students, with the prices",
+      "A note for the next worker about any problem that is still open"
     ],
     "checklist": [
-      "My desk note puts the three checks in time order and shows when the middle pair is taken.",
-      "I offer B1 and B2 together and say where B1 is.",
-      "I offer C3 as a single seat only after the 6:35 check.",
-      "The notice gives the visitors a clear choice and explains why I suggest the pair.",
-      "The ticket slip agrees with the suggested pair and shows the main hall door and 6:40 start."
+      "Mr Lee is in E1 and Mrs Lee is in E2.",
+      "I check the money: three seats in row C cost 75,000.",
+      "The mother and her two children sit together.",
+      "The student with the neck problem has a choice.",
+      "I use too and enough in my reasons."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Where do you like to sit in a cinema or on a bus? Why? Step 2. Read the cinema’s advice. Draw the rows A to K and write one good thing and one bad thing for the front, the middle and the back. Step 3. Read the messages. In the first box, write what each friend needs. Step 4. Put the four friends in seats 9 to 12. Then answer the questions. Step 5. In the second box, write one question that needs both texts and explain your answer. Step 6. In the last box, write 50 words: which row is best for the group, and why? Use too and enough.",
+    "listening": "Step 1. Before you listen, look at the names of the seats: F9 to F12. Step 2. Listen to Malika’s call. In the first box, write the problem and the man’s idea. Draw the new seats. Step 3. Listen to Jasur. Write one good thing, one bad thing and one funny thing about the evening. Step 4. Answer the questions. Step 5. Write the sentence about popcorn in the second box as you hear it. Check it with the text. Step 6. Call a friend, or speak to yourself in the mirror: tell the story of Timur’s evening. In the last box, write your key words.",
+    "grammar": "Step 1. Read the rule. Look at your room and say one thing that is too small and one thing that is big enough. Step 2. Find too and enough in the friends’ messages. What comes after too? What comes before enough? Step 3. Do the questions. In the first box, write adjective or noun for three of them. Step 4. Do the task in the second box. Step 5. Very or too? Write two pairs of sentences in the last box, for example: “It’s very hot today.” “It’s too hot to work.” Say how the meaning changes.",
+    "vocabulary": "Step 1. Which words are about a cinema? Which are about your body? Write them in the first box. Step 2. Open the cards. Step 3. In the second box, write six sentences about a film, a trip or a game you went to. Step 4. Find four of the words in the cinema’s advice. Step 5. In the last box, write a talk between two people who have the wrong seats! Use six words. Step 6. Close the cards and finish these: a pair of ___, have a ___, sit ___, miss the ___.",
+    "speaking": "Step 1. In the first box, write two columns: Anna and Bek. What does each one need? Step 2. Look at the three rows. Which one is too close? Which one is too far? Talk for 45 seconds and record it. Step 3. Listen. Do you give a reason? Write two better sentences in the second box. Step 4. Open the new situation. Is six o’clock too early for Bek tomorrow? Talk again. Step 5. In the last box, write your final idea and the question you asked your friends.",
+    "writing": "Step 1. In the first box, write what, when, where and how much. Step 2. Write your message in the second box. Say why you don’t want the other seats. Step 3. Read it. Would you go? Step 4. Open the new situation. Your friend has two problems. Think of two answers for each one and choose the kindest. Write in the last box. Step 5. Check too and enough: are they in the right place? Then make one sentence softer with maybe or could.",
+    "immersion": "Step 1. Draw the free seats. In the first box, write what each group needs. Step 2. Start with the group that has the fewest choices. Who is it? Step 3. Write your plan in the second box and check the prices. Step 4. Open the new situation. Can the family use the high cushions in their seats? What can the student do? Step 5. In the last box, write your talk with the mother, the two choices for the students and the note for the next worker."
   }
 }

@@ -2,7 +2,7 @@
   "slug": "b1-before-the-walkway-opens-litter-survey",
   "title": "A Litter Survey Before the Walkway Opens",
   "level": "B1",
-  "summary": "Record what volunteers actually find and revise a route when part of the site is unavailable.",
+  "summary": "On Saturday, volunteers will walk by the river and count the litter. At the rehearsal, they made a small mistake, and the map told the wrong story. How can they make a map that people can trust this time?",
   "documents": [
     {
       "title": "Brief for the Saturday survey",
@@ -25,51 +25,51 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why must pairs count litter before the clean-up starts?",
+      "prompt": "Why must pairs count litter before the clean-up starts?",
       "options": [
         "The coordinator will close the gate at eight.",
-        "Volunteers need to take rubbish to the desk.",
-        "The count should describe what was originally there.",
+        "Volunteers need the walkway for their own work.",
+        "The count has to show where litter really gathers.",
         "The pairs are not allowed to bring a second sheet."
       ],
       "answer": 2,
-      "explanation": "Counting first provides the evidence requested for the later plan."
+      "explanation": "The team wants to learn where litter gathers, so the count must come before anything is removed."
     },
     {
-      "prompt": "1. What should pairs do with a group of wrappers they cannot count individually?",
+      "prompt": "What should pairs do with a group of wrappers they cannot count individually?",
       "options": [
         "Record it as zero.",
         "Separate the wrappers first.",
-        "Record each possible wrapper in a different column.",
+        "Write down their best guess of the total.",
         "Make one mark in the group column."
       ],
       "answer": 3,
       "explanation": "The group column preserves the observation without inventing a number."
     },
     {
-      "prompt": "1. What should pairs say about an object the team cannot reach?",
+      "prompt": "What should pairs do about an object that the clean-up team cannot reach?",
       "options": [
         "Remove the marker and place it closer.",
-        "Note it without leaving the walkway.",
         "Leave the object off both sheets.",
+        "Note it without leaving the walkway.",
         "Ask one volunteer to cross the closed area."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The notice asks for a note and requires people to stay on the path."
     },
     {
-      "prompt": "2. Why were spaces wrongly shown as clear?",
+      "prompt": "At the rehearsal, why did some spaces appear clear on the map by mistake?",
       "options": [
         "Cup counts appeared twice on the map.",
-        "The wrong pairs changed roles halfway.",
-        "Objects that could not be collected were marked twice.",
-        "Unchecked sections had the same mark as checked sections with no litter."
+        "The pairs had changed roles too early in the survey.",
+        "Objects that were difficult to collect had been left off both sheets.",
+        "Sections nobody had checked were marked zero, like empty ones."
       ],
       "answer": 3,
       "explanation": "The organiser explains that two meanings were recorded as one."
     },
     {
-      "prompt": "2. What belongs next to a blank count on Saturday?",
+      "prompt": "What belongs next to a blank count on Saturday?",
       "options": [
         "The time the clean-up team will arrive",
         "The largest count another pair reported",
@@ -80,7 +80,7 @@
       "explanation": "The note explains what stopped a count."
     },
     {
-      "prompt": "2. What should happen to disagreements between pairs?",
+      "prompt": "What should happen to disagreements between pairs?",
       "options": [
         "They should guide a repeat check.",
         "They should be removed before making the map.",
@@ -93,18 +93,18 @@
   ],
   "listening": [
     {
-      "prompt": "1. Why did Noah leave marker three blank for bottles?",
+      "prompt": "Why did Noah leave marker three blank for bottles?",
       "options": [
         "The marker number was missing.",
-        "Grass blocked part of the view.",
+        "There were definitely no bottles there.",
         "The coordinator had collected his sheet.",
-        "There were definitely no bottles there."
+        "Grass blocked part of the view."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Noah could not see the lower edge of the path."
     },
     {
-      "prompt": "1. Why are cans at marker three different?",
+      "prompt": "Why can Ella and Noah still count the cans at marker three?",
       "options": [
         "A different team counted them.",
         "They were visible on the path.",
@@ -115,29 +115,29 @@
       "explanation": "The cans could be seen even though bottles at the edge could not."
     },
     {
-      "prompt": "1. How should they correct the record?",
+      "prompt": "How does Noah want to correct the record?",
       "options": [
-        "Add a new entry with the time while keeping the first one.",
-        "Remove the old sheet after the break.",
         "Use a zero on both sheets.",
+        "Remove the old sheet after the break.",
+        "Add a new entry with the time while keeping the first one.",
         "Give the coordinator one combined number."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Noah asks for the original entries and a timed correction."
     },
     {
-      "prompt": "2. What is the reason not to check markers five and six?",
+      "prompt": "What is the reason not to check markers five and six?",
       "options": [
         "The litter is too far from the path.",
-        "A gate will stay closed for maintenance.",
+        "Another pair has already checked those markers.",
         "The group is finishing before the gates open.",
-        "Another pair has already checked those markers."
+        "A gate will stay closed for maintenance."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Work beyond marker four keeps the gate closed."
     },
     {
-      "prompt": "2. Why does the coordinator suggest checking marker two?",
+      "prompt": "Why does the coordinator suggest checking marker two?",
       "options": [
         "Two pairs reported different cup totals.",
         "The cans have moved since the rehearsal.",
@@ -148,7 +148,7 @@
       "explanation": "A repeat count can help clarify the discrepancy."
     },
     {
-      "prompt": "2. What extra detail matters for the repeat count?",
+      "prompt": "What extra detail matters for the repeat count?",
       "options": [
         "How many sheets they took",
         "Where the pair stood",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Past simple and past continuous in reports",
-    "explanation": "Use past continuous for an activity in progress at an earlier point. Use past simple for the short event, decision or finished action that happened then. A report can combine them to separate observation conditions from what happened.",
+    "focus": "What was happening, and what happened: was counting, counted",
+    "explanation": "“We were counting the bottles when it started to rain.”\nCounting was the longer action. We were in the middle of it. The rain started at one moment.\n\nLonger action: was or were + -ing: “I was writing”, “they were standing”.\nShort or finished action: past simple: “it started”, “we counted twelve cups”.\n\nBefore the longer action we often use while: “While we were walking, a cup rolled past.”\n\nUsual mistake: “We counting when it rained.” Don’t forget was or were.\n\nIn Russian, one past form can mean both “I read” and “I was reading”. In English, you have to choose.",
     "examples": [
       {
         "before": "We were reach marker four when the gate closed.",
         "after": "We were approaching marker four when the gate closed.",
-        "why": "Use was or were and an -ing form for the ongoing action."
+        "why": "They weren’t at marker four yet, so we need were and the -ing form: were approaching."
       },
       {
         "before": "The volunteer writing a note when it began to rain.",
         "after": "The volunteer was writing a note when it began to rain.",
-        "why": "Was makes the ongoing verb phrase complete."
+        "why": "The -ing form needs was or were before it: was writing."
       },
       {
-        "before": "When the fence was open, we counted the bottles yesterday at eight.",
-        "after": "At eight yesterday we counted the bottles while the fence was open.",
-        "why": "The count is a finished action. The open fence describes the circumstances."
+        "before": "When it began to rain, we was counting the bottles.",
+        "after": "When it began to rain, we were counting the bottles.",
+        "why": "With we we use were, not was: we were counting."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "were counting"
         ],
         "answer": 3,
-        "explanation": "Were counting describes the action in progress."
+        "explanation": "We were in the middle of counting when the other pair came."
       },
       {
         "prompt": "The coordinator _____ the route at eight fifteen.",
@@ -200,7 +200,7 @@
           "had change"
         ],
         "answer": 0,
-        "explanation": "The clock time identifies one completed change."
+        "explanation": "This happened once, at a clear time, so we use the past simple."
       },
       {
         "prompt": "While we were looking at the path, a cup _____ against the fence.",
@@ -211,10 +211,10 @@
           "rolled"
         ],
         "answer": 3,
-        "explanation": "Rolled names the short event during the observation."
+        "explanation": "This was one short action while we were looking."
       },
       {
-        "prompt": "Which line describes what was happening at the point of arrival?",
+        "prompt": "We arrived, and a pair was in the middle of its work. Which sentence says this?",
         "options": [
           "A pair counted cans before we arrived.",
           "A pair was counting cans when we arrived.",
@@ -222,7 +222,7 @@
           "A pair counted cans after we had left."
         ],
         "answer": 1,
-        "explanation": "Only the first shows an ongoing action at that moment."
+        "explanation": "Was counting shows that the work had started and wasn’t finished."
       },
       {
         "prompt": "They _____ standing behind the bench when it rained.",
@@ -233,7 +233,7 @@
           "did"
         ],
         "answer": 0,
-        "explanation": "Plural they takes were plus standing."
+        "explanation": "With they we use were."
       },
       {
         "prompt": "What _____ when you lost sight of marker six?",
@@ -244,7 +244,7 @@
           "did you doing"
         ],
         "answer": 0,
-        "explanation": "The question asks about a continuing activity in the past."
+        "explanation": "The question is about an action that was going on: were you doing."
       },
       {
         "prompt": "At eight we reached the gate, but nobody _____ it then.",
@@ -255,10 +255,10 @@
           "were using"
         ],
         "answer": 1,
-        "explanation": "Nobody takes the singular was."
+        "explanation": "With nobody we use was. The action was in the past: was using."
       },
       {
-        "prompt": "Choose the sentence with a clear time order.",
+        "prompt": "First we finished the count, and then we wrote the correction. Which sentence is correct?",
         "options": [
           "While we finished the count, we were wrote the correction.",
           "We finished the first count, then we wrote the correction.",
@@ -266,10 +266,10 @@
           "We had writing the correction before we counted."
         ],
         "answer": 1,
-        "explanation": "The two simple past verbs show consecutive completed actions."
+        "explanation": "Two finished actions, one after the other, so both verbs are in the past simple."
       }
     ],
-    "transfer": "Create a three-scene account of a count that needs correction. Use a time at the start of every scene. Include at least two observation conditions and two finished events."
+    "transfer": "Write a short story in three parts about a count that went wrong. Start each part with a time. Say what people were doing, and then what happened. Use two verbs like were counting and two verbs like stopped."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A volunteer who will join during the break",
     "first": "Read the two survey documents and this field note: the gate before marker five is shut. At marker three, grass blocked the view of bottles, but cans were counted clearly. Give a 90-second handover explaining the shortened route and how to record marker three.",
     "change": "Two pairs report different cup counts at marker two. The new volunteer has time for only one short repeat check before returning the sheets.",
-    "second": "Record a second handover. Direct the new helper to the repeat check, say where to stand, and explain how to add a correction without replacing the first result.",
+    "second": "Record a second handover. Direct the new helper to the repeat check, say where to stand, and explain how to add a correction without replacing the first result. Listen to both recordings. Check two things: does the helper know where to stand, and did you say that the first number stays on the sheet?",
     "checklist": [
       "Separates missing evidence from a zero result",
       "Reports the two object types accurately",

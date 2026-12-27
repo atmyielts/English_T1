@@ -2,7 +2,7 @@
   "slug": "c1-chairs-for-people-who-dont-stay",
   "title": "Chairs for People Who Don’t Stay",
   "level": "C1",
-  "summary": "Revise a temporary seating plan for a wholesale produce hall without relying on occupancy counts alone.\n\nReading: Trace an unloaded visitor and a buyer with a trolley through the three seating locations. Mark where each written source supplies an observation and where you had to supply a guess. Propose a trial observation that could correct one of your guesses.\n\nVocabulary: Group the words into movement, visual information and consequences. Write pairs of short instructions for buyers and staff, using a different collocation for evidence and for action. Hide the key words and recover them from purpose alone.",
+  "summary": "A market hall is getting eighteen new chairs, and the designers want ten of them along the side wall. But a man who buys six boxes of greens before he opens his shop never sits there. Is he the problem, or is it the plan?\n\nReading: Read the memo and the notes from the walk. Follow two people through the hall: the man with his boxes, and the older visitor. Write down where each of them waits and why. Then find one thing that the designers’ survey couldn’t show.\n\nVocabulary: Choose six words from the list and write four short signs for the hall: two for buyers and two for staff. Then cover the list and say aloud what each sign asks people to do.",
   "documents": [
     {
       "title": "Design team memo",
@@ -27,7 +27,7 @@
     {
       "prompt": "Why are the designers fixing the chairs near the desks to rails?",
       "options": [
-        "To limit the time customers may wait in them.",
+        "To stop buyers from pulling chairs together to make larger groups.",
         "To make the collection clerk's voice carry farther.",
         "To keep chairs from being moved into the trolley route.",
         "To keep market owners from reclaiming chairs upstairs."
@@ -40,7 +40,7 @@
       "options": [
         "Whether people elsewhere can discover their order is ready.",
         "Which periods the earlier survey examined.",
-        "How the replacement chairs will be purchased.",
+        "Whether the chairs near the desks are occupied in the morning.",
         "Whether sellers use trolleys in the aisle."
       ],
       "answer": 0,
@@ -51,7 +51,7 @@
       "options": [
         "The buyer had previously been assigned a seat upstairs.",
         "Seat use depended on whether the buyer had boxes to keep beside him.",
-        "Only buyers who had collected six boxes were asked to comment.",
+        "The buyer used a wall seat only when he was carrying a heavy load of boxes.",
         "The preference applied only before his shop opened."
       ],
       "answer": 1,
@@ -61,7 +61,7 @@
       "prompt": "Why did an older visitor stop sitting near the entrance?",
       "options": [
         "The stall number never appeared on her printed order slip.",
-        "The seats had to be moved as soon as she arrived.",
+        "She found that the covered entrance was too cold for anyone waiting there long.",
         "She was asked not to stop other visitors walking by.",
         "She did not want to depend repeatedly on somebody relaying her number."
       ],
@@ -82,7 +82,7 @@
     {
       "prompt": "What is the central difference between the sources?",
       "options": [
-        "One rejects fixing any chairs; the other endorses fixing them all.",
+        "One wants every chair fixed to the wall; the other wants all of them to be movable in future.",
         "One supports two display boards and the other one display.",
         "One starts from where chairs are used; the other asks why using a chair might be difficult.",
         "One tracks buyers and the other only tracks sellers."
@@ -97,7 +97,7 @@
       "options": [
         "It could remove the need to check the time on order slips.",
         "It could imply the clerk is collecting the wrong boxes.",
-        "Customers could see another person’s name on it.",
+        "Customers could stand in front of it and stop others reading the card.",
         "Customers could take silence as evidence their order isn’t ready."
       ],
       "answer": 3,
@@ -117,7 +117,7 @@
     {
       "prompt": "Why should someone stand between the chairs and board in testing?",
       "options": [
-        "To practise calling two stall numbers at once.",
+        "To find out whether the clerk’s announcements can be heard from there.",
         "To test whether another person can block important instructions.",
         "To measure a direct line between the board and the trolley bay.",
         "To see how quickly a volunteer can check the box shelf."
@@ -153,35 +153,35 @@
         "A visible improvement can leave a separate practical requirement untested.",
         "No member of staff should be responsible for live information.",
         "A customer count determines who works by the desk.",
-        "A permanent position is always worse than a temporary one."
+        "Customers should be asked to approve any change before it is tried in the hall."
       ],
       "answer": 0,
       "explanation": "The display’s apparent authority can hide staleness and the seat tally hides a seller’s work disruption."
     }
   ],
   "grammar": {
-    "focus": "Reduced relative clauses and scope",
-    "explanation": "An active relative can often become an -ing phrase and a passive relative a past participle. The shortened clause describes the noun it follows. If scope, time or the responsible actor might be ambiguous, a full clause offers more control.",
+    "focus": "Shorter descriptions: the chairs installed near the wall",
+    "explanation": "“The customers waiting at the desk need a sign.” “The chairs installed near the wall are fixed.”\nThese are short for “the customers who are waiting” and “the chairs that were installed”.\n\nDoes the noun do the action? Use -ing: customers waiting. Does somebody do it to the noun? Use the past participle: chairs installed, numbers displayed.\n\nThe short phrase describes the noun just before it: in “the florist working beside the bay”, the florist is working. If the reader needs to know who did something or when, use the full form: “the chairs that the steward moved”.\n\nUsual mistake: “The boards updating at the desk” says that the boards update something. Say “the boards updated at the desk”.\n\nIn Russian and Uzbek, a long phrase like this can stand before the noun. In English it comes after it: not “the installed near the wall chairs”.",
     "examples": [
       {
         "before": "The customers which wait at the entrance need another cue.",
         "after": "The customers waiting at the entrance need another cue.",
-        "why": "Waiting actively describes customers."
+        "why": "Which is for things, and customers are people. In the short form we use waiting, because the customers do the action."
       },
       {
         "before": "The boards updating at the desk show the time.",
         "after": "The boards updated at the desk show the time.",
-        "why": "Staff update boards, so a passive reduction is needed."
+        "why": "The boards don’t update anything. Somebody updates them, so we need updated."
       },
       {
         "before": "The space cleared by the steward for a trolley was not a formal bay.",
         "after": "The space the steward cleared for a trolley was not a formal bay.",
-        "why": "A full relative explicitly retains who did the work."
+        "why": "Both sentences are correct. In the second one, the steward is the subject, so we see at once who did the work."
       }
     ],
     "questions": [
       {
-        "prompt": "Which reduction says a chair was placed by somebody else?",
+        "prompt": "“The chairs that somebody installed near the wall are fixed.” Which shorter sentence is correct?",
         "options": [
           "The chairs installing near the wall are fixed.",
           "The chairs installed near the wall are fixed.",
@@ -189,10 +189,10 @@
           "The chairs which installing near the wall are fixed."
         ],
         "answer": 1,
-        "explanation": "Installed is a past participle describing chairs as the objects of installation."
+        "explanation": "The chairs didn’t install anything. Somebody installed them, so we use the past participle: installed."
       },
       {
-        "prompt": "Which sentence describes customers actively waiting?",
+        "prompt": "“Customers who are standing near the desk can hear the announcement.” Which shorter sentence is correct?",
         "options": [
           "Customers stood near the desk can hear the announcement.",
           "Customers are standing near the desk can hear the announcement.",
@@ -200,21 +200,21 @@
           "Customers been standing near the desk can hear the announcement."
         ],
         "answer": 2,
-        "explanation": "Standing is an active reduced relative for those who are standing."
+        "explanation": "The customers do the action, so who are standing becomes standing."
       },
       {
-        "prompt": "Who was near the corner in ‘We spoke to the florist working beside the bay’?",
+        "prompt": "“We spoke to the florist working beside the bay.” Who was working beside the bay?",
         "options": [
-          "The people who spoke",
-          "The trolley",
+          "The people who spoke to her",
+          "The people waiting at the bay",
           "The florist",
-          "A porter"
+          "The sentence doesn’t say"
         ],
         "answer": 2,
-        "explanation": "Working modifies the adjacent noun florist."
+        "explanation": "A short phrase like this describes the noun just before it: the florist."
       },
       {
-        "prompt": "Which sentence clearly identifies volunteers as the people updating the board?",
+        "prompt": "The volunteers write the time of the last check on a board. Which sentence says who updates the board?",
         "options": [
           "The board the volunteers update shows the last check time.",
           "The volunteers updated by the board show the last check time.",
@@ -222,10 +222,10 @@
           "The board updating the volunteers shows the last check time."
         ],
         "answer": 0,
-        "explanation": "The full relative puts volunteers explicitly in the subject position."
+        "explanation": "In the board the volunteers update, the volunteers are the subject, so they do the updating."
       },
       {
-        "prompt": "Which version preserves the past fact in ‘the desks that stood here before the renovation’?",
+        "prompt": "“The desks that stood here before the renovation are gone.” Which phrase also shows that they aren’t here now?",
         "options": [
           "The desks which are standing here",
           "The desks being renovated here",
@@ -233,10 +233,10 @@
           "The desks that used to stand here"
         ],
         "answer": 3,
-        "explanation": "Used to retains the past-only meaning that standing alone may lose."
+        "explanation": "Used to stand is about the past only. Standing here could mean now."
       },
       {
-        "prompt": "Rewrite ‘the number that is displayed at the entrance’ economically.",
+        "prompt": "“The number that is displayed at the entrance” is a little long. Which shorter phrase is correct?",
         "options": [
           "the number to display the entrance",
           "the number displaying at the entrance",
@@ -244,10 +244,10 @@
           "the number displayed at the entrance"
         ],
         "answer": 3,
-        "explanation": "Displayed keeps the original passive relation."
+        "explanation": "Somebody displays the number, so that is displayed becomes displayed."
       },
       {
-        "prompt": "Which sentence makes it clear an aisle can still be obstructed even when customers use the right furniture?",
+        "prompt": "Some people use the right trolley and still block the aisle, because they leave it in the wrong place. Which sentence is correct?",
         "options": [
           "Trolleys that were parking the aisle can still block the wall.",
           "Trolleys parked too far from the wall can still block the aisle.",
@@ -255,10 +255,10 @@
           "Trolleys when park too far can still block the aisle."
         ],
         "answer": 1,
-        "explanation": "Parked states a passive relation and too far identifies the problematic position."
+        "explanation": "Trolleys parked too far from the wall means trolleys that somebody parked there."
       },
       {
-        "prompt": "Which revision distinguishes the florist affected by the change from someone who actively changed the bay?",
+        "prompt": "The new bay took the florist’s working space, although she hadn’t asked for any change. Which sentence describes her correctly?",
         "options": [
           "The florist whose work was displaced by the bay offered a compromise.",
           "The bay whose florist was working changed the compromise.",
@@ -266,10 +266,10 @@
           "The florist was displacing the bay, offering a change."
         ],
         "answer": 0,
-        "explanation": "The full relative identifies the effect on the florist’s work without assigning her responsibility."
+        "explanation": "The full clause with whose shows that the change happened to her work. She didn’t cause it."
       }
     ],
-    "transfer": "Rewrite an instruction card with two active and two passive reduced relatives. Ask another reader to underline the noun each one describes. Restore the full clause wherever they choose a different noun."
+    "transfer": "Choose a card with instructions and rewrite it. Use two short descriptions with -ing and two with a past participle. Wait an hour, read the card again and underline the noun that each one describes. If you have to think about it, go back to the full form with who, which or that."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Shoppers and stall workers at an opening briefing",
     "first": "Describe and defend a trial route with the trolley bay, updates, and a reliable fallback. Narrate a loaded customer’s journey and an unencumbered customer’s journey.",
     "change": "The market lends you a sign, but short-term staff cannot supply updates. An adjacent stall gets an urgent morning delivery.",
-    "second": "Give a separate three-minute announcement. Route a buyer to a dependable status source and explain how you will change the trial after the delivery.",
+    "second": "Give a separate three-minute announcement. Route a buyer to a dependable status source and explain how you will change the trial after the delivery. Record it and listen as the buyer with a full trolley. Check two things: where do you go first, and where do you find the latest news?",
     "checklist": [
       "Explain what staff actually update.",
       "Include one route with a load and one without.",

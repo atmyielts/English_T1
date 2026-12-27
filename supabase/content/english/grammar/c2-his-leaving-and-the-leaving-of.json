@@ -1,0 +1,183 @@
+{
+  "item": {
+    "title": "His leaving, him leaving, the closing of the school",
+    "explanation_text": "An -ing clause can act as a noun phrase and still have its own subject. In formal English, that subject takes a possessive form: “Their arriving late delayed the vote.” In everyday English, an object pronoun or a plain noun is normal, especially after a verb or preposition: “I don’t mind them arriving late.” “We were surprised at Rustam leaving so early.” At the start of a sentence, the possessive is still the safer choice, and “Him leaving so early” belongs to speech.\n\nThe possessive is avoided when it would be clumsy: with long phrases (“the chance of the man in the blue coat winning”), with inanimate nouns (“the danger of the roof collapsing”) and with words such as something or this.\n\nAfter verbs of perception such as see, hear and notice, only the object form is possible: “I heard him singing”, never “his singing” if you mean the event in progress. “I like his singing” is different: it is about how he sings.\n\nA third type is fully a noun: the + -ing + of + object. “The closing of the school took a year.” It takes adjectives, where the verbal type takes adverbs: “the sudden closing of the school”, but “suddenly closing the school”. Do not mix the two: “the closing the school” and “closing of the school” without the are both unsatisfactory in careful writing.",
+    "contrast_text": "“I remember my grandfather singing that song” recalls an occasion. “I remember my grandfather’s singing” recalls the way he sang. “The singing of that song was forbidden” treats the action as a formal, impersonal event.",
+    "common_error_pattern": "Russian то, что он ушёл and Uzbek uning ketishi give two routes. Uzbek has a possessive here, which helps with “his leaving”, but learners then use it after see and hear: “I saw his leaving.” Russian speakers prefer a clause, “that he left”, even after a preposition: “because of that he left”.",
+    "tags": [
+      "c2",
+      "gerunds",
+      "possessives",
+      "nominalisation"
+    ],
+    "examples": [
+      {
+        "bad": "We were surprised at that he resigned.",
+        "good": "We were surprised at his resigning."
+      },
+      {
+        "bad": "I saw his climbing over the fence.",
+        "good": "I saw him climbing over the fence."
+      },
+      {
+        "bad": "The repairing the roof took three weeks.",
+        "good": "The repairing of the roof took three weeks."
+      },
+      {
+        "bad": "The danger of the ice’s breaking kept us on the shore.",
+        "good": "The danger of the ice breaking kept us on the shore."
+      }
+    ],
+    "slug": "c2-his-leaving-and-the-leaving-of",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 530,
+    "focus_area": "gerund-subjects"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A formal letter",
+      "instructions": "Complete the sentence with the possessive form of “you”.",
+      "prompt_text": "We would appreciate ___ returning the signed form by Thursday.",
+      "accepted_answers": [
+        "your"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Caught in the act",
+      "instructions": "Choose “him” or “his”. The verb describes something seen in progress.",
+      "prompt_text": "Nobody noticed ___ slipping the note under the door.",
+      "accepted_answers": [
+        "him"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "fill",
+      "title": "How she plays",
+      "instructions": "Choose “she” or “her”.",
+      "prompt_text": "What struck the jury was ___ playing: light, quick and a little dangerous.",
+      "accepted_answers": [
+        "her"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A fully nominal form",
+      "instructions": "Write the missing word.",
+      "prompt_text": "The baking ___ the wedding bread is left to the oldest women in the street.",
+      "accepted_answers": [
+        "of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Adjective or adverb?",
+      "instructions": "Choose “careful” or “carefully”. Look at the words around the gap.",
+      "prompt_text": "The ___ cleaning of the fresco took two summers.",
+      "accepted_answers": [
+        "careful"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "After a verb of perception",
+      "instructions": "One word is in the wrong form. Correct it.",
+      "prompt_text": "We heard their arguing in the corridor until midnight.",
+      "accepted_answers": [
+        "We heard them arguing in the corridor until midnight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two patterns mixed",
+      "instructions": "Add one word so that the phrase is correct. Keep “The”.",
+      "prompt_text": "The painting the ceiling required a team of eight.",
+      "accepted_answers": [
+        "The painting of the ceiling required a team of eight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From that-clause to -ing",
+      "instructions": "Rewrite the sentence in a formal style. Replace “the fact that she refused” with a possessive and an -ing form.",
+      "prompt_text": "The fact that she refused the prize made headlines.",
+      "accepted_answers": [
+        "Her refusing the prize made headlines."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A complaint in a formal tone",
+      "instructions": "Rewrite the sentence, using a possessive in place of the object pronoun.",
+      "prompt_text": "The landlord objected to us keeping a parrot.",
+      "accepted_answers": [
+        "The landlord objected to our keeping a parrot."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An impersonal event",
+      "instructions": "Rewrite the sentence. Begin with “The opening of”, use the verb “take” in the past, and leave out “They”.",
+      "prompt_text": "They opened the tomb. It took nine hours.",
+      "accepted_answers": [
+        "The opening of the tomb took nine hours."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A risk on the river",
+      "instructions": "Make one sentence from all the tiles. Begin with “There was”.",
+      "prompt_text": "breaking / in the wind / a danger / the rope / There was / of",
+      "accepted_answers": [
+        "There was a danger of the rope breaking in the wind."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two styles, one complaint",
+      "instructions": "Rewrite the whole passage in a more formal style. Change the object pronoun before each -ing form into a possessive, and change nothing else.",
+      "prompt_text": "The committee regrets you being kept waiting. It was not informed of them having changed the date, and it apologises for me not replying sooner.",
+      "accepted_answers": [
+        "The committee regrets your being kept waiting. It was not informed of their having changed the date, and it apologises for my not replying sooner.",
+        "The committee regrets your being kept waiting. It wasn’t informed of their having changed the date, and it apologises for my not replying sooner."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A museum label",
+      "instructions": "Rewrite both sentences. Begin the first with “The weaving of the carpet” and the second with “The dyeing of the wool”. Keep the times, and use “took” and no person.",
+      "prompt_text": "Four sisters wove the carpet. It took them a year. A neighbour dyed the wool. It took him a month.",
+      "accepted_answers": [
+        "The weaving of the carpet took a year. The dyeing of the wool took a month."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.gerund-subjects"
+    }
+  ]
+}

@@ -4,79 +4,99 @@
     "title": "Resolve a mismatch between an original and a translated sign",
     "level": "C2",
     "mission_type": "problem_solving",
-    "context_text": "A bilingual notice at a research library was meant to allow visits arriving shortly before closing only with staff approval. The translation sounds like an absolute refusal.",
+    "context_text": "A notice at a research library was meant to say that, shortly before closing, a brief visit is possible only if the duty supervisor agrees. The translation on the door sounds like an absolute refusal.",
     "objective_text": "Draft a clear notice that preserves the discretionary exception without disguising the last admission time.",
     "target_vocabulary": [
-      "register",
-      "implication",
-      "provisional",
-      "entry",
-      "exception"
+      "routine",
+      "admit",
+      "entitled",
+      "exception",
+      "duty supervisor",
+      "punish"
     ],
     "success_conditions": [
-      "Draft a clear notice that preserves the discretionary exception without disguising the last admission time.",
-      "State the entry cutoff",
-      "State when the library closes",
-      "Locate authority",
-      "Bound the exception",
-      "Explain the modal"
+      "Give the time when routine entry ends",
+      "Give the closing time",
+      "Say who decides",
+      "State the condition",
+      "Explain the key word to the translator"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the published notice",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Original instruction for staff: At 5:30 stop routine entry. A duty supervisor may allow a brief visit if it can be completed by 6:00. Printed translation: No visitors will be admitted after 5:30. Posted closing time: 6:00.",
-      "estimated_minutes": 4,
+      "title": "Read the file on the sign",
+      "instructions": "A sign can be translated without a mistake and still be wrong. Follow the text from the instruction to the door, and find the point at which something got lost.",
+      "prompt_text": "THE SIGN ON THE DOOR (TRANSLATION)\n“No visitors will be admitted after 5:30. The library closes at 6:00.”\n\nTHE ORIGINAL INSTRUCTION TO STAFF\n“At 5:30 stop routine entry. The duty supervisor may allow a brief visit if it can be completed by 6:00.”\n\nHOW IT HAPPENED\nThe second sentence of the instruction was on the back of the sheet, and the translator was sent a photograph of the front. She translated what she had, and she translated it correctly. Nobody compared the two versions before the sign was printed.\n\nWHAT HAS HAPPENED SINCE\nMonday, 5:35. A man came to return a book that was due that day. He read the sign, went home and was charged for a late return.\nTuesday, 5:40. A student who had once worked here, and knew the original rule, asked for the supervisor. He was let in and collected a reserved article in four minutes.\nThursday, 5:45. A visitor who had heard about the student demanded to use the microfilm reader until six. The supervisor said no, because the machine alone takes ten minutes to set up. She complained in writing. She called it a rule for people who already know the rule.\n\nOUR VIEW OF THE COMPLAINT\nShe was not entitled to a long visit, and the supervisor’s decision was right. But her last sentence is fair. The sign tells the public one thing while the staff do another, and the man with the book paid for believing it.\n\nWHAT THE NEW TEXT MUST DO\nThe log shows two dangers. A sign that hides the exception punishes the people who trust it. A sign that advertises it too warmly will be read as a promise. The supervisor has only one question to ask: can this be finished by six? How politely someone asks has nothing to do with it, and neither does whether the staff know the person’s face.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "What does the translation lose?",
+          "prompt": "What does the sign on the door leave out?",
           "options": [
-            "The routine cutoff itself",
-            "The building's afternoon closing time",
-            "The possibility of a supervisor-approved brief visit"
+            "The chance of a short late visit",
+            "The time when routine entry stops",
+            "The time when the building closes"
           ],
-          "answer_index": 2,
-          "explanation": "The staff instruction contains a limited exception missing from the notice."
+          "answer_index": 0,
+          "explanation": "The instruction lets the duty supervisor allow a brief visit after 5:30. The sign does not mention it."
         },
         {
-          "prompt": "Who can decide whether a late visit is possible?",
+          "prompt": "What was the translator’s part in the mistake?",
           "options": [
-            "Anyone arriving before six",
-            "The first employee to see a visitor",
-            "The duty supervisor"
+            "She misunderstood the word “may”",
+            "She shortened the text to fit the door",
+            "She had none, as the text she got was incomplete"
           ],
           "answer_index": 2,
-          "explanation": "Only the duty supervisor can authorise the exception."
+          "explanation": "She was sent the front of the sheet only, and she translated that correctly."
+        },
+        {
+          "prompt": "In what respect was Thursday’s complaint justified?",
+          "options": [
+            "The visitor had a right to use the reader until six",
+            "Only insiders could know that an exception existed",
+            "The supervisor preferred people whom he knew"
+          ],
+          "answer_index": 1,
+          "explanation": "“A rule for people who already know the rule”: the sign told the public something different from what the staff did."
+        },
+        {
+          "prompt": "What should decide whether a late visitor is let in?",
+          "options": [
+            "Whether the visit can end by six",
+            "How urgent the visitor says it is",
+            "Whether something has been reserved"
+          ],
+          "answer_index": 0,
+          "explanation": "The supervisor has only one question to ask: can this be finished by six?"
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear a desk worker explain what happens",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The woman at the desk knows how visitors really read signs. Listen to her suggestion for the order of the information, and to the wording that she warns you about.",
       "prompt_text": "When someone sees ‘ask us after half past five’, they often take it as a promise of service until six. We can answer a quick question during that time, but a reader who needs a long request should come earlier. Put the routine cutoff first. Then say a brief visit may be possible if the supervisor confirms it.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "What is the problem with the desk worker’s example wording?",
           "options": [
-            "It can imply an entitlement to a full visit",
-            "It fails to say when staff answer calls",
-            "It wrongly forbids routine admission"
+            "It fails to say when the staff will answer the telephone",
+            "It sounds like a right to stay until closing time",
+            "It forbids routine admission in the afternoon"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "A general invitation can sound like a guarantee."
         },
         {
           "prompt": "Why must the length of a visit matter?",
           "options": [
-            "It still has to finish by closing time",
+            "The supervisor is only available at noon",
             "All visitors have equal scheduled time",
-            "The supervisor is only available at noon"
+            "It still has to finish by closing time"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "Only visits that finish by six can qualify."
         }
       ]
@@ -84,30 +104,62 @@
     {
       "kind": "speak",
       "title": "Explain your editing choice",
-      "prompt_text": "Someone proposes removing all mention of the exception because the translated sentence is shorter.",
-      "instructions": "Explain whose decision is obscured by the current text and how to keep the exception from sounding guaranteed.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Colleague: Let’s keep “No visitors after 5:30”. It’s shorter, and we save ourselves the arguments.",
+      "instructions": "Explain whom the short version harms and whose decision it hides. Then say how you would mention the exception without promising anything.",
+      "goal": "The colleague sees why the exception must be on the sign and how to word it safely.",
       "estimated_minutes": 6,
       "min_words": 40,
       "model_answer": "The existing sign hides the discretion of the duty supervisor. We can state the routine cutoff first, then say a brief visit may be possible with approval. That wording lets a visitor ask without suggesting that everyone has a right to enter until six.",
       "points": [
         {
-          "label": "Name the decision-maker",
+          "label": "Show what the short version does to people",
           "any": [
-            "duty supervisor"
+            "untrue",
+            "not true",
+            "fine",
+            "charged",
+            "paid",
+            "trust*",
+            "believe*",
+            "unfair",
+            "know about it",
+            "know the rule",
+            "hides",
+            "hide",
+            "hidden",
+            "went home",
+            "complain*",
+            "turned away",
+            "punish*",
+            "mislead*"
           ]
         },
         {
-          "label": "State the cutoff first",
+          "label": "Say who decides",
           "any": [
-            "routine cutoff first"
+            "supervisor*"
           ]
         },
         {
-          "label": "Use conditional phrasing",
+          "label": "Suggest wording that does not promise",
           "any": [
-            "may be possible",
-            "with approval"
+            "may",
+            "might",
+            "possible",
+            "if the",
+            "not a promise",
+            "without promising",
+            "no promise",
+            "cannot guarantee",
+            "approval",
+            "permission",
+            "agrees",
+            "by six",
+            "by 6",
+            "can be finished",
+            "on what condition",
+            "only if",
+            "can’t guarantee"
           ]
         }
       ]
@@ -115,43 +167,78 @@
     {
       "kind": "reply",
       "title": "Provide final public wording and a translator’s note",
-      "prompt_text": "Write a two-sentence sign and a short note explaining the modal choice.",
-      "instructions": "Give the routine cutoff and building closing time, identify the practical test for the exception, and explain how the wording handles different visitor expectations.",
-      "goal": "Draft a clear notice that preserves the discretionary exception without disguising the last admission time.",
+      "prompt_text": "Please send the final sign, two or three sentences, and a note for whoever translates it next.",
+      "instructions": "On the sign, give the time when routine entry ends, the closing time, who can make an exception and on what condition. In the note, explain why the wording must not become stronger or weaker in another language.",
+      "goal": "A visitor can act on the sign, and the next translator knows which word carries the meaning.",
       "estimated_minutes": 15,
       "min_words": 70,
       "model_answer": "Sign: Routine admission ends at 5:30. After that, the duty supervisor may admit you for a brief visit that can finish before the library closes at 6:00. Translator’s note: The word may keeps the late option visible without promising entry. The cutoff remains the first information a reader encounters, and the requirement to finish before closing explains why a short enquiry might be possible when a longer visit cannot be accommodated.",
       "points": [
         {
-          "label": "State the entry cutoff",
+          "label": "Give the time when routine entry ends",
           "any": [
-            "routine admission ends at 5:30"
+            "half past five",
+            "half past 5",
+            "half five",
+            "five thirty",
+            "5 30",
+            "5 30pm",
+            "5 30am",
+            "17 30"
           ]
         },
         {
-          "label": "State when the library closes",
+          "label": "Give the closing time",
           "any": [
-            "closes at 6:00"
+            "6 00",
+            "closes at 6",
+            "closes at six",
+            "by 6",
+            "by six",
+            "before 6",
+            "before six",
+            "at six",
+            "at 6",
+            "18 00",
+            "6pm"
           ]
         },
         {
-          "label": "Locate authority",
+          "label": "Say who decides",
           "any": [
-            "duty supervisor"
+            "supervisor*"
           ]
         },
         {
-          "label": "Bound the exception",
+          "label": "State the condition",
           "any": [
-            "brief visit that can finish",
-            "finish before the library closes"
+            "brief",
+            "short",
+            "finish*",
+            "complet*",
+            "few minutes",
+            "quick",
+            "end before",
+            "end by",
+            "over by"
           ]
         },
         {
-          "label": "Explain the modal",
+          "label": "Explain the key word to the translator",
           "any": [
-            "word may",
-            "without promising entry"
+            "may",
+            "modal",
+            "promise*",
+            "permission",
+            "possibility",
+            "possible",
+            "right to",
+            "must not",
+            "guarantee*",
+            "stronger",
+            "weaker",
+            "refusal",
+            "mustn’t"
           ]
         }
       ]

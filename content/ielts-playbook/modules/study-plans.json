@@ -1,0 +1,125 @@
+{
+  "slug": "study-plans",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts",
+      "title": "IELTS: ways to take the test",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "title": "IELTS: scoring in detail",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/cancellation-refund-and-transfer-policy",
+      "title": "British Council Uzbekistan: cancellation, refund and transfer policy",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/uzbekistan/transfer",
+      "title": "IDP IELTS Uzbekistan: changing a test date",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "answer_key": "BCACBACABC",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "5f5db366-b6e4-4a37-8e33-b527b9910419",
+        "heading": "Before You Choose a Plan",
+        "sort_order": 3,
+        "content_md5": "b0920d124a99b87a0be1937fcbe72f60"
+      },
+      "block_type": "rich_text",
+      "heading": "Before You Choose a Plan",
+      "content": {
+        "markdown": "Before choosing a study plan, answer these questions.\n\n### 1. What IELTS Test Type Do You Need?\n\nYou must know whether you need:\n\n- IELTS Academic\n- IELTS General Training\n- IELTS for UKVI\n- IELTS Life Skills\n- IELTS Online\n- To type the Writing paper or to handwrite it, where Writing on Paper is offered\n\nA study plan for Academic Writing is different from a plan for General Training Writing. Academic Task 1 requires describing visual information. General Training Task 1 requires writing a letter.\n\n### 2. What Score Do You Need?\n\nWrite your exact requirement.\n\nExamples:\n\n```text\nOverall 6.5, no skill below 6.0\n```\n\n```text\nOverall 7.0, Writing minimum 6.5\n```\n\n```text\nListening 8.0, Reading 7.0, Writing 7.0, Speaking 7.0\n```\n\nDo not write only:\n\n```text\nI need a good score.\n```\n\nA good score depends on your purpose.\n\n### 3. What Is Your Current Level?\n\nUse a realistic diagnostic.\n\nFor Listening and Reading:\n\n- Take official-style practice tests.\n- Record raw scores out of 40.\n- Convert them approximately to band scores.\n- Track question types that cause mistakes.\n\nFor Writing:\n\n- Write one Task 1 and one Task 2 under timed conditions.\n- Compare them against official Writing criteria.\n- Get feedback if possible.\n\nFor Speaking:\n\n- Record a full Speaking simulation.\n- Check fluency, development, vocabulary, grammar, and pronunciation.\n- Get feedback if possible.\n\n### 4. How Much Time Do You Really Have?\n\nBe honest.\n\nA “2-hour daily plan” is useless if you can only study 40 minutes after work. A realistic plan is better than an ideal plan you cannot follow.\n\nThink in weekly hours:\n\n- Light preparation: 4-6 hours per week\n- Moderate preparation: 7-10 hours per week\n- Intensive preparation: 12-18 hours per week\n- Crash preparation: 20+ hours per week for a short period\n\n### 5. Which Skill Is Blocking You?\n\nMany candidates do not need equal practice in all skills.\n\nIf your target is Overall 7.0 and your scores are:\n\n| Skill | Current |\n|---|---:|\n| Listening | 7.5 |\n| Reading | 7.0 |\n| Writing | 5.5 |\n| Speaking | 6.5 |\n\nYour main plan should focus on Writing. Doing more Listening tests may feel comfortable, but Writing is the bottleneck."
+      }
+    }
+  ],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "A real week, filled in",
+      "content": {
+        "markdown": "Most plans assume free evenings. This one belongs to Ravshan, 27, who works in a furniture shop from 9 to 6, five days a week. He takes Academic, needs 6.5, and has Listening 6.5, Reading 6.0, Writing 5.5 and Speaking 6.0. He has seven hours a week.\n\n| Day | Time | Task | What exists at the end |\n|---|---|---|---|\n| Monday | 40 min | Reading: one section, timed at 20 minutes, then 20 minutes on the mistakes | A list of causes |\n| Tuesday | 60 min | Writing: plan and write one Task 2 body paragraph, then rewrite it | Two versions of one paragraph |\n| Wednesday | 20 min, on the bus | Listening: replay last week's Part 3 and read the transcript | Five phrases he did not catch |\n| Thursday | 60 min | Writing: a full Task 1 in 20 minutes, then correct it | One corrected report |\n| Friday | 0 min | Free, and it stays free | |\n| Saturday | 2 h 30 min | A full Listening and Reading test, a break, then the mistakes | Two scores and their causes |\n| Sunday | 90 min | A timed Task 2, then 30 minutes of Speaking with a cousin by video call | An essay to send for comments, a recording |\n\nThe total is 7 hours. Writing gets about three of them, because it is his lowest score and the one that stops him.\n\nEach session ends with something he can see. \"Study Reading for an hour\" has no end, so it is easy to give up after twenty minutes and call it done.",
+        "exercise": {
+          "prompt": "Zilola, 19, has 6 hours a week. She needs 7.0 overall and 6.5 in each skill. Her scores are Listening 7.5, Reading 7.0, Writing 6.5 and Speaking 5.5.\n\nPlan her week in five lines. Give each line a task, a time and a result she can see.",
+          "answer": "Speaking is the only skill below its minimum. Raising it to 6.5 would also bring the total to 27.5 and the overall band to 7.0. A reasonable week:\n\n1. **Monday, 45 min.** Ten Part 1 questions recorded, then the same ten again. *Result: two recordings to compare.*\n2. **Wednesday, 60 min.** Three topic cards with one minute of notes each. *Result: three recordings, each close to two minutes.*\n3. **Thursday, 60 min.** A lesson or call with someone who asks Part 3 questions. *Result: three things to fix, in writing.*\n4. **Saturday, 105 min.** One Listening or Reading test, in turn, with the mistakes. *Result: a score, to be sure that nothing is slipping.*\n5. **Sunday, 90 min.** One Task 2 essay, and a repeat of Wednesday's weakest card. *Result: one essay, one better recording.*\n\nThat is 6 hours, with just over three on Speaking. If your plan gave Speaking less than half of the time, look again at which condition she fails."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Changing the plan after a mock test",
+      "content": {
+        "markdown": "A mock test should change next week. If it does not, you have spent three hours on a number.\n\n**What Ravshan's third mock showed.** Listening 28 out of 40, Reading 22. In Reading, sections 1 and 2 gave him 18 out of 26. In section 3 he had 4 out of 14, and seven of his answers were guesses in the last two minutes. His Task 2 was finished. His teacher wrote beside both body paragraphs: *example does not show the point*.\n\n| What he saw | What he was tempted to do | What he changed |\n|---|---|---|\n| 22 in Reading | Three more full tests | Saturday's Reading starts with section 3, while he is fresh, for two weeks |\n| Seven guesses | Read faster everywhere | A limit of 90 seconds for any one question, then a guess and on |\n| *Example does not show the point* | Learn more vocabulary | Tuesday's paragraph gets a new final sentence that begins *This means that...* |\n| Listening at 28 | Celebrate, and add nothing | Nothing. It is where he needs it |\n\nHe made three changes. More would have been a new plan, and nobody learns much in the week they start a new plan. Give each change two weeks before you judge it."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "When you miss a week",
+      "content": {
+        "markdown": "You will miss days. People get ill, exams come early, a sister gets married. What matters is the rule you use when you come back.\n\n**Do not add up the missed hours.** A seven-hour week followed by a fourteen-hour week usually ends in a third week of nothing.\n\n**Return with something small on the same day.** Fifteen minutes on yesterday's mistakes is enough. It tells you that the plan is still going.\n\n**Cut from the bottom.** If two weeks have gone, remove tasks in this order:\n\n1. General reading and listening in English\n2. Practice in skills that already meet the requirement\n3. The number of full tests\n\nFeedback on your weakest skill is the last thing to give up.\n\n**Decide about the date while a change is still free.** A full timed test two weeks before the exam comes too late for that. Take it before your own provider's free-change deadline. The rules differ and may change. This is what the two providers' pages for Uzbekistan said on 27 December 2026:\n\n| Provider | Changing the date | Take the deciding test |\n|---|---|---|\n| [British Council](https://www.britishcouncil.uz/en/exam/ielts/cancellation-refund-and-transfer-policy) | Free 15 or more days before the test. From 14 to 5 days before, it costs 25% of the fee. After that it is not possible | About three weeks before the exam |\n| [IDP](https://ielts.idp.com/uzbekistan/transfer) | Free only up to five weeks before the test, once, to a date within three months. The page is dated August 2021, so ask the centre | About six weeks before the exam |\n\nCancelling is different from changing. The British Council returns 75% of the fee if you cancel 15 or more days before, and nothing later.\n\nIf the test shows that you are still a full band below the target in some skill, move the date. If the difference is half a band, keep it and work on that skill."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "How much time does a band take?",
+      "content": {
+        "markdown": "You will see exact numbers for this on the internet. We do not give one, because we could not find an official figure that holds for everyone. Progress depends on your starting level, your first language, the hours you really study and whether anyone corrects you.\n\nYou can measure your own speed instead:\n\n1. Take a full timed test today. Write down the four scores.\n2. Study for four weeks and record the hours you **actually** did.\n3. Take another full test that you have never seen.\n4. Compare the marks, not the bands. *Reading went from 21 to 24 in 28 hours* tells you more than *still Band 6*.\n\nTwo warnings. Listening and Reading marks often rise quickly at first, when you learn the question types, and then more slowly. Writing often stays where it is for weeks and then moves once a habit has changed. Neither is a sign that you have stopped learning."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Is this plan going to survive?",
+      "content": {
+        "items": [
+          "The weekly total is a number I have managed at least once in the past month.",
+          "My weakest required skill gets the largest share.",
+          "Every session has a result I can see: a score, a paragraph, a recording or a list.",
+          "At least a third of the time goes to looking at mistakes.",
+          "Somebody other than me will see one essay or hear one recording each week.",
+          "There is one completely free day.",
+          "Practice is on a screen, and Writing is in the form I have booked.",
+          "A full mock test is in the calendar before the last day on which my provider lets me change the date free."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Nodira has three weeks. She meets her target in three skills and is half a band short in Writing. Which plan fits?\n\n- **A** A full mock test every day, so that exam conditions feel normal by the third week\n- **B** Writing four times a week with comments, one test in the other skills\n- **C** Equal time for all four skills\n\n**2.** Which entry in a study diary is the most useful?\n\n- **A** Reading, 1 hour, OK\n- **B** Did a lot of Reading and Writing today, feeling good about it\n- **C** Section 3, 6 out of 14, four lost on matching names\n\n**3.** You planned ten hours last week and did four. What should next week's plan be?\n\n- **A** About five hours, with the weakest skill first\n- **B** Sixteen hours, to catch up on what was missed\n- **C** Ten hours again, but with more discipline\n\n**4.** Two weeks before the test you find a new method for True/False/Not Given in a video. What is sensible?\n\n- **A** Change to it at once\n- **B** Change all your methods while there is still some time\n- **C** Try it on one passage and compare, then decide\n\n**5.** Hasan's Listening marks were 20, 26 and 27 in three months. He is worried that he has stopped improving. What is a fair reading?\n\n- **A** He has reached his limit\n- **B** Early gains came from learning the test, and later ones come more slowly\n- **C** He is studying too much, and a month without practice would help him",
+          "answer": "**1. B.** The gap is in one place and is small. Comments on her writing can close it. The weekly test protects the other three without taking over.\n\n**2. C.** It says what was done, how it went and what to work on. In a month the other two will tell you nothing.\n\n**3. A.** Four is what your life allowed. Five is a small step that you will probably manage. Sixteen punishes you for last week and is likely to fail by Wednesday.\n\n**4. C.** One passage costs twenty minutes and gives you evidence. Changing everything close to the test takes away routines that already work.\n\n**5. B.** A quick rise followed by a slower one is common. The next marks will come from hearing more, so transcripts and replaying will help more than extra tests."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** How should a mock test and its review share a Saturday morning of four hours?\n\n- **A** The test first, then a break, then at least an hour on mistakes\n- **B** Two tests in a row, then a quick look at both of the scores\n- **C** The review first and the test if time is left\n\n**7.** Which goal for a Tuesday session is easiest to check?\n\n- **A** Get better at Writing Task 2 before the weekend\n- **B** Understand what examiners want from body paragraphs\n- **C** Rewrite one paragraph so that the example shows the main idea\n\n**8.** You booked with the British Council in Uzbekistan. Three weeks before the exam, a full mock test puts your Speaking a full band below the target. What is the first thing to do?\n\n- **A** Check how many days you still have to change the date free\n- **B** Learn ten model answers by heart\n- **C** Practise as usual and hope for a familiar topic on the day\n\n**9.** Why does a good plan include a completely free day?\n\n- **A** Official guidance requires it\n- **B** It gives you a place to put work you missed, and rest\n- **C** English improves most on the days when you do not use it\n\n**10.** Mansur does all his Reading practice from printed books. His test is on computer. What should change?\n\n- **A** Nothing, because the questions are the same in both\n- **B** He should stop using books\n- **C** Some practice each week should be on a screen",
+          "answer": "**6. A.** The test finds the problems and the review does something about them. A second test finds the same problems again.\n\n**7. C.** When the session ends, the paragraph is there and you can read it. You cannot tell whether you have understood Task 2 until you do something with it.\n\n**8. A.** A full band in three weeks is unlikely. When we checked, a change was free until 15 days before the test, which leaves about six days to decide. You can go on practising either way.\n\n**9. B.** A plan without a gap breaks the first time something happens. The free day also protects the habit, because people give up plans they are tired of.\n\n**10. C.** The questions are the same, but scrolling, highlighting and typing answers are skills of their own. The books are still good practice material."
+        }
+      }
+    }
+  ]
+}

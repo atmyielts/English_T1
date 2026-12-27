@@ -65,8 +65,8 @@
         "options": [
           "Their list had fallen into the street.",
           "They found the wrong balcony.",
-          "They had looked away from a sound very close to them.",
-          "The woman lost her bell at the corner."
+          "The sound was very close to them all the time.",
+          "The bird came from the other side of the street."
         ],
         "answer_index": 2,
         "explanation": "They searched along the street, then found the bird right next to them on their own balcony."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The text says what colour the bicycle was.",
+        "prompt": "The bicycle was red.",
         "answer": "not_given",
         "explanation": "Kamol describes the bell and the rider but does not give the bicycle’s colour."
       },

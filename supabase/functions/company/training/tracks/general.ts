@@ -12,7 +12,7 @@ export const track: Track = {
   summary: {
     en: 'Everyday English for any job: introducing yourself, small talk, phone calls, emails, meetings, presentations, problem-solving and job interviews. For employees of Uzbek companies, government bodies and schools who work with foreign colleagues, partners and visitors.',
     ru: 'Английский на каждый рабочий день для любой профессии: знакомство, светская беседа, телефонные звонки, письма, совещания, презентации, решение проблем и собеседования. Для сотрудников узбекских компаний, госорганов и школ, которые работают с иностранными коллегами, партнёрами и гостями.',
-    uz: 'Har qanday kasb uchun kundalik ish ingliz tili: tanishuv, erkin suhbat, telefon qo‘ng‘iroqlari, xatlar, yig‘ilishlar, taqdimotlar, muammolarni hal qilish va ish suhbatlari. Xorijlik hamkasblar, hamkorlar va mehmonlar bilan ishlaydigan o‘zbek kompaniyalari, davlat idoralari va maktablar xodimlari uchun.',
+    uz: 'Har qanday kasb uchun kundalik ingliz tili: tanishuv, erkin suhbat, telefon qo‘ng‘iroqlari, xatlar, yig‘ilishlar, taqdimotlar, muammolarni hal qilish va ish suhbatlari. Xorijlik hamkasblar, hamkorlar va mehmonlar bilan ishlaydigan o‘zbek kompaniyalari, davlat idoralari va maktablar xodimlari uchun.',
   },
 
   scenarios: [
@@ -126,7 +126,7 @@ export const track: Track = {
       situation: {
         en: 'You have just joined the international department of Navro‘z Bank in Tashkent. Write a short email to Mr Daniel Brooks, your new contact at a partner bank in London. Introduce yourself, say what you are responsible for, and suggest a first video call next week: Tuesday or Wednesday at 3 p.m. Tashkent time.',
         ru: 'Вы только что начали работать в международном отделе Navro‘z Bank в Ташкенте. Напишите короткое письмо господину Дэниелу Бруксу, вашему новому контактному лицу в банке-партнёре в Лондоне. Представьтесь, расскажите, за что вы отвечаете, и предложите первый видеозвонок на следующей неделе: во вторник или в среду в 15:00 по ташкентскому времени.',
-        uz: 'Siz yaqinda Navro‘z Bankning Toshkentdagi xalqaro bo‘limiga ishga kirdingiz. Londondagi hamkor bankdagi yangi aloqa shaxsingiz janob Daniel Bruksga qisqa xat yozing. O‘zingizni tanishtiring, nimaga mas’ul ekaningizni ayting va kelgusi haftada seshanba yoki chorshanba kuni Toshkent vaqti bilan soat 15:00 da birinchi video qo‘ng‘iroqni taklif qiling.',
+        uz: 'Siz yaqinda Navro‘z Bankning Toshkentdagi xalqaro bo‘limiga ishga kirdingiz. Londondagi hamkor bankda endi siz bilan ishlaydigan janob Daniel Bruksga qisqa xat yozing. O‘zingizni tanishtiring, nimaga mas’ul ekaningizni ayting va kelgusi haftada seshanba yoki chorshanba kuni Toshkent vaqti bilan soat 15:00 da birinchi video qo‘ng‘iroqni taklif qiling.',
       },
       starter: "Subject: Introduction from Navro‘z Bank\n\nDear Mr Brooks,\n\nLet me introduce myself. My name is …\n\nI work in the … department, and I'm responsible for …\n\nWould you be available for a short video call next week? …\n\nI look forward to working with you.\n\nKind regards,\n",
       checklist: [
@@ -267,10 +267,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: "A new colleague says, 'Nice to meet you.' What do you answer?", options: ['Nice to meet you too.', 'Yes, I meet you.', "You're welcome."], answer: 0 },
-            { q: "You want to ask about someone's job. What do you say?", options: ['What are you doing now?', 'What do you do?', 'How do you do it?'], answer: 1 },
-            { q: 'Which sentence is correct?', options: ['I work at finance department.', "I'm work in the finance department.", 'I work in the finance department.'], answer: 2 },
-            { q: 'You want a visitor to use your first name. What do you say?', options: ['My name calls Aziz.', 'Please call me Aziz.', 'You can phone Aziz.'], answer: 1 },
+            { q: "A new colleague says, 'Nice to meet you.' What do you answer?", options: ['Yes, I meet you.', "You're welcome.", 'Nice to meet you too.'], answer: 2 },
+            { q: "You want to ask about someone's job. What do you say?", options: ['What are you doing now?', 'What do you do?', 'How do you do your job?'], answer: 1 },
+            { q: 'Which sentence is correct?', options: ['I work in the finance department.', 'I work at finance department.', "I'm work in the finance department."], answer: 0 },
+            { q: 'You want a visitor to use your first name. What do you say?', options: ['My name calls Aziz.', 'Please call me Aziz.', 'Phone me Aziz.'], answer: 1 },
           ],
         },
         {
@@ -351,7 +351,7 @@ export const track: Track = {
         uz: 'Dars oxirida ob-havo, taomlar, bayramlar va dam olish kunlari haqida samimiy suhbat boshlay va uni davom ettira olasiz.',
       },
       phrases: [
-        { en: 'How was your flight?', ru: 'Как долетели?', uz: 'Parvoz qanday o‘tdi?' },
+        { en: 'How was your flight?', ru: 'Как долетели?', uz: 'Yaxshi uchib keldingizmi?' },
         { en: 'Is this your first time in Uzbekistan?', ru: 'Вы впервые в Узбекистане?', uz: 'O‘zbekistonga birinchi marta kelishingizmi?' },
         { en: "It's really hot today, isn't it?", ru: 'Сегодня очень жарко, правда?', uz: 'Bugun juda issiq, to‘g‘rimi?' },
         { en: 'Have you tried plov yet?', ru: 'Вы уже пробовали плов?', uz: 'Palovni tatib ko‘rdingizmi?' },
@@ -400,10 +400,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: "A colleague asks, 'Did you have a good weekend?' Which answer keeps the conversation going?", options: ['Yes.', 'Yes, thanks. I went to Chimgan with my family. What about you?', 'Weekend is good.'], answer: 1 },
-            { q: 'Which question is good small talk with a new foreign colleague?', options: ['How much is your salary?', 'Why are you not married?', 'Is this your first time in Tashkent?'], answer: 2 },
-            { q: "A visitor says, 'It's really cold today, isn't it?' What do you say?", options: ['Yes, it is. It was warmer yesterday.', "No, I'm not.", 'Yes, it does.'], answer: 0 },
-            { q: 'Your colleague tells you about a trip to Khiva. What do you say?', options: ["It's sound great.", 'That sounds great!', "That's sounding great."], answer: 1 },
+            { q: "A colleague asks, 'Did you have a good weekend?' Which answer keeps the conversation going?", options: ['Yes, thanks. I went to Chimgan with my family. What about you?', 'Yes, thanks. My weekend is always the same as every week.', 'Yes, it was good. And now I must go back to work.'], answer: 0 },
+            { q: 'Which question is good small talk with a new foreign colleague?', options: ['How much do they pay you?', "Why aren't you married?", 'Is this your first time in Tashkent?'], answer: 2 },
+            { q: "A visitor says, 'It's really cold today, isn't it?' What do you say?", options: ['Yes, it does. It was warmer yesterday.', 'Yes, I am. I was warmer yesterday.', 'Yes, it is. It was warmer yesterday.'], answer: 2 },
+            { q: 'Your colleague tells you about a trip to Khiva. What do you say?', options: ["It's sound great!", 'That sounds great!', "That's sounding great!"], answer: 1 },
           ],
         },
         {
@@ -537,10 +537,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the most professional option.',
           items: [
-            { q: 'How do you answer a work call?', options: ['Hello, who is it?', 'Good morning, Oriental Logistics, Aziz speaking.', 'Yes? Speak.'], answer: 1 },
-            { q: 'The person the caller wants is not available. What do you say?', options: ["I'm afraid she's out of the office today.", "She doesn't want to talk.", 'No. Call later.'], answer: 0 },
-            { q: "You didn't hear a number clearly. What do you say?", options: ['What?', 'Repeat!', 'Sorry, could you say that again, please?'], answer: 2 },
-            { q: 'Which sentence is best at the start of a voicemail?', options: ["Hi, it's me. Call me.", "Hello, this is Malika from Orient Finance. I'm calling about your application.", 'Malika. Application. Call back.'], answer: 1 },
+            { q: 'How do you answer a work call?', options: ['Good morning, Oriental Logistics, Aziz speaking.', 'Good morning. Who are you, please?', "Hello, yes, I'm listening. Speak, please."], answer: 0 },
+            { q: 'The person the caller wants is not available. What do you say?', options: ["I'm afraid she's out of the office today.", "She's busy and doesn't want to talk today.", "She isn't here, so please try another company."], answer: 0 },
+            { q: "You didn't hear a number clearly. What do you say?", options: ['Sorry, could you repeat me it?', 'Sorry, could you say that again, please?', 'Your phone is bad. Say it again.'], answer: 1 },
+            { q: "You leave a voicemail for a client who doesn't know you. Which start is best?", options: ["Hello, it's Malika again. You didn't answer. Call me back, please.", "Hello, I'm calling about your application. It's urgent, so call today.", "Hello, this is Malika from Orient Finance. I'm calling about your application."], answer: 2 },
           ],
         },
         {
@@ -671,10 +671,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option for a work email.',
           items: [
-            { q: "Which opening is best for an email to a partner you don't know well?", options: ['Hi mate,', 'Dear Mr Hoffmann,', 'Hey Hoffmann!'], answer: 1 },
-            { q: 'Which request is polite?', options: ['Could you please send me the invoice?', 'Send me the invoice now.', 'I want the invoice.'], answer: 0 },
-            { q: 'How do you mention a file you are sending?', options: ['Look the file.', 'There is file in email.', 'Please find attached the invoice.'], answer: 2 },
-            { q: 'Which is a good final line?', options: ['Answer fast.', 'I look forward to hearing from you.', 'Waiting your answer.'], answer: 1 },
+            { q: "Which opening is best for an email to a partner you don't know well?", options: ['Hi there, my friend,', 'Dear Mr Klaus Hoffmann sales manager,', 'Dear Mr Hoffmann,'], answer: 2 },
+            { q: 'Which request is polite?', options: ['Could you please send me the invoice?', 'You must send me the invoice, please.', 'I want that you send me the invoice.'], answer: 0 },
+            { q: 'How do you mention a file you are sending?', options: ['Please look the invoice in file.', 'Please find attached the invoice.', 'I am attached the invoice.'], answer: 1 },
+            { q: 'Which is a good final line?', options: ["I'm waiting your quick answer.", 'I look forward to hear from you.', 'I look forward to hearing from you.'], answer: 2 },
           ],
         },
         {
@@ -805,10 +805,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best phrase for each meeting situation.',
           items: [
-            { q: 'Which is the most polite way to disagree?', options: ["You're wrong.", "I see what you mean, but I'm not sure that will work.", "No, that's a bad idea."], answer: 1 },
-            { q: 'You want to speak while someone else is talking. What do you say?', options: ['Stop, I want to speak.', 'Wait, wait, listen!', 'Sorry to interrupt, but could I add something?'], answer: 2 },
-            { q: "The chair wants a quiet colleague's opinion. What does she say?", options: ['What do you think, Timur?', 'Timur, say something.', 'Why are you silent, Timur?'], answer: 0 },
-            { q: 'At the end of the meeting, what does the chair say?', options: ['So, the meeting is finish.', 'So, to sum up, we agree to postpone the launch.', 'OK, go home now.'], answer: 1 },
+            { q: 'Which is the most polite way to disagree?', options: ["I see what you mean, but I'm not sure that will work.", "No, that won't work, and everybody here knows it.", "You don't understand the situation, but thank you anyway."], answer: 0 },
+            { q: 'You want to speak while someone else is talking. What do you say?', options: ['Please stop there. I want to add something.', 'Sorry to interrupt, but could I add something?', "You've talked enough. It's my turn now."], answer: 1 },
+            { q: "The chair wants a quiet colleague's opinion. What does she say?", options: ['Timur, why are you so quiet?', 'What do you think, Timur?', 'Timur, you must say something.'], answer: 1 },
+            { q: 'At the end of the meeting, what does the chair say?', options: ['So, the next item is the new launch date.', 'Sorry to interrupt, but the meeting is finish.', 'So, to sum up, we agree to postpone the launch.'], answer: 2 },
           ],
         },
         {
@@ -901,7 +901,7 @@ export const track: Track = {
       ],
       words: [
         { en: 'slide', ru: 'слайд', uz: 'slayd', note: 'noun: on the next slide' },
-        { en: 'background', ru: 'предыстория, контекст', uz: 'umumiy ma’lumot, kelib chiqish', note: 'noun: some background to the project' },
+        { en: 'background', ru: 'предыстория, контекст', uz: 'umumiy ma’lumot, masalaning tarixi', note: 'noun: some background to the project' },
         { en: 'pilot', ru: 'пилотный проект', uz: 'sinov loyihasi', note: 'noun and adjective: a pilot project' },
         { en: 'outcome', ru: 'итог, результат', uz: 'natija, yakun', note: 'noun' },
         { en: 'figure', ru: 'цифра, показатель', uz: 'raqam, ko‘rsatkich', note: 'noun: sales figures' },
@@ -937,9 +937,9 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best phrase for each part of a presentation.',
           items: [
-            { q: 'Which is a good opening for a presentation?', options: ['OK, so, um, the project.', "Good morning, everyone. Today I'd like to tell you about our new training programme.", "I don't have much time, so listen."], answer: 1 },
-            { q: 'How do you move to the next part?', options: ["Let's move on to the costs.", 'Now costs.', 'Then is the costs part.'], answer: 0 },
-            { q: "Someone asks a question and you don't know the answer. What do you say?", options: ["I don't know.", "That's not my job.", "That's a good question. Let me check and get back to you."], answer: 2 },
+            { q: 'You are presenting to visiting partners. Which opening is best?', options: ["Good morning. Today I'd like to tell you about our new training programme.", "Good morning. I'm sorry, I had no time to prepare, but I'll try to say something.", 'Good morning. To sum up, our new training programme was a success.'], answer: 0 },
+            { q: 'How do you move to the next part?', options: ['As you can see, that was the costs.', "Let's to move on the costs part.", "Let's move on to the costs."], answer: 2 },
+            { q: "Someone asks a question and you don't know the answer. What do you say?", options: ["That's a good question. Let me check and get back to you.", "That's a difficult question. Nobody has asked me that before.", "I've already explained that. Look at the slides again."], answer: 0 },
             { q: 'Which phrase introduces your conclusion?', options: ['By the way,', 'To sum up,', 'For example,'], answer: 1 },
           ],
         },
@@ -1071,10 +1071,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'Which sentence explains a problem clearly?', options: ['Problem. Big problem.', 'The main issue is that the truck is stuck at the border.', 'Something bad is maybe happening.'], answer: 1 },
-            { q: 'Which sentence makes a suggestion?', options: ['How about calling the client directly?', 'Did you call the client directly?', 'You called the client directly.'], answer: 0 },
-            { q: "Complete the suggestion: 'What if we ___ the meeting to Friday?'", options: ['will move', 'moving', 'moved'], answer: 2 },
-            { q: 'Which sentence describes a disadvantage?', options: ["Let's go with that.", 'The downside is that it takes longer.', 'The advantage is the price.'], answer: 1 },
+            { q: 'Which sentence explains a problem clearly?', options: ["We have a serious problem, and I'm very worried.", 'The main issue is that the truck is stuck at the border.', "There is some issue with the truck. I'll explain later."], answer: 1 },
+            { q: 'Which sentence makes a suggestion?', options: ['Did you call the client directly?', "Why didn't you call the client directly?", 'How about calling the client directly?'], answer: 2 },
+            { q: "Complete the suggestion: 'What if we ___ the meeting to Friday?'", options: ['moved', 'will move', 'moving'], answer: 0 },
+            { q: 'Which sentence describes a disadvantage?', options: ["The advantage is that it's cheaper.", 'The downside is that it takes longer.', 'Another option is to wait.'], answer: 1 },
           ],
         },
         {
@@ -1204,10 +1204,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best interview answer.',
           items: [
-            { q: "The interviewer says, 'Tell me about yourself.' What is the best start?", options: ['I was born in 1995 and I like football.', "I've been working in logistics for four years, mainly with clients in Turkey and Kazakhstan.", 'There is nothing special about me.'], answer: 1 },
-            { q: 'Which answer about a weakness is best?', options: ["I don't have any weaknesses.", "I'm sometimes late, but it's not a problem.", "I find it hard to say no to extra work, so I'm learning to plan my priorities."], answer: 2 },
-            { q: 'Which sentence is correct?', options: ["I've been working here since 2021.", "I'm working here since 2021.", 'I work here since 2021.'], answer: 0 },
-            { q: "The interviewer asks, 'Do you have any questions?' What is the best answer?", options: ['No, nothing.', 'Yes. What would a typical day look like in this role?', 'How many holidays do I get?'], answer: 1 },
+            { q: "The interviewer says, 'Tell me about yourself.' What is the best start?", options: ['I was born in Navoi in 1995. I have two brothers, and I like football and travelling.', 'Everything about me is in my CV. Which part would you like to read?', "I've been working in logistics for four years, mainly with clients in Turkey."], answer: 2 },
+            { q: 'Which answer about a weakness is best?', options: ["I find it hard to say no to extra work, so I'm learning to plan my priorities.", "I'm sometimes late in the morning, but my manager knows about it and it isn't a problem.", "I don't really have any weaknesses, because I always work hard and finish everything."], answer: 0 },
+            { q: 'Which sentence is correct?', options: ["I'm working here since 2021.", "I've been working here since 2021.", "I've been working here from three years."], answer: 1 },
+            { q: "The interviewer asks, 'Do you have any questions?' What is the best answer?", options: ['Yes. What would a typical day look like in this role?', 'Yes. How soon can I take a holiday?', 'No, thank you. I read everything about it on your website.'], answer: 0 },
           ],
         },
         {

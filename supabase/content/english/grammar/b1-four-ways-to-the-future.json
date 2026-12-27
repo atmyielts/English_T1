@@ -1,0 +1,203 @@
+{
+  "item": {
+    "slug": "b1-four-ways-to-the-future",
+    "title": "I'll, I'm going to, I'm meeting, it leaves: four futures",
+    "level": "B1",
+    "focus_area": "future-forms-compared",
+    "explanation_text": "English has no single future tense. The form shows how you see the future.\n\nWill: a decision at this moment, a promise, or an opinion about the future. “No bread? I'll buy some.” “I think they'll win.”\n\nGoing to: a plan you already have in your head, or something you can see coming. “I'm going to learn to drive this year.” “Look at those clouds! It's going to rain.”\n\nPresent continuous: an arrangement with another person or a booking, usually with a time. “I'm seeing the dentist at four.” “We're flying on Friday.”\n\nPresent simple: a timetable or a programme. “The train leaves at 9:40.” “The course starts in May.”\n\nOften two forms are possible, and the difference is small. “I'm going to meet Sherzod tomorrow” and “I'm meeting Sherzod tomorrow” are both fine. But will is wrong for a plan that already exists, and the plain present is wrong for a personal plan: not “Tomorrow I meet Sherzod.”\n\nThis is where Uzbek and Russian mislead you. Uzbek ertaga uchrashaman and Russian завтра встречаюсь use a present form for personal plans, so “Tomorrow I meet him” feels right. In English, use the present continuous: “I'm meeting him tomorrow.”",
+    "contrast_text": "“I'll call Bek” – I've just thought of it. “I'm going to call Bek” – I decided earlier. “I'm calling Bek at six” – he is expecting my call.",
+    "common_error_pattern": "Using the present simple for a personal plan (“Tomorrow I meet my friend”), as in Uzbek uchrashaman and Russian встречаюсь, or using will for everything. Keep the present simple for timetables, and use I'm meeting for arrangements.",
+    "tags": [
+      "B1",
+      "future",
+      "will",
+      "going to",
+      "present continuous"
+    ],
+    "examples": [
+      {
+        "bad": "Tomorrow I meet my cousin at the airport.",
+        "good": "Tomorrow I'm meeting my cousin at the airport."
+      },
+      {
+        "bad": "Look at that cup! It will fall!",
+        "good": "Look at that cup! It's going to fall!"
+      },
+      {
+        "bad": "I going to study medicine.",
+        "good": "I'm going to study medicine."
+      },
+      {
+        "bad": "The phone's ringing. I'm going to answer it!",
+        "good": "The phone's ringing. I'll answer it!"
+      }
+    ],
+    "status": "published",
+    "sort_order": 500
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Black clouds",
+      "instructions": "Choose the right form.",
+      "prompt_text": "Look at those clouds! It ___. (is going to rain / rains)",
+      "accepted_answers": [
+        "is going to rain"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No bread",
+      "instructions": "Choose the right words.",
+      "prompt_text": "A: There's no bread. B: Really? ___ some now. (I'm getting / I'll get)",
+      "accepted_answers": [
+        "I'll get"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Booked last week",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I can't come on Friday at four. I ___ the dentist. I made the appointment last week. (am seeing / will see)",
+      "accepted_answers": [
+        "am seeing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A dream café",
+      "instructions": "Choose the right form.",
+      "prompt_text": "After university I ___ a café. I already have the money and a name for it. (open / am going to open)",
+      "accepted_answers": [
+        "am going to open"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The last metro",
+      "instructions": "This is a timetable. Write the right form of the verb in brackets.",
+      "prompt_text": "We can't stay long. The last metro ___ at midnight. (leave)",
+      "accepted_answers": [
+        "leaves"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Holiday plants",
+      "instructions": "Make a promise with the verb in brackets.",
+      "prompt_text": "Have a good holiday, and don't worry. I ___ your plants every day. (water)",
+      "accepted_answers": [
+        "'ll water",
+        "will water"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the library door",
+      "instructions": "Ask about the timetable. Use the present simple of the words in brackets.",
+      "prompt_text": "What time ___ tomorrow? (the library / open)",
+      "accepted_answers": [
+        "does the library open"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "This evening",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I will to call you tonight.",
+      "accepted_answers": [
+        "I will call you tonight.",
+        "I'll call you tonight.",
+        "I'm going to call you tonight.",
+        "I am going to call you tonight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Moving house",
+      "instructions": "One word is missing. Write the whole sentence.",
+      "prompt_text": "We going to move house in spring.",
+      "accepted_answers": [
+        "We're going to move house in spring.",
+        "We are going to move house in spring."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Lunch with Sherzod",
+      "instructions": "This is an arrangement, not a timetable. Write the whole sentence correctly. Use the present continuous.",
+      "prompt_text": "I meet Sherzod for lunch tomorrow.",
+      "accepted_answers": [
+        "I'm meeting Sherzod for lunch tomorrow.",
+        "I am meeting Sherzod for lunch tomorrow."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Any plans?",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "you / this / are / what / doing / weekend",
+      "accepted_answers": [
+        "What are you doing this weekend?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A plan for the year",
+      "instructions": "Say the same thing with going to. Start with I.",
+      "prompt_text": "My plan is to learn to drive this year.",
+      "accepted_answers": [
+        "I'm going to learn to drive this year.",
+        "I am going to learn to drive this year."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "In the calendar",
+      "instructions": "Look at this note in your calendar. Write the arrangement in the present continuous. Start with “On Saturday we”.",
+      "prompt_text": "Saturday: dinner with Grandma (have)",
+      "accepted_answers": [
+        "On Saturday we're having dinner with Grandma.",
+        "On Saturday we are having dinner with Grandma."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The sports match",
+      "instructions": "Give your opinion about the future. Start with “I think” and use the words in brackets. Use will.",
+      "prompt_text": "(our team / win / tomorrow)",
+      "accepted_answers": [
+        "I think that our team will win tomorrow.",
+        "I think our team will win tomorrow."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.future-forms-compared"
+    }
+  ]
+}

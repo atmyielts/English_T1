@@ -4,8 +4,8 @@
     "title": "Reschedule a volunteer shift",
     "level": "B1",
     "mission_type": "social",
-    "context_text": "You are helping at a neighbourhood book exchange. An exam trip now conflicts with your volunteer shift.",
-    "objective_text": "Ask for a workable swap and explain what the new volunteer must do.",
+    "context_text": "You help at a neighbourhood book exchange, and on Saturday it’s your job to pack everything up at the end. But you have an exam in another town that day. You can be there at nine, but you have to leave at half past ten. Your friend Madina could help, but not before noon.",
+    "objective_text": "Ask for a swap and explain the job to the person who will take your place.",
     "target_grammar": "Polite conditionals and requests with would and could.",
     "target_vocabulary": [
       "shift",
@@ -15,41 +15,39 @@
       "coordinator"
     ],
     "success_conditions": [
-      "Ask for a workable swap and explain what the new volunteer must do.",
-      "Name Madina as your replacement",
-      "Offer set-up or the 9 am slot",
-      "Say the shift starts at noon",
-      "Mention counting the books",
-      "Mention moving boxes indoors"
+      "Give the name of your replacement",
+      "Offer a job that you have time for",
+      "Tell Madina when to come",
+      "Explain the two jobs at the end of the day"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "SATURDAY BOOK EXCHANGE\nSet-up 09:00–10:00: label boxes and put signs outdoors. Desk 10:00–12:00: sign in donations. Pack-up 12:00–13:00: count leftover books and take boxes inside. For a swap, email the coordinator by Thursday afternoon with your replacement's name. Madina can only help at noon. You can arrive at 9:00 but must leave at 10:30.",
+      "title": "Read the plan for Saturday",
+      "instructions": "You have to leave at half past ten, and Madina can only come at noon. Who could do which job?",
+      "prompt_text": "SATURDAY BOOK EXCHANGE\nSet-up 09:00–10:00: label boxes and put signs outdoors. Desk 10:00–12:00: sign in donations. Pack-up 12:00–13:00: count leftover books and take boxes inside. For a swap, email the coordinator by Thursday afternoon with your replacement's name.",
       "target_skill_key": "reading.detail",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Which full shift could Madina take?",
           "options": [
-            "Set-up",
             "Pack-up",
+            "Set-up",
             "The donations desk"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "Madina is available from noon. Pack-up starts at noon and lasts until 1 pm."
         },
         {
           "prompt": "What must the coordinator receive by Thursday afternoon?",
           "options": [
-            "The name of the replacement",
+            "A copy of your exam schedule",
             "An estimate of leftover books",
-            "A copy of your exam schedule"
+            "The name of the replacement"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The instructions ask for an email with the replacement's name."
         }
       ]
@@ -76,7 +74,11 @@
             "set up",
             "9:00",
             "9 am",
-            "nine"
+            "nine",
+            "9",
+            "morning",
+            "preparation",
+            "prepare"
           ]
         }
       ],
@@ -112,7 +114,19 @@
           "label": "Mention moving boxes indoors",
           "any": [
             "inside",
-            "indoors"
+            "indoors",
+            "back into",
+            "back in",
+            "into the building",
+            "in the building",
+            "bring in",
+            "bring the boxes in",
+            "take the boxes in",
+            "into the house",
+            "carry them in",
+            "bring them in",
+            "take them in",
+            "carry the boxes in"
           ]
         }
       ],

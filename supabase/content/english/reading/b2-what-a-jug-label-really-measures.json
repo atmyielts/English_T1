@@ -4,7 +4,7 @@
     "title": "What a Jug Label Really Measures",
     "level": "B2",
     "summary": "A volunteer reads beyond a product headline to choose equipment for a particular job.",
-    "content_markdown": "When the West Court chess club began meeting in a room without a kitchen, volunteers took turns bringing hot drinks. One volunteer, Kara, suggested buying two insulated jugs. The label on the first model said it kept liquid above 65 degrees Celsius for two hours. The second label made the same claim, but its sales sheet gave a slightly lower final temperature. Kara was about to choose the first model when another member asked how often the jugs would be opened during a session.\n\nThe supplier’s booklet made the procedure clear. Each jug was filled to the same level with water at the same starting temperature. Both lids remained closed until the last measurement. After two hours, the water in the first jug measured 71 degrees and the water in the second 66. There was nothing misleading about those results as statements about the test. They said little about a container that would be opened every twenty minutes to pour another drink.\n\nThe club borrowed one of each model and tried the procedure that mattered to them. Volunteers opened both jugs at the same times and poured the same amount from each. They used the same starting temperature as the supplier and recorded the water left at the end of the second hour. Under this routine, the first jug finished at 50 degrees and the second at 57. The club had reversed the ranking without discovering a mistake in the supplier’s figures.\n\nKara bought the second model for the club. In the note recording her decision, she did not write that its label understated the jug’s quality or that the first model was poor. She wrote that the comparison favoured the second model when liquid was poured repeatedly. A scout club that planned to carry a full jug to the end of a long walk, and open it only on arrival, might reasonably make a different choice. The important thing was knowing what the number on the label led people to assume about their own use.",
+    "content_markdown": "When the West Court chess club began meeting in a room without a kitchen, volunteers took turns bringing hot drinks. One volunteer, Kara, suggested buying two insulated jugs. The label on the first model said it kept liquid above 65 degrees Celsius for two hours. The second label made the same claim, but its sales sheet gave a slightly lower final temperature. Kara was about to choose the first model when another member asked how often the jugs would be opened during a session.\n\nThe supplier’s booklet made the procedure clear. Each jug was filled to the same level with water at the same starting temperature. Both lids remained closed until the last measurement. After two hours, the water in the first jug measured 71 degrees and the water in the second 66. There was nothing misleading about those results as statements about the test. They said little about a container that would be opened every twenty minutes to pour another drink.\n\nThe club borrowed one of each model and tried the procedure that mattered to them. Volunteers opened both jugs at the same times and poured the same amount from each. They used the same starting temperature as the supplier and recorded the temperature of the water left at the end of the second hour. Under this routine, the first jug finished at 50 degrees and the second at 57. The club had reversed the ranking without discovering a mistake in the supplier’s figures.\n\nKara bought the second model for the club. In the note recording her decision, she did not write that its label understated the jug’s quality or that the first model was poor. She wrote that the comparison favoured the second model when liquid was poured repeatedly. A scout club that planned to carry a full jug to the end of a long walk, and open it only on arrival, might reasonably make a different choice. The important thing was knowing what the number on the label led people to assume about their own use.",
     "category": "Research",
     "theme": "interpreting a product test",
     "tone": "peach",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "consumer feature",
-      "word_count": 336
+      "word_count": 339
     },
     "questions": [
       {
@@ -35,10 +35,10 @@
         "skill": "reading.detail",
         "prompt": "What did both jugs have in common in the supplier’s test?",
         "options": [
-          "Both were opened every twenty minutes.",
+          "Both were opened to pour a drink every twenty minutes.",
           "Both were kept closed until the end of the test.",
           "Both were tested in the club’s meeting room.",
-          "Both ended at the same temperature."
+          "Both had cooled to the same temperature by the end."
         ],
         "answer_index": 1,
         "explanation": "The second paragraph says that both lids remained closed until the last measurement."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why is the scout club mentioned?",
         "options": [
-          "The chess club planned to lend its less successful model to it.",
-          "The first model would be safer to carry over a long distance.",
-          "Its members had already tried the two jugs on a walk.",
-          "Its way of using a jug could make the supplier’s comparison more relevant."
+          "It was going to borrow the model that the chess club had rejected.",
+          "It would need a jug that was lighter to carry over a long distance.",
+          "It had already tried the two jugs and come to a different conclusion.",
+          "It might use a jug in much the same way as the supplier’s own test had done."
         ],
         "answer_index": 3,
         "explanation": "The scouts might keep the jug closed until arrival, which is closer to the condition tested by the supplier."
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “reversed the ranking” mean here?",
         "options": [
-          "Made the two temperatures equal",
-          "Tested the second jug before the first",
-          "Published the results in a different table",
-          "Found that the other model now had the higher temperature"
+          "Showed that the supplier’s figures had been wrong",
+          "Tested the second jug before testing the first",
+          "Published the results in a different order from before",
+          "Found that the other model now stayed hotter"
         ],
         "answer_index": 3,
         "explanation": "The first model led in the sealed test. The second led when the containers were opened and used."
@@ -109,7 +109,7 @@
         "options": [
           "What the published number measured",
           "What an everyday trial changed",
-          "A headline that raised a practical question",
+          "A claim that raised a practical question",
           "A decision tied to a particular use",
           "How the club arranged its meeting schedule"
         ],

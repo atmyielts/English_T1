@@ -1,111 +1,268 @@
 {
   "item": {
     "slug": "b1-verify-a-rehearsal-kit",
-    "title": "Verify a rehearsal kit",
+    "title": "The message that went to everybody",
     "level": "B1",
     "mission_type": "study",
-    "context_text": "Your theatre group has reserved props for a rehearsal. The box contains less than the reservation lists, and the storeroom will close soon.",
-    "objective_text": "Explain the gap and arrange a workable handover for a substitute.",
+    "context_text": "You act in an amateur theatre. After a bad rehearsal you wrote to your sister Lola to let off steam about Pavel, the director. Then you looked at the screen again. You hadn’t sent the message to Lola. You had sent it to the whole group, including Pavel.",
+    "objective_text": "Apologise in public for something you wrote, without lying about what you really think.",
     "target_vocabulary": [
-      "props",
-      "label",
-      "storeroom",
-      "borrow",
-      "return"
+      "rehearsal",
+      "director",
+      "to apologise for",
+      "in public",
+      "to let off steam",
+      "to take something back",
+      "scene"
     ],
     "success_conditions": [
-      "Explain the gap and arrange a workable handover for a substitute."
-    ]
+      "See what was unfair in the message and what was not",
+      "Understand Rosa’s advice",
+      "Apologise to the group",
+      "Give Pavel an honest answer and a useful suggestion"
+    ],
+    "cultural_note": "A good apology says exactly what you are sorry for. “I’m sorry if somebody was hurt” sounds like an excuse. “I’m sorry that I wrote it, and that I wrote it here” doesn’t."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "PROPS RESERVATION\nBox R should contain two lamps and a blue cloth. The label says one lamp was sent for repair. A similar lamp can be borrowed from Box H if a staff member signs it out. The storeroom closes at 17:30. The substitute must be returned there by noon tomorrow. Your rehearsal starts at 18:00.",
-      "estimated_minutes": 4,
+      "title": "Read what you sent",
+      "instructions": "First comes your message, then the first reactions. Which parts of the message are facts, and which are simply unkind?",
+      "estimated_minutes": 3,
+      "prompt_text": "YOU, 22:14\nLola, I can’t do this any more. We did the first scene ELEVEN times tonight, and nobody has seen the last scene since March! Pavel talks for twenty minutes and then he’s surprised that it’s ten o’clock. I think he just likes the sound of his own voice. Honestly, a wet towel could direct this play better. And poor Dario still doesn’t know where to stand in the last scene. Nobody knows!\n\nNADIA, 22:16\nUm … I think this was meant for somebody else?\n\nDARIO, 22:17\nWhy am I “poor Dario”??\n\nFELIX, 22:19\nA wet towel. I’m crying.\n\nNADIA, 22:20\nFelix, that’s not helping.\n\nPAVEL, 22:41\nThank you. I’ve read it. The rehearsal on Thursday will be at seven, as usual.",
       "questions": [
         {
-          "prompt": "How can the group get a second lamp?",
+          "prompt": "Which part of your message could be useful for Pavel?",
           "options": [
-            "Buy a new lamp before rehearsal",
-            "Ask staff to sign a lamp out of Box H",
-            "Collect the repaired lamp at noon tomorrow"
-          ],
-          "answer_index": 1,
-          "explanation": "The substitute may be borrowed only through staff."
-        },
-        {
-          "prompt": "Which deadline is for returning the substitute?",
-          "options": [
-            "17:30 today",
-            "18:00 today",
-            "Noon tomorrow"
+            "A wet towel could direct the play better",
+            "He likes the sound of his own voice",
+            "The last scene hasn’t been practised"
           ],
           "answer_index": 2,
-          "explanation": "The noon deadline is for the return."
+          "explanation": "This is a fact that can be changed. The other two parts are only unkind."
+        },
+        {
+          "prompt": "Why might Dario be annoyed as well?",
+          "options": [
+            "He was the only one who didn’t get the message",
+            "Everybody now knows that he feels unsure on stage",
+            "He agrees with Pavel about the first scene"
+          ],
+          "answer_index": 1,
+          "explanation": "You wrote in front of everybody that “poor Dario” doesn’t know where to stand."
+        },
+        {
+          "prompt": "How does Felix react?",
+          "options": [
+            "He thinks that the message is funny",
+            "He feels sorry for the director",
+            "He is very sad about the message"
+          ],
+          "answer_index": 0,
+          "explanation": "He repeats the joke, and “I’m crying” here means that he is crying with laughter."
+        },
+        {
+          "prompt": "What do you notice about Pavel’s answer?",
+          "options": [
+            "It explains why he talks so much",
+            "It is short, polite and rather cold",
+            "It says that you have to leave the group"
+          ],
+          "answer_index": 1,
+          "explanation": "He took more than twenty minutes to answer, and he wrote only about the time of the rehearsal."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read Rosa’s message",
+      "instructions": "Rosa has known Pavel for years. She writes only to you. What does she know that you didn’t, and what does she want you to do with it?",
+      "estimated_minutes": 3,
+      "prompt_text": "Are you awake? I bet you are.\n\nI’m not going to tell you off. Half of the group has thought the same thing. I’ve thought it myself, around the ninth time we did that scene.\n\nBut there’s something you should know. In February we nearly lost the hall, because there was no money left for the rent. Pavel sold his motorbike and paid until the summer. He told me by accident and made me promise not to tell anyone. Now I’ve told you, so please keep it to yourself. I don’t want you to feel small. I just want you to know who you’re writing to.\n\nSo what now? If I were you, I’d apologise tonight, and in the group, not just to him. Everybody saw the message, so everybody should see the apology. But don’t take everything back. You were right about the last scene, and if you suddenly say that everything is wonderful, nobody will believe a word of it.\n\nNow go to sleep. After you’ve written it, I mean.\nRosa",
+      "questions": [
+        {
+          "prompt": "What did Pavel do in February?",
+          "options": [
+            "He gave up the hall to save money",
+            "He asked Rosa to pay the rent",
+            "He paid the rent with his own money"
+          ],
+          "answer_index": 2,
+          "explanation": "He sold his motorbike and paid for the hall until the summer."
+        },
+        {
+          "prompt": "Why does Rosa tell you about it?",
+          "options": [
+            "She wants you to see Pavel differently",
+            "She wants you to feel bad about yourself",
+            "She wants the whole group to know at last"
+          ],
+          "answer_index": 0,
+          "explanation": "“I just want you to know who you’re writing to.”"
+        },
+        {
+          "prompt": "Why should the apology be in the group?",
+          "options": [
+            "Pavel doesn’t read private messages",
+            "Rosa wants to check what you write",
+            "The insult was in the group too"
+          ],
+          "answer_index": 2,
+          "explanation": "“Everybody saw the message, so everybody should see the apology.”"
+        },
+        {
+          "prompt": "What does Rosa advise you not to do?",
+          "options": [
+            "Write anything before the morning",
+            "Say that you didn’t mean any of it",
+            "Mention the last scene again"
+          ],
+          "answer_index": 1,
+          "explanation": "“Don’t take everything back.” You were right about the last scene."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Ask the prop desk for a substitute",
-      "prompt_text": "Props desk: What is missing and when do you need it?",
-      "instructions": "Identify the box and missing item, then request the suggested substitute before closing.",
-      "goal": "Make a workable request.",
-      "estimated_minutes": 5,
-      "min_words": 26,
-      "model_answer": "Hello, Box R only has one lamp. Could a staff member sign out the substitute lamp from Box H for our group? I can collect it before 17:30 and return it by noon tomorrow.",
+      "title": "Apologise in the group chat",
+      "instructions": "Say what you are sorry for, to Pavel and also to Dario. Stay honest about the one point where you were right, but say it in a friendlier way. Don’t mention the motorbike.",
+      "prompt_text": "Nadia: Is anyone still here? It’s gone very quiet …",
+      "estimated_minutes": 6,
+      "min_words": 45,
+      "goal": "The group can talk to each other again, and the real problem is still on the table.",
+      "model_answer": "Pavel, I’m sorry. What I wrote was unkind, and I wrote it behind your back, or at least I thought so. The towel was a stupid joke. Dario, I’m sorry that I used your name too. I was tired and worried, because we haven’t practised the last scene since March. That’s what I should have said. Could we work on it on Thursday?",
       "points": [
         {
-          "label": "Name box R",
+          "label": "Say sorry",
           "any": [
-            "Box R"
+            "sorry",
+            "apolog*",
+            "my fault",
+            "regret",
+            "forgive*"
           ]
         },
         {
-          "label": "Ask for a lamp from H",
+          "label": "Speak to Pavel or about him",
           "any": [
-            "Box H",
-            "substitute lamp"
+            "pavel*",
+            "director",
+            "you work",
+            "towel",
+            "unkind",
+            "unfair",
+            "rude",
+            "stupid",
+            "joke",
+            "your voice"
           ]
         },
         {
-          "label": "Give the closing constraint",
+          "label": "Include Dario",
           "any": [
-            "17:30",
-            "5:30",
-            "half past five",
-            "before closing"
+            "dario*"
+          ]
+        },
+        {
+          "label": "Name the real problem in a friendly way",
+          "any": [
+            "last scene",
+            "final scene",
+            "end of the play",
+            "the end",
+            "thursday",
+            "scene",
+            "practise*",
+            "rehearse*",
+            "practice",
+            "the ending"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Brief the volunteer who will return it",
-      "prompt_text": "Volunteer: I've got the lamp. What do I do with it tomorrow?",
-      "instructions": "Give the return time and place, and say what to tell the desk.",
-      "goal": "Hand over the task clearly.",
+      "title": "Talk to Pavel",
+      "instructions": "On Thursday Pavel is alone on the stage when you arrive. He asks you a direct question. Answer it honestly, say something that he does well, and make a suggestion for tonight.",
+      "prompt_text": "Pavel: You’re early. Good. Tell me one thing. Not the towel, that was quite funny. But do you really think I talk too much?",
       "estimated_minutes": 3,
-      "min_words": 18,
-      "model_answer": "Please take it back to the storeroom before noon tomorrow. Tell the desk it's the substitute lamp for Box H and ask them to mark it returned.",
+      "min_words": 25,
+      "goal": "Pavel gets an honest answer that he can use, and he feels that you respect his work.",
+      "model_answer": "Sometimes, yes. But you also see things that nobody else sees, and my first scene is much better now because of you. I’m just afraid that we’ll run out of time. Could we start with the last scene tonight and do the first one afterwards?",
       "points": [
         {
-          "label": "Give noon tomorrow",
+          "label": "Answer his question",
           "any": [
-            "noon tomorrow",
-            "tomorrow at noon",
-            "before noon",
-            "midday"
+            "yes",
+            "yeah",
+            "sometimes",
+            "a bit",
+            "a little",
+            "a lot",
+            "perhaps",
+            "maybe",
+            "honest*",
+            "to be honest",
+            "not always",
+            "well",
+            "no",
+            "too long",
+            "explain*"
           ]
         },
         {
-          "label": "Name the storeroom",
+          "label": "Say something that he does well",
           "any": [
-            "storeroom",
-            "store room",
-            "prop desk"
+            "better",
+            "great",
+            "well",
+            "learn*",
+            "thank*",
+            "because of you",
+            "help*",
+            "love",
+            "like",
+            "best",
+            "respect",
+            "ideas",
+            "interesting",
+            "you see",
+            "you know",
+            "work hard",
+            "without you",
+            "brilliant",
+            "showed me",
+            "taught me",
+            "fantastic",
+            "excellent",
+            "enjoy",
+            "favourite"
+          ]
+        },
+        {
+          "label": "Make a suggestion",
+          "any": [
+            "could we",
+            "can we",
+            "let’s",
+            "let us",
+            "why don’t we",
+            "how about",
+            "what about",
+            "shall we",
+            "maybe we",
+            "perhaps we",
+            "maybe you",
+            "perhaps you",
+            "you could",
+            "should",
+            "start with",
+            "suggest*",
+            "if you",
+            "if we",
+            "last scene",
+            "ten minutes",
+            "why do not we"
           ]
         }
       ]

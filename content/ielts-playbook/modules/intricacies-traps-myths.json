@@ -1,0 +1,120 @@
+{
+  "slug": "intricacies-traps-myths",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "title": "IELTS: scoring in detail",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "title": "IELTS: Writing band descriptors",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "title": "IELTS: Speaking band descriptors",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "title": "IELTS Academic: Writing format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening",
+      "title": "IELTS: Listening format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://kun.uz/en/news/2025/07/09/ielts-in-uzbekistan-temporarily-shifts-to-computer-only-format-after-suspected-answer-leaks-in-paper-based-tests",
+      "title": "Kun.uz (press report): IELTS in Uzbekistan moves to computer only",
+      "checked_on": "2026-12-27",
+      "type": "press"
+    }
+  ],
+  "answer_key": "CBABACACBC",
+  "corrections": [],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "Nine things people say, checked",
+      "content": {
+        "markdown": "| You may hear | What the official information says | What to do about it |\n|---|---|---|\n| \"Wrong answers lose marks in Reading.\" | Each correct answer earns one mark. There is no deduction | Leave no box empty |\n| \"You need a British accent.\" | The criterion is how easily you are understood | Work on stress and clear endings |\n| \"The examiner must agree with you.\" | The descriptors ask for a clear, supported position. They do not ask for a particular opinion | Choose the side you can explain |\n| \"More than 300 words is punished.\" | There is no penalty for length, but it uses up your time | Stop when the ideas are complete, then check |\n| \"American spelling is wrong.\" | British and American spellings are both accepted | Choose one and keep to it in an essay |\n| \"General Training Reading is an easy way to a high band.\" | More correct answers are needed for the same band | Practise with General Training conversion marks |\n| \"Computer tests are marked differently.\" | The tasks and the marking are the same | Practise typing and forget the rumour |\n| \"You get ten minutes to copy your Listening answers.\" | That belonged to the paper test. On computer you have about two minutes to check | Train without extra time |\n| \"You can retake any skill until it is high enough.\" | One skill, once, within 60 days of a full test | Treat it as one spare chance |\n\nMost of these myths began as something true about another test, another year or another person's case. When you hear a new one, ask where it was written and when."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Worked example: a memorised opening meets a real question",
+      "content": {
+        "markdown": "**The question.** *Some schools have stopped giving homework to children under ten. Is this a positive or a negative development?*\n\n**A learned opening**\n\n> In today's fast-paced world, education plays a pivotal role in our lives. It is an undeniable fact that this controversial issue has both advantages and disadvantages. This essay will discuss both sides and reach a logical conclusion.\n\nThirty-seven words, and not one is about homework or young children. The last sentence promises a different essay from the one requested: the question asks for a judgement. You could put the same three sentences above an essay on zoos, and a reader who sees hundreds of scripts will recognise them.\n\n**An opening that answers**\n\n> A number of primary schools no longer set homework for their youngest pupils. I think this is a positive change, mainly because a child of eight gains more from an evening of play and sleep than from another page of sums.\n\nIt names the subject, takes a position and gives the reason the first paragraph will develop. The writer has already begun the essay.\n\n**What is safe to learn by heart?** Small pieces that have no topic: *mainly because*, *this matters most when*, *even so*, *a more serious problem is*. If a phrase could begin a whole essay on anything, leave it out.",
+        "exercise": {
+          "prompt": "Here is a memorised opening for the question *Should museums be free for everyone?*\n\n> Museums have always been a hot topic of debate. Every coin has two sides. In this essay I will shed light on both aspects before giving my humble opinion.\n\nRewrite it in two sentences that take a position and give a reason.",
+          "answer": "One possibility:\n\n> Many museums charge an entrance fee that a family notices and a tourist does not. I believe entry should be free for local residents, because people who can drop in for half an hour come back, while people who have paid once feel they have finished.\n\nCheck your own version. Could the sentences stand above an essay on another subject? If so, add the detail that ties them to museums."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Worked example: when the familiar word is the wrong answer",
+      "content": {
+        "markdown": "**Text.** *\"The new line was expected to relieve the airport road. Traffic there did ease in the first month, but the drivers who left it were soon replaced by others who had noticed that the road was quieter.\"*\n\n**Question.** What was the long-term effect of the new line on the airport road?\n\n- **A** Traffic eased.\n- **B** Traffic returned to about the same level.\n- **C** Drivers stopped using the road.\n\n**A** repeats *traffic* and *ease* straight from the text. It is true of the first month, and the question says *long-term*. **C** is built from *drivers who left it*, and only some of them left. **B** uses almost no words from the text. It is correct because the drivers who left *were soon replaced*.\n\nThis is not a rule that the option with matching words is always wrong. Sometimes it is right. The matching word tells you **where** to read. The sentence around it tells you what to choose.\n\n**A habit that helps.** Before you look at the options, answer the question in your own words from the text: *It got better and then got worse again.* Then look for the option that says that."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Good advice that turns bad when you overdo it",
+      "content": {
+        "markdown": "Some traps are not myths at all. They are sensible tips taken too far.\n\n| The tip | Taken too far | A better version |\n|---|---|---|\n| Use linking words | *Moreover, furthermore, in addition* at the start of every sentence | Link when the relation is not obvious, and let two related sentences stand side by side when it is |\n| Paraphrase the question | *Infants* for *children*, *vehicles* for *cars*, until the meaning changes | Keep the key noun and change the shape of the sentence |\n| Speak at length | Two minutes on a question from Part 1 | Two or three sentences in Part 1, longer turns later |\n| Use complex sentences | One sentence of fifty words that loses its verb | One idea in each complex sentence, with a short one next to it |\n| Give examples | *A 2019 study by a famous university proved...*, invented on the spot | Use a person or a place you know, described exactly |\n| Do lots of practice tests | A new test every day and no time to look back | One test, then as long again on the mistakes |\n\nThe descriptors are useful here. They describe linking at Band 6 that can be \"faulty or mechanical\". More linking words would make that problem worse."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Test a piece of IELTS advice before you follow it",
+      "content": {
+        "items": [
+          "I know who wrote it, and whether they work for an IELTS partner or a teacher I trust.",
+          "I know when it was written, because paper tests ended at different times in different countries. In Uzbekistan, local news reported that they stopped on 11 July 2025.",
+          "I have looked for the same point on ielts.org, or on the British Council or IDP site.",
+          "The advice makes me better at English or at the task, and does not promise a trick.",
+          "I can say which paper and which question type it applies to.",
+          "I have tried it in one timed practice and compared the result with my usual method."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** A video says: \"Write in capital letters in Listening or you will lose marks.\" What is accurate?\n\n- **A** Capital letters are required for names\n- **B** Small letters are required on computer\n- **C** Either is accepted\n\n**2.** Which sentence is a safe thing to learn for Writing Task 2?\n\n- **A** This essay will elucidate the merits and demerits of the aforementioned issue.\n- **B** This matters most for people who...\n- **C** Since the dawn of time, mankind has faced this problem.\n\n**3.** A learner paraphrases *children under ten* as *teenagers*. What has gone wrong?\n\n- **A** The meaning has changed\n- **B** The word is too informal\n- **C** The question should be copied exactly\n\n**4.** Someone tells you: \"My cousin's essay disagreed with the statement and got a low band, so always agree.\" What is the weak point?\n\n- **A** The cousin may have written too few words\n- **B** The descriptors do not reward one opinion over another\n- **C** Examiners prefer essays that disagree\n\n**5.** Text: \"The café kept its prices but made the cups smaller.\" Which statement does the text support?\n\n- **A** Customers get less for the same money\n- **B** The café raised its prices\n- **C** Customers stopped coming",
+          "answer": "**1. C.** IELTS accepts capital and small letters in Listening answers. The advice once helped people with unclear handwriting, and it does not matter on a keyboard.\n\n**2. B.** It is short, belongs to no topic, and has to be finished with an idea of your own. The other two take up space and say nothing about the question.\n\n**3. A.** Teenagers are thirteen to nineteen. An essay about them would answer a different question. *Primary school pupils* keeps close to the meaning.\n\n**4. B.** Examiners look at how clear and well supported the position is. One case tells you the band and the opinion, but it does not show that one caused the other.\n\n**5. A.** The price is unchanged and the amount is lower. The statement with the familiar word *prices* says the opposite of the text, and nothing is said about how customers reacted."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** What is the most reasonable view of a One Skill Retake?\n\n- **A** A way to try the full test without preparing\n- **B** Something every university accepts\n- **C** One extra chance, if my organisation accepts it\n\n**7.** In Speaking, Lola talks very fast. She often stops, repeats words and loses her sentence. What would help her fluency?\n\n- **A** Slowing down so that she can finish her ideas\n- **B** Speaking faster to hide the pauses\n- **C** Learning longer linking phrases\n\n**8.** Which example would make a paragraph stronger?\n\n- **A** Research shows that 87% of people agree with this.\n- **B** Many famous people have said the same thing.\n- **C** My neighbour closed her bakery at noon for a month and sold as much bread as before.\n\n**9.** An old book gives a plan for \"the ten-minute transfer at the end of Listening\". What should you do with the book?\n\n- **A** Throw it away, because the recordings are out of date\n- **B** Use its recordings and ignore the transfer time\n- **C** Follow it exactly, because books are checked\n\n**10.** Sanjar has done twenty practice tests and his score has stayed the same. What should he change first?\n\n- **A** Buy a newer book of tests\n- **B** Do two tests a day until it moves\n- **C** Spend more time on his mistakes than on new tests",
+          "answer": "**6. C.** It is limited to one skill, one attempt and 60 days, and acceptance varies. It helps those who planned for it, and it cannot replace preparation.\n\n**7. A.** Fluency is about keeping going and being easy to follow. A steady speed gives her time to plan the end of a sentence while she is saying the beginning.\n\n**8. C.** It is specific and shows the idea at work. Invented statistics are easy to doubt. You are not expected to bring real research into the exam.\n\n**9. B.** The parts and question types are the same, so the practice is still useful. Only the timing at the end has changed: two minutes for checking on computer.\n\n**10. C.** Twenty tests with the same result show that testing alone is not teaching him anything. The reasons behind his wrong answers have not been touched yet."
+        }
+      }
+    }
+  ]
+}

@@ -2,393 +2,393 @@
   "slug": "c2-listed-twice",
   "title": "Listed Twice",
   "level": "C2",
-  "summary": "Design a bilingual literature festival index that preserves both access routes and an author’s choices about their name.\n\nReading: Draw three cases: two names for one person, identical names for two people, and an approved page heading. Give direct evidence from the authors for each route and record any assumption a designer would need to test.\n\nVocabulary: Use six terms to write a compact record rule and a plain reader’s guide to the same record. Separate typographic status from navigation and explain why stable identity and preferred display call for different words.",
+  "summary": "A small book festival has booked two writers for the same evening at the same hour. Then the organiser finds out that they are one woman with two names. He can’t afford to cancel, and she doesn’t want him to tell. Decide what he owes to her and what he owes to the audience.\n\nReading: Read Hugo’s account and the author’s answer. Write down who knows the secret, who would be hurt if it came out and what her own rule about it is.\n\nVocabulary: Choose five words from this lesson and write a short introduction for one person who does two very different things, such as a baker who also teaches chess.",
   "documents": [
     {
-      "title": "Catalogue editor’s proposal",
-      "text": "The spring festival lists sixty-four writers in a printed booklet. The English alphabetical index has previously used names supplied by the writers’ publishers. This year four contributors have submitted two forms of their name: one they use on books in English and one that appears on publications in another language. We proposed printing one primary entry for each writer and providing a cross-reference from the second spelling. A visitor searching by either form could eventually get to the same page. We would print the author’s preferred form as the primary entry.\n\nThe difficulty became apparent while making a mock-up. A references panel sends readers at once to profiles containing a photograph and a location. A cross-reference says ‘see’ and supplies another name. Testing shows that experienced readers follow it; readers unfamiliar with festival indexes frequently assume the writer is absent or has been recorded under a wrong name. Adding a tiny page number to the second name would help. It would also leave the typographic distinction between a primary identity and a secondary route unchanged.\n\nWe want names to be findable without suggesting that editors know which name ought to count as the real one. This can be separated from the profile decision, where an individual contributor may have a clear preference about the heading."
+      "title": "From the private notebook of Hugo Penrose, festival organiser",
+      "text": "Our programme went to the printer on a Tuesday. On the Wednesday I opened it in the bath, which is where I proofread, and that should have told me something. On page nine I had booked Alina Radane, who writes poems for children about school dinners, into the library at seven o’clock on Saturday. On page fourteen I had booked Lina Radan, whose crime novels keep my wife awake, into the town hall at seven o’clock on Saturday. There was a photograph on each page. In one of them she was wearing glasses.\n\nI looked from one page to the other for some time. The water got cold.\n\nI should explain that I had written to two publishers. Both had said yes, charmingly, and neither had mentioned the other. I had paid a deposit to each. By Friday we had sold a hundred and ten tickets for the library and two hundred and forty for the town hall, and as far as I could tell, I was the only person in Wexcombe who knew that we were short of a writer.\n\nMy first idea was to tell everyone. We could put a yellow slip in every programme: “Alina Radane and Lina Radan are the same person.” It’s short, it’s true, and it would cost sixty pounds. Not every reader would mind. But some of those children are six, and in the latest Lina Radan a headmaster disappears on page one and nobody looks for him very hard. I could imagine the letters.\n\nMy second idea was to cancel one of the evenings. Our bank balance doesn’t encourage ideas like that. If we give back the money for the town hall, there’ll be no festival next year. If we give back the money for the library, I’ll have to explain it to a hundred and ten children, and I’d rather face the bank.\n\nSo I have a woman who is expected in two places at once, four hundred yards apart, and who may not have noticed. I’ve written to her. To be on the safe side, I wrote to both of her. I said that I was sorry, I asked which name she would like us to use, and I promised not to print another word until she had told me. That was five days ago. Neither of them has answered."
     },
     {
-      "title": "An author’s reply to the proposed proof",
-      "text": "On interviews and on the cover of my English stories, I use the name Lina Radan. The editors have put that form in bold at the top of my festival page. I am content with the heading. In an interview I may be speaking to somebody who knows one book and wants to know where to find that book’s title. The matter is different if a reader has already held the other book and arrives knowing me as Alina Radane. That reader need not be instructed to transfer allegiance to whichever title my English publisher puts on a cover.\n\nI would give both index entries the page number, without applying the larger type to the one I use in introductions. I would also give a visitor something to check after they arrive. On the page, identify the two widely circulated books beside their actual credited names, so that anybody with a copy can match what they hold. The index cannot correct the history of how either book reached print; it can welcome a reader who comes from either history.\n\nPlease keep the heading that I approved. I am asking for a difference between the authority to introduce me and the evidence a reader can use to find me."
+      "title": "The author’s answer",
+      "text": "Dear Mr Penrose,\n\nWe have both received your letter. One of us laughed for quite a long time.\n\nIt’s my publishers’ fault, and a little mine. Each of them looks after half of my diary, and I have never told either of them what the other half is doing. I knew that I was busy on Saturday. It hadn’t struck me that I was busy twice.\n\nPeople ask which is my real name, and they lower their voices, as if they had caught me climbing out of a window. Alina Radane is what my grandmother called me, and it’s in my passport. Lina Radan is what my first English publisher could fit on a cover in large letters. I was cross about it for a year, and then I grew fond of her. Alina says sorry to furniture. Lina has got rid of four headmasters and never lost an hour’s sleep.\n\nSo please don’t print “Lina Radan, whose real name is Alina Radane”. I don’t want “Alina Radane, better known as Lina Radan” either, because among people under ten she isn’t. Neither of them is a disguise for the other. My allegiance is to both.\n\nI’m not asking you to lie. I’m not hiding, and I don’t deny it. I simply don’t want a child of six to pick up the wrong book because a festival told him that it was by the lady with the custard poem. My rule has always been the same: whoever asks me gets the truth, and nobody gets it who hasn’t asked.\n\nHere is what I suggest. Don’t move the children. Children have bedtimes; people who read crime novels only say that they do. I’ll read in the library at seven, and I can be at the town hall by a quarter past eight, if somebody will lend me a bicycle. Tell them that I’ve been delayed by another engagement, which is perfectly true. List both names in your index, each with its own page, and print neither in smaller letters.\n\nAs for the second fee, please keep it for next year’s festival. Lina doesn’t agree, but she has been outvoted.\n\nWith best wishes from both of us,\nA. and L."
     }
   ],
   "recordings": [
     {
-      "title": "A meeting between the production lead and a bookseller",
-      "text": "Tariq: Assigning both names page forty is easier than our first index. But the digital version treats any two entries with the same profile number as a mistake. It automatically takes one out.\n\nJo: Then what do your test searches tell you? Do both names lead to the same profile only if staff use a different route?\n\nTariq: We can type either into the search box in our preview. There is a separate alphabet page, and only one name appears there. The omission does not break the direct search.\n\nJo: On the bookstall I wouldn't assume every visitor can type the name from memory. Somebody who remembers roughly where it belongs can start with a letter and skim names much faster.\n\nTariq: I can stop removing duplicates at display time, but there are writers with the same printed names who are different people. We mustn't collapse their profiles in a different part of the programme.\n\nJo: Give the person a permanent record number, and the readable names a purpose. Keep punctuation and variant forms searchable, but respect the heading each person approved.\n\nTariq: I need a test case for both failure modes. One writer with two entries. Then two writers whose entries look identical but cannot point to the same record."
+      "title": "Saturday afternoon: Hugo and Jo, the bookseller",
+      "text": "Jo: Two hundred and forty people in a hall with nothing to do from seven until a quarter past eight. Do you know what that is, Hugo?\n\nHugo: A riot?\n\nJo: A bookshop. I’m bringing everything I’ve got.\n\nHugo: Everything by Lina. Not the custard poems.\n\nJo: Why ever not? Half of them have children at home.\n\nHugo: Because if you put both names on one table, you’ve told them. I promised her that we wouldn’t tell anyone who hadn’t asked.\n\nJo: I shan’t say a word. I’ll just put one pile next to the other.\n\nHugo: Jo.\n\nJo: All right, all right. Two tables. One here and one in the library. I’ll put Tariq in the library, he’s good with custard. What’s this?\n\nHugo: The notice for your table. I was up until one doing that.\n\nJo: “All of these books are not suitable for children.”\n\nHugo: Well, they’re not.\n\nJo: Which? Every one of them, or just some? I’ve got a cookery book on that table.\n\nHugo: I meant that some of them aren’t.\n\nJo: Then say so. “Not all of these books are suitable for children.” The way you’ve put it, you’ve banned my cookery book.\n\nHugo: Fine. And the one for the front door?\n\nJo: “Only ticket holders may wait in the hall.” That’s good. No, I mean it. Last year you wrote “Ticket holders may only wait in the hall”, and a man asked me whether he was allowed to sit down.\n\nHugo: And what if somebody does ask? “Is she the same woman as the one with the custard?”\n\nJo: Then I’ll say yes. That’s her rule, isn’t it? Whoever asks gets the truth.\n\nHugo: And the other two hundred and thirty-nine?\n\nJo: Will be standing right behind them, Hugo, with their mouths open.\n\nHugo: Oh dear.\n\nJo: If I were you, I’d go and find that bicycle."
     },
     {
-      "title": "A festival volunteer retraces two visitors’ steps",
-      "text": "During the Saturday evening rehearsal I gave a trial booklet to one visitor and took another to the tablet. The first held a French version of a book. She had brought it for a friend and was surprised when the author’s credited name was absent from the collapsed list. Because the publisher’s name on the cover did appear somewhere else in the booklet, she thought she had been given a list of imprints.\n\nThe second visitor knew a writer only by the name his teacher had pronounced. He browsed to the profile under a similar name. I could not tell from the portrait alone that he had taken the wrong route. Then he asked where to find the long poem the author had read about school meals. The similar name was correct for another visiting poet. The book title and a little text about the food poem would have made the mismatch easy to spot.\n\nWe could test a new index by simply counting visits to the profile containing the desired person. I would add a check for how the visitor establishes they have reached the right place. A smooth navigation score is less reassuring if it counts a confident wrong arrival as a success."
+      "title": "A father remembers the evening",
+      "text": "I was probably the only person in Wexcombe with a ticket for both. I’d bought one for the library because my daughter Zofia, who’s seven, knows the custard poem by heart. And I’d bought one for the town hall because, after a month of the custard poem, I needed some crime.\n\nSo at seven I’m in the library, on a chair made for somebody of four. In comes Alina Radane, very shy, with big glasses. She bumps into a plant and says sorry to it. She reads for fifty minutes, and by the end the children are practically sitting on her feet. Then she signs their books, looks at the clock and leaves rather fast.\n\nMy sister takes Zofia home. I walk down to the town hall, buy a book, sit down. At a quarter past eight a woman comes on to the stage in a black jacket. No glasses. A distinctive voice, like a heavy door closing. And I think, what a presence! I noticed nothing. I swear, I noticed nothing at all, except that she had one trouser leg tucked into her sock.\n\nEven then it took me ten minutes. I’d like to say that it was her eyes, or something in the way she read. It was the sock. You only do that if you’ve just got off a bicycle.\n\nAt the end they asked for questions. About thirty hands went up, and one of them was mine. I knew exactly what I was going to say. Then I looked along the row at all those faces, so happy, knowing nothing. And when she pointed at me, I asked her whether she had come far.\n\nShe looked at me for just a second too long. “Four hundred yards,” she said. “But it took me twenty years.”\n\nNobody laughed. Well, one person did, a bookseller at the back, and she had to pretend that she was coughing.\n\nI told Zofia at breakfast. I thought she’d be amazed. She didn’t even put down her spoon. She said, “I know, Dad. She told me.” I said, “She told you?” And she said, “I asked her.”"
     }
   ],
   "reading": [
     {
-      "prompt": "Why does the editor reconsider the initial cross-reference?",
+      "prompt": "What does Hugo mean when he says that they were “short of a writer”?",
       "options": [
-        "Some readers treat it as evidence of an absence or error.",
-        "Profiles cannot contain photographs.",
-        "Most experienced readers cannot follow a cross-reference.",
-        "Page numbers disappear in print."
-      ],
-      "answer": 0,
-      "explanation": "The mock-up shows unequal usability, especially for inexperienced index users."
-    },
-    {
-      "prompt": "What policy change is the editor considering?",
-      "options": [
-        "Requiring publishers to change covers",
-        "Selecting one spelling for every writer's books",
-        "Distinguishing equal access routes from the chosen profile heading",
-        "Giving both names different biographical records"
-      ],
-      "answer": 2,
-      "explanation": "The editor explicitly separates findability from how an author is introduced."
-    },
-    {
-      "prompt": "Why does Lina accept a single main heading?",
-      "options": [
-        "Only the English publisher supplies a recognised record.",
-        "The heading is the only place her first book can be listed.",
-        "She wants every reader to switch to the English name.",
-        "She approved the form for introducing her in that context."
+        "One of the two writers had suddenly cancelled her visit.",
+        "The festival had booked fewer writers than last year.",
+        "Nobody in Wexcombe had heard of either of the two writers whom he had invited.",
+        "There were two events at the same hour and only one person."
       ],
       "answer": 3,
-      "explanation": "She approves the heading while contesting its use as a rule for entry."
+      "explanation": "He had sold tickets for two evenings at seven o’clock, and the two writers were one woman."
     },
     {
-      "prompt": "What evidence does Lina want on the profile page?",
+      "prompt": "What worries Hugo about the yellow slip?",
       "options": [
-        "The books with the names actually credited on them",
-        "Information about the other author with the same name",
-        "The original spellings of every library catalogue",
-        "Competing accounts of which name appeared first"
+        "It would cost more than the festival could pay.",
+        "Parents might object if children went looking for the crime novels.",
+        "Readers might not believe that the information was true.",
+        "The printer couldn’t produce it in time for Saturday."
+      ],
+      "answer": 1,
+      "explanation": "He thinks of the six-year-olds and the headmaster who disappears, and he imagines the letters."
+    },
+    {
+      "prompt": "Why does he say that he would rather face the bank?",
+      "options": [
+        "Disappointing a hundred and ten children seems worse to him.",
+        "The bank has already promised to help the festival.",
+        "The library holds more people than the town hall.",
+        "He has to visit the bank anyway to pay the second publisher his deposit."
       ],
       "answer": 0,
-      "explanation": "A reader can compare a known work and the credited name against the entry."
+      "explanation": "Both choices are bad. As a joke, he finds the children more frightening than the bank."
     },
     {
-      "prompt": "Where do both writers draw a boundary?",
+      "prompt": "Why does the author reject both of the phrases with two names?",
       "options": [
-        "The heading identifies the publisher through which visitors should search.",
-        "Finding the person need not prescribe how that person is introduced.",
-        "A profile does not need facts other than the writer’s preferred introduction.",
-        "An author should be indexed only under a single approved name."
+        "Each would reveal the name of her first English publisher.",
+        "She has decided to stop using one of the names soon.",
+        "Each would make one name look less real than the other.",
+        "They are too long to be printed in the index."
       ],
-      "answer": 1,
-      "explanation": "Both distinguish indexing as access from the heading as a context-specific introduction."
+      "answer": 2,
+      "explanation": "“Whose real name is …” and “better known as …” both put one name above the other. For her, neither is a disguise."
     },
     {
-      "prompt": "What unresolved problem does the article’s passage about tiny page numbers show?",
+      "prompt": "Which behaviour would break the author’s own rule?",
       "options": [
-        "Providing a page number prevents people using the main entry.",
-        "Equal navigational destinations need not give entries equal status in the reader’s eyes.",
-        "The staff cannot mark the difference between a heading and an index.",
-        "Readers want each spelling to have a separate profile page."
+        "Announcing her two names to an audience that hasn’t asked.",
+        "Telling the truth to a reader who asks about it directly.",
+        "Listing both of her names in the index.",
+        "Saying that another engagement has delayed her."
       ],
-      "answer": 1,
-      "explanation": "An added number would not remove the typographic hierarchy that readers may interpret as a ranking."
+      "answer": 0,
+      "explanation": "Whoever asks gets the truth, and nobody gets it who hasn’t asked."
+    },
+    {
+      "prompt": "What does she gain by calling the delay “another engagement”?",
+      "options": [
+        "She can ask the festival for a larger fee.",
+        "She has time to go home and change between the readings.",
+        "She keeps her secret without saying anything false.",
+        "She makes the children’s reading sound less important."
+      ],
+      "answer": 2,
+      "explanation": "She really does have another engagement, in the library. She just doesn’t say who is reading there."
     }
   ],
   "listening": [
     {
-      "prompt": "Which digital route hides one name in the mock-up?",
+      "prompt": "Why won’t Hugo let Jo sell both writers’ books on one table?",
       "options": [
-        "Browsing the alphabet page",
-        "Entering either name into the search box",
-        "Opening the named profile",
-        "Checking a credited work on its cover"
-      ],
-      "answer": 0,
-      "explanation": "Search accepts both variants; alphabet browsing displays one."
-    },
-    {
-      "prompt": "What would Tariq's second test use?",
-      "options": [
-        "A bookstall with no printed index",
-        "A profile reached by a typed query and a browsing route",
-        "Two different writers whose entries look the same",
-        "The same writer with two different book cover credits"
-      ],
-      "answer": 2,
-      "explanation": "He asks for a case where matching visible names must not collapse separate people."
-    },
-    {
-      "prompt": "Why does Jo argue for permanent record numbers?",
-      "options": [
-        "They let visitors avoid identifying the books.",
-        "They separate identity links from the ways names appear to readers.",
-        "They prove a visitor took the right route.",
-        "They supply a pronunciation for each name."
+        "The poems would sell much better than the novels.",
+        "It would give the secret away without a word.",
+        "He has promised the library that only Tariq may sell the poems.",
+        "There isn’t enough space for them in the town hall."
       ],
       "answer": 1,
-      "explanation": "Stable records support both cases of correspondence and distinction."
+      "explanation": "If the two names lie side by side, people will put them together. He promised not to tell anyone who hadn’t asked."
     },
     {
-      "prompt": "What helped the volunteer detect a near-name mismatch?",
+      "prompt": "What is wrong with Hugo’s first notice?",
       "options": [
-        "The portrait did not match his description.",
-        "The teacher’s spelling was printed on an imprint.",
-        "The visitor mentioned the poem he expected.",
-        "The bookseller had hidden a duplicate."
-      ],
-      "answer": 2,
-      "explanation": "The question about the poem disclosed the desired author’s work."
-    },
-    {
-      "prompt": "Why was the first visitor confused?",
-      "options": [
-        "An English translation listed both author names in bold.",
-        "She was instructed to browse by page number.",
-        "The tablet screen showed only a photograph.",
-        "A known credited name was absent, and she recognised the publisher elsewhere."
-      ],
-      "answer": 3,
-      "explanation": "Missing identification plus a recognised publisher led her to misclassify the list."
-    },
-    {
-      "prompt": "What further measure does the volunteer recommend?",
-      "options": [
-        "How users confirm an arrival is the correct one",
-        "How often a document contains French typography",
-        "Whether the same search is faster the second time",
-        "Whether a writer enters their own reading time"
+        "It can mean that every single book is unsuitable.",
+        "It says that children may not enter the hall.",
+        "It doesn’t mention the cookery book by name.",
+        "It tells readers who really wrote the books."
       ],
       "answer": 0,
-      "explanation": "Reaching a profile is insufficient if the user confidently reached the wrong one."
+      "explanation": "“All of these books are not suitable” can mean all of them or only some. “Not all of these books are suitable” is clear."
+    },
+    {
+      "prompt": "What does Jo expect if one person asks about the custard poems?",
+      "options": [
+        "She will have to pretend that she doesn’t know.",
+        "The author will be angry with her for answering.",
+        "The person will want to give back the ticket.",
+        "Everyone nearby will hear the answer too."
+      ],
+      "answer": 3,
+      "explanation": "Jo will answer truthfully, and the others will be standing right behind with their mouths open."
+    },
+    {
+      "prompt": "What finally made the father understand?",
+      "options": [
+        "Her voice, which he remembered from the library",
+        "The way in which she looked at him from the stage",
+        "A detail that showed how she had travelled",
+        "Something that his daughter had said before she left"
+      ],
+      "answer": 2,
+      "explanation": "It was the sock. People tuck in a trouser leg when they ride a bicycle, and she had come quickly from the library."
+    },
+    {
+      "prompt": "Why did he change his question at the last moment?",
+      "options": [
+        "He was suddenly no longer sure that he was right.",
+        "Somebody else had already asked what he wanted to know.",
+        "The author had shaken her head when she saw that his hand was up.",
+        "He didn’t want to spoil the evening for the others."
+      ],
+      "answer": 3,
+      "explanation": "He looked at the happy faces, “knowing nothing”, and asked something that only she would understand."
+    },
+    {
+      "prompt": "Why is Zofia’s answer at breakfast such a good ending?",
+      "options": [
+        "She had recognised the author’s voice on the radio.",
+        "She had learned the truth in the simplest way: by asking.",
+        "She had read about both names in the festival programme.",
+        "She had promised the author that she would tell no one."
+      ],
+      "answer": 1,
+      "explanation": "The adults planned, guessed and kept quiet. The child used the author’s own rule without knowing it."
     }
   ],
   "grammar": {
-    "focus": "Scope of negation and quantifiers",
-    "explanation": "Not every excludes at least one case; it does not deny all cases. Every writer does not can be ambiguous. Only marks the part of a sentence made exclusive, so place it near that constituent. Neither applies to both members of a pair and fits different agreement patterns across registers.",
+    "focus": "Saying exactly how many and which: not every, only, neither",
+    "explanation": "“Not every visitor found the name.” One or more visitors didn’t find it.\nDon’t write “Every visitor did not find the name.” It can mean two things: nobody found it, or some people didn’t.\n\nIn careful writing, put only next to the words that it limits:\n“Only Jo checked the list.” Nobody else checked it.\n“Jo checked only the list.” She checked nothing else.\nIn speech, only often stands before the verb, and the voice shows the meaning: “Jo only checked the LIST.”\n\nNeither means not the first and not the second: “Neither index shows the name.” In formal English, the verb is singular: shows.\n\nUsual mistake: a second negative, as in “Neither index doesn’t show the name.” Russian and Uzbek use two negatives here. English uses one.",
     "examples": [
       {
-        "before": "Both names did not appear on the alphabet page.",
-        "after": "The alphabet page omitted one of the two names.",
-        "why": "The revision states exactly what was missing."
+        "before": "All the books are not for children.",
+        "after": "Not all the books are for children.",
+        "why": "The first sentence can mean two things: no book is for children, or some books aren’t. The second is clear: some are and some aren’t."
       },
       {
-        "before": "Only the booklet shows both names on page forty.",
-        "after": "The booklet shows both names only on page forty.",
-        "why": "Moving only changes what is exclusive: location within the booklet, no longer the medium itself."
+        "before": "Only the festival paid her for one evening.",
+        "after": "The festival paid her for only one evening.",
+        "why": "Only has moved, and the meaning has changed. First: nobody else paid her. Now: she got money for one evening, not two."
       },
       {
-        "before": "All visitors did not fail to follow the reference.",
-        "after": "Not all visitors failed to follow the reference.",
-        "why": "Placing not before the quantifier clarifies that at least one visitor succeeded."
+        "before": "Neither of the publishers didn’t mention the other.",
+        "after": "Neither of the publishers mentioned the other.",
+        "why": "Neither is already negative, so we don’t add didn’t. In Russian and Uzbek you need both negatives, but not in English."
       }
     ],
     "questions": [
       {
-        "prompt": "Which sentence entails that at least one participant succeeded?",
+        "prompt": "Some readers would be upset by the news, and some wouldn’t. Which sentence says this clearly?",
         "options": [
-          "None of the participants noticed the name.",
-          "No participant succeeded in locating the name.",
-          "Every participant missed the name.",
-          "Not every participant missed the name."
-        ],
-        "answer": 3,
-        "explanation": "Not every person missing the name entails at least one did not miss it."
-      },
-      {
-        "prompt": "Which imposes a restriction specifically on the number of profiles?",
-        "options": [
-          "Visitors can match only these two names to a profile.",
-          "Visitors can match these two names to only one profile.",
-          "Only visitors can match these two names to one profile.",
-          "Visitors only search; staff match the names to a profile."
-        ],
-        "answer": 1,
-        "explanation": "Only one specifies the number of profiles rather than users, name set or action."
-      },
-      {
-        "prompt": "Which phrase distinguishes one failing route from two?",
-        "options": [
-          "Neither route worked.",
-          "Both browsing routes failed.",
-          "Exactly one browsing route failed.",
-          "Not a single route worked."
+          "No reader would be upset by the news.",
+          "Every reader would not be upset by the news.",
+          "Not every reader would be upset by the news.",
+          "Not a single reader would be upset by the news."
         ],
         "answer": 2,
-        "explanation": "Exactly one excludes both zero and two."
+        "explanation": "Not every means that there is at least one who wouldn’t. The sentence with every … not can also mean nobody."
       },
       {
-        "prompt": "Which correctly limits a change to the paper list?",
+        "prompt": "The author wants one fee, not two. Which sentence says this?",
         "options": [
-          "We corrected only the printed index.",
-          "We only printed the corrected index.",
-          "The index had only one correction.",
-          "Only we corrected the printed index."
+          "She asked for only one fee.",
+          "Only she asked for one fee.",
+          "She only asked one person for a fee.",
+          "One fee was all that only she asked for."
         ],
         "answer": 0,
-        "explanation": "Only adjacent to the printed index limits the object of the correction."
+        "explanation": "Only stands before one fee, so it limits the number of fees."
       },
       {
-        "prompt": "Which means neither of the two indexes displays the approved form?",
+        "prompt": "There were two photographs, and she wore glasses in one of them. Which sentence says exactly this?",
         "options": [
-          "The approved form appears in neither index.",
-          "The approved form does not appear in both indexes.",
-          "The approved form appears in only one index.",
-          "Not both indexes use the approved form."
-        ],
-        "answer": 0,
-        "explanation": "Neither denies the appearance in each of the two indexes."
-      },
-      {
-        "prompt": "What follows from ‘only Jo checked the profile heading’?",
-        "options": [
-          "Jo did nothing except check headings.",
-          "Nobody other than Jo checked that heading.",
-          "The heading alone was checked by multiple people.",
-          "Jo checked nothing except the heading."
+          "She wore glasses in neither of the photographs.",
+          "She wore glasses in exactly one of the photographs.",
+          "She wore glasses in at least one of the photographs, perhaps in both.",
+          "She didn’t wear glasses in either of the photographs."
         ],
         "answer": 1,
-        "explanation": "Only Jo makes the identity of the checker exclusive."
+        "explanation": "Exactly one means one and not two. At least one, perhaps both leaves the question open."
       },
       {
-        "prompt": "Which wording leaves open whether all participants had a problem?",
+        "prompt": "Hugo wrote to the publishers, and he wrote to nobody else about it. Which sentence says this?",
         "options": [
-          "No reader failed to recognise the right profile.",
-          "All but one recognised the right profile.",
-          "At least one reader did not recognise the right profile.",
-          "Exactly one reader did not recognise the right profile."
-        ],
-        "answer": 2,
-        "explanation": "At least one sets a lower bound rather than an exact count or upper bound."
-      },
-      {
-        "prompt": "Which statement supports equal routes without claiming identical names?",
-        "options": [
-          "Both routes link to a profile only when the names are identical.",
-          "Only one name links to both profiles.",
-          "Every route is different because neither name matches anything.",
-          "Both names link to the same profile; neither is designated a secondary route."
+          "Only Hugo wrote to the publishers.",
+          "Hugo only wrote the publishers a letter; he didn’t ring them.",
+          "The publishers wrote only to Hugo.",
+          "Hugo wrote only to the publishers."
         ],
         "answer": 3,
-        "explanation": "Both specifies link coverage and neither excludes hierarchical naming for both routes."
+        "explanation": "Only stands before to the publishers, so nobody else got a letter. Only Hugo would mean that no other person wrote."
+      },
+      {
+        "prompt": "There are two posters, and her name is missing from each of them. Which sentence leaves no doubt?",
+        "options": [
+          "Her name is on neither of the posters.",
+          "Her name isn’t on both of the posters.",
+          "Her name is on only one of the posters.",
+          "Both of the posters don’t have the same name."
+        ],
+        "answer": 0,
+        "explanation": "Neither means not the first and not the second. Not on both could mean that it is on one of them."
+      },
+      {
+        "prompt": "“Only Zofia asked the author.” What does this sentence tell you?",
+        "options": [
+          "Zofia did nothing except ask.",
+          "Zofia asked nobody except the author.",
+          "Nobody except Zofia asked her.",
+          "Zofia asked the author one question and no more."
+        ],
+        "answer": 2,
+        "explanation": "Only stands before Zofia, so it limits the people: Zofia and nobody else."
+      },
+      {
+        "prompt": "One person in the hall certainly recognised her. Perhaps others did too. Which sentence fits?",
+        "options": [
+          "Only one person recognised her.",
+          "All but one of the people recognised her.",
+          "Not one person in the whole hall recognised her.",
+          "At least one person recognised her."
+        ],
+        "answer": 3,
+        "explanation": "At least one means one or more, so there may be others."
+      },
+      {
+        "prompt": "A sign should tell people that they may take one programme and no more. Which one can’t be misunderstood?",
+        "options": [
+          "Only please take one programme each.",
+          "Please take only one programme each.",
+          "Please only take a programme; don’t read it.",
+          "Only one of you may take a programme."
+        ],
+        "answer": 1,
+        "explanation": "Only stands directly before one programme, so it limits the number that each person takes."
       }
     ],
-    "transfer": "Revise a draft festival policy with four potentially ambiguous examples. Use a visitor’s likely counterexample to check the scope of only, neither, not every and exactly one."
+    "transfer": "Write or find the rules for a festival, and look for four sentences that can mean two things. Rewrite them with only, neither, not every and exactly one. For each sentence, imagine a visitor who understands it in the wrong way. Is that still possible?"
   },
   "vocabulary": [
     {
-      "word": "cross-reference",
-      "meaning": "pointer to information under another entry",
-      "example": "The index uses a cross-reference for an older phrase.",
-      "pair": "follow a cross-reference"
+      "word": "proofread",
+      "meaning": "read a text carefully to find mistakes before it is printed",
+      "example": "Never proofread your own letter at midnight.",
+      "pair": "proofread an article"
     },
     {
-      "word": "credited",
-      "meaning": "identified publicly as author or contributor",
-      "example": "The credited photographer changed between editions.",
-      "pair": "credited name"
+      "word": "deposit",
+      "meaning": "a first part of a payment, made in advance",
+      "example": "We paid a deposit and booked the hall.",
+      "pair": "pay a deposit"
     },
     {
       "word": "allegiance",
-      "meaning": "loyalty or commitment to one side",
-      "example": "A festival heading need not demand allegiance to one spelling.",
-      "pair": "transfer allegiance"
+      "meaning": "loyalty to a person, a group or an idea",
+      "example": "He supports two teams and has never explained his allegiance.",
+      "pair": "divided allegiance"
+    },
+    {
+      "word": "disguise",
+      "meaning": "something that you wear or use to hide who you are",
+      "example": "The glasses weren’t a disguise; she really needed them.",
+      "pair": "in disguise"
+    },
+    {
+      "word": "engagement",
+      "meaning": "an arrangement to be somewhere or to do something at a fixed time",
+      "example": "She couldn’t stay, because she had an earlier engagement.",
+      "pair": "a previous engagement"
+    },
+    {
+      "word": "outvote",
+      "meaning": "defeat someone by having more votes",
+      "example": "I wanted a dog, but the cats and my husband outvoted me.",
+      "pair": "be outvoted"
+    },
+    {
+      "word": "credited",
+      "meaning": "named officially as the person who made something",
+      "example": "The song is credited to two brothers.",
+      "pair": "be credited to someone"
     },
     {
       "word": "imprint",
-      "meaning": "publisher name under which a book appears",
-      "example": "The series moved to a new imprint.",
-      "pair": "publishing imprint"
-    },
-    {
-      "word": "typographic",
-      "meaning": "relating to printed or displayed letter forms",
-      "example": "Weight created an unintended typographic hierarchy.",
-      "pair": "typographic distinction"
-    },
-    {
-      "word": "distinctive",
-      "meaning": "easy to recognise as different",
-      "example": "A distinctive title helped readers identify the right book.",
-      "pair": "distinctive title"
-    },
-    {
-      "word": "collapse",
-      "meaning": "combine separate records into one display item",
-      "example": "The page wrongly collapsed two entries.",
-      "pair": "collapse duplicates"
-    },
-    {
-      "word": "variant",
-      "meaning": "differing form of the same thing",
-      "example": "Search was extended to recognise a punctuation variant.",
-      "pair": "spelling variant"
-    },
-    {
-      "word": "authoritative",
-      "meaning": "accepted as reliable or official",
-      "example": "We recorded an authoritative spelling for the title page.",
-      "pair": "authoritative record"
-    },
-    {
-      "word": "attest",
-      "meaning": "provide evidence for something",
-      "example": "The cover attests which form was credited.",
-      "pair": "attest to usage"
-    },
-    {
-      "word": "affiliation",
-      "meaning": "formal relationship to an organisation",
-      "example": "The profile gave the poet’s affiliation.",
-      "pair": "state an affiliation"
+      "meaning": "a name under which a publisher brings out its books",
+      "example": "Her poems come out under a small children’s imprint.",
+      "pair": "a new imprint"
     },
     {
       "word": "disambiguate",
-      "meaning": "make the meanings of similar things clear",
-      "example": "Add a title to disambiguate identical entries.",
-      "pair": "disambiguate names"
+      "meaning": "make clear which of two or more things you mean",
+      "example": "A date of birth helps to disambiguate two people with one name.",
+      "pair": "disambiguate two names"
+    },
+    {
+      "word": "distinctive",
+      "meaning": "easy to recognise because it is different from others",
+      "example": "The old lift made a distinctive groan.",
+      "pair": "a distinctive voice"
+    },
+    {
+      "word": "presence",
+      "meaning": "the quality that makes people notice you when you enter",
+      "example": "He was small, but on the stage he had real presence.",
+      "pair": "stage presence"
+    },
+    {
+      "word": "tuck",
+      "meaning": "push the edge of something in so that it is tidy or stays in place",
+      "example": "Tuck your shirt in; the photographer’s here.",
+      "pair": "tuck something in"
     }
   ],
   "speaking": {
-    "audience": "An author, typesetter and bookseller reviewing proof",
-    "first": "Explain an indexing policy using three cases: two names for one writer, two writers with identical visible names, and a single chosen heading. Invite objections in each case.",
-    "change": "An author asks that a former credited name never appear in the festival material.",
-    "second": "Lead a separate meeting about the exception. Offer ways to verify a person’s endorsed works without publishing the requested omission and acknowledge what discoverability is lost.",
+    "audience": "The audience in the town hall at seven o’clock, who don’t know why they have to wait",
+    "first": "You are Hugo. Record what you say from the stage, for about two minutes. Tell people that the author will be late, keep them in a good mood and keep your promise to her. You may not say anything that is false.",
+    "change": "A woman in the front row calls out: “Is it true that she’s also the lady with the custard poem?”",
+    "second": "Record your answer, about one minute, and follow the author’s rule. Then listen to both recordings and check two things: is every sentence true, and does each only, not all or neither stand in the right place?",
     "checklist": [
-      "State who has consent for each display.",
-      "Preserve a distinct case for two different people.",
-      "Explain a scope restriction in unambiguous language.",
-      "Propose a user test beyond clicks."
+      "Say how long people will have to wait and what they can do.",
+      "Don’t give away more than you were asked.",
+      "Sound calm even if you aren’t.",
+      "Use only at least once, and check which word it belongs to."
     ]
   },
   "writing": {
-    "audience": "Production team responsible for both paper and digital editions",
-    "first": "Write a 450-word specification with a rendered example of each entry type. Define which aspects are driven by author preference and which serve navigation.",
-    "change": "Alphabet browsing can update tonight but printed sheets have already been folded.",
-    "second": "Draft two independent correction instructions and a small verification sheet for tomorrow's staffed desk.",
+    "audience": "Readers of the festival programme",
+    "first": "Write two short introductions, of about 120 words each, for the same person under two names. The person can be invented. A reader should want to meet both and shouldn’t guess that they are one.",
+    "change": "The person now says: “It’s time. You can tell them.”",
+    "second": "Write one new introduction of about 200 words that tells the secret. Neither name may look like the false one. Then write three notices for the evening, one each with only, not all and neither, and check that each has just one meaning.",
     "checklist": [
-      "Distinguish the timing of the fixes.",
-      "Keep an identity record separate from an index entry.",
-      "Make your exclusions unambiguous.",
-      "Preserve a confirmable route in both media."
+      "Give each name its own voice and its own details.",
+      "Avoid real name, better known as and so-called.",
+      "Test each notice: can somebody understand it wrongly?",
+      "Keep one surprise for the last sentence."
     ]
   },
   "immersion": {
-    "role": "Festival catalogue steward",
-    "goal": "Resolve indexing, display and verification for the next edition.",
+    "role": "Hugo’s assistant on the day of the festival",
+    "goal": "Get one author to two audiences on time, with her secret still in her own hands.",
     "constraints": [
-      "A six-page print budget stays fixed.",
-      "The digital interface must support both typed search and alphabet browsing.",
-      "The heading requires approval from the author.",
-      "A visitor may remember a title or a partial name."
+      "The reading in the library starts at seven and lasts fifty minutes, and then she signs books.",
+      "The town hall is four hundred yards away, and she has a bicycle.",
+      "You may not lie to anyone.",
+      "Anybody who asks directly must get the truth."
     ],
-    "change": "An incoming batch of profiles arrives with repeated display names and three title credits written in an unsupported script.",
+    "change": "At half past seven it starts to rain hard, and a journalist rings. She has seen both photographs and would like to know whether you have anything to tell her.",
     "deliverables": [
-      "Produce a small index prototype including same-writer and different-writer collisions.",
-      "Define a verification test with a printed book as evidence and an incorrect but plausible destination.",
-      "Draft the next change notice and explain the remaining access risk orally."
+      "Write a timetable from half past six to half past nine. Say who is where, and what happens if she is ten minutes late.",
+      "Write both sides of the telephone call with the journalist, about twelve lines. She is polite and clever, and you are honest.",
+      "Record the call with two voices. Listen once as the journalist: did you learn more than you asked?"
     ],
     "checklist": [
-      "State a consent rule for name variants.",
-      "Separate accessibility from canonical status.",
-      "Test browsing as well as search.",
-      "Provide evidence for a correct arrival rather than treating a click as sufficient."
+      "The timetable leaves enough time for the bicycle and the rain.",
+      "Nothing that you say to the journalist is false.",
+      "The author’s rule is followed in every line.",
+      "Every notice and message has only one meaning."
     ]
   }
 }

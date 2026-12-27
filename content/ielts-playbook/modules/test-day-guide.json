@@ -1,0 +1,366 @@
+{
+  "slug": "test-day-guide",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/preparation-resources/on-test-day",
+      "title": "IELTS: on test day",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening",
+      "title": "IELTS: Listening format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "title": "IELTS: Speaking format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/access-arrangements",
+      "title": "IELTS: access arrangements",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/faq",
+      "title": "British Council Uzbekistan: IELTS questions",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/book-test",
+      "title": "British Council Uzbekistan: book IELTS",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://takeielts.britishcouncil.org/take-ielts/book/ielts-on-computer",
+      "title": "British Council: IELTS on computer",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "summary": {
+    "from": "A complete IELTS test-day guide covering documents, arrival, timing, final-week preparation, night-before routine, panic recovery, answer transfer, and technical issues.",
+    "to": "A complete IELTS test-day guide covering documents, arrival, timing, final-week preparation, night-before routine, panic recovery, checking your answers on screen, and technical issues."
+  },
+  "answer_key": "BCACBACABC",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "e740874a-446a-4440-be47-2369ff94ebde",
+        "heading": "Why This Matters",
+        "sort_order": 1,
+        "content_md5": "9461ffe582329d37987f92054b6b37ee"
+      },
+      "block_type": "rich_text",
+      "heading": "Why This Matters",
+      "content": {
+        "lead": "IELTS test day is not only an English test. It is also a logistics test, a timing test, and a pressure-management test.",
+        "markdown": "IELTS test day is not only an English test. It is also a logistics test, a timing test, and a pressure-management test.\n\nMany candidates prepare for weeks or months but lose performance on the day because of avoidable problems:\n\n- They bring the wrong identification document.\n- They arrive too late or feel rushed.\n- They do not understand the test-day schedule.\n- They panic after missing one Listening answer.\n- They spend too much time on one Reading question.\n- They leave empty boxes or type an answer in the wrong place.\n- They do not know what to do if there is a technical issue.\n- They sleep badly the night before.\n- They try to learn new strategies in the final hours.\n\nThis guide is a practical operating manual for the final week and the day of your IELTS test. It explains what to prepare, what to check, how to manage time, how to stay calm, and how to respond when something goes wrong.\n\nThe goal is simple: reduce preventable mistakes so your score reflects your real ability."
+      }
+    },
+    {
+      "replaces": {
+        "id": "bc526a20-ae0e-4767-a33d-cbb5e6af9f63",
+        "heading": "Key Outcomes",
+        "sort_order": 2,
+        "content_md5": "a226dc7599f15fe7362b475be2873e0e"
+      },
+      "block_type": "checklist",
+      "heading": "Key Outcomes",
+      "content": {
+        "items": [
+          "Prepare the correct documents before test day.",
+          "Understand why the same ID used for booking is critical.",
+          "Plan arrival and check-in without rushing.",
+          "Manage the final week before IELTS.",
+          "Follow a calm night-before routine.",
+          "Understand section timing and test-day sequencing.",
+          "Handle panic during Listening, Reading, Writing, and Speaking.",
+          "Check typed answers quickly and in the right order before time ends.",
+          "Know what to do if there is a technical or venue issue.",
+          "Create a personal test-day checklist."
+        ]
+      }
+    },
+    {
+      "replaces": {
+        "id": "347e302e-a934-4e1c-8fd3-1df91c6a03b8",
+        "heading": "Personal Belongings",
+        "sort_order": 12,
+        "content_md5": "898c39353720cdcc963a481aa5aa90dd"
+      },
+      "block_type": "rich_text",
+      "heading": "Personal Belongings",
+      "content": {
+        "markdown": "Test centres usually have rules about what can and cannot be taken into the test room. These rules may vary by centre and country.\n\nCommonly restricted items may include:\n\n- Mobile phones\n- Watches of any kind\n- Electronic devices\n- Bags\n- Notes\n- Books\n- Papers\n- Food\n- Unauthorised stationery\n- Recording devices\n\nAlways check your test centre instructions. If an item is not allowed, store it where staff tell you to store it.\n\nDo not try to take unauthorised items into the room. This can create serious test-day problems."
+      }
+    },
+    {
+      "replaces": {
+        "id": "6ce9fa1b-0951-443d-bc28-2cc1acc6bdab",
+        "heading": "Test Timing Overview",
+        "sort_order": 15,
+        "content_md5": "435f07a1fee1616547467969bd2a5ed9"
+      },
+      "block_type": "rich_text",
+      "heading": "Test Timing Overview",
+      "content": {
+        "markdown": "Listening, Reading and Writing are taken together, without a break, and last about 2 hours and 40 minutes. Check-in is not included.\n\n| Section | Time |\n|---|---:|\n| Listening | About 30 minutes, plus about 2 minutes to check your answers |\n| Reading | 60 minutes |\n| Writing | 60 minutes |\n| Speaking | 11 to 14 minutes |\n\nYou enter Listening answers on screen while the recording plays. There is no separate time for copying them, and Reading has no extra time either."
+      }
+    },
+    {
+      "replaces": {
+        "id": "e2ee8f67-0dc5-47a5-9498-92a9fefd4f87",
+        "heading": "Answer Transfer",
+        "sort_order": 47,
+        "content_md5": "ca19a094606eedaef0fe54f73453ccd8"
+      },
+      "block_type": "rich_text",
+      "heading": "Entering and Checking Your Answers",
+      "content": {
+        "markdown": "Listening and Reading are on computer, so an answer counts as soon as it is in the right box. Nothing is copied to an answer sheet. Two habits protect you:\n\n- **Enter each answer when you find it.** Do not keep a list on your note paper to type up later.\n- **Look at the question number before you type.** In Listening, a missed question can leave you one box behind the recording."
+      }
+    },
+    {
+      "replaces": {
+        "id": "7f68d3bc-a7ed-4435-9f22-5a8852237452",
+        "heading": "Computer-Delivered Answer Entry",
+        "sort_order": 50,
+        "content_md5": "3ebc35936a869f39c15e7024fd6c2e4d"
+      },
+      "block_type": "rich_text",
+      "heading": "If You Chose Writing on Paper",
+      "content": {
+        "markdown": "You read the Writing tasks on the screen and write by hand on the answer sheet with the pen you are given. Listening and Reading are still typed.\n\n- Check that you are writing Task 1 and Task 2 in their own places on the answer sheet.\n- Leave a line between paragraphs so that you can see them.\n- Cross out a mistake with one line. A clean sentence next to it is easy to read.\n- Know how many lines 150 and 250 words take in your handwriting. Nobody counts them for you."
+      }
+    },
+    {
+      "replaces": {
+        "id": "8eb35503-a8d5-4be7-95f5-93779413a79a",
+        "heading": "Answer Transfer Checklist",
+        "sort_order": 51,
+        "content_md5": "833e155c6174a3880ae219bca8aaee52"
+      },
+      "block_type": "rich_text",
+      "heading": "Answer Entry Checklist",
+      "content": {
+        "markdown": "Before the time ends in Listening or Reading:\n\n- Check that each answer is entered in the correct box.\n- Check spelling and plural endings.\n- Check word limits.\n- Return to any question you marked for review.\n- Put a guess in every empty box.\n- Follow on-screen instructions."
+      }
+    },
+    {
+      "replaces": {
+        "id": "7cfb0cdb-eaa2-42d1-9a65-c507a486b626",
+        "heading": "Common Answer Transfer Errors",
+        "sort_order": 52,
+        "content_md5": "62bc5ccea5435127402420e6639e8c82"
+      },
+      "block_type": "rich_text",
+      "heading": "Common Answer Entry Errors",
+      "content": {
+        "markdown": "### Error 1: Wrong Question Number\n\nYou write answer 18 in box 19. This can cause multiple lost marks.\n\nPrevention:\n\n- Check question numbers carefully.\n- If you skip a question, move to the next box before you type again.\n\n### Error 2: Spelling Error\n\nYou heard the answer correctly but wrote it incorrectly.\n\nPrevention:\n\n- Check common words.\n- Check names and places carefully.\n- Watch plural endings.\n\n### Error 3: Too Many Words\n\nQuestion says:\n\n```text\nNO MORE THAN TWO WORDS\n```\n\nCandidate writes three words.\n\nPrevention:\n\n- Read instructions before listening or reading.\n- Count words.\n\n### Error 4: Singular/Plural Error\n\nAnswer requires:\n\n```text\ntickets\n```\n\nCandidate writes:\n\n```text\nticket\n```\n\nPrevention:\n\n- Listen for plural endings.\n- Check grammar around the gap.\n\n### Error 5: A Typing Slip\n\nYou know the word, but your finger hits the next key: *librart* for *library*.\n\nPrevention:\n\n- Look at the box after you type a long word or a name.\n- Use the last two minutes for the answers you typed fastest."
+      }
+    },
+    {
+      "replaces": {
+        "id": "edda1545-5cf7-42f7-b10f-b631b74b4d29",
+        "heading": "Test-Day Mistakes to Avoid",
+        "sort_order": 64,
+        "content_md5": "d6d069aabe2823908b7a57bb3fec946a"
+      },
+      "block_type": "rich_text",
+      "heading": "Test-Day Mistakes to Avoid",
+      "content": {
+        "markdown": "Avoid:\n\n- Arriving late.\n- Bringing the wrong ID.\n- Ignoring staff instructions.\n- Taking restricted items into the room.\n- Spending too long on one Reading question.\n- Writing too much for Task 1 and rushing Task 2.\n- Panicking after one missed Listening answer.\n- Giving one-word Speaking answers.\n- Apologising repeatedly in Speaking.\n- Leaving empty boxes at the end of Reading.\n- Not reporting technical issues immediately."
+      }
+    },
+    {
+      "replaces": {
+        "id": "cd69051c-e9c2-47ca-8d34-1aca0a009761",
+        "heading": "FAQ",
+        "sort_order": 72,
+        "content_md5": "cf474596497f0ddc13855db08ea9ea97"
+      },
+      "block_type": "faq",
+      "heading": "FAQ",
+      "content": {
+        "items": [
+          {
+            "answer": "Your most important item is the same valid identification document that you used when booking the test. Requirements can vary by country and provider, so check your booking instructions.",
+            "question": "What is the most important thing to bring on IELTS test day?"
+          },
+          {
+            "answer": "You should not rely on a photocopy. Test centres normally require the original identification document. Check your test centre instructions if you are unsure.",
+            "question": "Can I bring a photocopy of my passport or ID?"
+          },
+          {
+            "answer": "Contact your test centre before test day. Do not wait until arrival to solve an ID problem.",
+            "question": "What if my ID expired after booking?"
+          },
+          {
+            "answer": "Follow the arrival time given by your test centre. In practice, plan to arrive early enough to allow for travel delays, check-in, and security procedures.",
+            "question": "How early should I arrive?"
+          },
+          {
+            "answer": "Late arrival can prevent you from taking the test. Exact rules depend on the test centre and provider, but you should not risk arriving close to the start time.",
+            "question": "What happens if I arrive late?"
+          },
+          {
+            "answer": "It may be on the same day or a different day, depending on local arrangements and test format. Check your booking details carefully.",
+            "question": "Is Speaking on the same day as Listening, Reading, and Writing?"
+          },
+          {
+            "answer": "Listening, Reading, and Writing together take about 2 hours and 40 minutes. Speaking takes about 11 to 14 minutes and may be scheduled separately.",
+            "question": "How long is the IELTS test?"
+          },
+          {
+            "answer": "No. You enter your answers on screen as you work, and all of them have to be in place when the 60 minutes end.",
+            "question": "Do I get extra time to enter my Reading answers?"
+          },
+          {
+            "answer": "No. You type while you listen. After the last part you have about two minutes to check what you have entered.",
+            "question": "Is there time to copy my Listening answers at the end?"
+          },
+          {
+            "answer": "Move on immediately. Staying focused on the missed answer can cause you to miss more answers.",
+            "question": "What should I do if I miss a Listening answer?"
+          },
+          {
+            "answer": "Mark it, make a sensible guess if necessary, and move on. Return later if time remains.",
+            "question": "What should I do if I cannot answer a Reading question?"
+          },
+          {
+            "answer": "Many candidates do Task 1 first and then Task 2, but the key is time control. Task 2 carries more weight, so protect enough time for it.",
+            "question": "Should I do Task 1 or Task 2 first in Writing?"
+          },
+          {
+            "answer": "Continue. Correct it naturally if easy, but do not apologise repeatedly. Your score is based on overall performance.",
+            "question": "What if I make a mistake in Speaking?"
+          },
+          {
+            "answer": "Yes, you can ask the examiner to repeat a question if you did not hear it clearly.",
+            "question": "Can I ask the Speaking examiner to repeat a question?"
+          },
+          {
+            "answer": "Raise your hand and tell test staff immediately. Do not wait until the end of the section.",
+            "question": "What should I do if my computer or headphones do not work?"
+          },
+          {
+            "answer": "Inform test staff immediately and follow their instructions. If you believe you were disadvantaged, ask the test centre about the appropriate process after the test.",
+            "question": "What if the test is disrupted by technical or venue problems?"
+          },
+          {
+            "answer": "Only light review is recommended. Avoid heavy study, full mock tests, or new strategies late at night. Sleep and calm preparation are more useful.",
+            "question": "Should I study the night before IELTS?"
+          },
+          {
+            "answer": "Use a short reset: breathe, relax your shoulders, look at the next task, and take the next small action. Recovery is more important than perfection.",
+            "question": "What should I do if I panic?"
+          }
+        ]
+      }
+    },
+    {
+      "replaces": {
+        "id": "0c2778ef-ad5b-4f2a-91a4-40185975b073",
+        "heading": "Final Takeaway",
+        "sort_order": 73,
+        "content_md5": "3cdaee4122f899b67a885d191fadd03e"
+      },
+      "block_type": "rich_text",
+      "heading": "Final Takeaway",
+      "content": {
+        "markdown": "IELTS test day rewards preparation, calm execution, and recovery. You cannot control every question, every topic, or every feeling of nervousness. But you can control your documents, arrival plan, timing habits, final checks, and response to mistakes.\n\nYour operating principles are simple:\n\n- Bring the correct ID.\n- Arrive early.\n- Follow instructions.\n- Manage time.\n- Move on after mistakes.\n- Report technical issues immediately.\n- Protect your focus until the final answer.\n\nA strong test day is not a perfect day. It is a controlled day."
+      }
+    }
+  ],
+  "retire": [
+    {
+      "id": "823e7ee3-15f7-4b6c-8ad2-0cb340768a11",
+      "heading": "Paper-Based Listening Answer Transfer",
+      "sort_order": 48,
+      "content_md5": "4c6fe1846a2bff601db796a25c2814e3"
+    },
+    {
+      "id": "bdbf7b2e-3685-4fd2-96a2-2497ccbc5e65",
+      "heading": "Paper-Based Reading Answer Transfer",
+      "sort_order": 49,
+      "content_md5": "63e469b5b6b26f253b5ff81b72c76626"
+    }
+  ],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "One test day from start to finish",
+      "content": {
+        "markdown": "Times differ from centre to centre. This is one invented candidate, Malika, whose instructions tell her to be there at 08:15 for a 09:00 start.\n\n| Time | What happens | What she does |\n|---|---|---|\n| 06:45 | Gets up | Eats what she normally eats, and drinks a little less than usual |\n| 07:20 | Leaves home | The journey takes 30 minutes. She has allowed 55 |\n| 08:00 | Reaches the building | Turns her phone off, uses the toilet |\n| 08:15 | Check-in | Shows the document she booked with. Leaves her bag, phone and watch outside |\n| 08:45 | Sits at the computer | Checks her name on the screen, the headphones and the keyboard |\n| 09:00 | Listening | About 30 minutes, then two minutes to check |\n| 09:35 | Reading | 60 minutes. She watches the time on the screen |\n| 10:35 | Writing | 60 minutes |\n| 11:40 | Leaves the room | Eats something and does not discuss answers |\n| 14:20 | Speaking | 11 to 14 minutes with an examiner |\n\nListening, Reading and Writing follow one another without a break, about 2 hours and 40 minutes in all. Most people find the last half hour of Writing the hardest because they are tired, and not because of the task. Doing one full practice in a single sitting is the best preparation for it.\n\nSpeaking may be on the same day, as here, or up to a week before or after. Your booking tells you."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "What goes in the room and what stays outside",
+      "content": {
+        "markdown": "| Item | In the room? | Note |\n|---|---|---|\n| The identity document you booked with | Yes | The original, still valid. A photo or a copy is not accepted |\n| Water | Yes | In a clear bottle |\n| Pen, pencil, paper | Provided | Ask staff if you need something |\n| Phone | No | Switched off and left where staff tell you |\n| Any watch | No | Not only smart watches. There is a clock in the room and a timer on the screen |\n| Food, sweets, chewing gum | No | Eat before you go in |\n| Bag, books, notes | No | Leave them at home if you can |\n| Medicine or a medical device | Ask first | Write to the centre before the test day, not at the door |\n\n**In Uzbekistan** you may book with a passport or a national ID card, according to the British Council. Bring the same one. If your card has been replaced since you booked, phone the centre that day.\n\nIf you have a disability, an injury or a condition that affects how you take the test, you can ask for arrangements such as extra time, large print or a separate room. IELTS asks you to contact the centre at least six weeks before the test. Arrangements change the conditions and not the marking."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "When something goes wrong in the room",
+      "content": {
+        "markdown": "**The sound is too quiet in Part 1.** Raise your hand at once. The volume can usually be changed on your screen, and staff can help while the recording is playing. After the test, nobody can check what you heard.\n\n**The screen freezes in Reading.** Raise your hand, and do not press keys to see what happens. Note the time. Staff will tell you what to do next.\n\n**You feel ill.** Tell the staff before you leave the room. If illness or an accident affected your test, ask the centre about special consideration as soon as you can.\n\n**You know you have done badly in one paper.** You do not know it. People judge their own tests poorly, especially straight afterwards. The next paper is marked separately, so sit up, take three slow breaths and read the first instruction.\n\n**You are given instructions that differ from this page.** Follow the staff. They are applying the rules for that centre on that day.\n\nIf the problem was not solved, write down what happened, the time and who you told, and send it to the centre the same day. A clear note is worth more than a long complaint a week later.",
+        "exercise": {
+          "prompt": "What would you do in each case?\n\n1. Your headphones crackle during the example, before question 1.\n2. With six minutes of Writing left, you notice that Task 2 has no conclusion.\n3. At check-in you find that you have brought your old passport. The new one is at home, an hour away.",
+          "answer": "**1.** Raise your hand immediately. The example is the best moment to have them changed. Do not wait to see whether it gets better.\n\n**2.** Write the conclusion now: two sentences that repeat your position and your main reason. An essay with an ending and three spelling mistakes is in better condition than a tidy essay that stops.\n\n**3.** Tell the staff at once and ask what is possible. They may not be able to admit you, and it is their decision. The way to prevent it is to put the document in the bag the night before and check it against the booking email."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "The first and last two minutes of each paper",
+      "content": {
+        "markdown": "| Paper | First two minutes | Last two minutes |\n|---|---|---|\n| Listening | Read the word limit, then the gaps for Part 1 | Spelling, plurals, empty boxes |\n| Reading | Look at how the three texts differ in length, then start the first | Put a guess in every empty box |\n| Writing | Read both tasks. Decide which order you will use | Word counts, then your two usual mistakes |\n| Speaking | Say your name clearly and answer the first question simply | Finish the thought you are in. Say thank you |\n\nIn the middle of each paper you will be busy enough. The beginning is where nerves waste time, and the end is where easy marks are waiting."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Put this by the door the night before",
+      "content": {
+        "items": [
+          "The document I booked with is in my bag, and I have checked the expiry date.",
+          "I have read the confirmation email again: address, entrance, arrival time, Speaking time.",
+          "My route has a second option if the traffic is bad.",
+          "I have a clear bottle of water.",
+          "I know where my phone and watch will stay.",
+          "I have eaten something ordinary and set two alarms.",
+          "I stopped studying at a time I decided in advance."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Malika's booking says 08:15, and the journey normally takes 30 minutes. When should she leave?\n\n- **A** At 07:45, to arrive exactly on time\n- **B** At about 07:20, to allow for a delay\n- **C** At 05:45, to be completely safe\n\n**2.** Which of these may stay with you during Listening?\n\n- **A** An ordinary watch without internet\n- **B** A phone that is switched off\n- **C** A clear bottle of water\n\n**3.** Your national ID card was used for the booking. On the morning of the test you can find only your passport. What is the most accurate statement?\n\n- **A** You may be refused, so contact the centre immediately\n- **B** A passport is stronger, so there is no problem\n- **C** A photo of the ID card on your phone will do\n\n**4.** How are the first three papers arranged?\n\n- **A** With ten minutes between them\n- **B** On three different mornings\n- **C** One after another with no break\n\n**5.** The recording is so quiet that you miss question 1. When should you tell someone?\n\n- **A** At the end of Part 1, politely\n- **B** At once, by raising your hand\n- **C** After the test, in an email",
+          "answer": "**1. B.** Some margin protects her from traffic. Arriving two hours early means a long wait and less sleep.\n\n**2. C.** Water in a clear bottle is allowed. Watches of every kind and phones stay outside, whether they are switched on or off.\n\n**3. A.** Staff check the document you registered with. Another genuine document is still a different one, and copies are not accepted.\n\n**4. C.** They are taken in one sitting of about 2 hours and 40 minutes. Use the toilet before you go in, because time you spend outside is not given back.\n\n**5. B.** Only while it is happening can staff check it and put it right. A complaint later is about something nobody else heard."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** In the last minute of Reading, three boxes are empty. What should you type?\n\n- **A** Your best guesses\n- **B** A question mark in each\n- **C** Nothing, so as not to lose marks\n\n**7.** After Listening, Kamol is sure that Part 3 was a disaster. What should he do in the first minute of Reading?\n\n- **A** Work out how many marks he has lost\n- **B** Try to remember the questions so that he can check later\n- **C** Start on the first text as he has practised\n\n**8.** A candidate with a hand injury needs extra time to type. What is the right way to ask?\n\n- **A** Contact the centre at least six weeks ahead\n- **B** Explain it to staff on the day\n- **C** Write a note at the top of Task 1\n\n**9.** With twenty minutes of Writing left, you have finished Task 1 but have not begun Task 2. What gives you the best chance?\n\n- **A** Write a long introduction and see how far you get\n- **B** Plan for two minutes, then write a shorter essay with a clear position and an ending\n- **C** Go back and improve Task 1, since it is already good\n\n**10.** The examiner's face shows nothing while you speak. What does it tell you?\n\n- **A** You are off the topic\n- **B** You should speak more loudly\n- **C** Nothing about your score",
+          "answer": "**6. A.** A wrong answer earns no mark, the same as an empty box. A guess might be right, especially when there are only three choices.\n\n**7. C.** Listening is over and is marked separately. Every minute he spends on it is taken from Reading, where marks are still available.\n\n**8. A.** IELTS asks for at least six weeks so that arrangements can be approved and prepared. For a recent injury, contact the centre as soon as it happens and ask what they can do.\n\n**9. B.** Task 2 counts twice as much. A short complete essay shows a position and developed ideas, which an introduction alone cannot do.\n\n**10. C.** Examiners are trained to treat everyone the same way. Judge your answer by whether it dealt with the question."
+        }
+      }
+    }
+  ]
+}

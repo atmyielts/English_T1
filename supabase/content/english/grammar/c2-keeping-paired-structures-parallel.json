@@ -1,0 +1,184 @@
+{
+  "item": {
+    "title": "Not only … but also, either … or: keeping both sides equal",
+    "explanation_text": "Paired linkers set up an expectation of balance. What follows the first member should have the same grammatical shape as what follows the second. “She speaks not only Korean but also Japanese” puts a noun after each. “She not only speaks Korean but also teaches it” puts a verb after each. “She not only speaks Korean but also Japanese” is common in speech, but the sides do not match and careful editors change it.\n\nThe same test applies to both … and, either … or, neither … nor, whether … or and not … but. Move the first member until both sides match: “He is either at home or in the garden”, or “Either he is at home or he is in the garden.”\n\nAgreement needs attention. With either … or and neither … nor, the verb usually follows the nearer subject: “Neither the coach nor the players were ready.” When one subject is plural, put it second, and the sentence will sound natural.\n\nRather than and as well as also like equal partners: “They chose to walk rather than (to) wait.” After rather than, a base verb or a to-infinitive matches an infinitive; an -ing form is normal at the start of a sentence: “Rather than waiting, they walked.”\n\nIn lists, keep one form throughout: “She likes swimming, cycling and climbing”, not “swimming, cycling and to climb”. Repeat a small word such as to or that when the items are long.",
+    "contrast_text": "“He gave the prize to neither the singer nor the dancer” matches noun with noun. “He neither gave the prize to the singer nor explained why” matches verb with verb. The position of neither tells the reader which kind of partner to expect after nor.",
+    "common_error_pattern": "Russian не только …, но и and Uzbek nafaqat …, balki … ham can stand almost anywhere, so the first member often lands too early in English: “I not only visited Rome but also Milan.” Another slip is neither … or: the partner of neither is always nor.",
+    "tags": [
+      "c2",
+      "parallelism",
+      "correlatives",
+      "editing"
+    ],
+    "examples": [
+      {
+        "bad": "The room is not only cold but also it is damp.",
+        "good": "The room is not only cold but also damp."
+      },
+      {
+        "bad": "Neither the guide or the driver knew the road.",
+        "good": "Neither the guide nor the driver knew the road."
+      },
+      {
+        "bad": "You can either pay in cash or by card.",
+        "good": "You can pay either in cash or by card."
+      },
+      {
+        "bad": "Her job involves answering calls, to book rooms and greeting guests.",
+        "good": "Her job involves answering calls, booking rooms and greeting guests."
+      }
+    ],
+    "slug": "c2-keeping-paired-structures-parallel",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 500,
+    "focus_area": "parallel-structure"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The partner of neither",
+      "instructions": "Write the missing word.",
+      "prompt_text": "Neither the label ___ the box says where the tea was grown.",
+      "accepted_answers": [
+        "nor"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The nearer subject",
+      "instructions": "Choose “was” or “were”.",
+      "prompt_text": "Neither the conductor nor the musicians ___ told about the change of hall.",
+      "accepted_answers": [
+        "were"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One form in a list",
+      "instructions": "Complete the list with the correct form of the verb in brackets.",
+      "prompt_text": "The job consists of feeding the horses, cleaning the stables and ___ the gates at night. (lock)",
+      "accepted_answers": [
+        "locking"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Both sides equal",
+      "instructions": "Choose “but also” or “but it is also”. Both sides of the pair must have the same form.",
+      "prompt_text": "The footbridge is not only narrow ___ slippery.",
+      "accepted_answers": [
+        "but also"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a preposition",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets, matching the first half.",
+      "prompt_text": "She improved her accent by copying actors rather than by ___ rules. (memorise)",
+      "accepted_answers": [
+        "memorising",
+        "memorizing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Either in the wrong place",
+      "instructions": "Move “either” so that both sides have the same form. Keep all the words.",
+      "prompt_text": "The clerk will either phone you today or tomorrow.",
+      "accepted_answers": [
+        "The clerk will phone you either today or tomorrow."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An extra subject",
+      "instructions": "Remove two words so that both sides match.",
+      "prompt_text": "The new tram is not only quiet but also it is fast.",
+      "accepted_answers": [
+        "The new tram is not only quiet but also fast.",
+        "The new tram isn’t only quiet but also fast."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Both with nouns",
+      "instructions": "Rewrite the sentence so that “not only” stands directly before the first instrument. Keep all the words.",
+      "prompt_text": "Sitora not only plays the violin but also the dutar.",
+      "accepted_answers": [
+        "Sitora plays not only the violin but also the dutar."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Join with neither",
+      "instructions": "Rewrite the two sentences as one. Begin with “Neither the lift” and use “working”.",
+      "prompt_text": "The lift is not working. The escalators are not working either.",
+      "accepted_answers": [
+        "Neither the lift nor the escalators are working."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two verbs, one subject",
+      "instructions": "Rewrite the two sentences as one with “not only … but also”. Begin with “The storm not only” and use both verbs.",
+      "prompt_text": "The storm flooded the cellar. The storm broke two windows.",
+      "accepted_answers": [
+        "The storm not only flooded the cellar but also broke two windows."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A choice of transport",
+      "instructions": "Make one sentence from all the tiles. Begin with “We decided” and end with “by boat”.",
+      "prompt_text": "to take / than / rather / by boat / We decided / the night train / to go",
+      "accepted_answers": [
+        "We decided to take the night train rather than to go by boat."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A job advertisement",
+      "instructions": "Rewrite the whole advertisement, changing the last item in each list so that it matches the others. Use the words that are already there and change nothing else.",
+      "prompt_text": "We need someone patient, reliable and who is cheerful. Duties include welcoming visitors, answering the phone and to keep the diary.",
+      "accepted_answers": [
+        "We need someone patient, reliable and cheerful. Duties include welcoming visitors, answering the phone and keeping the diary."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An editor’s margin note",
+      "instructions": "In each sentence the first linker is in the wrong place. Move it so that both sides match, and change nothing else.",
+      "prompt_text": "The course both teaches grammar and punctuation. Students can either study in the morning or in the evening.",
+      "accepted_answers": [
+        "The course teaches both grammar and punctuation. Students can study either in the morning or in the evening."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.parallel-structure"
+    }
+  ]
+}

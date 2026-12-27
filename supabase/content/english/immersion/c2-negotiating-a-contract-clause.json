@@ -35,9 +35,9 @@
         {
           "prompt": "What is the CEO's chief objection?",
           "options": [
-            "The client would own the company's existing framework",
-            "The contract period is too long",
-            "Payment terms are missing"
+            "The client would own a tool that other clients also rely on",
+            "The client would receive its software without a licence at all",
+            "The client would pay for the framework in small instalments"
           ],
           "answer_index": 0,
           "explanation": "The clause covers \"pre-existing tools\", which \"would hand them our in-house framework\"."
@@ -45,21 +45,21 @@
         {
           "prompt": "What does \"shall vest in the Client absolutely upon creation\" mean?",
           "options": [
-            "The client receives a licence once it has paid",
-            "Full ownership passes to the client as soon as the work is created",
-            "The supplier keeps ownership until the contract ends"
+            "Ownership passes to the client once the final payment is made",
+            "Ownership is shared until the end of the contract",
+            "Ownership passes to the client the moment the work exists"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "To \"vest absolutely upon creation\" means full ownership transfers at the moment the work exists."
         },
         {
           "prompt": "What compromise does the CEO's note point to?",
           "options": [
-            "Granting the client a licence to the pre-existing tools",
-            "Removing every IP term from the contract",
-            "Selling the framework to the client"
+            "Selling the framework to the client for a separate price",
+            "Letting the client use the tools without owning them",
+            "Leaving intellectual property out of the contract altogether"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"A licence, yes; ownership, no.\""
         }
       ],
@@ -80,9 +80,9 @@
         {
           "prompt": "What is the client's underlying worry?",
           "options": [
-            "Losing control of the software if they change supplier",
-            "The overall price being too high",
-            "The supplier's security standards"
+            "Being unable to control the software after a change of supplier",
+            "Having to pay a second time whenever the software is updated",
+            "Finding out too late that the supplier’s security is poor"
           ],
           "answer_index": 0,
           "explanation": "\"We're exposed if we ever change supplier: we'd have paid for software we can't fully control.\""
@@ -90,19 +90,19 @@
         {
           "prompt": "Which condition does she attach to the licence?",
           "options": [
-            "It must be irrevocable and survive termination",
-            "It must be renewed every year",
-            "It must exclude the source code"
+            "It has to be renewed at the end of every year",
+            "It has to exclude the source code",
+            "It has to continue after the contract ends"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Provided that licence is irrevocable and survives termination.\""
         },
         {
           "prompt": "What does \"we could live with\" signal?",
           "options": [
-            "Grudging rejection",
-            "A workable concession, not an ideal outcome",
-            "Enthusiastic agreement"
+            "She is refusing, but wants to sound polite",
+            "She can accept this, though it isn’t ideal",
+            "She is delighted and wants to sign at once"
           ],
           "answer_index": 1,
           "explanation": "It is understatement: an acceptable compromise rather than their preferred position."
@@ -115,7 +115,7 @@
     },
     {
       "title": "Respond in the negotiation",
-      "instructions": "Respond to Ms Fletcher. Welcome the movement, accept what you can, and qualify at least one element (for example, the scope of the licence or the conditions for releasing the code from escrow). Keep the tone constructive.",
+      "instructions": "Ms Fletcher has made an offer: the client owns everything written specially for it and receives a perpetual, royalty-free and irrevocable licence to your existing components. The source code would be held in escrow. Respond to Ms Fletcher. Welcome the movement, accept what you can, and qualify at least one element (for example, the scope of the licence or the conditions for releasing the code from escrow). Keep the tone constructive.",
       "prompt_text": "Ms Fletcher: So, does that work for you?",
       "estimated_minutes": 5,
       "target_skill_key": "speaking.task_completion",
@@ -125,18 +125,6 @@
       "goal": "Lock in common ground while firmly qualifying at least one term.",
       "points": [
         {
-          "label": "acknowledge the movement",
-          "any": [
-            "appreciate",
-            "helpful",
-            "welcome",
-            "constructive",
-            "progress",
-            "common ground",
-            "understand"
-          ]
-        },
-        {
           "label": "accept the core structure",
           "any": [
             "bespoke",
@@ -144,7 +132,21 @@
             "license",
             "royalty free",
             "perpetual",
-            "irrevocable"
+            "irrevocable",
+            "own*",
+            "written specially",
+            "written for you",
+            "specially written",
+            "accept*",
+            "fine with",
+            "happy with",
+            "belongs to you",
+            "belong to you",
+            "is yours",
+            "are yours",
+            "you can use",
+            "you may use",
+            "agree"
           ]
         },
         {
@@ -153,13 +155,33 @@
             "escrow",
             "release",
             "trigger*",
-            "insolven*",
             "provided that",
             "as long as",
             "subject to",
-            "non exclusive",
             "limited to",
-            "scope"
+            "scope",
+            "only if",
+            "only when",
+            "only for",
+            "conditions",
+            "condition",
+            "unless",
+            "bankrupt*",
+            "in case",
+            "not sell",
+            "exclusive",
+            "define*",
+            "one point",
+            "when you may",
+            "can’t accept",
+            "cannot accept",
+            "clear cases",
+            "exactly when",
+            "not whenever",
+            "except",
+            "limit",
+            "limits",
+            "narrow*"
           ]
         },
         {
@@ -170,7 +192,19 @@
             "wording",
             "send",
             "revised",
-            "propose"
+            "propose",
+            "write",
+            "email",
+            "tomorrow",
+            "by friday",
+            "lawyer*",
+            "call",
+            "meet",
+            "version",
+            "sentence",
+            "paper",
+            "put that",
+            "text"
           ]
         }
       ],
@@ -194,7 +228,16 @@
             "bespoke",
             "developed specifically",
             "created specifically",
-            "custom"
+            "custom",
+            "created for",
+            "made for",
+            "specifically for",
+            "new work",
+            "written for",
+            "developed for",
+            "new code",
+            "everything new",
+            "under this agreement"
           ]
         },
         {

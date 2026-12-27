@@ -1,398 +1,478 @@
 {
   "slug": "adapting-a-reading-room-display",
-  "title": "Adapting a reading-room display",
+  "title": "The old classroom on display",
   "level": "A2",
-  "summary": "Use the handling notes, route card and trial-visit details to explain a trial setup, write a short visitor guide, and show the team how copies and labels move from a work bag to the display.",
+  "summary": "A school is sixty years old, and the students make a room that looks like a classroom from the past. Read how they did it and what visitors can do. Use before, after, first and then to tell a story in the right order. Then make a small display about your own family or school.",
   "documents": [
     {
-      "title": "Object Handling Notes",
-      "text": "The Grammar Book is a real textbook. Keep it closed on its blue pad, with the front cover up. Do not put a label on the book or on its pad. The other two documents, the Lunch List and the Class Rules, are facsimiles. They are paper copies you can move. At 9:20, take the copies out of the grey work bag on the staff desk. Leave them flat while you check their names. Each copy has a matching name label in the front pocket of the bag. Match both labels to the copies before you take anything to the display."
+      "title": "How we made the old classroom",
+      "text": "My name is Aziza, and I’m fifteen. This year our school is sixty years old, so my class made a small museum. It is a classroom from the time of our grandparents.\n\nFirst, we asked older people in our street for things from their school days. We got a wooden desk, an old school bag, a bottle of blue ink and a lot of photos. Then we cleaned everything. That took two days, because the desk was full of dust. There was a name under it: “Rustam, 1968”.\n\nBefore we put the things in the room, we made a plan on paper. After that, we painted one wall green, because the walls were green in the photos. My friend Timur wrote the labels. He wrote them three times because his writing was terrible!\n\nThe night before the opening, I couldn’t sleep. But everything was fine. An old man came in, looked at the desk and laughed. “That’s mine!” he said. It was Rustam. After he sat down at his desk, he told us stories for two hours."
     },
     {
-      "title": "Room Route Card",
-      "text": "Visitors enter by the glass door and leave by the side door. Keep the middle of the room clear. Stop 1 is the low table by the window. It has space for one paper copy and its label on a short stand. Stop 2 is the high shelf by the wall. It has a flat space for one paper copy and a blue pad for the closed Grammar Book. There is a tall label stand beside the shelf. The wall above the shelf also has an approved clip for a paper label. At either stop, keep the paper copy flat so visitors can see the whole page."
+      "title": "Welcome to the old classroom",
+      "text": "VISIT THE OLD CLASSROOM\nRoom 4, open this week from 2 to 6 p.m.\n\n1. Before you go in, leave your bag and your drink on the table outside. Ink and paper don’t like coffee!\n\n2. First, look at the photos next to the door. Can you find your grandparents or your neighbours? If you know a name, write it on a yellow card and put it under the photo.\n\n3. Then sit down at one of the desks. You can open the school books, but please don’t touch the old school bag. It is sixty years old, and it breaks easily.\n\n4. Next, try to write your name with a pen and ink. Our students will show you how. Wear an apron before you start. Blue ink doesn’t wash out of a white shirt.\n\n5. After you finish, wait two minutes. The ink has to dry. Then you can take your paper home.\n\nBefore you leave, tell us a story from your school days. There is a big book for stories by the window."
     }
   ],
   "recordings": [
     {
-      "title": "Curator’s Setup Briefing",
-      "text": "Here’s the order for the trial visit. Yesterday we put the Class Rules at the window first. Then we put the Lunch List on the wall shelf. Today, swap those two copies. The Lunch List goes at the window and the Class Rules goes on the wall shelf. The Grammar Book stays closed on the blue pad. Do the trial setup at 9:30, after you match the labels at the staff desk. I’ll walk the route at 9:40 to see if each name is easy to find. The trial visit starts at the glass door at 10:00. Please have the tables and shelf ready before the group comes in."
+      "title": "Rustam remembers his school",
+      "text": "Aziza: Mr Rustam, what was your first day at this school like?\nRustam: Oh, I remember it very well. Before I left home, my mother gave me two apples: one for me and one for the teacher. But I was hungry, so I ate them both on the way!\nAziza: And what did you say to the teacher?\nRustam: Nothing. My face was red all morning. After the lesson, I told her the truth, and she laughed.\nAziza: Were the lessons different then?\nRustam: Yes. First we stood up and said good morning. Then we opened our books, and nobody spoke. We wrote with ink, and my hands were always blue.\nAziza: Why did you write your name under the desk?\nRustam: Because I was bored! It was a hot day in May. Before the lesson finished, the teacher saw me. I had to stay after school and clean twenty desks.\nAziza: Were you angry?\nRustam: No. I’m happy that I did it. Now you know it’s my desk!"
     },
     {
-      "title": "Teacher’s Voice Message",
-      "text": "Hi, it’s Lina, the teacher for the trial group. We’ll arrive at the glass door at 10:00 and leave through the side door at 10:25. One visitor, Sam, told me how he likes to read a display. He looks for the object name first. Then he reads one short line about what it shows. He’d like to read that line for himself, so please put it in the guide. He asked to start at the low table, where he can get close to the paper. A guide at the entrance would help him find that table. Please give the other visitors the same guide so everyone can follow the route."
+      "title": "Timur helps the visitors",
+      "text": "Good afternoon, and welcome to the old classroom. My name’s Timur, and I’m your guide. Before we start, please leave your drinks outside. Thank you.\n\nWe’ll look at the photos first. This one is from 1971. Look at the boy on the left. After he finished school, he became a pilot. Now he’s seventy, and he visited us yesterday!\n\nNext, come to the desks. You’re going to write with ink. It isn’t easy, so listen carefully. First, put the pen in the ink, but only a little. Then touch the bottle with the pen, so the extra ink goes back. Write slowly, and don’t press hard. I pressed too hard on my first day, and I made a big blue lake on the paper.\n\nAfter you write your name, please wait before you touch it. My little sister didn’t wait. She put her hand on her paper and then on her face! She went home with a blue nose.\n\nOK, are you ready? Take an apron, and let’s begin."
     }
   ],
   "reading": [
     {
-      "prompt": "Skim Object Handling Notes. What kind of help do the notes give?",
+      "prompt": "Read “How we made the old classroom”. Why did the class make this room?",
       "options": [
-        "They tell visitors how to go around the room.",
-        "They explain how to prepare and handle the objects.",
-        "They tell the teacher when to bring the group.",
-        "They explain what the words on each document mean."
-      ],
-      "answer": 1,
-      "explanation": "The notes say how to keep the book closed and how to prepare the copies and labels."
-    },
-    {
-      "prompt": "Scan Object Handling Notes for 9:20. What should you do at that time?",
-      "options": [
-        "Put the blue pad on the high shelf.",
-        "Take the two name labels to the display.",
-        "Put the real book into the grey bag.",
-        "Take the two paper copies out at the staff desk."
-      ],
-      "answer": 3,
-      "explanation": "The notes give 9:20 as the time to take the copies out of the bag on the staff desk."
-    },
-    {
-      "prompt": "Reread the last two sentences of Object Handling Notes. A copy is ready to move, but its name label is still in the bag. What should you do?",
-      "options": [
-        "Find both labels in the front pocket and match them to the copies first.",
-        "Move the ready copy first and bring both labels later.",
-        "Take both labels to the display and match them there.",
-        "Put the ready copy on the book’s blue pad while you check the names."
-      ],
-      "answer": 0,
-      "explanation": "Both labels are in the front pocket, and the notes say to match them before taking anything to the display."
-    },
-    {
-      "prompt": "Skim Room Route Card. How does it organize information for the display team?",
-      "options": [
-        "It lists jobs from the earliest time to the latest time.",
-        "It groups the objects by the material they are made from.",
-        "It gives the entry and exit, then describes two numbered stops.",
-        "It lists the questions visitors may ask about each object."
+        "The old room was dirty.",
+        "Rustam asked them to do it.",
+        "It was the school’s birthday.",
+        "They needed a new classroom."
       ],
       "answer": 2,
-      "explanation": "The card names the glass and side doors, then describes Stop 1 and Stop 2."
+      "explanation": "The school is sixty years old this year, so the class made a small museum."
     },
     {
-      "prompt": "Scan Room Route Card. Where is the approved wall clip?",
+      "prompt": "Where did the old things come from?",
       "options": [
-        "By the glass door, near the entrance.",
-        "Above the high shelf at Stop 2.",
-        "Beside the low table at Stop 1.",
-        "By the side door, near the exit."
-      ],
-      "answer": 1,
-      "explanation": "The card puts the high shelf at Stop 2 and says the clip is on the wall above it."
-    },
-    {
-      "prompt": "Reread Room Route Card. A team member needs to set out two copies. Which plan fits the space and leaves the route clear?",
-      "options": [
-        "Put both copies on the low table and leave the shelf for the book.",
-        "Put one copy on the high shelf and one on a stand in the middle.",
-        "Put one copy flat on the low table and stand the other up on the shelf.",
-        "Put one copy flat at each stop and leave the middle of the room empty."
+        "The teachers’ room",
+        "An expensive shop",
+        "A big city museum",
+        "People in the street"
       ],
       "answer": 3,
-      "explanation": "The card gives space for one copy at each stop and says to keep copies flat and the middle clear."
+      "explanation": "They asked older people in their street for things from their school days."
+    },
+    {
+      "prompt": "What did the students do first?",
+      "options": [
+        "Painted one wall green",
+        "Wrote the labels",
+        "Asked people for old things",
+        "Made a plan on paper"
+      ],
+      "answer": 2,
+      "explanation": "The story says, “First, we asked older people in our street.”"
+    },
+    {
+      "prompt": "Why did they choose green for the wall?",
+      "options": [
+        "They had only green paint.",
+        "Green was the teacher’s favourite colour.",
+        "The desk was green too.",
+        "The walls in the photos were green."
+      ],
+      "answer": 3,
+      "explanation": "They painted it green because the walls were green in the photos."
+    },
+    {
+      "prompt": "Why did the old man laugh when he saw the desk?",
+      "options": [
+        "It was too small for him.",
+        "It was his desk from school.",
+        "It was full of dust.",
+        "The label had a mistake."
+      ],
+      "answer": 1,
+      "explanation": "He said, “That’s mine!” His name was under the desk."
+    },
+    {
+      "prompt": "Read “Welcome to the old classroom”. What must stay outside?",
+      "options": [
+        "Your drink",
+        "Your yellow card",
+        "Your phone",
+        "Your white shirt"
+      ],
+      "answer": 0,
+      "explanation": "The notice asks visitors to leave their bags and drinks outside."
+    },
+    {
+      "prompt": "What can’t visitors touch?",
+      "options": [
+        "The pens and ink",
+        "The old school bag",
+        "The desks",
+        "The school books"
+      ],
+      "answer": 1,
+      "explanation": "The notice says, “please don’t touch the old school bag.”"
+    },
+    {
+      "prompt": "When do visitors wait two minutes?",
+      "options": [
+        "After they write with ink",
+        "Before they go into the room",
+        "After they look at the photos",
+        "Before they put on an apron"
+      ],
+      "answer": 0,
+      "explanation": "The ink has to dry before they take the paper home."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Curator’s Setup Briefing once for the main point. What is the curator asking the team to do today?",
+      "prompt": "Listen to “Rustam remembers his school”. What happened to the two apples?",
       "options": [
-        "Move the trial visit to a later time.",
-        "Change which door the group uses.",
-        "Swap the two copies and leave the book closed on its pad.",
-        "Keep yesterday’s display order and take the book away."
-      ],
-      "answer": 2,
-      "explanation": "The curator says to swap the two copies today and keep the Grammar Book closed on its blue pad."
-    },
-    {
-      "prompt": "Listen again to Curator’s Setup Briefing. Which job should be on your 9:40 reminder?",
-      "options": [
-        "The curator walks the route and checks how easy the names are to find.",
-        "The team matches the labels at the staff desk.",
-        "The team starts the trial setup.",
-        "The group starts the trial visit at the glass door."
+        "Rustam ate them.",
+        "Rustam lost them.",
+        "He gave them to a friend.",
+        "The teacher ate them."
       ],
       "answer": 0,
-      "explanation": "The curator gives 9:40 for walking the route and checking whether each name is easy to find."
+      "explanation": "He was hungry, so he ate both apples on the way to school."
     },
     {
-      "prompt": "In Curator’s Setup Briefing, the curator describes yesterday and today. Which note shows today’s order from the window to the wall shelf?",
+      "prompt": "When did Rustam tell the teacher the truth?",
       "options": [
-        "Class Rules at the window, then Lunch List on the shelf.",
-        "Grammar Book at the window, then Class Rules on the shelf.",
-        "Lunch List at the window, then Grammar Book alone on the shelf.",
-        "Lunch List at the window, then Class Rules on the shelf."
+        "After the lesson",
+        "Many years later",
+        "Before the lesson",
+        "The next day"
       ],
-      "answer": 3,
-      "explanation": "The curator says that today the Lunch List goes at the window and the Class Rules goes on the wall shelf."
+      "answer": 0,
+      "explanation": "He says, “After the lesson, I told her the truth.”"
     },
     {
-      "prompt": "Listen to Teacher’s Voice Message once for the main request. What does Lina want the guide to help visitors do?",
+      "prompt": "What was always blue?",
       "options": [
-        "Find a place where they can leave their bags.",
-        "Find the first table and read a short line about what an object shows.",
-        "Choose which documents the team should put on display.",
-        "Find where to meet the curator after the visit."
+        "The classroom walls",
+        "Rustam’s school bag",
+        "Rustam’s hands",
+        "The teacher’s dress"
+      ],
+      "answer": 2,
+      "explanation": "They wrote with ink, and his hands were always blue."
+    },
+    {
+      "prompt": "What did Rustam have to do because of the name under his desk?",
+      "options": [
+        "Buy a new desk",
+        "Clean desks after school",
+        "Write his name twenty times",
+        "Stay at home in May"
       ],
       "answer": 1,
-      "explanation": "Lina asks for a guide at the entrance to help visitors find the low table and read a short line about the object."
+      "explanation": "He had to stay after school and clean twenty desks."
     },
     {
-      "prompt": "Listen again to Teacher’s Voice Message and note both doors and times. Where and when does the group leave?",
+      "prompt": "Listen to “Timur helps the visitors”. What did the boy on the left in the photo become?",
       "options": [
-        "At the glass door at 10:00.",
-        "At the side door at 10:00.",
-        "At the side door at 10:25.",
-        "At the glass door at 10:25."
+        "A guide",
+        "A photographer",
+        "A teacher",
+        "A pilot"
+      ],
+      "answer": 3,
+      "explanation": "Timur says, “After he finished school, he became a pilot.”"
+    },
+    {
+      "prompt": "Why do you touch the bottle with the pen?",
+      "options": [
+        "To clean the bottle",
+        "To write faster",
+        "To take away extra ink",
+        "To make the pen dry"
       ],
       "answer": 2,
-      "explanation": "Lina says the group arrives at the glass door at 10:00 and leaves through the side door at 10:25."
+      "explanation": "The extra ink goes back into the bottle."
     },
     {
-      "prompt": "In Teacher’s Voice Message, which guide layout follows the reading order Sam asked for?",
+      "prompt": "What was Timur’s mistake on his first day?",
       "options": [
-        "Give the object name, then one short line about what it shows.",
-        "Give a short line about the object, then put its name at the bottom.",
-        "Give the object name, then a question to ask the teacher.",
-        "Give a room direction, then two long lines about the object."
+        "He used too little ink.",
+        "He wrote too fast.",
+        "He forgot his apron.",
+        "He pressed too hard."
       ],
-      "answer": 0,
-      "explanation": "Sam says he looks for the object name first and reads one short line about what it shows next."
+      "answer": 3,
+      "explanation": "He says he pressed too hard and made a big blue lake."
+    },
+    {
+      "prompt": "Why did his sister go home with a blue nose?",
+      "options": [
+        "She painted her face for fun.",
+        "She touched the ink before it was dry.",
+        "She fell on her desk.",
+        "She drank some ink from the bottle."
+      ],
+      "answer": 1,
+      "explanation": "She didn’t wait. She put her hand on her paper and then on her face."
     }
   ],
   "grammar": {
-    "focus": "Before and after with actions, and first and then for past steps",
-    "explanation": "Use before to show that one action happens earlier. Use after to show that one action comes later. You can start with the time phrase: ‘After I checked the names, I moved the copies.’ Use a comma after that opening phrase. You can also put it at the end: ‘I moved the copies after I checked the names.’ When both actions are finished, use past verbs such as checked, put, and went. First and then tell the steps in time order. Try a short report: ‘First, I checked the names. Then I moved the copies.’ When you read a sentence with before or after, underline both actions and number them in the order they happened.",
+    "focus": "Before, after, first and then",
+    "explanation": "First and then show the order of actions: “First, we cleaned the desk. Then we wrote the labels.” Next and after that work in the same way.\n\nBefore and after can join two parts of a sentence. Put a subject and a verb after them: “Before we started, we made a plan.” “We took photos after we finished.”\n\nBefore or after can go first or second. If it goes first, use a comma.\n\nWe can also put a noun after them: “before the lesson”, “after school”.\n\nBe careful: “I ate after I came home” means first I came home and then I ate.",
     "examples": [
       {
-        "before": "I moved the copies. I checked their names earlier.",
-        "after": "Before I moved the copies, I checked their names.",
-        "why": "Before shows that checking happened first, even though moving comes first in the sentence."
+        "before": "After we cleaned the desk we painted the wall.",
+        "after": "After we cleaned the desk, we painted the wall.",
+        "why": "When after goes first, we put a comma between the two parts."
       },
       {
-        "before": "I put the guide by the door. Later, I walked the route.",
-        "after": "I walked the route after I put the guide by the door.",
-        "why": "After links the walk to the earlier action of putting out the guide."
+        "before": "Before to go in, leave your bag.",
+        "after": "Before you go in, leave your bag.",
+        "why": "After before we need a person and a verb."
       },
       {
-        "before": "I took the list from the bag and put it on the table.",
-        "after": "First, I took the list from the bag. Then I put it on the table.",
-        "why": "First and then give a clear two-step report in the order the actions happened."
+        "before": "I had dinner. After, I did my homework.",
+        "after": "I had dinner. After that, I did my homework.",
+        "why": "At the start of a new sentence, we usually say after that."
+      },
+      {
+        "before": "First we ate the soup, before we cooked it.",
+        "after": "First we cooked the soup, and then we ate it.",
+        "why": "The order was wrong. Cooking comes first."
       }
     ],
     "questions": [
       {
-        "prompt": "At 8:50, I opened the room. At 9:00, I turned on the lights. Which sentence matches?",
+        "prompt": "“Before I left home, I ate an apple.” What happened first?",
         "options": [
-          "Before I opened the room, I turned on the lights.",
-          "First, I turned on the lights. Then I opened the room.",
-          "After I opened the room, I turned on the lights.",
-          "I opened the room after I turned on the lights."
+          "I left home.",
+          "We don’t know.",
+          "Both at the same time",
+          "I ate an apple."
         ],
-        "answer": 2,
-        "explanation": "Opening the room happened at 8:50, before the lights went on at 9:00."
+        "answer": 3,
+        "explanation": "Before I left means that eating the apple was first."
       },
       {
-        "prompt": "I wiped the shelf before I put the copy on it. Which note gives the same order?",
+        "prompt": "“We had tea after we cleaned the room.” What happened second?",
         "options": [
-          "First, I wiped the shelf. Then I put the copy on it.",
-          "First, I put the copy on the shelf. Then I wiped the shelf.",
-          "After I put the copy on the shelf, I wiped it.",
-          "Before I wiped the shelf, I put the copy on it."
+          "We made a plan.",
+          "We went home.",
+          "We cleaned the room.",
+          "We had tea."
+        ],
+        "answer": 3,
+        "explanation": "They cleaned the room first and had tea after that."
+      },
+      {
+        "prompt": "“___, wash your hands. Then cut the bread.”",
+        "options": [
+          "First",
+          "Next to",
+          "Before",
+          "After"
         ],
         "answer": 0,
-        "explanation": "Before links wiping the shelf with the later action of putting the copy there."
+        "explanation": "First tells you what to do at the start."
       },
       {
-        "prompt": "Yesterday Nadia counted the guides and then put them beside the door. Complete her report: ‘After I counted the guides, I ___ them beside the door.’",
+        "prompt": "“___ you open the box, read the paper on it.” It tells you how to open it safely.",
         "options": [
-          "will put",
-          "am putting",
-          "putting",
-          "put"
-        ],
-        "answer": 3,
-        "explanation": "Put is the past form here because both actions finished yesterday."
-      },
-      {
-        "prompt": "I took the old sign down after I printed the new sign. Which action happened first?",
-        "options": [
-          "I took the old sign down.",
-          "I printed the new sign.",
-          "I put up the new sign.",
-          "I read the old sign."
-        ],
-        "answer": 1,
-        "explanation": "After I printed the new sign means the printing happened before I took the old sign down."
-      },
-      {
-        "prompt": "I wrote the label, tried it in the clip, and checked it from the door. Start with ‘First, I wrote the label.’ Which sentence reports only the next step?",
-        "options": [
-          "Then I checked it from the door.",
-          "Before I wrote it, I tried it in the clip.",
-          "Then I tried it in the clip.",
-          "After I checked it from the door, I tried it in the clip."
+          "First",
+          "Then",
+          "Before",
+          "After"
         ],
         "answer": 2,
-        "explanation": "Trying the label in the clip was step two, before the check from the door."
+        "explanation": "You read first and open the box second."
       },
       {
-        "prompt": "Mina checked the exit before she moved the chair. Which sentence starts with ‘After’ and keeps the same order?",
+        "prompt": "“I called my mother ___ the exam finished. I wanted to tell her the news!”",
         "options": [
-          "After she moved the chair, Mina checked the exit.",
-          "After she moved the chair, Mina checked the chair.",
-          "After she checked the chair, Mina moved it.",
-          "After she checked the exit, Mina moved the chair."
-        ],
-        "answer": 3,
-        "explanation": "Checking the exit was the earlier action, so it follows After in the new sentence."
-      },
-      {
-        "prompt": "At 9:28, we checked the labels. At 9:32, we moved the copies. Which word completes the past report? ‘We checked the labels ___ we moved the copies.’",
-        "options": [
-          "before",
           "after",
+          "before",
           "then",
           "first"
         ],
         "answer": 0,
-        "explanation": "Before links the two actions and shows that the 9:28 check came earlier."
+        "explanation": "She had news, so the exam was finished."
       },
       {
-        "prompt": "Put these finished jobs in a report: 1. check the route, 2. return the bag. Which report gives the order and uses past verbs for both jobs?",
+        "prompt": "Which sentence is right?",
         "options": [
-          "First, I return the bag. Then I checked the route.",
-          "First, I checked the route. Then I returned the bag.",
-          "First, I returned the bag. Then I checked the route.",
-          "First, I check the route. Then I return the bag."
+          "After I got up I had, a shower.",
+          "After I got up, I had a shower.",
+          "After getting I up, I had a shower.",
+          "After to get up, I had a shower."
         ],
         "answer": 1,
-        "explanation": "Checked and returned are past verbs, and the route check comes first in the job list."
+        "explanation": "After + I got up + comma + the second action."
+      },
+      {
+        "prompt": "“We went to the museum. ___, we ate ice cream.”",
+        "options": [
+          "Before",
+          "After that",
+          "First of",
+          "After we"
+        ],
+        "answer": 1,
+        "explanation": "After that starts a new sentence about the next action."
+      },
+      {
+        "prompt": "Which sentence means “I did my homework, and then I watched a film”?",
+        "options": [
+          "I watched a film before I did my homework.",
+          "Before I did my homework, I watched a film.",
+          "I did my homework after I watched a film.",
+          "I watched a film after I did my homework."
+        ],
+        "answer": 3,
+        "explanation": "The homework was first, and the film was second."
+      },
+      {
+        "prompt": "“Before you ___ to bed, turn off the light.”",
+        "options": [
+          "will go",
+          "went",
+          "go",
+          "to go"
+        ],
+        "answer": 2,
+        "explanation": "After before we say you go. We don’t use will here."
+      },
+      {
+        "prompt": "Put these in order: a) Then I added water. b) After that, I drank it. c) First, I put tea in a cup.",
+        "options": [
+          "c, b, a",
+          "b, c, a",
+          "c, a, b",
+          "a, b, c"
+        ],
+        "answer": 2,
+        "explanation": "First is the start, then comes the water, and after that you drink the tea."
       }
     ],
-    "transfer": "Imagine you finished three closing jobs. You checked the shelf, took the two copies back to the staff desk, and put them in the grey bag, in that order. Write a short note for the next team. Use first and then in one part, and before or after in another. Number the actions beside your note to check the order, then underline your past verbs."
+    "transfer": "Think about yesterday morning. Write five things you did, in order. Use first, then, before and after. Next, take two of your actions and write one sentence with before and one with after about the same two actions. Do both sentences have the same meaning? They should!"
   },
   "vocabulary": [
     {
-      "word": "display",
-      "meaning": "a group of things set out for people to see",
-      "example": "The shop has a display of winter hats by the door.",
-      "pair": "window display"
+      "word": "dust",
+      "meaning": "very small dry dirt on old things",
+      "example": "There is dust on top of the cupboard.",
+      "pair": "full of dust"
     },
     {
-      "word": "facsimile",
-      "meaning": "a copy that looks like the original document",
-      "example": "I looked at a facsimile of an old letter in the library.",
-      "pair": "facsimile of a letter"
+      "word": "ink",
+      "meaning": "coloured water in a pen or printer",
+      "example": "My pen has no ink.",
+      "pair": "blue ink"
     },
     {
-      "word": "front cover",
-      "meaning": "the outside front part of a book",
-      "example": "There is a picture of a train on the front cover.",
-      "pair": "on the front cover"
+      "word": "label",
+      "meaning": "a small piece of paper with information about a thing",
+      "example": "Read the label on the bottle.",
+      "pair": "write a label"
     },
     {
-      "word": "pad",
-      "meaning": "a soft piece of material that protects or supports something",
-      "example": "I put the hot pan on a thick pad.",
-      "pair": "protective pad"
+      "word": "museum",
+      "meaning": "a place where you can see old or interesting things",
+      "example": "The museum is closed on Monday.",
+      "pair": "visit a museum"
     },
     {
-      "word": "lie flat",
-      "meaning": "rest on a surface without bending or standing up",
-      "example": "The letter can lie flat in this wide box.",
-      "pair": "lie flat on a table"
+      "word": "paint",
+      "meaning": "put colour on a wall or a picture",
+      "example": "We want to paint the kitchen yellow.",
+      "pair": "paint a wall"
     },
     {
-      "word": "front pocket",
-      "meaning": "a small space for things on the front of a bag or piece of clothing",
-      "example": "I keep my keys in the front pocket of my backpack.",
-      "pair": "front pocket of a bag"
+      "word": "terrible",
+      "meaning": "very, very bad",
+      "example": "The weather was terrible, so we stayed at home.",
+      "pair": "terrible writing"
     },
     {
-      "word": "match",
-      "meaning": "find what goes with something",
-      "example": "Can you match each lid to the right jar?",
-      "pair": "match a label to a copy"
+      "word": "touch",
+      "meaning": "put your hand on something",
+      "example": "Don’t touch the plate. It’s hot.",
+      "pair": "don’t touch"
     },
     {
-      "word": "route",
-      "meaning": "the way you go from one place to another",
-      "example": "We took a route through the park to the station.",
-      "pair": "follow a route"
+      "word": "dry",
+      "meaning": "with no water; or, become dry",
+      "example": "My jeans will dry quickly in the sun.",
+      "pair": "wait until it’s dry"
     },
     {
-      "word": "shelf",
-      "meaning": "a flat place, often on a wall, where you put things",
-      "example": "The cups are on the shelf above the sink.",
-      "pair": "top shelf"
+      "word": "press",
+      "meaning": "push something",
+      "example": "Press this button to start.",
+      "pair": "press hard"
     },
     {
-      "word": "stand",
-      "meaning": "something that holds an object up",
-      "example": "I put my phone on a stand to read the recipe.",
-      "pair": "label stand"
+      "word": "guide",
+      "meaning": "a person who shows visitors a place",
+      "example": "Our guide told us about the old city.",
+      "pair": "a museum guide"
     },
     {
-      "word": "clip",
-      "meaning": "a small object that holds something in place",
-      "example": "I used a clip to hold the bag of rice shut.",
-      "pair": "spring clip"
+      "word": "truth",
+      "meaning": "the true facts",
+      "example": "Please tell me the truth.",
+      "pair": "tell the truth"
     },
     {
-      "word": "swap",
-      "meaning": "exchange two things or their places",
-      "example": "Can we swap seats so I can sit by the window?",
-      "pair": "swap seats"
+      "word": "remember",
+      "meaning": "keep something in your mind",
+      "example": "I don’t remember his name.",
+      "pair": "remember well"
     }
   ],
   "speaking": {
-    "audience": "The curator who will walk the route at 9:40",
-    "first": "The curator put the Class Rules at the window first yesterday, then the Lunch List on the wall shelf. Today those two copies swap places at the 9:30 trial setup. The closed Grammar Book stays on its blue pad. The curator will check the labels at 9:40. Pick six facts from this update and Room Route Card. Sort them into yesterday’s order, today’s order, and today’s check. Choose a sensible order for the 9:30 setup. Imagine you have followed it. Give two short turns. In the first, answer ‘What did you put out first, and what did you do next?’ Use first and then. In the second, answer ‘What will I find at each stop?’ Use the two stands from the route card.",
-    "change": "At 9:35, the tall label stand beside the high shelf becomes unavailable. Move the paper Class Rules label to the approved wall clip above the high shelf before the curator’s 9:40 check.",
-    "second": "Give the curator a second take in two short turns. Answer ‘What did you change before my check?’ and ‘What will I find at the window and on the wall shelf?’ Use before or after once. Keep both copies in today’s order, keep the book closed, and say which label still uses a stand.",
+    "audience": "Two visitors who are about sixty years old",
+    "first": "You are a guide in the old classroom. Say welcome. Tell the visitors what to do and in what order. Use first, then, before and after. Say one interesting thing about a photo or the desk. Speak for 40 to 50 seconds.",
+    "change": "One visitor says, “I went to this school! But I can’t see small things very well now, and I don’t want to write.” The other visitor has only ten minutes.",
+    "second": "Change the visit for these two people. Choose the two best things and say why. Read a label aloud for the visitor who can’t see it, and ask a question about his or her school days.",
     "checklist": [
-      "I named the Lunch List at the window and the Class Rules on the wall shelf.",
-      "I reported the steps with first and then in my first take and with before or after in my second take.",
-      "I said that the Lunch List label stays on the short stand and the Class Rules label moves to the wall clip.",
-      "I said that the Grammar Book stays closed on the blue pad.",
-      "I used 9:40 for the curator’s check."
+      "I tell visitors what to do before they go in.",
+      "I use first, then, before and after in the right order.",
+      "The second visit takes only ten minutes.",
+      "I help the visitor who can’t see small things.",
+      "I ask one question about the past."
     ]
   },
   "writing": {
-    "audience": "Sam and the other visitors in the trial group",
-    "first": "Reread Room Route Card. The guests arrive at 10:00 and leave at 10:25. They need a guide that starts at the low table, gives the object name first and follows it with one short line they can read for themselves. Make two columns for things visitors need to find and things they need to read. Write a 50–90-word guide for the glass door. Start at the low table. Use each copy’s name as a heading, then give one short line about what it shows. The Lunch List lists food for lunch. The Class Rules lists things students must do in class. Tell visitors where to find both labels and how to leave.",
-    "change": "At 9:35, the tall stand beside the high shelf becomes unavailable. The paper Class Rules label goes in the approved wall clip above the shelf. At 9:50, put the revised guide on the entry board just inside the glass door.",
-    "second": "Write a clean second version of your guide. Update where visitors look for the Class Rules label. Keep the short stand for the Lunch List, the two object names and their short lines, and the directions to the side door. Add a short line about the closed Grammar Book. Read your guide as if you are at the entrance, and mark the words that take you from one stop to the next.",
+    "audience": "Visitors to your own small museum",
+    "first": "Choose three old things from your home or your family. Write a label for each one. Say what it is, who used it and one thing that happened. Use the past simple. Write 60 to 80 words in total.",
+    "change": "Someone in your family reads your labels and says, “That’s not right! I used it before I was married, not after.” You also find out one new fact about another thing.",
+    "second": "Write one of your labels again. Correct the order of the story with before or after, and add the new fact. Then write three short instructions for visitors: what to do first, what to do next and what not to touch. Write 60 to 80 words.",
     "checklist": [
-      "My final guide is 50–90 words and starts at the low table by the window.",
-      "At each stop, the copy’s full name comes before one short line about what it shows.",
-      "I tell visitors to look for the Lunch List label on the short stand and the Class Rules label in the clip above the shelf.",
-      "I mention that the Grammar Book stays closed and direct visitors to the side door.",
-      "My guide uses short lines that a visitor can read in order from the entry board."
+      "Every label says what the thing is and who used it.",
+      "My verbs are in the past simple.",
+      "The new label shows the right order.",
+      "My instructions are short and polite.",
+      "I use a comma when before or after goes first."
     ]
   },
   "immersion": {
-    "role": "Display assistant making a plan for the staff desk",
-    "goal": "Use this practice version with the Class Rules label already in the wall clip at 9:30. Make a plan another display assistant can follow from the grey work bag to both stops.",
+    "role": "You help Aziza’s class. The old classroom will move to the city library for one week.",
+    "goal": "Plan the move so that nothing breaks and the display is ready on time.",
     "constraints": [
-      "Start at the staff desk at 9:20. The grey bag holds the copies, and its front pocket holds the two paper labels.",
-      "Match both names to the copies before moving anything from the desk. Begin the trial setup at 9:30.",
-      "Put the Lunch List flat on the low window table and the Class Rules flat on the high wall shelf. Keep the middle of the room clear.",
-      "Keep the real Grammar Book closed, front cover up, on the blue pad. Keep the pad and book clear of labels.",
-      "Use the short stand at Stop 1 and the approved wall clip above Stop 2. Have both names ready for the 9:40 check."
+      "There are four things to move: the desk, the school bag, twelve photos and the ink.",
+      "The bag is very old and breaks easily. The ink must stand up in a box.",
+      "A driver can come at 9:00 on Monday. He has one hour.",
+      "The library opens to visitors at 2:00. The students have lessons until 11:00."
     ],
-    "change": "At 9:32, the Class Rules label is ready, but a fold hides half its name when you put it in the wall clip. A blank card and a thick black pen are on the staff desk. Use them to make a new label before the 9:40 check. Keep the route clear on your trip back to the desk.",
+    "change": "The library calls. The room has no tables, and the walls are white. You can’t paint them. They also want the labels in two languages.",
     "deliverables": [
-      "A staff-desk chart with one row for each copy. In each row, show where the copy and label start, where the copy goes, and what holds its label.",
-      "A replacement label with the full name Class Rules on one line. Mark its place on the chart as the approved wall clip above Stop 2.",
-      "A numbered handover note with four to six steps. Include the desk check, the move to both stops, the new label, and the 9:40 check. Use first and then or before and after to show the order."
+      "A plan with six steps in the right order",
+      "A note for the driver: what to do before and after the drive",
+      "One label in English and in your language",
+      "A message to the library about the tables and the wall, with one idea"
     ],
     "checklist": [
-      "I can follow each copy and its label from the bag to a named stop by reading one row.",
-      "My note puts the 9:20 desk check before the 9:30 move.",
-      "I have shown how the replacement label gets from the staff desk to the wall clip before 9:40.",
-      "The replacement label shows the full name Class Rules, and my chart puts the Lunch List label on the short stand.",
-      "My chart or handover note shows that both copies lie flat, the middle stays clear, and the closed Grammar Book stays on its blue pad."
+      "My plan starts before nine o’clock.",
+      "The note tells the driver how to carry the bag and the ink.",
+      "Everything is ready before two o’clock.",
+      "I use before, after, first and then.",
+      "My idea for the wall doesn’t need paint."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. What do you know about school in your grandparents’ time? Write two sentences. Step 2. Read Aziza’s story once. What was the best moment? Step 3. Read it again. In the first box, write six actions in the right order. Step 4. Read the notice for visitors. Write one thing to do before, one during and one after the visit. Step 5. Answer the questions. In the second box, explain one wrong answer: why is it wrong? Step 6. In the last box, write 50 to 60 words for the school website about the old classroom. Use one fact from each text.",
+    "listening": "Step 1. Listen to Rustam without the text. Was he a good student or a naughty one? Step 2. Listen again. In the first box, write three things he did and when. Step 3. Listen to Timur. Do the actions with a pen while he speaks. Step 4. Answer the questions. Step 5. Write Rustam’s apple story from memory in the second box. Open the text and compare. What did you forget? Step 6. In the last box, write two more questions you want to ask Rustam. Ask an older person you know the same questions!",
+    "grammar": "Step 1. Read the rule. Say what you did this morning with first and then. Step 2. Look at the notice for visitors and find before and after. What comes next: a noun or a person and a verb? Step 3. Do the questions. In the first box, write 1 and 2 next to the actions in three sentences. Step 4. Write about yesterday morning in the second box. Step 5. In the last box, write your two sentences with the same meaning. Read them aloud and stop a little at the comma.",
+    "vocabulary": "Step 1. Cover the meanings. Which words are things, and which are actions? Write two lists in the first box. Step 2. Open the cards and check. Some words can be both: paint, dust, label. Step 3. In the second box, write six sentences about old things in your home. Step 4. Find places for four words in Aziza’s story. Step 5. In the last box, write a talk between a guide and a visitor who touches everything! Use six words. Step 6. Close the cards and tell someone about a museum you know.",
+    "speaking": "Step 1. What order is best for your visitors? In the first box, write four key words, not full sentences. Step 2. Welcome the visitors and record it. Step 3. Listen. Can they follow the order? Write two things to improve in the second box. Step 4. Open the new situation. Choose the two best things for these visitors. Record it again. Step 5. In the last box, write the question you asked and why it is a good one for them.",
+    "writing": "Step 1. Choose three old things. Ask your family about them, if you can. In the first box, write who, when and what happened. Step 2. Write the labels in the second box. Step 3. Read them as a visitor. Which one is the most interesting? Why? Step 4. Open the new situation. Change the story and write the new label and the instructions in the last box. Step 5. Check the order of the actions and the past verbs. Write one sentence about what you changed.",
+    "immersion": "Step 1. Read the facts. In the first box, write what can go wrong with each of the four things. Step 2. Who can do the work before eleven o’clock? The students are in lessons! Find two answers and choose one. Step 3. Write your plan and the note for the driver in the second box. Step 4. Open the new situation. What can you use for tables? What can you put on a white wall? Step 5. In the last box, write the message to the library and check your plan again: is it ready before two?"
   }
 }

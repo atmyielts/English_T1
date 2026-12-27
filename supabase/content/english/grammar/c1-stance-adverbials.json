@@ -1,0 +1,184 @@
+{
+  "item": {
+    "title": "Admittedly, presumably, frankly: showing your attitude",
+    "explanation_text": "Some adverbs do not describe the action. They tell the reader how the writer sees the whole statement. Three groups are especially useful. The first shows how certain you are and where the information comes from: presumably (I suppose so), apparently (I have heard or seen signs of it), reportedly (others report it), supposedly (people say so, but I may doubt it), arguably (a case can be made for it). The second judges the fact: surprisingly, understandably, regrettably, wisely. The third comments on the way of speaking: frankly, strictly speaking, to be honest.\n\nAdmittedly concedes a point before you defend your own: “Admittedly, the room is small, but it is quiet.” Expect a but, still or nevertheless soon after it.\n\nThese adverbials usually stand first and are followed by a comma. Many can also stand in the middle position: after the first auxiliary or be, and before a single main verb. “The bridge was reportedly built in a month.” The position can change the meaning. “Clearly, she explained the rule” means that it is obvious. “She explained the rule clearly” praises the explanation.\n\nArguably goes well with superlatives and strong claims: “arguably the finest view in the region”. Do not add I think to it, as both do the same work. In a report, one stance marker per claim is enough.",
+    "contrast_text": "“Apparently, the café has closed” passes on news. “Supposedly, the café has closed for repairs” hints that the reason may not be true. “Presumably, the café has closed” is my own guess from what I know.",
+    "common_error_pattern": "Russian “по-моему, очевидно” and Uzbek aftidan do not separate reported news from the speaker’s own deduction, so apparently and obviously get confused. Obviously tells readers that they should already know something and may sound rude. Actually corrects or surprises; it does not mean “at present” (актуально).",
+    "tags": [
+      "c1",
+      "stance-adverbs",
+      "comment-adverbs",
+      "sentence-position"
+    ],
+    "examples": [
+      {
+        "bad": "Obviously, you have not received our invoice yet.",
+        "good": "Apparently, you have not received our invoice yet."
+      },
+      {
+        "bad": "Apparently I am hungry; I haven’t eaten since seven.",
+        "good": "Naturally, I am hungry; I haven’t eaten since seven."
+      },
+      {
+        "bad": "I think it is arguably the best museum in the city in my opinion.",
+        "good": "It is arguably the best museum in the city."
+      },
+      {
+        "bad": "Admittedly, the flat is small, and the kitchen is dark.",
+        "good": "Admittedly, the flat is small, but it is warm and quiet."
+      }
+    ],
+    "slug": "c1-stance-adverbials",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 460,
+    "focus_area": "stance-adverbials"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "News from the neighbour",
+      "instructions": "Choose “apparently” or “admittedly”. The speaker is passing on something she has heard.",
+      "prompt_text": "I met Karim on the stairs. ___, the lift will be out of order until Monday.",
+      "accepted_answers": [
+        "apparently"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before a defence",
+      "instructions": "Choose “presumably” or “admittedly”. The writer concedes a weakness first.",
+      "prompt_text": "___, the second chapter is slow, but the ending rewards your patience.",
+      "accepted_answers": [
+        "admittedly"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lights in the window",
+      "instructions": "Choose “presumably” or “frankly”. The speaker is making a reasonable guess.",
+      "prompt_text": "The lights are on and the car is outside, so they are ___ at home.",
+      "accepted_answers": [
+        "presumably"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Doubt about a miracle cure",
+      "instructions": "Choose “understandably” or “supposedly”. The writer does not quite believe the claim.",
+      "prompt_text": "He paid a fortune for a pillow that ___ cures bad dreams.",
+      "accepted_answers": [
+        "supposedly"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A careful claim",
+      "instructions": "Choose “arguably” or “regrettably”.",
+      "prompt_text": "She is ___ the most original composer of her generation, although many critics would disagree.",
+      "accepted_answers": [
+        "arguably"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two words for one job",
+      "instructions": "The sentence contains two phrases that do the same work as “arguably”. Remove both and keep “arguably” where it is.",
+      "prompt_text": "In my opinion, this is arguably the best bakery in town, I think.",
+      "accepted_answers": [
+        "This is arguably the best bakery in town."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The wrong tone in an email",
+      "instructions": "One adverb tells the customer that she should have known. Replace it with “unfortunately” and keep everything else.",
+      "prompt_text": "Obviously, your ticket cannot be refunded after the start of the show.",
+      "accepted_answers": [
+        "Unfortunately, your ticket cannot be refunded after the start of the show.",
+        "Unfortunately, your ticket can’t be refunded after the start of the show."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From verb phrase to adverb",
+      "instructions": "Rewrite the sentence with one adverb in place of “It is reported that”. Put the adverb directly after “was”.",
+      "prompt_text": "It is reported that the statue was moved at night.",
+      "accepted_answers": [
+        "The statue was reportedly moved at night."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Judge the fact, not the manner",
+      "instructions": "Rewrite the sentence so that “wisely” praises the decision itself. Put it first, before a comma.",
+      "prompt_text": "It was wise of the captain to turn back before the storm.",
+      "accepted_answers": [
+        "Wisely, the captain turned back before the storm."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Understandable anger",
+      "instructions": "Rewrite the sentence with one adverb formed from “understandable”. Begin with the adverb.",
+      "prompt_text": "It is understandable that the passengers were annoyed.",
+      "accepted_answers": [
+        "Understandably, the passengers were annoyed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Obvious, or well explained?",
+      "instructions": "Use all the tiles to make a sentence that praises the way he spoke. Begin with “The guide” and put “clearly” directly after “the route”.",
+      "prompt_text": "The guide / the route / clearly / on the map / explained",
+      "accepted_answers": [
+        "The guide explained the route clearly on the map."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A restaurant review",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “admittedly”, “apparently” or “frankly”, using each once and changing nothing else.",
+      "prompt_text": "The soup was, (…), awful. (…), I arrived ten minutes before closing time, but that is no excuse for cold food. The waiter told us that the chef had left at eight; (…), this happens every Friday.",
+      "accepted_answers": [
+        "The soup was, frankly, awful. Admittedly, I arrived ten minutes before closing time, but that is no excuse for cold food. The waiter told us that the chef had left at eight; apparently, this happens every Friday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A match report",
+      "instructions": "Rewrite the passage. Turn each expression in brackets into a single adverb that ends in -ly, and leave it in the same place.",
+      "prompt_text": "(It was a surprise, but) the youngest team won. Their goalkeeper had (people suppose) never played on grass before. (It is to be regretted that) the second half was not filmed.",
+      "accepted_answers": [
+        "Surprisingly, the youngest team won. Their goalkeeper had supposedly never played on grass before. Regrettably, the second half was not filmed.",
+        "Surprisingly, the youngest team won. Their goalkeeper had supposedly never played on grass before. Regrettably, the second half wasn’t filmed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.stance-adverbials"
+    }
+  ]
+}

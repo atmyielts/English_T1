@@ -38,7 +38,7 @@ export const track = buildTrack({
       persona: "Mr. Marco Bianchi, an Italian businessman with an important client. His shashlik arrived cold after a 40-minute wait. He is annoyed, speaks sharply and wants to know what you are going to do. He relaxes if the problem is solved fast.",
       learner: "Restaurant manager at Chinor",
       setting: "A busy Friday evening. You can replace the dish in 10 minutes and offer free dessert or tea. A staff member is off sick, but that isn't an excuse to give.",
-      goal: ["Apologise without excuses, fix the problem quickly, offer a gesture and check back afterwards.", "Извинитесь без оправданий, быстро решите проблему, предложите компенсацию и потом подойдите проверить.", "Bahona qilmasdan uzr so‘rang, muammoni tez hal qiling, e’tibor belgisi taklif qiling va keyin holidan xabar oling."],
+      goal: ["Apologise without excuses, fix the problem quickly, offer a gesture and check back afterwards.", "Извинитесь без оправданий, быстро решите проблему, предложите компенсацию и потом подойдите проверить.", "Bahona qilmasdan uzr so‘rang, muammoni tez hal qiling, uzr sifatida biror narsa taklif qiling va keyin holidan xabar oling."],
       difficulty: 'medium',
       opening: "Excuse me! We waited forty minutes for this, and it's cold. I'm here with an important client. This isn't acceptable.",
       check: ["Apologises sincerely", "Doesn't make excuses", "Offers a quick solution and a gesture", "Follows up"],
@@ -91,7 +91,7 @@ export const track = buildTrack({
       title: ['Welcoming guests', 'Встреча гостей', 'Mehmonlarni kutib olish'],
       goal: ["By the end you can greet guests, seat them and offer drinks.", "В конце урока вы сможете встретить гостей, усадить их и предложить напитки.", "Dars oxirida mehmonlarni kutib olib, o‘tqazib, ichimlik taklif qila olasiz."],
       phrases: [
-        ["Good evening. Welcome to Chinor.", "Добрый вечер. Добро пожаловать в Chinor.", "Xayrli kech. Chinor ga xush kelibsiz."],
+        ["Good evening. Welcome to Chinor.", "Добрый вечер. Добро пожаловать в Chinor.", "Xayrli kech. Chinorga xush kelibsiz."],
         ["Do you have a reservation?", "У вас есть бронь?", "Oldindan joy band qilganmisiz?"],
         ["A table for two?", "Столик на двоих?", "Ikki kishilik stolmi?"],
         ["Please follow me.", "Пройдёмте за мной, пожалуйста.", "Ortimdan yuring, iltimos."],
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["bread", "хлеб", "non"],
         ["water", "вода", "suv"],
       ],
-      setting: ["The entrance of Chinor, a fictional restaurant in Tashkent, in the evening.", "Вход в Chinor, вымышленный ресторан в Ташкенте, вечером.", "Kechqurun Toshkentdagi to‘qima Chinor restorani kirish qismi."],
+      setting: ["The entrance of Chinor, a fictional restaurant in Tashkent, in the evening.", "Вход в Chinor, вымышленный ресторан в Ташкенте, вечером.", "Kechqurun, Toshkentdagi xayoliy Chinor restoraniga kirish joyi."],
       who: ['Waiter', 'Guest'],
       lines: [
         "Good evening. Welcome to Chinor. Do you have a reservation?",
@@ -126,9 +126,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you welcome a guest?", ["What do you want?", "Good evening. Welcome to Chinor.", "Sit there."], 1],
-          ["What is a reservation?", ["A booking for a table", "A type of dish", "A bill"], 0],
-          ["Choose the correct question.", ["Can I get something you to drink?", "Can I you get drink?", "Can I get you something to drink?"], 2],
+          ["How do you welcome a guest?", ['Good evening. What do you want to eat?', 'Good evening. Welcome to Chinor.', 'Good evening. Sit where you can.'], 1],
+          ["What is a reservation?", ['A list of the dishes', 'A table near the window', 'A booking for a table'], 2],
+          ["Choose the correct question.", ['Can I get you something to drink?', 'Can I get something you to drink?', 'Can I get to you something drink?'], 0],
         ),
         gap(["reservation", "follow", "menu", "drink", "moment"],
           ["Do you have a ___?", "reservation", "booking"],
@@ -177,7 +177,7 @@ export const track = buildTrack({
         ["pastry", "выпечка", "pishiriq"],
         ["vegetarian", "вегетарианский", "vegetarian"],
       ],
-      setting: ["At a table in Chinor. A visitor asks about the Uzbek dishes.", "За столиком в Chinor. Гость спрашивает об узбекских блюдах.", "Chinor dagi stolda. Mehmon o‘zbek taomlari haqida so‘ramoqda."],
+      setting: ["At a table in Chinor. A visitor asks about the Uzbek dishes.", "За столиком в Chinor. Гость спрашивает об узбекских блюдах.", "Chinordagi stolda. Mehmon o‘zbek taomlari haqida so‘ramoqda."],
       who: ['Guest', 'Waiter'],
       lines: [
         "Excuse me. We've never had Uzbek food. What's plov?",
@@ -194,9 +194,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What is plov?", ["Soup with noodles", "Rice with lamb, carrots and onions", "Sweet bread"], 1],
-          ["The guest doesn't like hot food. What's a good answer?", ["It isn't very spicy.", "It's your problem.", "Eat something else."], 0],
-          ["What is a vegetarian dish?", ["Dish with lamb only", "A cold soup", "A dish with no meat"], 2],
+          ["What is plov?", ['Rice with lamb, carrots and onions', 'A baked pastry with meat inside', 'Noodles with lamb and vegetables'], 0],
+          ["The guest doesn't like hot food. What's a good answer?", ["It's quite spicy, but you'll like it.", "It's popular here.", "It isn't very spicy."], 2],
+          ["What is a vegetarian dish?", ['A dish with a little meat', 'A dish with no meat', 'A dish with no salt'], 1],
         ),
         gap(["rice", "spicy", "recommend", "comes", "vegetarian"],
           ["Plov is ___ with lamb and carrots.", "rice"],
@@ -245,7 +245,7 @@ export const track = buildTrack({
         ["chef", "шеф-повар", "bosh oshpaz"],
         ["ingredient", "ингредиент", "masalliq"],
       ],
-      setting: ["An American guest with an allergy orders at Chinor.", "Американская гостья с аллергией делает заказ в Chinor.", "Allergiyasi bor amerikalik mehmon Chinor da buyurtma bermoqda."],
+      setting: ["An American guest with an allergy orders at Chinor.", "Американская гостья с аллергией делает заказ в Chinor.", "Allergiyasi bor amerikalik mehmon Chinorda buyurtma bermoqda."],
       who: ['Waiter', 'Guest'],
       lines: [
         "Good evening. Are you ready to order?",
@@ -262,9 +262,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["A guest says she has an allergy. What's the best answer?", ["It's probably fine.", "Let me check with the chef.", "We don't care about that."], 1],
-          ["Why repeat an order?", ["To make sure it's correct", "To waste time", "To sell more"], 0],
-          ["What's a starter?", ["The last course", "A kind of drink", "A small first course"], 2],
+          ["A guest says she has an allergy. What's the best answer?", ['The plov is safe, I think.', "Just don't eat the nuts.", 'Let me check with the chef.'], 2],
+          ["Why repeat an order?", ['To give the chef more time', "To make sure it's correct", 'To suggest another dish'], 1],
+          ["What's a starter?", ['A small first course', 'A sweet last course', 'A dish for two people'], 0],
         ),
         gap(["ready", "allergies", "chef", "contains", "repeat"],
           ["Are you ___ to order?", "ready"],
@@ -300,7 +300,7 @@ export const track = buildTrack({
         ["Can I get you anything else?", "Могу я принести что-то ещё?", "Yana biror narsa kerakmi?"],
         ["May I take your plates?", "Можно убрать тарелки?", "Likopchalarni olsam bo‘ladimi?"],
         ["Here's your bill.", "Вот ваш счёт.", "Mana hisobingiz."],
-        ["Service is included.", "Обслуживание включено.", "Xizmat haqi kiritilgan."],
+        ["Service is included.", "Обслуживание включено.", "Xizmat haqi hisobga kiritilgan."],
         ["Would you like to pay together or separately?", "Вы будете платить вместе или раздельно?", "Birga to‘laysizmi yoki alohida-alohidami?"],
       ],
       words: [
@@ -313,7 +313,7 @@ export const track = buildTrack({
         ["napkin", "салфетка", "salfetka"],
         ["takeaway", "еда на вынос", "olib ketiladigan taom"],
       ],
-      setting: ["Near the end of a meal at Chinor. A waiter serves a table and brings the bill.", "Конец ужина в Chinor. Официант обслуживает столик и приносит счёт.", "Chinor da taom oxiri. Ofitsiant stolga xizmat qilib, hisob olib kelmoqda."],
+      setting: ["Near the end of a meal at Chinor. A waiter serves a table and brings the bill.", "Конец ужина в Chinor. Официант обслуживает столик и приносит счёт.", "Chinorda taom oxiri. Ofitsiant stolga xizmat qilib, hisob olib kelmoqda."],
       who: ['Waiter', 'Guest'],
       lines: [
         "Who's having the plov? Be careful. The plate is hot.",
@@ -330,9 +330,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you check that guests are happy?", ["Why aren't you eating?", "Is everything all right?", "Finish quickly."], 1],
-          ["What does 'service is included' mean?", ["The price already covers service.", "You must leave a tip.", "There's no waiter."], 0],
-          ["What's a takeaway?", ["A table outside", "A kind of bill", "Food you take home"], 2],
+          ["How do you check that guests are happy?", ['Is everything finished?', 'Would you like to pay now?', 'Is everything all right?'], 2],
+          ["What does 'service is included' mean?", ['You should add ten percent for service.', 'The price already covers service.', 'You pay the waiter separately.'], 1],
+          ["What's a takeaway?", ['Food you take home', 'Food you eat outside', 'Food you share with others'], 0],
         ),
         gap(["careful", "else", "plates", "bill", "together"],
           ["Be ___. The plate is hot.", "careful"],
@@ -366,7 +366,7 @@ export const track = buildTrack({
         ["You're right to complain.", "Вы вправе пожаловаться.", "Shikoyat qilishga haqlisiz."],
         ["I'll have a fresh one brought out within ten minutes.", "Вам принесут свежее блюдо в течение десяти минут.", "O‘n daqiqa ichida yangisini keltirishadi."],
         ["Let me take this back to the kitchen.", "Давайте я отнесу это обратно на кухню.", "Buni oshxonaga qaytarib olib boray."],
-        ["Please let us offer you a dessert with our compliments.", "Позвольте угостить вас десертом от заведения.", "Sizga muassasadan shirinlik taklif qilamiz."],
+        ["Please let us offer you a dessert with our compliments.", "Позвольте угостить вас десертом от заведения.", "Restoranimiz nomidan sizga bepul shirinlik taklif qilamiz."],
         ["We won't charge you for this dish.", "Мы не будем брать плату за это блюдо.", "Bu taom uchun haq olmaymiz."],
         ["How is everything now?", "Как теперь всё?", "Hozir hammasi yaxshimi?"],
         ["Thank you for telling us. We'll look into it.", "Спасибо, что сообщили. Мы разберёмся.", "Aytganingiz uchun rahmat. Buni tekshiramiz."],
@@ -376,12 +376,12 @@ export const track = buildTrack({
         ["overcooked", "пережаренный", "juda pishib ketgan"],
         ["undercooked", "недожаренный", "chala pishgan"],
         ["replace", "заменить", "almashtirmoq"],
-        ["compliments", "комплимент заведения", "muassasadan sovg‘a"],
+        ["compliments", "комплимент заведения", "restoran nomidan sovg‘a"],
         ["charge", "брать плату", "haq olmoq"],
         ["manager", "управляющий", "menejer"],
         ["refund", "возврат денег", "pulni qaytarish"],
       ],
-      setting: ["A busy Friday night at Chinor. A businessman's food is cold after a long wait.", "Оживлённый пятничный вечер в Chinor. Блюдо бизнесмена холодное после долгого ожидания.", "Chinor da gavjum juma oqshomi. Uzoq kutishdan keyin ishbilarmonning taomi sovuq keldi."],
+      setting: ["A busy Friday night at Chinor. A businessman's food is cold after a long wait.", "Оживлённый пятничный вечер в Chinor. Блюдо бизнесмена холодное после долгого ожидания.", "Chinorda gavjum juma oqshomi. Uzoq kutishdan keyin ishbilarmonning taomi sovuq keldi."],
       who: ['Manager', 'Guest'],
       lines: [
         "Good evening, I'm the manager. I understand there's a problem with your food.",
@@ -398,9 +398,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What should you avoid when a guest complains?", ["Apologising", "Making excuses about the staff", "Replacing the dish"], 1],
-          ["What does 'with our compliments' mean?", ["It's free, a gift from the restaurant.", "It's expensive.", "It's a joke."], 0],
-          ["What's the last step in handling a complaint?", ["Ignore the guest.", "Argue about the price.", "Check back that everything is now fine."], 2],
+          ["What should you avoid when a guest complains?", ['Blaming the waiter or the kitchen', 'Taking the dish back', 'Offering something free'], 0],
+          ["What does 'with our compliments' mean?", ["It's a dish that the chef likes most.", "It's free, a gift from the restaurant.", 'It comes with a message from other guests.'], 1],
+          ["What's the last step in handling a complaint?", ['Ask the guest to write a review', 'Bring the bill as soon as possible', 'Check that everything is now fine'], 2],
         ),
         gap(["sorry", "fresh", "compliments", "charge", "look"],
           ["I'm very ___ about that.", "sorry"],
@@ -434,7 +434,7 @@ export const track = buildTrack({
         ["How long on the shashlik?", "Сколько ещё шашлык?", "Shashlik qancha vaqtda tayyor?"],
         ["Behind you! Hot pan!", "Сзади! Горячая сковорода!", "Orqangizda! Issiq tova!"],
         ["Chop the onions finely and fry them until golden.", "Мелко нарежьте лук и обжарьте до золотистого цвета.", "Piyozni mayda to‘g‘rab, tillarang bo‘lguncha qovuring."],
-        ["We've run out of lamb. Tell the waiters.", "Баранина закончилась. Скажи официантам.", "Qo‘y go‘shti tugadi. Ofitsiantlarga ayt."],
+        ["We've run out of lamb. Tell the waiters.", "Баранина закончилась. Скажи официантам.", "Qo‘y go‘shti tugadi. Ofitsiantlarga ayting."],
         ["Please taste this. Does it need more salt?", "Попробуй, пожалуйста. Нужно больше соли?", "Tatib ko‘ring. Tuz yetarlimi?"],
         ["This order needs to go now.", "Этот заказ нужно отправить сейчас.", "Bu buyurtma hozir chiqishi kerak."],
         ["Let's change the menu to use up the carrots.", "Давайте изменим меню, чтобы использовать морковь.", "Sabzini ishlatish uchun menyuni o‘zgartiraylik."],
@@ -466,9 +466,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you warn someone behind you?", ["Excuse me, please, if you don't mind...", "Behind you! Hot pan!", "Maybe move?"], 1],
-          ["What does 'we've run out of lamb' mean?", ["There's no lamb left.", "The lamb is late.", "The lamb is too expensive."], 0],
-          ["What does 'chop finely' mean?", ["Use whole pieces", "Cook slowly", "Cut into small pieces"], 2],
+          ["How do you warn someone behind you?", ["Hot pan! I'm in front of you!", 'Behind you! Hot pan!', 'Sorry, could you perhaps move a little, please?'], 1],
+          ["What does 'we've run out of lamb' mean?", ["There's no lamb left.", "There's too much lamb.", "The lamb isn't ready."], 0],
+          ["What does 'chop finely' mean?", ['Cut into two halves', 'Fry until golden', 'Cut into small pieces'], 2],
         ),
         gap(["long", "behind", "finely", "taste", "run"],
           ["How ___ on the shashlik?", "long"],
@@ -498,7 +498,7 @@ export const track = buildTrack({
       title: ['Banquets and company events', 'Банкеты и корпоративные мероприятия', 'Banket va korporativ tadbirlar'],
       goal: ["By the end you can plan a banquet with a client, discuss the menu and price and confirm details.", "В конце урока вы сможете спланировать банкет с клиентом, обсудить меню и цену и подтвердить детали.", "Dars oxirida mijoz bilan banketni rejalashtirib, menyu va narxni muhokama qila olasiz va tafsilotlarni tasdiqlaysiz."],
       phrases: [
-        ["What's the occasion, and how many guests are you expecting?", "Какой повод и сколько гостей вы ожидаете?", "Tadbir nima sababli va qancha mehmon kutyapsiz?"],
+        ["What's the occasion, and how many guests are you expecting?", "Какой повод и сколько гостей вы ожидаете?", "Qanday munosabat bilan yig‘ilyapsiz va necha mehmon kutyapsiz?"],
         ["Our set menu costs three hundred and fifty thousand per person.", "Наше банкетное меню стоит триста пятьдесят тысяч на человека.", "Tayyor menyumiz bir kishiga uch yuz ellik ming so‘m."],
         ["If we reduce the starters, I can offer three hundred and twenty.", "Если уменьшить количество закусок, могу предложить триста двадцать.", "Gazaklarni kamaytirsak, uch yuz yigirma taklif qila olaman."],
         ["How many vegetarian meals will you need?", "Сколько вегетарианских порций вам понадобится?", "Qancha vegetarian taom kerak bo‘ladi?"],
@@ -510,7 +510,7 @@ export const track = buildTrack({
       words: [
         ["banquet", "банкет", "banket"],
         ["set menu", "комплексное меню", "tayyor menyu"],
-        ["occasion", "повод", "sabab, tadbir"],
+        ["occasion", "повод", "munosabat, bayram"],
         ["hall", "зал", "zal"],
         ["deposit", "задаток", "oldindan to‘lov"],
         ["buffet", "шведский стол", "shved stoli"],
@@ -534,9 +534,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What's the first question for a banquet?", ["Where do you live?", "What's the occasion, and how many guests?", "How old are you?"], 1],
-          ["The client's budget is low. What's the best response?", ["If we reduce the starters, I can offer a lower price.", "Then go somewhere else.", "OK, we'll lose money."], 0],
-          ["What's a deposit for?", ["A free dessert", "Paying the staff directly", "To confirm the booking"], 2],
+          ["What's the first question for a banquet?", ['How much is your budget, and when can you pay it?', "What's the occasion, and how many guests?", 'Will you need a stage or a microphone?'], 1],
+          ["The client's budget is low. What's the best response?", ['If we reduce the starters, I can offer a lower price.', 'If your budget is so low, you should have a smaller party.', "Our set menu costs 350,000 per person, and that's final."], 0],
+          ["What's a deposit for?", ['To pay for the microphone', 'To thank the staff', 'To confirm the booking'], 2],
         ),
         gap(["occasion", "reduce", "vegetarian", "deposit", "numbers"],
           ["What's the ___?", "occasion"],
@@ -578,7 +578,7 @@ export const track = buildTrack({
       words: [
         ["hygiene", "гигиена", "gigiyena"],
         ["inspector", "инспектор", "tekshiruvchi"],
-        ["cross-contamination", "перекрёстное загрязнение", "aralash ifloslanish"],
+        ["cross-contamination", "перекрёстное загрязнение", "mikroblarning bir mahsulotdan boshqasiga o‘tishi"],
         ["use-by date", "срок годности", "yaroqlilik muddati"],
         ["raw", "сырой", "xom"],
         ["thaw", "размораживать", "muzdan tushirmoq"],
@@ -603,9 +603,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Why keep raw meat below cooked food?", ["To save space", "So raw juices can't drip on cooked food", "It's easier to reach"], 1],
-          ["The inspector finds an out-of-date item. What's best?", ["Admit it and correct it today.", "Say it isn't yours.", "Hide it quickly."], 0],
-          ["What's cross-contamination?", ["Too much salt", "Slow service", "Germs passing from raw food to ready food"], 2],
+          ["Why keep raw meat below cooked food?", ['So that cooks can find the cooked food quickly', "So that raw juices can't drip on cooked food", 'So that the raw meat stays colder'], 1],
+          ["The inspector finds an out-of-date item. What's best?", ['Admit it and correct it today', 'Say that the cook was ill', 'Move it to another fridge'], 0],
+          ["What's cross-contamination?", ['Mixing two dishes in one pan by mistake', 'Keeping food after its use-by date', 'Germs passing from raw food to ready food'], 2],
         ),
         gap(["temperature", "below", "boards", "date", "report"],
           ["We check the fridge ___ twice a day.", "temperature"],

@@ -1,119 +1,263 @@
 {
   "item": {
     "slug": "b1-report-a-docking-error",
-    "title": "Report a bicycle docking error",
+    "title": "Three hours on my bicycle",
     "level": "B1",
     "mission_type": "problem_solving",
-    "context_text": "A shared bicycle appears to be locked, but the app still shows an active trip. You are midway through an errand.",
-    "objective_text": "Report what happened and ask how to stop the trip charge.",
+    "context_text": "Yesterday evening you rode a shared bicycle to North Market. You arrived at 18:14. It was raining and you were late, so you pushed the bicycle into the dock and ran. Your library book was still in the basket. This morning you look at the app and can’t believe the price.",
+    "objective_text": "Find out what happened to the bicycle, be honest about your own mistake and decide what is fair.",
     "target_vocabulary": [
       "dock",
-      "receipt",
-      "trip",
-      "support",
-      "charge"
+      "basket",
+      "fee",
+      "to be responsible for",
+      "to owe",
+      "just in time",
+      "congratulations"
     ],
     "success_conditions": [
-      "Report what happened and ask how to stop the trip charge."
-    ]
+      "Understand why the trip was so expensive",
+      "Find out who had the bicycle, and why",
+      "Tell the company the truth about your own part",
+      "Talk to Farhod about the money and the book"
+    ],
+    "cultural_note": "In English you say “Congratulations!” for a new baby, a wedding, a new job or an exam. For a birthday you say “Happy birthday!” instead."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "BIKE SHARE HELP\nAfter you dock a bike, wait for a green light and check for an emailed trip receipt. If the light stays red or your trip remains open, keep the bike in the dock and send support the bike number, station name, and a photo of the display. If nobody replies within ten minutes, use the Help button by the map. The bike number is B241 at North Market. The green light is on and there is no receipt, but the app still says Trip active.",
+      "title": "Look at the app and the help page",
+      "instructions": "You were on the bicycle for only twelve minutes. Why does the app show more than three hours?",
       "estimated_minutes": 4,
+      "prompt_text": "YOUR TRIP\nBicycle B241\nStart: Mill Lane, 18:02\nEnd: North Market, 21:20\nTime: 3 hours 18 minutes\nPrice: 16.50 euros (5 euros an hour)\n\nHELP\nPush the bicycle into the dock and wait for the green light. Only then is it locked. While the light is red, anybody can take the bicycle, and your trip goes on.\nYou’re responsible for the bicycle until the green light comes on. You also pay for that time.\nDid another person ride on your trip? Tell us who it was. That person will have to pay a fee of 50 euros.",
       "questions": [
         {
-          "prompt": "What still shows a problem?",
+          "prompt": "What did you do wrong yesterday evening?",
           "options": [
-            "The station is marked closed",
-            "The app says the trip is active",
-            "The green light is off"
+            "You took the bicycle to the wrong station",
+            "You didn’t wait for the green light",
+            "You forgot to start the app"
           ],
           "answer_index": 1,
-          "explanation": "The physical dock looks right, but the app shows the trip has not ended."
+          "explanation": "You pushed the bicycle into the dock and ran. It wasn’t locked, because you hadn’t waited for the green light."
         },
         {
-          "prompt": "What should you do with the bicycle while asking for help?",
+          "prompt": "How much would your trip have cost if the bicycle had been locked at 18:14?",
           "options": [
-            "Unlock it and ride away",
-            "Move it to another station",
-            "Leave it in the dock"
+            "1 euro",
+            "5 euros",
+            "16.50 euros"
+          ],
+          "answer_index": 0,
+          "explanation": "An hour costs 5 euros, so twelve minutes cost 1 euro."
+        },
+        {
+          "prompt": "What happens if you tell the company who took the bicycle?",
+          "options": [
+            "You get a new bicycle",
+            "They call the police",
+            "That person has to pay a fee"
           ],
           "answer_index": 2,
-          "explanation": "The notice says to keep the bicycle docked while support checks."
+          "explanation": "“That person will have to pay a fee of 50 euros.”"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read a message from a stranger",
+      "instructions": "At eight o’clock you get a message from a number that you don’t know. Who is writing? Is he a thief?",
+      "estimated_minutes": 4,
+      "prompt_text": "Hello,\n\nMy name is Farhod. I found your number on the library card in your book. I’m the man who took your bicycle, and I haven’t slept. Well, there’s another reason for that too.\n\nMy wife called me at twenty past six. The baby was coming, three weeks early! I was at North Market, there were no taxis because of the rain, and the bus had just left. The bicycle was standing there with a red light. I pulled, and it moved. I didn’t think. I’ve never ridden so fast in my life.\n\nOur daughter was born at five to seven. I’d been in the room for four minutes.\n\nLater I rode the bicycle back and waited for the green light. I thought that one of us should.\n\nI’d like to pay for your trip, of course. And I have your book. It got a bit wet, I’m sorry. I read the first two pages to my daughter last night. She fell asleep at once.\n\nFarhod",
+      "questions": [
+        {
+          "prompt": "Why did Farhod take the bicycle?",
+          "options": [
+            "There was no other quick way to the hospital",
+            "He thought that it was his own bicycle",
+            "He wanted to bring your book back"
+          ],
+          "answer_index": 0,
+          "explanation": "There were no taxis, and the bus had just left. His wife needed him."
+        },
+        {
+          "prompt": "When did he arrive at the hospital?",
+          "options": [
+            "Long before the baby was born",
+            "Just in time",
+            "A little too late"
+          ],
+          "answer_index": 1,
+          "explanation": "He had been in the room for only four minutes when his daughter was born."
+        },
+        {
+          "prompt": "What does he mean by “I thought that one of us should”?",
+          "options": [
+            "One of you should pay the company",
+            "One of you should have taken a taxi",
+            "You hadn’t waited for the green light"
+          ],
+          "answer_index": 2,
+          "explanation": "It’s a small joke about you: he waited for the green light, and you didn’t."
+        },
+        {
+          "prompt": "What else kept him awake last night?",
+          "options": [
+            "He has just become a father",
+            "He was worried about the fee",
+            "He was reading your book"
+          ],
+          "answer_index": 0,
+          "explanation": "He was thinking about the bicycle, but “there’s another reason”: his daughter was born that evening."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Message bike share support",
-      "prompt_text": "Support form: Tell us what happened.",
-      "instructions": "Include the bike number and station, describe the mismatch, and request the next step.",
-      "goal": "Give support enough information to identify the trip.",
-      "estimated_minutes": 5,
-      "min_words": 31,
-      "model_answer": "Hello, I returned bike B241 at North Market. The dock light turned green, but my trip is still active and I have not received a receipt. I attached a photo. Can you close my trip or tell me what to do next?",
+      "title": "Answer the bicycle company",
+      "instructions": "Be honest about your own mistake. Say that another person rode the bicycle and why. Decide if you want to give his name. Then say what would be fair: who should pay what?",
+      "prompt_text": "Support: Good morning! I can see a trip of 3 hours and 18 minutes on bicycle B241. Was that really you? If not, we need a name, please.",
+      "estimated_minutes": 4,
+      "min_words": 42,
+      "goal": "The company knows the truth about the bicycle and hears a fair idea about the money.",
+      "model_answer": "Good morning. I only rode for twelve minutes. But I was in a hurry and didn’t wait for the green light, so that was my mistake. After that a man took the bicycle because his wife was having a baby. He brought it back and locked it. I’d rather not give you his name. We’ll pay the 16.50 euros together, but please don’t ask him for a fee.",
       "points": [
         {
-          "label": "Identify B241 and the station",
+          "label": "Admit your own mistake",
           "any": [
-            "B241",
-            "North Market"
+            "green",
+            "light",
+            "didn’t wait",
+            "hurry",
+            "not locked",
+            "wasn’t locked",
+            "didn’t lock",
+            "unlocked",
+            "my mistake",
+            "my fault",
+            "didn’t check",
+            "rain*",
+            "ran away",
+            "i ran",
+            "i forgot",
+            "did not wait",
+            "did not lock",
+            "did not check"
           ]
         },
         {
-          "label": "Explain that the trip is still open",
+          "label": "Say that another person had the bicycle, and why",
           "any": [
-            "still active",
-            "trip active",
-            "trip is open",
-            "has not ended"
+            "a man",
+            "he",
+            "him",
+            "his",
+            "another person",
+            "somebody",
+            "someone",
+            "hospital",
+            "baby",
+            "wife",
+            "father",
+            "farhod",
+            "emergency",
+            "stranger",
+            "he’s"
           ]
         },
         {
-          "label": "Ask to close the trip or stop charges",
+          "label": "Say what would be fair",
           "any": [
-            "close",
-            "stop charging",
-            "end the trip",
-            "close my trip"
+            "pay",
+            "pays",
+            "paid",
+            "fee",
+            "euro",
+            "euros",
+            "money",
+            "fair",
+            "cost*",
+            "charge*",
+            "free",
+            "price"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Summarise the problem by the map",
-      "prompt_text": "Phone agent: Can you give me a quick description?",
-      "instructions": "Give your location, then say what the light and app show.",
-      "goal": "Give a concise and accurate report.",
+      "title": "Call Farhod",
+      "instructions": "The company has answered: you pay the 16.50 euros for the trip, and nobody has to pay the fee. Say who you are and say something nice about the baby. Tell Farhod what the company says, and how you would like to share the price. Then talk about the book: do you want it back, or can he keep it?",
+      "prompt_text": "Farhod: Hello? Sorry, I have to speak quietly. Somebody very small has just fallen asleep on my arm.",
       "estimated_minutes": 3,
-      "min_words": 20,
-      "model_answer": "I'm at North Market. The green light came on when I docked the bike, but the app shows my trip has not ended.",
+      "min_words": 28,
+      "goal": "Farhod doesn’t have to feel bad any more, and you both know what happens with the money and the book.",
+      "model_answer": "Hello Farhod, it’s the person with the bicycle! Congratulations on your little daughter! Please don’t worry about yesterday. The company doesn’t want a fee, so let’s just share the 16 euros. And keep the book a bit longer. She should hear the third page too.",
       "points": [
         {
-          "label": "Name the station",
+          "label": "Say who you are",
           "any": [
-            "North Market"
+            "my name",
+            "i’m",
+            "i am",
+            "this is",
+            "it’s me",
+            "it’s the",
+            "bicycle",
+            "bike",
+            "you wrote",
+            "your message",
+            "you took",
+            "it is me",
+            "it is the"
           ]
         },
         {
-          "label": "Say green light",
+          "label": "Say something nice about the baby",
           "any": [
-            "green light",
-            "light is green",
-            "light was green"
+            "congratulations",
+            "congrats",
+            "happy for you",
+            "daughter",
+            "baby",
+            "wonderful",
+            "great news",
+            "good news",
+            "beautiful",
+            "little girl",
+            "father",
+            "your wife"
           ]
         },
         {
-          "label": "Say the trip has not ended",
+          "label": "Talk about the money",
           "any": [
-            "still active",
-            "trip active",
-            "has not ended"
+            "pay",
+            "paid",
+            "money",
+            "euro",
+            "euros",
+            "forget it",
+            "half",
+            "share",
+            "owe",
+            "fee",
+            "price",
+            "company",
+            "coffee",
+            "for free"
+          ]
+        },
+        {
+          "label": "Talk about the book",
+          "any": [
+            "book",
+            "keep it",
+            "page",
+            "pages",
+            "library",
+            "reading",
+            "read"
           ]
         }
       ]

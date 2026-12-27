@@ -1,0 +1,264 @@
+{
+  "item": {
+    "slug": "a2-a-surprise-dinner-for-grandmother",
+    "title": "A surprise dinner for Grandmother",
+    "level": "A2",
+    "mission_type": "social",
+    "context_text": "Your grandmother will be seventy on Sunday. The whole family is planning a dinner at Aunt Zuhra’s house, and Grandmother must not know about it. You have an important job: you will bring her there.",
+    "objective_text": "Understand the family plan, keep the secret and say a few warm words at the table.",
+    "target_vocabulary": [
+      "surprise",
+      "guest",
+      "nuts",
+      "secret",
+      "guess",
+      "celebrate",
+      "proud"
+    ],
+    "cultural_note": "A speech at a family dinner in English can be very short. Wish the person well, say one thing you remember about them, and finish with a wish for the next years.",
+    "success_conditions": [
+      "Find the time and the place of the dinner",
+      "Agree how you will bring Grandmother",
+      "Keep the secret when she asks",
+      "Say a few words at the table"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the family chat",
+      "instructions": "The whole family is writing at the same time. Find out when and where the dinner is, and how they will keep it a secret.",
+      "estimated_minutes": 3,
+      "prompt_text": "Aunt Zuhra: Shall we have lunch at my house on Sunday? She’ll be seventy!\nBobur: Lovely! But she always sleeps after lunch. What about dinner at six?\nAunt Zuhra: Good idea. We are eighteen people, and I have only twelve chairs.\nMalika: We have six chairs. We’ll bring them on Saturday in the car.\nBobur: And I’ll order the cake. No nuts, because little Samir can’t eat them.\nAunt Zuhra: Remember, it’s a surprise! She thinks that she is having a quiet dinner with me. So everybody must be here by half past five, before she comes.\nMalika: Can I park in front of the house?\nAunt Zuhra: No! She knows your car. Park behind the school, please.",
+      "questions": [
+        {
+          "prompt": "Why do they choose dinner and not lunch?",
+          "options": [
+            "Bobur works until five",
+            "The cake will not be ready",
+            "Grandmother sleeps after lunch"
+          ],
+          "answer_index": 2,
+          "explanation": "Bobur writes: “She always sleeps after lunch.”"
+        },
+        {
+          "prompt": "Will there be enough chairs?",
+          "options": [
+            "No, six people have to stand",
+            "Yes, with the ones from Malika",
+            "Yes, Aunt Zuhra has eighteen"
+          ],
+          "answer_index": 1,
+          "explanation": "Aunt Zuhra has twelve and Malika brings six. 12 + 6 = 18."
+        },
+        {
+          "prompt": "When must the guests be in the house?",
+          "options": [
+            "By 5:30",
+            "By 6:00",
+            "By 6:30"
+          ],
+          "answer_index": 0,
+          "explanation": "“Everybody must be here by half past five, before she comes.”"
+        },
+        {
+          "prompt": "Why must Malika park behind the school?",
+          "options": [
+            "Grandmother could see the car and guess",
+            "The chairs are too big for the street",
+            "It is cheaper to park there"
+          ],
+          "answer_index": 0,
+          "explanation": "Grandmother knows Malika’s car, and the dinner is a surprise."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Agree on your job",
+      "instructions": "Dinner is at six, and the taxi takes fifteen minutes. Say that you can do it and when you will leave. Then write what you will tell Grandmother, so that she doesn’t guess.",
+      "prompt_text": "Aunt Zuhra: Can you bring her here in a taxi? What will you say to her about it?",
+      "estimated_minutes": 4,
+      "min_words": 22,
+      "goal": "Aunt Zuhra knows when they will leave and what Grandmother will hear.",
+      "model_answer": "Yes, of course! We’ll leave at a quarter to six. I’ll tell her that I’m free this evening and that I want to eat your soup too. I won’t talk about the family.",
+      "points": [
+        {
+          "label": "Say that you can do it",
+          "any": [
+            "yes",
+            "of course",
+            "sure",
+            "no problem",
+            "i can",
+            "i'll",
+            "i will",
+            "ok",
+            "okay",
+            "happy to"
+          ]
+        },
+        {
+          "label": "Say when you will leave",
+          "any": [
+            "5 45",
+            "5 45pm",
+            "5 45am",
+            "17 45",
+            "quarter to six",
+            "5 40",
+            "5 40pm",
+            "5 40am",
+            "17 40",
+            "half past five",
+            "half past 5",
+            "half five",
+            "five thirty",
+            "5 30",
+            "5 30pm",
+            "5 30am",
+            "17 30",
+            "before six",
+            "before 6",
+            "fifteen minutes",
+            "15 minutes",
+            "six",
+            "6",
+            "6pm",
+            "6am",
+            "18 00"
+          ]
+        },
+        {
+          "label": "Say what you will tell her",
+          "any": [
+            "tell her",
+            "say that",
+            "i'll say",
+            "i will say",
+            "quiet dinner",
+            "just",
+            "only",
+            "with you",
+            "soup",
+            "tea",
+            "visit",
+            "hungry",
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Keep the secret in the taxi",
+      "instructions": "You and Grandmother are in the taxi. Give a reason for your nice clothes, but keep the secret. Then ask her something, so that she talks about something else.",
+      "prompt_text": "Grandmother: You look so smart today! Why? Is somebody else coming?",
+      "estimated_minutes": 2,
+      "min_words": 15,
+      "goal": "Grandmother does not guess, and the conversation moves to something else.",
+      "model_answer": "I wanted to look nice because it’s your birthday! Aunt Zuhra has made your favourite soup. Grandmother, where did you live when you were my age?",
+      "points": [
+        {
+          "label": "Give a reason",
+          "any": [
+            "because",
+            "your birthday",
+            "for you",
+            "i like",
+            "photo*",
+            "special",
+            "new shirt",
+            "new dress",
+            "other clothes",
+            "wanted to",
+            "my old",
+            "work",
+            "you look",
+            "aunt*"
+          ]
+        },
+        {
+          "label": "Ask her a question",
+          "any": [
+            "do you",
+            "did you",
+            "what did",
+            "what was",
+            "how did",
+            "where did",
+            "when did",
+            "who was",
+            "were you",
+            "was it",
+            "are you",
+            "have you",
+            "can you tell",
+            "tell me",
+            "when you were",
+            "how was",
+            "how old",
+            "how many",
+            "how are"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Say a few words at the table",
+      "instructions": "Everybody is at the table, and they look at you. Wish Grandmother a happy birthday, thank her for something or say something that you remember, and finish with a wish.",
+      "prompt_text": "Aunt Zuhra: And now, please, a few words from the person who brought her here!",
+      "estimated_minutes": 2,
+      "min_words": 20,
+      "goal": "A short, warm speech with a greeting, one personal detail and a wish.",
+      "model_answer": "Happy birthday, Grandmother! I remember how you taught me to make bread when I was six. The kitchen was white after that! Thank you for your patience. I wish you good health and many happy years.",
+      "points": [
+        {
+          "label": "Wish her a happy birthday",
+          "any": [
+            "happy birthday",
+            "congratulations",
+            "birthday",
+            "seventy",
+            "70"
+          ]
+        },
+        {
+          "label": "Say something personal",
+          "any": [
+            "remember",
+            "thank*",
+            "taught",
+            "told me",
+            "always",
+            "helped",
+            "when i was",
+            "your stories",
+            "your house",
+            "you gave",
+            "you made",
+            "you showed",
+            "proud"
+          ]
+        },
+        {
+          "label": "Finish with a wish",
+          "any": [
+            "wish",
+            "hope",
+            "health*",
+            "many more",
+            "many years",
+            "happy years",
+            "next year",
+            "long life",
+            "eighty",
+            "be happy",
+            "hundred"
+          ]
+        }
+      ]
+    }
+  ]
+}

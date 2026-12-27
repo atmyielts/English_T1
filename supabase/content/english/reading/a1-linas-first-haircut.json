@@ -23,7 +23,7 @@
         "options": [
           "How Lina gets her hair cut without the loud machine",
           "How Lina teaches someone to count",
-          "How Lina buys a small mirror for her father",
+          "How Lina’s dad cuts her hair at home with his scissors",
           "How her brother helps at the hairdresser"
         ],
         "answer_index": 0,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The text says how old Lina is.",
+        "prompt": "Lina is five years old.",
         "answer": "not_given",
         "explanation": "It follows her first visit without giving her age."
       },

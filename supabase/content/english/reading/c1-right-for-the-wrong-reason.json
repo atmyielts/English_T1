@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What distinction is central to the article?",
         "options": [
-          "A good total forecast and a good account of where the inflow will come from are different achievements.",
-          "A reservoir’s winter instructions are useful only when forecasts are inaccurate.",
-          "An individual prediction gives a better measure of model quality than several weeks of results.",
-          "A presentation should display component results only when the total is wrong."
+          "Predicting a total well is not the same as predicting where the water will come from.",
+          "Winter instructions are useful only in weeks when the forecasts are inaccurate.",
+          "One prediction says more about the quality of a model than several weeks do.",
+          "Separate results are worth showing only when the overall total is wrong."
         ],
         "answer_index": 0,
         "explanation": "A close overall prediction hid east and west errors large enough to matter for a location-specific decision."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why could using the total alone have an operational cost?",
         "options": [
-          "It would force the watched channels to close for the winter.",
-          "It could give staff a false sense that the forecast identified the right feeder channel to watch.",
-          "It would prevent the team from calculating any future rainfall forecasts.",
-          "It would make the water level appear dramatically higher than it was."
+          "The feeder channels would have to be closed for the whole winter.",
+          "Staff could be sent to watch for blockages on the wrong slope.",
+          "The team would be unable to forecast rainfall for the next week.",
+          "The reservoir would appear to be much fuller than it really was."
         ],
         "answer_index": 1,
         "explanation": "The teams had to choose where to check for blocked channels. Errors on opposite slopes nearly cancelled at reservoir level but still misidentified where the flow would be."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The analysts identified faulty gauges as the cause of Saturday’s component errors.",
+        "prompt": "One of the river gauges was not working properly on Saturday.",
         "answer": "not_given",
-        "explanation": "They list gauge problems among several possible causes of a one-day error. They do not identify which cause actually applied."
+        "explanation": "The analysts name a problem with the gauge as one possible explanation. Whether there was such a problem is not stated."
       },
       {
         "id": "q6",

@@ -1,0 +1,149 @@
+{
+  "item": {
+    "slug": "c2-the-planet-that-was-not-there",
+    "title": "The Planet That Was Not There",
+    "level": "C2",
+    "summary": "The same reasoning gave one astronomer his greatest triumph and his longest mistake.",
+    "content_markdown": "Urbain Le Verrier discovered a planet without looking through a telescope. In the 1840s Uranus was straying from the path that calculation laid down for it, by an amount too small for the naked eye and too large for an astronomer’s conscience. Le Verrier assumed that the laws of motion were sound and that something unseen was doing the pulling. He worked out where that something must be and wrote to the observatory in Berlin. On 23 September 1846, the very night the search began, Johann Galle found it, within about one degree of the place he had been told to look. We call it Neptune. No theory had ever been paid a handsomer compliment.\n\nThirteen years later Le Verrier reported on Mercury. Here too there was a discrepancy. The point at which the planet passes nearest to the Sun creeps slowly round, and it was creeping a little faster than the pull of the known planets could explain. The excess, by the modern figure, is forty-three seconds of arc in a hundred years. A second of arc is a 3,600th part of a degree; at that rate it would take more than eight thousand years for the error to amount to a single degree. He was right about it to within a few seconds, which was astonishing. And he proposed the remedy that had worked before, an undiscovered body, or a swarm of small ones, circling between Mercury and the Sun.\n\nThe evidence arrived with suspicious promptness. A country doctor named Lescarbault wrote to say that in March of that same year he had seen a small dark spot cross the face of the Sun. Le Verrier went to see him, unannounced and in no friendly mood. He found a man who timed the heavens with an old watch and with the pendulum he used for taking his patients’ pulses. He questioned him severely, and came away convinced. In January 1860 the planet was made public. It had an orbit and a name, Vulcan, and the doctor had the Legion of Honour.\n\nIt was a planet in every respect but one. When it was due to pass across the Sun, it did not. Observers sent in sightings that fitted no single path. During the eclipse of 1878 two experienced Americans each reported strange objects near the darkened Sun. Their positions did not match, and a colleague soon argued that what they had seen was a pair of ordinary stars. Whenever a prediction failed the orbit was recalculated, and the new tables were every bit as careful as the old. Le Verrier had died the year before.\n\nOught he to have known better? Set the two cases side by side as they looked at the time. In each, a planet was not where theory put it. In each there were three possibilities: the observations were faulty, the theory was faulty, or there was something nobody had seen. Twice he chose the third, and on both occasions he had the same excellent reason, namely that for more than a century and a half the theory had survived every attempt to doubt it. You may go through the second argument line by line looking for the step at which he became careless. There isn’t one.\n\nThe answer came in November 1915, when Albert Einstein worked out the motion of Mercury from his new theory of gravitation. He added no planet, and the forty-three seconds appeared of their own accord. He told a friend that the discovery had given him palpitations. There had never been an object. There was a feature of gravity in the neighbourhood of something as massive as the Sun, a feature that Newton’s law describes very nearly, but not quite, correctly. By that time few astronomers were still looking for Vulcan. Photographs taken during three eclipses between 1901 and 1908 had shown no trace of it.\n\nThe usual morals do not fit. “Be prepared to question the theory” will not do, for anybody who had questioned it in 1846 would have missed Neptune. “Trust the theory” is no better. What interests me more is how the thing managed to last for half a century. Nobody ignored the evidence. But the gap had been given the shape of a planet, and from then on everything was measured against that shape. A doctor’s spot fitted; an empty sky meant only that one had looked at the wrong moment.\n\nAstronomers today find that galaxies move as though they contained far more matter than anyone can see, and they call the missing part dark matter. Some of them, when they say it, are thinking of Neptune, and one or two are thinking of Vulcan. They are intelligent people with excellent instruments, and they cannot yet tell you which of the two stories they are in.",
+    "category": "History",
+    "theme": "the search for the planet Vulcan",
+    "tone": "lavender",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "historical account",
+      "word_count": 802
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does the writer want the comparison of Neptune and Vulcan to show?",
+        "options": [
+          "Le Verrier became less careful as he grew older and more famous.",
+          "Discoveries made by calculation are less reliable than observations.",
+          "Equally sound reasoning may lead to a discovery or to an error.",
+          "A theory should be given up as soon as one prediction has failed."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer insists that the second argument contains no careless step; the same reasoning succeeded once and failed once."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What is meant by “too large for an astronomer’s conscience”?",
+        "options": [
+          "It was an error that a serious astronomer could not simply ignore.",
+          "It was so great that astronomers were ashamed of their instruments.",
+          "It could be seen only by observers who had been properly trained.",
+          "It made astronomers feel guilty about trusting the work of others."
+        ],
+        "answer_index": 0,
+        "explanation": "The amount was tiny, but large enough that a conscientious astronomer had to account for it."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is suggested by the “suspicious promptness” of the evidence?",
+        "options": [
+          "The doctor had probably invented the whole story in order to win a medal.",
+          "Le Verrier had secretly asked the doctor to support his calculations.",
+          "The letter had reached Le Verrier before he had announced his theory.",
+          "It came so conveniently that it deserved more doubt than it received."
+        ],
+        "answer_index": 3,
+        "explanation": "The phrase hints that evidence arriving just when it is wanted should be treated warily. The writer does not accuse anyone of fraud."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What happened when Vulcan failed to appear at the predicted times?",
+        "options": [
+          "Observers were blamed for having used unsuitable equipment.",
+          "The orbit was worked out afresh, with no less care than before.",
+          "Le Verrier withdrew his claim but went on searching privately.",
+          "Astronomers began to look for a fault in the theory of gravity."
+        ],
+        "answer_index": 1,
+        "explanation": "“Whenever a prediction failed the orbit was recalculated, and the new tables were every bit as careful as the old.”"
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why will “Be prepared to question the theory” not do as a lesson?",
+        "options": [
+          "Few astronomers had the skill to question a theory of that kind.",
+          "The theory turned out to be correct in almost every situation.",
+          "That attitude would have prevented an earlier discovery.",
+          "Einstein himself had never seriously doubted Newton’s law."
+        ],
+        "answer_index": 2,
+        "explanation": "Someone who had blamed the theory in 1846 would not have looked for, or found, Neptune."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "According to the writer, why did the belief in Vulcan last so long?",
+        "options": [
+          "Astronomers refused to publish observations that did not support it.",
+          "Le Verrier’s reputation made it dangerous for others to disagree.",
+          "The best photographs of eclipses had not been made public in time.",
+          "Once a planet was expected, every result could be made to fit the idea."
+        ],
+        "answer_index": 3,
+        "explanation": "The gap “had been given the shape of a planet”: a spot confirmed it, and an empty sky meant only bad timing."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What attitude to dark matter does the final paragraph express?",
+        "options": [
+          "It is not yet possible to know whether the idea is another Vulcan.",
+          "It is likely to be abandoned once a better theory has been proposed.",
+          "It will be confirmed when astronomers have more powerful instruments.",
+          "It was invented by people who had forgotten the history of astronomy."
+        ],
+        "answer_index": 0,
+        "explanation": "The astronomers “cannot yet tell you which of the two stories they are in”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "One explanation of the American reports of 1878 was that the observers had seen ordinary stars.",
+        "answer": "true",
+        "explanation": "A colleague “soon argued that what they had seen was a pair of ordinary stars”."
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.main_idea",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Le Verrier trusted the laws of motion and assumed that something ___ was pulling Uranus. In 1915 Einstein explained the behaviour of Mercury without adding a ___.",
+        "answers": [
+          [
+            "unseen"
+          ],
+          [
+            "planet"
+          ]
+        ],
+        "word_bank": [
+          "planet",
+          "unseen",
+          "pendulum",
+          "faulty"
+        ],
+        "explanation": "The first paragraph gives Le Verrier’s assumption; the sixth says that Einstein “added no planet”."
+      }
+    ]
+  },
+  "children": []
+}

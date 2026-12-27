@@ -19,7 +19,7 @@
           "How to cook Korean food",
           "The writer's first week as a student in Seoul",
           "A holiday in Kazakhstan",
-          "Why Korean is difficult"
+          "Why Korean is harder to learn than other languages"
         ],
         "answer_index": 1,
         "explanation": "The heading is \"Week one: hello, Seoul!\" and she writes about her course, room and food."
@@ -68,9 +68,9 @@
         "skill": "reading.vocabulary",
         "prompt": "\"The food is spicier than Uzbek food.\" Spicy food is…",
         "options": [
-          "sweet, like cake",
+          "sweet and soft, like fresh cake",
           "hot, with a strong taste, like chilli",
-          "cold, like ice cream",
+          "cold and sweet, like ice cream in summer",
           "very expensive"
         ],
         "answer_index": 1,

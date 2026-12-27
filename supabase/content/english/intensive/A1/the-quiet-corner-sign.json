@@ -1,395 +1,478 @@
 {
   "slug": "the-quiet-corner-sign",
-  "title": "The Quiet Corner Sign",
+  "title": "The Quiet Corner sign",
   "level": "A1",
-  "summary": "The craft room is busy, but some visitors want a quiet place to draw. Read the room guide and the pencil sign. Use the room details to welcome a visitor. Then make a sign and help a new visitor find a seat.",
+  "summary": "Nodir has an exam, and he needs a quiet place to study. Read two notices in the Study House. Find the right room and learn the rules. Use verbs to tell people what to do and what not to do. Then write your own sign.",
   "documents": [
     {
-      "title": "Craft Room Guide",
-      "text": "Welcome to the open house. Come in through the glass door. The welcome desk is in front of you. The long tables on the right are for people who want to make things together. There is often a lot of noise there. Walk past the welcome desk to the back of the room. The small table on the left is the quiet corner. There is a blue star on the wall next to this table. You can sit here and draw. There are four chairs. Please leave a space between the table and the door. People need to walk through that space."
+      "title": "Welcome to the Study House",
+      "text": "WELCOME TO THE STUDY HOUSE\nOpen every day from 9 to 9\n\nCome in and say hello at the front desk. Write your name in the big book.\n\nThe café: Turn right at the desk. Buy tea, coffee and sandwiches here. You can talk to your friends.\nThe computer room: Go straight on, past the desk. It is the second door on the left.\nThe Quiet Corner: Go up the stairs and turn left. It is at the end, next to the big window.\nToilets: Go down the stairs.\n\nIs this your first visit? Ask Mira at the front desk for a free map. Don’t be shy!"
     },
     {
-      "title": "Pencil Box Sign",
-      "text": "Take one pencil from the green box. Use a sheet of white paper from the table. Take your picture home when you go. Put the pencil back in the green box. There is a small red cup next to the box. Put a broken pencil in the red cup so the desk helper can see it. Please keep pens in your bag while you use this table. We do not have a bin by the quiet corner. You can use the tall bin at the welcome desk. Come to the desk if the paper is gone."
+      "title": "The sign in the Quiet Corner",
+      "text": "THE QUIET CORNER\n\nPeople come here to read, write and think. Please help them.\n\n• Turn off the sound on your phone.\n• Don’t talk. Do you need to speak? Go to the café.\n• Don’t eat here. You can drink water from a bottle.\n• Take only one chair. Don’t put your bag on a chair.\n• Close the door slowly. It makes a lot of noise!\n• Use the small lamp on your table in the evening.\n\nDo you want a pencil or some paper? Look in the yellow box. Take what you need, and put the pencil back.\n\nThank you, and good luck with your work!"
     }
   ],
   "recordings": [
     {
-      "title": "Mira at the Door",
-      "text": "Hello, I'm Mira. Is this the craft room? I can see the long tables, but I don't want to work there today. My friend Ada is coming in ten minutes. We want to sit and draw together. I have one pencil in my bag. Ada doesn't have one. Can she take one from the table? I have a pen too, but I can leave it in my bag. We want to draw a little house. Ada will take her picture home. I need to go before she does, so please tell her where to put my pencil if I lend it to her."
+      "title": "Mira helps Nodir",
+      "text": "Mira: Hello! Is this your first visit?\nNodir: Yes, it is. I have an exam on Monday, and I need a quiet place. My home is full of children!\nMira: Then go to the Quiet Corner. Write your name here first, please.\nNodir: OK. N-O-D-I-R.\nMira: Thank you. Now go up the stairs and turn left. Don’t turn right. That’s the music room!\nNodir: Up the stairs and left. Is it free?\nMira: Yes, it is. But don’t take your sandwich with you. Eat it in the café first.\nNodir: Oh, right. Thank you!\nMira: Good luck!"
     },
     {
-      "title": "Nodir’s Desk Update",
-      "text": "Hi, it's Nodir at the welcome desk. I put six clean sheets of paper on the small table with the star. I moved my coat, so all four chairs are free now. Please ask visitors to use the chairs at the table. Don't move a chair next to the door. People from the big tables go out that way. One pencil in the green box has a broken point. Leave it in the red cup when you find it. I'm here at the desk until half past four. After that, Farida will sit here and help people."
+      "title": "Nodir calls his sister",
+      "text": "Hi, it’s me. I’m in the café at the Study House. It’s great here! There is a room with big windows, and nobody talks. I can read for two hours and nobody asks me for a glass of water! But listen to this. My phone is in my bag, and the sound is on. And then you call me! Everyone looks at me. My face is red, and I can’t find the phone. So please don’t call me between four and six. Send me a message. And come with me tomorrow! Bring your English book and a bottle of water. Don’t bring the children!"
     }
   ],
   "reading": [
     {
-      "prompt": "In the Craft Room Guide, what can you see in front of you as you come in?",
+      "prompt": "Read “Welcome to the Study House”. Why do people read this notice?",
       "options": [
-        "A table with a blue star",
-        "The welcome desk",
-        "The green pencil box",
-        "Four small chairs"
+        "To find the right room",
+        "To buy a computer",
+        "To read about an exam",
+        "To find a new job"
+      ],
+      "answer": 0,
+      "explanation": "The notice tells you what is in the house and where to go."
+    },
+    {
+      "prompt": "What do you do first when you come in?",
+      "options": [
+        "Look in the yellow box",
+        "Say hello at the desk",
+        "Buy a cup of coffee",
+        "Go up the stairs"
       ],
       "answer": 1,
-      "explanation": "The welcome desk is directly in front of you when you enter."
+      "explanation": "The notice says, “Come in and say hello at the front desk.”"
     },
     {
-      "prompt": "According to the Craft Room Guide, what is on the wall next to the quiet table?",
+      "prompt": "Where is the computer room?",
       "options": [
-        "A red square",
-        "A picture of a house",
-        "A green arrow",
-        "A blue star"
-      ],
-      "answer": 3,
-      "explanation": "The guide says a blue star marks the quiet table."
-    },
-    {
-      "prompt": "Why does the Craft Room Guide ask you to leave space by the door?",
-      "options": [
-        "People need to walk through that space.",
-        "The desk helper puts used paper there.",
-        "The room has no other place to draw.",
-        "The long tables move there later."
-      ],
-      "answer": 0,
-      "explanation": "The guide asks you to keep that space open so people can walk through."
-    },
-    {
-      "prompt": "According to the Pencil Box Sign, what can a visitor keep?",
-      "options": [
-        "The green box",
-        "A borrowed pencil",
-        "Their finished picture",
-        "The small red cup"
+        "To the right of the desk",
+        "Up the stairs, on the left",
+        "Past the desk, on the left",
+        "Down the stairs, on the right"
       ],
       "answer": 2,
-      "explanation": "The sign says to take the picture home and put borrowed pencils back."
+      "explanation": "Go straight on, past the desk. It is the second door on the left."
     },
     {
-      "prompt": "Where does the Pencil Box Sign say to put a broken pencil?",
+      "prompt": "You want to eat and talk with a friend. Where do you go?",
       "options": [
-        "In the little red cup",
-        "In the tall bin",
-        "In your own bag",
-        "In the green box"
+        "To the computer room",
+        "To the café",
+        "To the front desk",
+        "To the Quiet Corner"
       ],
-      "answer": 0,
-      "explanation": "The sign names the red cup as the place for a broken pencil."
+      "answer": 1,
+      "explanation": "The café has sandwiches, and you can talk to your friends there."
     },
     {
-      "prompt": "What does the Pencil Box Sign ask you to do when there are no more sheets?",
+      "prompt": "Read “The sign in the Quiet Corner”. What can you have there?",
       "options": [
-        "Ask someone at the long tables.",
-        "Take a picture from the wall.",
-        "Use a pen from your bag.",
-        "Go to the welcome desk."
+        "An apple",
+        "A sandwich",
+        "A bottle of water",
+        "A cup of soup"
+      ],
+      "answer": 2,
+      "explanation": "The sign says no food, but you can drink water from a bottle."
+    },
+    {
+      "prompt": "Your sister calls you, and you want to speak to her. What do you do?",
+      "options": [
+        "Close the door and talk",
+        "Talk near the big window",
+        "Talk, but not for a long time",
+        "Go to the café and talk there"
       ],
       "answer": 3,
-      "explanation": "The last line tells you to go to the desk if the paper is gone."
+      "explanation": "The sign says, “Do you need to speak? Go to the café.”"
+    },
+    {
+      "prompt": "Why does the sign say “Close the door slowly”?",
+      "options": [
+        "The door is next to the café.",
+        "The door is very old and broken.",
+        "The door is only for students.",
+        "A loud door is bad for people who read."
+      ],
+      "answer": 3,
+      "explanation": "The door makes a lot of noise, and people in the room need quiet."
+    },
+    {
+      "prompt": "You take a pencil from the yellow box. What do you do after your work?",
+      "options": [
+        "Put it back in the box",
+        "Leave it on your chair",
+        "Take it home with you",
+        "Give it to Mira"
+      ],
+      "answer": 0,
+      "explanation": "The sign says, “Take what you need, and put the pencil back.”"
     }
   ],
   "listening": [
     {
-      "prompt": "In Mira at the Door, what do Mira and Ada want to do together?",
+      "prompt": "Listen to “Mira helps Nodir”. Why does Nodir want a quiet place?",
       "options": [
-        "Work at the welcome desk",
-        "Make a new table sign",
-        "Sit and draw",
-        "Clean the pencil box"
-      ],
-      "answer": 2,
-      "explanation": "Mira tells the helper that she and Ada want to sit and draw together."
-    },
-    {
-      "prompt": "Who needs a pencil according to Mira at the Door?",
-      "options": [
-        "Ada",
-        "Mira",
-        "Nodir",
-        "Farida"
-      ],
-      "answer": 0,
-      "explanation": "Mira says she has a pencil, but Ada doesn't have one."
-    },
-    {
-      "prompt": "In Mira at the Door, what does Mira say she can leave in her bag?",
-      "options": [
-        "Her finished picture",
-        "The white paper",
-        "A borrowed pencil",
-        "Her pen"
-      ],
-      "answer": 3,
-      "explanation": "Mira says she has a pen but can leave it in her bag."
-    },
-    {
-      "prompt": "In Nodir’s Desk Update, how many chairs at the quiet table can people use?",
-      "options": [
-        "Two",
-        "Four",
-        "Six",
-        "Three"
+        "He is ill today.",
+        "He has an exam on Monday.",
+        "He writes music.",
+        "He wants to sleep."
       ],
       "answer": 1,
-      "explanation": "Nodir has moved his coat and says all four chairs are free."
+      "explanation": "Nodir says, “I have an exam on Monday, and I need a quiet place.”"
     },
     {
-      "prompt": "Nodir’s Desk Update says to leave the chair by the quiet table. Why keep it away from the door?",
+      "prompt": "Why is it difficult to study at Nodir’s home?",
       "options": [
-        "The pencils need to stay near the door.",
-        "There is a bin next to the door.",
-        "People from the big tables leave that way.",
-        "The glass door closes at half past four."
+        "There isn’t any light.",
+        "The music is loud.",
+        "There are a lot of children.",
+        "His room is very cold."
       ],
       "answer": 2,
-      "explanation": "Nodir says that people at the big tables go out through that door."
+      "explanation": "He says, “My home is full of children!”"
     },
     {
-      "prompt": "Who will help visitors at the desk after half past four in Nodir’s Desk Update?",
+      "prompt": "Where is the Quiet Corner?",
       "options": [
-        "Mira",
-        "Ada",
-        "Nodir",
-        "Farida"
+        "Down the stairs and left",
+        "Up the stairs and right",
+        "Next to the front desk",
+        "Up the stairs and left"
       ],
       "answer": 3,
-      "explanation": "Nodir will leave at half past four, and Farida will take his place."
+      "explanation": "Mira says, “Go up the stairs and turn left.”"
+    },
+    {
+      "prompt": "What does Mira tell Nodir to do with his sandwich?",
+      "options": [
+        "Give it to her",
+        "Take it up the stairs",
+        "Put it in his bag",
+        "Eat it in the café"
+      ],
+      "answer": 3,
+      "explanation": "Mira says, “Don’t take your sandwich with you. Eat it in the café first.”"
+    },
+    {
+      "prompt": "Listen to “Nodir calls his sister”. Why is his face red?",
+      "options": [
+        "His phone rings in the quiet room.",
+        "He runs up the stairs.",
+        "He is late for his exam.",
+        "The café is very hot."
+      ],
+      "answer": 0,
+      "explanation": "The sound on his phone is on, and everyone looks at him."
+    },
+    {
+      "prompt": "Where is Nodir when he makes this call?",
+      "options": [
+        "At the front desk",
+        "In the Quiet Corner",
+        "In the café",
+        "At home"
+      ],
+      "answer": 2,
+      "explanation": "He says, “I’m in the café at the Study House.”"
+    },
+    {
+      "prompt": "When is it OK to call Nodir?",
+      "options": [
+        "At seven",
+        "At five",
+        "At half past four",
+        "At half past five"
+      ],
+      "answer": 0,
+      "explanation": "He says, “Don’t call me between four and six.” Seven is OK."
+    },
+    {
+      "prompt": "What does Nodir ask his sister to do tomorrow?",
+      "options": [
+        "To call him at four",
+        "To come with her English book",
+        "To make sandwiches",
+        "To bring the children"
+      ],
+      "answer": 1,
+      "explanation": "He says, “Come with me tomorrow! Bring your English book and a bottle of water.”"
     }
   ],
   "grammar": {
-    "focus": "Instructions with a verb and with Don’t",
-    "explanation": "You can start a short instruction with a verb. On a sign, “Take one pencil” tells people what to do. It is an instruction for the person who reads it, so the word you is usually left out. To tell someone to avoid an action, put don't before the verb. “Don't move the chair” asks the person to keep the chair in its place. Use the simple form of the verb after don't, as in don't take, don't put and don't move. Say please when a request should sound friendly. Put it at the start, as in “Please sit here” or “Please don't move this chair.”",
+    "focus": "Do this. Don’t do that.",
+    "explanation": "To tell a person what to do, start with the verb: “Turn left.” “Close the door.”\n\nTo tell a person what not to do, start with don’t: “Don’t talk.” “Don’t run.”\n\nIt is the same for one person and for many people. Don’t say you at the start.\n\nWith be we say: “Be quiet.” “Don’t be late.”\n\nAdd please to be polite. It can go first or last: “Please sit down.” “Sit down, please.”\n\nWe use these sentences in signs, for directions, and to help people: “Take a map.” “Go up the stairs.” “Have a good day!”",
     "examples": [
       {
-        "before": "To take one sheet of paper.",
-        "after": "Take one sheet of paper.",
-        "why": "Start a short instruction with Take, the verb."
+        "before": "You turn left at the stairs, please.",
+        "after": "Turn left at the stairs, please.",
+        "why": "Start with the verb. We don’t need you."
       },
       {
-        "before": "Don't to use this pen.",
-        "after": "Don't use this pen.",
-        "why": "After don't, use the verb form without to."
+        "before": "No eat in this room.",
+        "after": "Don’t eat in this room.",
+        "why": "For no, we say don’t and the verb."
       },
       {
-        "before": "Please don't moves the chair.",
-        "after": "Please don't move the chair.",
-        "why": "Use move after don't. Please makes the request friendly."
+        "before": "To close the door slowly.",
+        "after": "Close the door slowly.",
+        "why": "There is no to at the start."
+      },
+      {
+        "before": "Don’t late!",
+        "after": "Don’t be late!",
+        "why": "Late is not a verb, so we need be."
       }
     ],
     "questions": [
       {
-        "prompt": "Write one short instruction for a paper box. Which tells visitors to take just one sheet?",
+        "prompt": "Which one is a direction?",
         "options": [
-          "Take one sheet.",
-          "Don't take a sheet.",
-          "Takes one sheet.",
-          "Taking one sheet."
+          "Turn right at the bank.",
+          "The bank is big.",
+          "Is there a bank here?",
+          "I like this bank."
         ],
         "answer": 0,
-        "explanation": "A direct instruction can start with the verb Take and give the amount."
+        "explanation": "It starts with a verb and tells you where to go."
       },
       {
-        "prompt": "A chair needs to stay here. Choose an instruction for that rule.",
+        "prompt": "“___ the window, please. It’s cold.”",
         "options": [
-          "Move this chair.",
-          "Don't moving the chair.",
-          "Don't move this chair.",
-          "Doesn't move this chair."
-        ],
-        "answer": 2,
-        "explanation": "Don't move says to leave the chair in its current place."
-      },
-      {
-        "prompt": "Choose the friendly instruction that asks visitors to sit near the star.",
-        "options": [
-          "Don't sit near the star, please.",
-          "Please sits near the star.",
-          "Please to sit near the star.",
-          "Please sit near the star."
-        ],
-        "answer": 3,
-        "explanation": "Please can go before the verb Sit to soften the instruction."
-      },
-      {
-        "prompt": "You can read here, but you cannot talk here. Choose the sentence for the talking rule.",
-        "options": [
-          "Don't to talk here.",
-          "Don't talk here.",
-          "Talk here.",
-          "Talking here."
+          "To close",
+          "Close",
+          "Closes",
+          "You close"
         ],
         "answer": 1,
-        "explanation": "Don't plus the simple verb Talk tells people to avoid talking."
+        "explanation": "Start with the verb, with no to and no s."
       },
       {
-        "prompt": "Which signs give one action and one rule against an action?",
+        "prompt": "The baby is asleep. What do you say?",
         "options": [
-          "Draw here. Take a pencil.",
-          "Don't draw here. Don't take a pencil.",
-          "Draw here. Don't use a pen.",
-          "You can draw here. There is a pen."
-        ],
-        "answer": 2,
-        "explanation": "Draw gives a positive instruction and Don't use gives a negative instruction."
-      },
-      {
-        "prompt": "Choose the right verb in this request. Please ___ your pencil in the green box.",
-        "options": [
-          "put",
-          "puts",
-          "to put",
-          "putting"
+          "Don’t talk loudly.",
+          "You not talk loudly.",
+          "No talk loudly.",
+          "Talk loudly."
         ],
         "answer": 0,
-        "explanation": "After Please at the beginning of an instruction, use the simple verb Put."
+        "explanation": "For no, we use don’t and the verb."
       },
       {
-        "prompt": "Choose the correct short instruction for the desk helper. ___ the name on the card, please.",
+        "prompt": "“___ late for the exam!”",
         "options": [
-          "Writes",
-          "To write",
-          "Writing",
-          "Write"
+          "Not be",
+          "No",
+          "Don’t",
+          "Don’t be"
         ],
         "answer": 3,
-        "explanation": "Write starts the instruction, and please at the end makes it friendly."
+        "explanation": "Late is not a verb. We say don’t be late."
       },
       {
-        "prompt": "One line on a sign asks people to leave the door free. Which line gives that instruction?",
+        "prompt": "Which sentence is polite?",
         "options": [
-          "Please leave a chair in front of the door.",
-          "Please don't put a chair by the door.",
-          "Please don't to put a chair by the door.",
-          "Please to put a chair by the door."
+          "You sit down.",
+          "Sit down!",
+          "Sit down now!",
+          "Sit down, please."
+        ],
+        "answer": 3,
+        "explanation": "Please makes the sentence polite."
+      },
+      {
+        "prompt": "The floor is wet. Which sign is right?",
+        "options": [
+          "Careful is!",
+          "Do careful!",
+          "Be careful!",
+          "You careful!"
+        ],
+        "answer": 2,
+        "explanation": "With words like careful, we use be."
+      },
+      {
+        "prompt": "“___ your phone in your bag, please.”",
+        "options": [
+          "Putting",
+          "Puts",
+          "To put",
+          "Put"
+        ],
+        "answer": 3,
+        "explanation": "Start with the verb: put."
+      },
+      {
+        "prompt": "You want your friend to wait. What do you say?",
+        "options": [
+          "Waits for me!",
+          "You waiting for me!",
+          "Wait for me!",
+          "Don’t wait for me!"
+        ],
+        "answer": 2,
+        "explanation": "Wait is the verb. The sentence is positive."
+      },
+      {
+        "prompt": "A: “I’m hot.” B: “___ the window.”",
+        "options": [
+          "Open",
+          "Don’t open",
+          "Opens",
+          "Opening"
+        ],
+        "answer": 0,
+        "explanation": "Your friend is hot, so an open window helps."
+      },
+      {
+        "prompt": "Your friend has an exam tomorrow. Which two sentences are good for your friend?",
+        "options": [
+          "To go to bed early. No watch films all night.",
+          "Go to bed early. Don’t watch films all night.",
+          "Don’t go to bed. Watch films all night.",
+          "Goes to bed early. Not watch films all night."
         ],
         "answer": 1,
-        "explanation": "Don't put stops visitors from putting a chair in the doorway."
+        "explanation": "They help your friend, and the verbs are right: go, don’t watch."
       }
     ],
-    "transfer": "Look at the Pencil Box Sign. Write a new two-line sign for the green box. Tell people where to put a good pencil and what they should avoid doing with a broken pencil. Read your two lines out loud. Circle the action words."
+    "transfer": "Tell a friend how to go from your front door to your room or your kitchen. Write four sentences: “Open ___. Turn ___. Go ___. Close ___.” Then write two sentences with don’t about your room. Say please one time. Walk and read your sentences. Do they work?"
   },
   "vocabulary": [
     {
-      "word": "glass door",
-      "meaning": "A door made of glass.",
-      "example": "The room is warm, so close the glass door.",
-      "pair": "open the glass door"
+      "word": "quiet",
+      "meaning": "with no noise or only a little noise",
+      "example": "The street is quiet at night.",
+      "pair": "a quiet place"
     },
     {
-      "word": "welcome desk",
-      "meaning": "A place where visitors can ask for help.",
-      "example": "Ask for the room number at the welcome desk.",
-      "pair": "go to the welcome desk"
+      "word": "corner",
+      "meaning": "the place where two walls or two streets meet",
+      "example": "My desk is in the corner of the room.",
+      "pair": "in the corner"
     },
     {
-      "word": "long table",
-      "meaning": "A table that is much longer than it is wide.",
-      "example": "There are six plates on the long table.",
-      "pair": "sit at the long table"
+      "word": "front desk",
+      "meaning": "the first place you go in a hotel or office to ask for help",
+      "example": "Leave your key at the front desk.",
+      "pair": "at the front desk"
     },
     {
-      "word": "quiet corner",
-      "meaning": "A small part of a room with little noise.",
-      "example": "May I read in the quiet corner?",
-      "pair": "find a quiet corner"
+      "word": "turn left",
+      "meaning": "go to this side: ←",
+      "example": "Turn left after the bank.",
+      "pair": "turn left at the stairs"
     },
     {
-      "word": "star",
-      "meaning": "A shape with points going out from the middle.",
-      "example": "Put a star next to the room number.",
-      "pair": "draw a star"
+      "word": "straight on",
+      "meaning": "not left and not right",
+      "example": "Go straight on for five minutes.",
+      "pair": "go straight on"
     },
     {
-      "word": "chair",
-      "meaning": "A seat for one person, with a back.",
-      "example": "There is one chair next to my bed.",
-      "pair": "move a chair"
+      "word": "stairs",
+      "meaning": "you walk on them to go up or down in a house",
+      "example": "The stairs in our house are old.",
+      "pair": "go up the stairs"
     },
     {
-      "word": "sheet",
-      "meaning": "One flat piece of paper.",
-      "example": "Take a sheet of paper from the desk.",
-      "pair": "a blank sheet"
+      "word": "exam",
+      "meaning": "a big test",
+      "example": "I have a maths exam in June.",
+      "pair": "an English exam"
     },
     {
-      "word": "pencil",
-      "meaning": "Something you write with that leaves a grey line.",
-      "example": "Write your name with a pencil.",
-      "pair": "borrow a pencil"
+      "word": "turn off",
+      "meaning": "stop a light, a phone or a machine",
+      "example": "Turn off the light, please.",
+      "pair": "turn off the sound"
     },
     {
-      "word": "broken",
-      "meaning": "Damaged so that it does not work well.",
-      "example": "We cannot use the broken chair today.",
-      "pair": "a broken pencil"
+      "word": "noise",
+      "meaning": "a sound, often a loud one",
+      "example": "What’s that noise in the kitchen?",
+      "pair": "a loud noise"
     },
     {
-      "word": "bin",
-      "meaning": "A box for things you want to throw away.",
-      "example": "Can you put this old paper in the bin?",
-      "pair": "empty the bin"
+      "word": "lamp",
+      "meaning": "a small light on a table",
+      "example": "I read in bed with a lamp.",
+      "pair": "a small lamp"
     },
     {
       "word": "put back",
-      "meaning": "Return something to the place it came from.",
-      "example": "Please put back the books after the class.",
-      "pair": "put back a pencil"
+      "meaning": "put a thing in its place again",
+      "example": "Put the milk back in the fridge.",
+      "pair": "put the pencil back"
     },
     {
-      "word": "free",
-      "meaning": "Ready for someone to use because nobody is using it.",
-      "example": "One seat by the window is free.",
-      "pair": "a free chair"
+      "word": "good luck",
+      "meaning": "you say this to a person before an exam or a game",
+      "example": "Good luck in your football game!",
+      "pair": "good luck with your work"
     }
   ],
   "speaking": {
-    "audience": "Ada, who has never been to this craft room",
-    "first": "Mira will wait at the quiet table. Tell Ada how to find her from the glass door. Give your directions in two or three short parts. Name a sign or thing Ada can see. Say where Ada can get a pencil. Record the welcome, then check it.",
-    "change": "Ada will arrive after half past four. Mira will already be gone. Ada wants to draw on her own and take her picture home. The green box is empty, but Farida has two good pencils at the welcome desk.",
-    "second": "Give Ada the welcome again. Tell her who can give her a pencil and where she should go next. Keep the clue that shows her which table to use. End with one friendly instruction for when she finishes.",
+    "audience": "A visitor at the front desk of the Study House",
+    "first": "You are at the front desk. A visitor says, “I want to study, but I am hungry too. Where do I go?” Say hello. Tell the visitor how to go to the café and then to the Quiet Corner. Say two rules for the Quiet Corner. Say six short sentences. Start with verbs: “Go ___. Turn ___. Don’t ___.”",
+    "change": "The Quiet Corner is full now. The visitor can’t wait. The computer room is free, and it is quiet today. You can’t drink there, not even water.",
+    "second": "Tell the visitor about the problem. Give new directions to the computer room. Say the new rule about water. Say “good luck” at the end.",
     "checklist": [
-      "Give one direction from the glass door.",
-      "Say that Farida has a pencil at the desk.",
-      "Use the blue star to help Ada.",
-      "Say one short instruction starting with a verb."
+      "I start with hello.",
+      "I use verbs like go, turn and take.",
+      "I say two rules with don’t.",
+      "The second time, I give the way to the computer room.",
+      "I say please one or two times."
     ]
   },
   "writing": {
-    "audience": "People who come to the quiet corner for the first time",
-    "first": "Make a sign for the small table. Write a title and four short lines. Tell people how many sheets or pencils to take, where to put a good pencil, where to put a broken one, and what to do if they need more paper.",
-    "change": "At four, the desk helper takes the green box and red cup off the table. Visitors now get pencils from the welcome desk. They also return good and broken pencils there.",
-    "second": "Write a sign for after four. Add a line that says where to get a pencil. Update both pencil return lines and keep the line about going to the desk for more paper. Use one short line for each action.",
+    "audience": "People who come to your quiet place",
+    "first": "Think of a place where you like to read or study. It can be your room, a park or a school. Write a sign for it. Write a name for the place, two sentences to say what to do, and three sentences with don’t. Write about 30 to 40 words.",
+    "change": "People like your place, but there is a problem. They leave old cups and paper there, and they talk on the phone.",
+    "second": "Write the sign again. Add two new rules for the cups, the paper and the phones. Tell people where they can talk. Finish with one kind sentence. Write about 45 to 55 words.",
     "checklist": [
-      "Say when the new sign is for.",
-      "Send visitors to the right place for both kinds of pencils.",
-      "Keep the line about asking for paper.",
-      "Start two instruction lines with an action word."
+      "My sign has a name at the top.",
+      "Every rule starts with a verb or with don’t.",
+      "The new sign has rules about cups or paper and about phones.",
+      "People know where they can talk.",
+      "The last sentence is kind."
     ]
   },
   "immersion": {
-    "role": "You are the helper who puts up room signs",
-    "goal": "Plan a temporary quiet corner and help a visitor find it. Make a new sign for the entrance and a short desk note. Keep the room easy to walk through.",
+    "role": "It is exam week, and the Study House is full. You help Mira at the front desk.",
+    "goal": "Help four visitors find a good place and learn the rules.",
     "constraints": [
-      "Keep the space by the door open for people to walk through.",
-      "Name the new table’s location and say how many chairs it has.",
-      "Put a clear marker at the new table.",
-      "Leave the long tables on the right for group work."
+      "Visitor 1 wants to write a long email. Visitor 2 wants to read a book. Visitor 3 wants to meet two friends and talk. Visitor 4 has a baby and wants warm milk.",
+      "Use the notice “Welcome to the Study House” for directions.",
+      "Some visitors speak only a little English, so use short sentences.",
+      "Don’t send people with food or a baby to the Quiet Corner."
     ],
-    "change": "A class needs the small table by the blue star. Move the quiet corner to a separate table by the back wall on the right. It has two chairs. Put a yellow card on that table. The old blue star cannot come down.",
+    "change": "It is a dark winter afternoon. At three o’clock the light in the Quiet Corner is broken, and people can’t read there. A man comes at four with a new light. There are three free tables next to the window in the café, but the café is loud.",
     "deliverables": [
-      "Write an entrance sign with the new place, the yellow card and the number of chairs.",
-      "Make a small table sign with one instruction about drawing and one instruction about the door.",
-      "Write a two-line note for the desk helper. Say which marker to follow and which old place to avoid."
+      "A list: visitor 1 to 4 and the right room for each one",
+      "Directions for two visitors, three sentences each",
+      "A sign for the door of the Quiet Corner",
+      "What you say to visitor 2 at three o’clock"
     ],
     "checklist": [
-      "Name the new table by the back wall.",
-      "Use the yellow card as the clue.",
-      "Give the right number of chairs.",
-      "Keep chairs away from the walking space by the door.",
-      "Make it clear the old star is not the way to the quiet corner."
+      "Visitor 1 goes to the computer room.",
+      "My sign says what is broken and when the new light comes.",
+      "I give visitor 2 a choice: read in the café or come back after four.",
+      "I start my directions with verbs.",
+      "I say please and thank you."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Where do you study? Is it quiet? Say two sentences. Step 2. Read the first notice. Draw the Study House: the desk, the café, the computer room, the stairs. Step 3. Read the sign in the Quiet Corner. In the first box, make two lists: Do and Don’t. Step 4. Answer the questions. In the second box, write the words in the notice that helped you with two answers. Step 5. Close the notice. Go from the door to the Quiet Corner on your picture and say the way. Step 6. In the last box, write four sentences to a friend: how to find the Quiet Corner and two rules.",
+    "listening": "Step 1. Listen to Mira and Nodir. Look at your picture of the Study House. Go with Nodir! Step 2. Listen again. In the first box, write three things Mira tells him to do. Step 3. Listen to Nodir’s call. Why is it funny? Step 4. Answer the questions. Step 5. Write two sentences with don’t in the second box. Open the text and check. Step 6. Be Nodir’s sister. What do you say to him? In the last box, write three sentences.",
+    "grammar": "Step 1. Read the rule. Say to yourself, “Stand up. Turn left. Sit down.” Do it! Step 2. Look at the two notices. Find four verbs at the start of a sentence and three sentences with don’t. Step 3. Do the questions. In the first box, write one rule in your own words. Step 4. Write the way to your room in the second box. Step 5. Change two sentences from do to don’t, or from don’t to do. Write them in the last box. Are they funny?",
+    "vocabulary": "Step 1. Which words help you find a place? Which words are about noise and light? Write two lists in the first box. Step 2. Open the cards. Step 3. In the second box, write six sentences about your school, home or work. Step 4. Find four words in the notices. Step 5. In the last box, write a message to a friend who has an exam. Use six words. Step 6. Close the cards. Walk in your home and say: “Go straight on. Turn left.”",
+    "speaking": "Step 1. Look at your picture of the Study House. In the first box, write the way in four words, for example: desk, right, café, stairs. Step 2. Talk to the visitor. Record it. Step 3. Listen and follow your words on the picture. Do you find the room? Write one change in the second box. Step 4. Open the new situation. Where does the visitor go now? Say it again. Step 5. In the last box, write the most important sentence for the visitor.",
+    "writing": "Step 1. Think of your quiet place. In the first box, write three things people do there that you don’t like. Step 2. Write your sign in the second box. Step 3. Read it. Are the sentences short? Step 4. Open the new situation. Write two new rules and the new sign in the last box. Step 5. Look at the first word of every rule. Is it a verb or don’t? Draw the sign on paper with a picture.",
+    "immersion": "Step 1. Read about the four visitors. In the first box, write what each one wants to do. Step 2. Find the right room for each one. Write the list and the directions in the second box. Step 3. Say the directions aloud. Step 4. Open the new situation. Who has a problem now? Step 5. In the last box, write the sign for the door and your words to visitor 2. Give the visitor two ideas."
   }
 }

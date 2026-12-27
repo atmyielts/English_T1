@@ -1,8 +1,8 @@
 {
   "slug": "b2-label-reclaimed-wood-with-what-is-known",
-  "title": "What a Reclaimed Wood Label Can Claim",
+  "title": "Where Did This Wood Come From?",
   "level": "B2",
-  "summary": "Use records, observations and exceptions to write accurate labels for reused materials.",
+  "summary": "A workshop is making display boards from the wood of three buildings, and the designer wants every label to say where the board came from. A blue line on some of the boards looks like the answer. Is it, and what can an honest label say?",
   "documents": [
     {
       "title": "Workshop project brief",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. What is needed before naming a building confidently?",
+      "prompt": "According to the project brief, what is needed before a label can name a building?",
       "options": [
         "The same paint on two boards",
         "A photo of the finished exhibition",
@@ -36,18 +36,18 @@
       "explanation": "The brief asks for a traceable connection to a record."
     },
     {
-      "prompt": "1. Why is a broken blue line insufficient?",
+      "prompt": "Why is a broken blue line not enough to show where a board came from?",
       "options": [
         "Blue paint appeared only on new timber.",
-        "Similar paint was used at different sites.",
         "The delivery image has no blue marks.",
+        "Similar paint was used at different sites.",
         "Offcuts were moved to the wrong workshop."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The reuse of similar markings weakens this clue."
     },
     {
-      "prompt": "1. Why give unknown boards inventory numbers?",
+      "prompt": "Why give unknown boards inventory numbers?",
       "options": [
         "They can then be listed as coming from the station.",
         "Unmarked wood should be cut immediately.",
@@ -58,7 +58,7 @@
       "explanation": "Numbering keeps boards traceable even before an origin is known."
     },
     {
-      "prompt": "2. What does sorted with station timber establish?",
+      "prompt": "What does the label “sorted with station timber” tell visitors?",
       "options": [
         "Which room in the station the boards came from",
         "Which person carried the boards",
@@ -69,10 +69,10 @@
       "explanation": "The editor distinguishes a sorting action from an origin."
     },
     {
-      "prompt": "2. Why use plain words?",
+      "prompt": "Why does the editor want plain words on the labels?",
       "options": [
         "The booklet cannot show any pictures.",
-        "Confirmed labels are all longer than guesses.",
+        "Plain words take up less space on a label than a technical code does.",
         "The inventory is written in two languages.",
         "Visitors can follow the level of certainty without learning a code."
       ],
@@ -80,7 +80,7 @@
       "explanation": "The descriptions are meant to make certainty readable at a glance."
     },
     {
-      "prompt": "2. When is a fuller sentence useful?",
+      "prompt": "When does the editor suggest a fuller sentence in the booklet?",
       "options": [
         "When all boards come from the same known site",
         "When a board has lost its number",
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. What useful observation does the designer make?",
+      "prompt": "What useful observation does the designer make?",
       "options": [
         "Both widths match exactly.",
         "The truck photograph shows their rough ends.",
@@ -104,18 +104,18 @@
       "explanation": "The designer starts by pointing out the almost matching line."
     },
     {
-      "prompt": "1. What can the delivery photograph not show clearly?",
+      "prompt": "What can the delivery photograph not show clearly?",
       "options": [
         "Whether the disputed piece was next to the one in the image",
         "Whether any paint appeared on the wood",
         "Whether the camera was held by the recorder",
-        "Whether the near piece has a blue line at all"
+        "Whether there was a blue line on any board in the picture"
       ],
       "answer": 0,
       "explanation": "The view was taken from the other end, so the pairing is unknown."
     },
     {
-      "prompt": "1. What should the recorder and designer attach to the note?",
+      "prompt": "What should the recorder and designer attach to the note?",
       "options": [
         "The name of the crew photographer",
         "The final approved station label",
@@ -126,7 +126,7 @@
       "explanation": "The recorder requests a traceable pair of numbers and an image."
     },
     {
-      "prompt": "2. What should the guide give the visitor first?",
+      "prompt": "What should the guide give the visitor first?",
       "options": [
         "Every board with a blue line",
         "Three confirmed inventory numbers",
@@ -137,7 +137,7 @@
       "explanation": "The editor limits confident recommendations to three confirmed examples."
     },
     {
-      "prompt": "2. What is still open for the loose boards?",
+      "prompt": "What is still open for the loose boards?",
       "options": [
         "Their language on the label",
         "Their number in the exhibition",
@@ -148,7 +148,7 @@
       "explanation": "The crew member cannot connect them to a particular stop."
     },
     {
-      "prompt": "2. What should be in the visitor’s single picture?",
+      "prompt": "What should be in the visitor’s single picture?",
       "options": [
         "Every possible board on one wide shot",
         "A confirmed board and its number",
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Past deduction with must have, may have and cannot have",
-    "explanation": "Use may have + past participle when a past event is possible. Use must have only when evidence supports a strong deduction. Cannot have rules out a past event. These phrases are about what happened, while should have is often about a missed duty.",
+    "focus": "Clues about the past: must have, may have, cannot have, should have",
+    "explanation": "“This board may have come from a boat.” It’s possible. Might have and could have mean nearly the same.\n“It must have come from the station. The number matches.” I’m almost certain.\n“It cannot have come on that truck. It arrived later.” It was impossible.\n“They should have written it down.” It was the right thing to do, but they didn’t do it.\n\nAfter all of these: have + past participle: have come, have cut, have been cut.\n\nUsual mistake: “could of come”. It sounds the same as could’ve, but we write could have.\n\nOne small clue, such as the same colour, isn’t enough for must have. Use may have.",
     "examples": [
       {
         "before": "The board must came from the station.",
         "after": "The board may have come from the station.",
-        "why": "The blue paint gives only a possibility and come follows have."
+        "why": "After may we need have and the past participle come. May is right because one clue isn’t proof."
       },
       {
         "before": "This board cannot belonged to the load.",
         "after": "This board cannot have belonged to the recorded load.",
-        "why": "Use have plus past participle to rule out a past event."
+        "why": "After cannot we need have before belonged."
       },
       {
         "before": "They should have cut it because the widths differ.",
         "after": "Someone may have cut it earlier because the widths differ.",
-        "why": "Should have usually evaluates a duty, whereas may have expresses a possible cause."
+        "why": "Should have means that cutting it was the right thing to do. We only want to say that it’s possible: may have."
       }
     ],
     "questions": [
       {
-        "prompt": "A board of uncertain origin _____ come from the station.",
+        "prompt": "Nobody knows where this board came from. It _____ come from the station.",
         "options": [
           "may have",
           "must did",
@@ -189,10 +189,10 @@
           "cannot had"
         ],
         "answer": 0,
-        "explanation": "May have describes a possibility in the past."
+        "explanation": "We don’t know, so we need a possibility: may have come."
       },
       {
-        "prompt": "Its delivery record dates it later than the first load, so it _____ been on that earlier truck.",
+        "prompt": "The board was delivered after the first load, so it _____ been on that earlier truck.",
         "options": [
           "must have",
           "should had",
@@ -200,10 +200,10 @@
           "need to have"
         ],
         "answer": 2,
-        "explanation": "The known date rules out the earlier load."
+        "explanation": "It arrived later, so it was impossible: cannot have been."
       },
       {
-        "prompt": "Choose the sentence that states a missed duty.",
+        "prompt": "The crew’s job was to mark separate piles, but they didn’t do it. Which sentence says this?",
         "options": [
           "The crew should have marked separate piles.",
           "The crew may have marked separate piles.",
@@ -211,10 +211,10 @@
           "The crew might be marking separate piles."
         ],
         "answer": 0,
-        "explanation": "Should have adds a judgement about what ought to have happened."
+        "explanation": "Should have marked means that it was the right thing to do, but it didn’t happen."
       },
       {
-        "prompt": "Two pieces match exactly and a numbered photo shows their original join. They _____ come from the same board.",
+        "prompt": "The two pieces match exactly, and an old photo shows them as one board. They _____ come from the same board.",
         "options": [
           "will have to",
           "may had",
@@ -222,7 +222,7 @@
           "cannot have to"
         ],
         "answer": 2,
-        "explanation": "The matching numbered evidence supports a strong deduction."
+        "explanation": "The evidence is very strong, so we are almost certain: must have come."
       },
       {
         "prompt": "The paint is similar, but we cannot tell what happened. Someone _____ used the same colour twice.",
@@ -233,10 +233,10 @@
           "cannot will have"
         ],
         "answer": 1,
-        "explanation": "Might have leaves the explanation open."
+        "explanation": "We can’t tell, so we need a possibility: might have used."
       },
       {
-        "prompt": "Which option correctly uses a past participle?",
+        "prompt": "Perhaps somebody cut the board later. Which sentence is correct?",
         "options": [
           "It could have cutted later.",
           "It could have been cut later.",
@@ -244,10 +244,10 @@
           "It could has been cut later."
         ],
         "answer": 1,
-        "explanation": "The passive deduction uses have been and cut."
+        "explanation": "Somebody cut it, so we need have been and the past participle cut. Could of is a common spelling mistake."
       },
       {
-        "prompt": "The closed station had already been removed when the photograph was taken. It _____ been photographed that day.",
+        "prompt": "The station had already gone when the photograph was taken. The station _____ been photographed that day.",
         "options": [
           "must be",
           "cannot have",
@@ -255,10 +255,10 @@
           "should to have"
         ],
         "answer": 1,
-        "explanation": "Cannot have fits the impossible event."
+        "explanation": "It wasn’t there any more, so it was impossible: cannot have been."
       },
       {
-        "prompt": "Which sentence best fits weak evidence?",
+        "prompt": "You have only one small clue about the board’s journey. Which sentence is careful enough?",
         "options": [
           "It may have travelled with the station timber.",
           "It must have travelled with the station timber.",
@@ -266,10 +266,10 @@
           "It cannot have travelled with the station timber."
         ],
         "answer": 0,
-        "explanation": "May have marks a possibility without ruling out the others."
+        "explanation": "One small clue isn’t enough for must have or cannot have. May have keeps the question open."
       }
     ],
-    "transfer": "Make a deduction scale for four inventory entries. Read each claim without its source, then add the source and revise any modal that sounds too strong."
+    "transfer": "Look at an old object at home, or at a photo of one. Write four sentences about its past: one with must have, two with may have and one with cannot have. Under each sentence, write your clue. Is the clue strong enough for the word that you chose?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A designer who wants all boards labelled before opening",
     "first": "Give a three-minute briefing covering one confirmed, one likely and one open case. Indicate where the verbal wording changes and justify each with a source.",
     "change": "A visitor wants an answer before the recorder has checked the delivery photographs.",
-    "second": "Record another briefing for the visitor. Offer one confident example and explain how they can keep its identification when taking a photograph.",
+    "second": "Record another briefing for the visitor. Offer one confident example and explain how they can keep its identification when taking a photograph. Listen to both briefings. Each time you hear must have or may have, stop and name the clue. Is the clue strong enough?",
     "checklist": [
       "Keeps evidence levels distinct",
       "Uses two suitable past deductions",

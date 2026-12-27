@@ -24,7 +24,7 @@
           "How the reporter bought a clock",
           "Why Elina wants to leave the shop",
           "How Elina learned to notice problems in a new job",
-          "Why old clocks cost more than new clocks"
+          "How Elina and her uncle opened a shop for old clocks"
         ],
         "answer_index": 2,
         "explanation": "Elina describes her first work, her listening lesson and how she takes repair notes now."
@@ -49,7 +49,7 @@
         "skill": "reading.detail",
         "prompt": "How was the second clock different?",
         "options": [
-          "It was always louder.",
+          "It was louder than the first clock all the time.",
           "Its ticking sometimes stopped for a moment.",
           "Its hands did not move at all.",
           "Its cover was missing."

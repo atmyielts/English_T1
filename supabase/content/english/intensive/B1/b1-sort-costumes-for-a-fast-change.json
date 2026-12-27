@@ -2,7 +2,7 @@
   "slug": "b1-sort-costumes-for-a-fast-change",
   "title": "A Costume Rack for a Fast Change",
   "level": "B1",
-  "summary": "Organise clothes so performers can find the correct item without calling across the stage.",
+  "summary": "In a show with three short scenes, five performers have to change their coats in less than two minutes. At the rehearsal, two of them stopped at the door and lost time. What went wrong, and how can the coat rack help them?",
   "documents": [
     {
       "title": "Costume room instructions",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. What does a ribbon colour tell you?",
+      "prompt": "According to the instructions, what does a ribbon colour tell you?",
       "options": [
         "Which person wears the coat",
         "How quickly it should be collected",
@@ -36,18 +36,18 @@
       "explanation": "The notice distinguishes scene colour from performer name."
     },
     {
-      "prompt": "1. In what order should the coats be placed?",
+      "prompt": "How should the coats be arranged on the rack?",
       "options": [
-        "The sizes from smallest to largest",
-        "The order they were brought to the room",
-        "The order of ribbon colours",
-        "The order in which people leave the stage"
+        "In order of size, from small to large",
+        "In the order in which they came to the room",
+        "In the order of their ribbon colours",
+        "In the order in which people leave the stage"
       ],
       "answer": 3,
-      "explanation": "The order of arrival helps during a quick change."
+      "explanation": "The coats follow the order in which people leave the stage, which helps during a quick change."
     },
     {
-      "prompt": "1. Why record the number of a spare?",
+      "prompt": "Why should the number of a spare coat be written down?",
       "options": [
         "So it can be washed during the interval",
         "So the number replaces the ribbon colour",
@@ -58,7 +58,7 @@
       "explanation": "The number links the alternate coat to a person."
     },
     {
-      "prompt": "2. What caused the stop at the doorway?",
+      "prompt": "At the rehearsal, why did Miro and Jana stop at the doorway?",
       "options": [
         "Small names were hard to see in low light.",
         "Two people had identical name cards.",
@@ -69,7 +69,7 @@
       "explanation": "They saw the same colour but could not see the names."
     },
     {
-      "prompt": "2. Why retain the ribbons?",
+      "prompt": "Why does the observer want to keep the coloured ribbons?",
       "options": [
         "They let performers identify their names.",
         "They show which items are spares.",
@@ -80,20 +80,20 @@
       "explanation": "The ribbons already serve a separate stage-planning role."
     },
     {
-      "prompt": "2. What should volunteers avoid doing?",
+      "prompt": "What does the observer say people should not do?",
       "options": [
         "Moving the name cards to the front",
-        "Using another colour to represent names",
+        "Checking the signs from the doorway",
         "Adding an initial of a different shape",
-        "Checking the signs from the doorway"
+        "Using another colour to represent names"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The last paragraph asks for a non-colour distinction for names."
     }
   ],
   "listening": [
     {
-      "prompt": "1. Why is the green ribbon not enough to choose the spare?",
+      "prompt": "Why is the green ribbon not enough to choose the spare?",
       "options": [
         "Jana may already be wearing green.",
         "The spare rail is too close to the mirror.",
@@ -104,7 +104,7 @@
       "explanation": "The assistant says the existing ribbon doesn't apply to this performance."
     },
     {
-      "prompt": "1. What must Jana check?",
+      "prompt": "What must Jana check before she uses the spare coat?",
       "options": [
         "Whether the ribbon is tied on tightly",
         "Whether she can see number seven from the door",
@@ -115,7 +115,7 @@
       "explanation": "The assistant asks for a practical fitting check before recording the change."
     },
     {
-      "prompt": "1. Where does the replaced coat go?",
+      "prompt": "Where should the coat that Jana had before go?",
       "options": [
         "Onto the stage for scene two",
         "On the back rail with a note",
@@ -126,7 +126,7 @@
       "explanation": "It stays on the back rail with an explanatory note."
     },
     {
-      "prompt": "2. Why must people use a different route?",
+      "prompt": "Before the first scene, why must performers use a different route to the rack?",
       "options": [
         "The next scene needs a larger rack.",
         "The director has started the interval.",
@@ -137,7 +137,7 @@
       "explanation": "The stage manager describes a temporarily closed doorway during a delivery."
     },
     {
-      "prompt": "2. What must stay the same when turning the rack?",
+      "prompt": "What must stay the same when turning the rack?",
       "options": [
         "The position of the spare rail",
         "The changing order for the performers",
@@ -148,7 +148,7 @@
       "explanation": "The stage manager wants the first two positions checked from the new approach."
     },
     {
-      "prompt": "2. Who should be told about the new direction?",
+      "prompt": "Who should be told about the new direction?",
       "options": [
         "The delivery worker",
         "The next dresser",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Relative clauses for identifying details",
-    "explanation": "Use who for people and which or that for things. A defining clause identifies the exact person or object. Use where for a place and avoid repeating the same subject inside the clause.",
+    "focus": "Saying which one: who, which, that, where, whose",
+    "explanation": "“The coat that has a blue ribbon is mine.”\nThat has a blue ribbon tells us which coat.\n\nPeople: who or that: “the girl who sings”.\nThings: which or that: “the box that is open”.\nPlaces: where: “the room where we change”.\nSomething belongs to a person: whose: “the boy whose coat is green”.\n\nUsual mistake: one word too many: “the coat that it has a ribbon”. That already takes the place of the coat, so we don’t add it. The same is true here: “the coat that I wear”, not “the coat that I wear it”.\n\nIn Russian, который is used for people and for things. In English, use who for people, not which.",
     "examples": [
       {
         "before": "The performer which uses seven arrives first.",
         "after": "The performer who uses seven arrives first.",
-        "why": "Use who for a person."
+        "why": "A performer is a person, so we need who."
       },
       {
         "before": "The coat that it has a blue ribbon goes here.",
         "after": "The coat that has a blue ribbon goes here.",
-        "why": "That is the subject of has already."
+        "why": "That already takes the place of the coat, so we don’t need it."
       },
       {
         "before": "That is the rail which we keep spare coats.",
         "after": "That is the rail where we keep spare coats.",
-        "why": "Where links the place to the activity that happens there."
+        "why": "We keep coats on the rail. It is a place, so we use where."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "whose the"
         ],
         "answer": 2,
-        "explanation": "Who identifies a person."
+        "explanation": "The dresser is a person, so we use who."
       },
       {
         "prompt": "Use the rail _____ we put coats after the final scene.",
@@ -200,10 +200,10 @@
           "which it"
         ],
         "answer": 1,
-        "explanation": "Where introduces a place in the main clause."
+        "explanation": "The rail is the place for the coats, so we use where."
       },
       {
-        "prompt": "Choose the sentence without a repeated subject.",
+        "prompt": "Which sentence about Jana’s card is correct?",
         "options": [
           "The card that it shows Jana's name goes at the front.",
           "The card that shows Jana's name goes at the front.",
@@ -211,7 +211,7 @@
           "The card that it show Jana's name goes at the front."
         ],
         "answer": 1,
-        "explanation": "That itself works as the subject of shows."
+        "explanation": "That is already the subject of shows, so we don’t need it."
       },
       {
         "prompt": "This is the ribbon _____ we used in rehearsal.",
@@ -222,10 +222,10 @@
           "that"
         ],
         "answer": 3,
-        "explanation": "That can stand for an object after used."
+        "explanation": "The ribbon is a thing, so we use that."
       },
       {
-        "prompt": "Which label identifies the right coat?",
+        "prompt": "Miro has two coats. Which words tell you exactly which coat you need?",
         "options": [
           "The coat who its card is blue",
           "The coat where Miro wears after",
@@ -233,7 +233,7 @@
           "The coat that he wears it in scene two"
         ],
         "answer": 2,
-        "explanation": "The defining clause tells which coat without repeating its object."
+        "explanation": "That Miro wears in scene two tells us which coat. We don’t add it after wears."
       },
       {
         "prompt": "The person _____ name is beside seven took the spare.",
@@ -244,7 +244,7 @@
           "that his"
         ],
         "answer": 0,
-        "explanation": "Whose connects a person's name to the number."
+        "explanation": "Whose shows that the name belongs to the person."
       },
       {
         "prompt": "Move the box _____ the old cards are kept.",
@@ -255,10 +255,10 @@
           "which they"
         ],
         "answer": 0,
-        "explanation": "Where tells the place in which the cards are kept."
+        "explanation": "The box is a place for the cards, so we use where."
       },
       {
-        "prompt": "Which question asks for the exact route with a relative clause?",
+        "prompt": "There are three doors, and only one is open. Which question is correct?",
         "options": [
           "Which way leads to the door that is open now?",
           "Which way leads to the door where is open now?",
@@ -266,10 +266,10 @@
           "Which way leads to the door who is open now?"
         ],
         "answer": 0,
-        "explanation": "That identifies the correct door and is the subject of is open."
+        "explanation": "That tells us which door, and we don’t add it after that."
       }
     ],
-    "transfer": "Write labels that identify the performer, coat, rail and door without any colour words. Swap labels with a partner and see if they can select the correct objects."
+    "transfer": "Look round your room and describe six things without saying their names: “the thing that …”, “the place where …”. Wait ten minutes and read your sentences again. Can you still find every thing? If not, add one detail."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A new dresser",
     "first": "Give a two-minute handover using the two documents and this update: Jana may wear spare coat seven if she can close it over her costume. Keep her original coat on the back rail with a note. Explain how colours and names differ, give the fitting check, and say what to record if she changes coats.",
     "change": "The usual door closes while a delivery comes through.",
-    "second": "Record another handover that gives specific instructions for two people approaching the relocated rack.",
+    "second": "Record another handover that gives specific instructions for two people approaching the relocated rack. Listen with your eyes closed and point to where each person has to go. Did you say what stays the same?",
     "checklist": [
       "Explains the two meanings of the labels",
       "Gives a practical fitting instruction",
@@ -360,7 +360,7 @@
     "audience": "Performers and the next dresser",
     "first": "Write a 130–170 word information sheet on collecting a coat. Use a box for a spare-coat decision and another for putting things back.",
     "change": "The name cards are moved because they cannot be seen in the dark.",
-    "second": "Write a revised one-page version with label details a helper can read from the entrance. Underline relative clauses that identify items.",
+    "second": "Write a new one-page version with labels that a helper can read from the entrance. Underline the parts with who, which, that or where. Then stand three metres away from your page. Which words can you still read?",
     "checklist": [
       "Rules for extras stay clear",
       "The revision reflects actual access",

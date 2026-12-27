@@ -1,0 +1,199 @@
+{
+  "item": {
+    "title": "There seems to be, there remains, there is no denying",
+    "explanation_text": "There is a grammatical subject with no meaning of its own. It lets you introduce something new after the verb, where English likes new information to stand. The verb agrees with what follows: “There is one key”, “There are two keys”. In conversation, there’s is common before plurals; avoid it in careful writing.\n\nThe pattern goes far beyond is and are. A verb such as seem, appear, happen or tend can stand before to be: “There seem to be two versions of the story.” So can likely, certain, bound, supposed and passive verbs of thinking: “There is likely to be a queue”, “There are thought to be nine copies.” Agreement still looks at the noun: “There seems to be a mistake”, “There seem to be several mistakes.” In questions and tags, there behaves as a subject: “Is there likely to be a delay?”, “There’s been a change, hasn’t there?”\n\nIn written English, a few verbs of existence or arrival replace be: “There remains one question”, “There followed a long silence.” The -ing and to-infinitive forms also keep there: “I don’t want there to be any confusion”, “There being no other offers, the house was sold to him.”\n\nFixed frames include there’s no point (in) + -ing, there’s no denying + noun or that-clause, and there’s no need to + verb.",
+    "contrast_text": "“It is likely to be cold” describes the weather, so it is the subject. “There is likely to be a cold wind” introduces the wind, so there is used. “It seems that two keys are missing” and “There seem to be two keys missing” report the same fact.",
+    "common_error_pattern": "Uzbek bor/yo‘q and Russian есть/нет need no subject, so learners leave there out (“Is a problem with the lock”) or use it instead (“It seems to be a problem with the lock”). When the noun comes after the verb for the first time, begin with there.",
+    "tags": [
+      "c1",
+      "existential-there",
+      "dummy-subject",
+      "agreement"
+    ],
+    "examples": [
+      {
+        "bad": "It seems to be a problem with your card.",
+        "good": "There seems to be a problem with your card."
+      },
+      {
+        "bad": "There seems to be several ways out.",
+        "good": "There seem to be several ways out."
+      },
+      {
+        "bad": "There is likely be a long queue.",
+        "good": "There is likely to be a long queue."
+      },
+      {
+        "bad": "I don’t want to be any arguments about money.",
+        "good": "I don’t want there to be any arguments about money."
+      },
+      {
+        "bad": "There’s no point to wait any longer.",
+        "good": "There’s no point in waiting any longer."
+      }
+    ],
+    "slug": "c1-there-with-seem-remain-and-likely",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 450,
+    "focus_area": "existential-there"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Noise from the boiler",
+      "instructions": "Choose “It” or “There”.",
+      "prompt_text": "___ seem to be some loose parts inside the boiler.",
+      "accepted_answers": [
+        "there"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "fill",
+      "title": "More than one mistake",
+      "instructions": "Choose “seems” or “seem”.",
+      "prompt_text": "There ___ to be three different dates on this certificate.",
+      "accepted_answers": [
+        "seem"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the final whistle",
+      "instructions": "Complete the sentence with the correct form of “be” and the word “likely”. Write two words.",
+      "prompt_text": "Come early on Saturday, because there ___ to be a long queue at the gate.",
+      "accepted_answers": [
+        "is likely",
+        "’s likely"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A tag at the ticket desk",
+      "instructions": "Complete the question tag with two words.",
+      "prompt_text": "There’s been a change of platform, ___?",
+      "accepted_answers": [
+        "hasn’t there",
+        "has there not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A clear agreement",
+      "instructions": "Write the missing word.",
+      "prompt_text": "I would like ___ to be a written record of what we agree today.",
+      "accepted_answers": [
+        "there"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A sign outside a cave",
+      "instructions": "The infinitive is not complete. Rewrite the sentence correctly.",
+      "prompt_text": "There are certain be bats in the lower chamber.",
+      "accepted_answers": [
+        "There are certain to be bats in the lower chamber.",
+        "There’re certain to be bats in the lower chamber."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Giving up the search",
+      "instructions": "The form after “no point” is wrong. Correct it and keep the other words.",
+      "prompt_text": "There is no point in to repaint a wall that is still damp.",
+      "accepted_answers": [
+        "There is no point in repainting a wall that is still damp.",
+        "There’s no point in repainting a wall that is still damp.",
+        "There is no point repainting a wall that is still damp.",
+        "There’s no point repainting a wall that is still damp."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From it to there",
+      "instructions": "Rewrite the sentence. Begin with “There appears to be” and use “missing” at the end.",
+      "prompt_text": "It appears that a page is missing.",
+      "accepted_answers": [
+        "There appears to be a page missing."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Thought by experts",
+      "instructions": "Rewrite the sentence. Begin with “There are thought” and leave out “people”.",
+      "prompt_text": "People think that there are hidden rooms under the fortress.",
+      "accepted_answers": [
+        "There are thought to be hidden rooms under the fortress.",
+        "There’re thought to be hidden rooms under the fortress."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A formal announcement",
+      "instructions": "Rewrite the second sentence with “remain”. Begin with “There” and leave out “still” and “that we need to discuss”. Write only the second sentence.",
+      "prompt_text": "Two items on the list are settled. There is still one item that we need to discuss.",
+      "accepted_answers": [
+        "There remains one item."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Silence in the courtroom",
+      "instructions": "Make one sentence from all the tiles. Begin with “After the verdict”.",
+      "prompt_text": "silence / there / After the verdict / a long / followed",
+      "accepted_answers": [
+        "After the verdict there followed a long silence."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A hotel manager’s report",
+      "instructions": "Rewrite the whole passage. Put the words in brackets into the correct form, adding “to be” where necessary, and change nothing else.",
+      "prompt_text": "There (seem) two problems on the third floor. There (be likely) a delay before the lift works again, so I do not want there (be) any new guests above the second floor tonight.",
+      "accepted_answers": [
+        "There seem to be two problems on the third floor. There is likely to be a delay before the lift works again, so I do not want there to be any new guests above the second floor tonight.",
+        "There seem to be two problems on the third floor. There is likely to be a delay before the lift works again, so I don’t want there to be any new guests above the second floor tonight.",
+        "There seem to be two problems on the third floor. There’s likely to be a delay before the lift works again, so I do not want there to be any new guests above the second floor tonight.",
+        "There seem to be two problems on the third floor. There’s likely to be a delay before the lift works again, so I don’t want there to be any new guests above the second floor tonight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An honest review",
+      "instructions": "Rewrite the passage. Begin the first sentence with “There is no denying that” and the second with “There is no need to”. Keep the remaining words in the same order.",
+      "prompt_text": "The view from the terrace is superb. You do not need to book a table.",
+      "accepted_answers": [
+        "There is no denying that the view from the terrace is superb. There is no need to book a table.",
+        "There’s no denying that the view from the terrace is superb. There’s no need to book a table.",
+        "There is no denying that the view from the terrace is superb. There’s no need to book a table.",
+        "There’s no denying that the view from the terrace is superb. There is no need to book a table."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.existential-there"
+    }
+  ]
+}

@@ -58,7 +58,7 @@ const Rule = ({ entry, open, onToggle }: { entry: HandbookEntry; open: boolean; 
             <p className="en-passage hb-explanation" lang="en">{entry.explanation.en}</p>
           </details>
         ) : null}
-        {entry.contrast_text ? <p className="en-explain" lang="en">{entry.contrast_text}</p> : null}
+        {entry.contrast_text ? <p className="en-explain" lang="en" style={{ whiteSpace: 'pre-line' }}>{entry.contrast_text}</p> : null}
         {examples.length ? (
           <div className="en-stack" style={{ gap: '.5rem' }}>
             <h3 style={{ margin: 0, fontSize: '.95rem' }}>{t('handbook.examples')}</h3>

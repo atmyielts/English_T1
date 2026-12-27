@@ -1,0 +1,183 @@
+{
+  "item": {
+    "title": "Weather permitting; his hands shaking; with the doors locked",
+    "explanation_text": "A participle clause normally borrows its subject from the main clause: “Opening the letter, she smiled.” An absolute construction has a subject of its own, but no finite verb: “The meal over, they went out to the garden.” “The boy stood at the door, his hands shaking.” It adds a circumstance, a cause or a picture, and a comma separates it from the main clause.\n\nThe form is noun + participle, adjective, adverb or prepositional phrase. Use -ing for an action or state in progress (“rain falling steadily”), a past participle for a completed or passive one (“the work finished”), and having + past participle to stress that something came first (“the guests having left”). The verb be usually disappears, although being can stay in explanations: “The lift being out of order, we climbed.”\n\nAdding with brings the construction into ordinary English: “With the doors locked, nobody could leave.” “She slept with the light on.” Without works too: “Without anyone noticing, he left.” Versions with no preposition sound literary, except in fixed phrases that everyone uses: weather permitting, all things considered, other things being equal, present company excepted.\n\nNever put a finite verb inside. “His hands were shaking” is a full sentence and cannot be attached with a comma alone. Pronoun subjects are rare and formal; use a noun.",
+    "contrast_text": "“Having finished the meal, they went out” has one subject: they finished and they went out. “The meal finished, they went out” has two: the meal and they. “With the meal finished, they went out” means the same as the second and sounds less literary.",
+    "common_error_pattern": "Russian uses a clause with когда or with после того как, or с + noun, and Uzbek has -gach and -ib forms that accept a separate subject. Transfer produces comma splices (“The meal was over, they left”) or a dangling participle: “Finishing the meal, the garden was dark.”",
+    "tags": [
+      "c2",
+      "absolute-constructions",
+      "participles",
+      "descriptive-writing"
+    ],
+    "examples": [
+      {
+        "bad": "The boy stood at the door, his hands were shaking.",
+        "good": "The boy stood at the door, his hands shaking."
+      },
+      {
+        "bad": "With the doors are locked, nobody could leave.",
+        "good": "With the doors locked, nobody could leave."
+      },
+      {
+        "bad": "The guests having leaving, we washed the cups.",
+        "good": "The guests having left, we washed the cups."
+      },
+      {
+        "bad": "Weather is permitting, we’ll eat outside.",
+        "good": "Weather permitting, we’ll eat outside."
+      }
+    ],
+    "slug": "c2-absolute-constructions",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 520,
+    "focus_area": "absolute-constructions"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A nervous speaker",
+      "instructions": "Complete the sentence with the correct participle of the verb in brackets.",
+      "prompt_text": "She read the speech to the end, her voice ___ a little on the last line. (tremble)",
+      "accepted_answers": [
+        "trembling"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After the work",
+      "instructions": "Complete the sentence with the correct participle of the verb in brackets. The action is complete and passive.",
+      "prompt_text": "With the last tile ___, the builders took off their gloves. (lay)",
+      "accepted_answers": [
+        "laid"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A condition in two words",
+      "instructions": "Complete the fixed phrase with the correct form of the verb in brackets.",
+      "prompt_text": "The balloon will take off at dawn, weather ___. (permit)",
+      "accepted_answers": [
+        "permitting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "How she sleeps",
+      "instructions": "Write one word that connects the two parts and describes a circumstance.",
+      "prompt_text": "The neighbours complain about the noise, because my sister falls asleep ___ the radio on.",
+      "accepted_answers": [
+        "with"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Everything taken into account",
+      "instructions": "Complete the fixed phrase with the correct participle of the verb in brackets.",
+      "prompt_text": "All things ___, the move to a smaller town was a good idea. (consider)",
+      "accepted_answers": [
+        "considered"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Two sentences and one comma",
+      "instructions": "Remove one word so that the second part becomes an absolute construction.",
+      "prompt_text": "The dog lay by the stove, its nose was resting on its paws.",
+      "accepted_answers": [
+        "The dog lay by the stove, its nose resting on its paws."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A verb after with",
+      "instructions": "Remove one word that cannot stand in this construction.",
+      "prompt_text": "With the bridge was closed, the ferry carried twice as many people.",
+      "accepted_answers": [
+        "With the bridge closed, the ferry carried twice as many people."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The end of a match",
+      "instructions": "Rewrite the sentence. Begin with “The match” and leave out “When” and “was”.",
+      "prompt_text": "When the match was over, the crowd ran onto the grass.",
+      "accepted_answers": [
+        "The match over, the crowd ran onto the grass.",
+        "The match being over, the crowd ran onto the grass."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A reason with being",
+      "instructions": "Rewrite the sentence as an absolute construction with “being”. Begin with “The museum” and leave out “Because”.",
+      "prompt_text": "Because the museum was closed, we spent the day by the canal.",
+      "accepted_answers": [
+        "The museum being closed, we spent the day by the canal."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One picture in one sentence",
+      "instructions": "Join the two sentences with “with”. Keep the order and leave out “were”.",
+      "prompt_text": "He walked along the platform. His shoelaces were untied.",
+      "accepted_answers": [
+        "He walked along the platform with his shoelaces untied."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "After the guests",
+      "instructions": "Make one sentence from all the tiles. Begin with “The guests”.",
+      "prompt_text": "the house / having / fell silent / left, / The guests",
+      "accepted_answers": [
+        "The guests having left, the house fell silent."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A scene for a novel",
+      "instructions": "Rewrite the passage as two sentences. In each, turn the second sentence into an absolute construction without “with”, using the -ing form of its verb.",
+      "prompt_text": "The old man sat on the step. His stick lay across his knees. Two girls ran past. Their kites trailed behind them.",
+      "accepted_answers": [
+        "The old man sat on the step, his stick lying across his knees. Two girls ran past, their kites trailing behind them."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From a literary style to a neutral one",
+      "instructions": "Rewrite the whole passage. Add “with” to the absolute construction at the beginning of each sentence and leave out “being” and “having been”. Change nothing else.",
+      "prompt_text": "The road being blocked, we waited in the village. The snow having been cleared, the buses started again.",
+      "accepted_answers": [
+        "With the road blocked, we waited in the village. With the snow cleared, the buses started again."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.absolute-constructions"
+    }
+  ]
+}

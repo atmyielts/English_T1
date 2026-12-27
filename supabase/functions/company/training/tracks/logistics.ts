@@ -7,7 +7,7 @@ export const track: Track = {
   summary: {
     en: 'Workplace English for freight forwarders, dispatchers, warehouse and export staff: booking shipments, tracking cargo, shipping documents, customs, claims, freight rates and Incoterms on routes from Uzbekistan to Russia, Kazakhstan, China, Turkey and the EU.',
     ru: 'Деловой английский для экспедиторов, диспетчеров, сотрудников склада и ВЭД: заявки на перевозку, отслеживание грузов, товаросопроводительные документы, таможня, претензии, ставки фрахта и Инкотермс на маршрутах из Узбекистана в Россию, Казахстан, Китай, Турцию и ЕС.',
-    uz: 'Ekspeditorlar, dispetcherlar, ombor va tashqi iqtisodiy faoliyat xodimlari uchun ish ingliz tili: yuk tashishga buyurtma, yukni kuzatish, yuk hujjatlari, bojxona, da’volar, fraxt stavkalari va Inkoterms — O‘zbekistondan Rossiya, Qozog‘iston, Xitoy, Turkiya va Yevropa Ittifoqiga yo‘nalishlarda.',
+    uz: 'Ekspeditorlar, dispetcherlar, ombor va tashqi iqtisodiy faoliyat xodimlari uchun ingliz tili: yuk tashishga buyurtma, yukni kuzatish, yuk hujjatlari, bojxona, da’volar, fraxt stavkalari va Inkoterms — O‘zbekistondan Rossiya, Qozog‘iston, Xitoy, Turkiya va Yevropa Ittifoqiga yo‘nalishlarda.',
   },
 
   scenarios: [
@@ -101,7 +101,7 @@ export const track: Track = {
       situation: {
         en: 'You are a dispatcher at Oriental Logistics. Truck 01 A 456 BC with 20 tonnes of raisins for Mr. Thomas Hoffmann (Nordfrucht, Hamburg) left Tashkent on 3 June. The ferry from Aktau was cancelled because of a storm, so the truck will cross the Caspian Sea on 9 June instead of 7 June. The new ETA in Hamburg is 21 June instead of 19 June. Write a short message to Mr. Hoffmann.',
         ru: 'Вы диспетчер в Oriental Logistics. Фура 01 A 456 BC с 20 тоннами изюма для г-на Томаса Хоффмана (Nordfrucht, Гамбург) выехала из Ташкента 3 июня. Паром из Актау отменили из-за шторма, поэтому машина переправится через Каспий 9 июня, а не 7-го. Новое ориентировочное время прибытия в Гамбург — 21 июня вместо 19-го. Напишите г-ну Хоффману короткое сообщение.',
-        uz: 'Siz Oriental Logistics kompaniyasida dispetchersiz. Janob Tomas Hoffmann (Nordfrucht, Gamburg) uchun 20 tonna mayiz ortilgan 01 A 456 BC raqamli yuk mashinasi 3 iyunda Toshkentdan chiqdi. Bo‘ron sababli Aktaudan paromga chiqish bekor qilindi, shuning uchun mashina Kaspiy dengizidan 7 iyun o‘rniga 9 iyunda o‘tadi. Gamburgga yangi taxminiy yetib kelish sanasi — 19 iyun o‘rniga 21 iyun. Janob Hoffmannga qisqa xabar yozing.',
+        uz: 'Siz Oriental Logistics kompaniyasida dispetchersiz. Janob Tomas Hoffmann (Nordfrucht, Gamburg) uchun 20 tonna mayiz ortilgan 01 A 456 BC raqamli yuk mashinasi 3 iyunda Toshkentdan chiqdi. Bo‘ron sababli Aktaudan qatnaydigan parom bekor qilindi, shuning uchun mashina Kaspiy dengizidan 7 iyun o‘rniga 9 iyunda o‘tadi. Gamburgga yangi taxminiy yetib kelish sanasi — 19 iyun o‘rniga 21 iyun. Janob Hoffmannga qisqa xabar yozing.',
       },
       starter: "Dear Mr. Hoffmann,\n\nI would like to update you on truck 01 A 456 BC with your raisins.\n\n\n\nI'm sorry for the delay. I will keep you updated.\n\nBest regards,\nNodira\nOriental Logistics",
       checklist: [
@@ -135,7 +135,7 @@ export const track: Track = {
       situation: {
         en: 'You are the warehouse supervisor at the Oriental Logistics warehouse in Sergeli, Tashkent. On 5 March at 10:30 a truck from Istanbul (CMR No. 58817) delivered buttons and zips for Fergana Textile. The seal was intact and matched the CMR. You counted 46 cartons instead of 48, and 2 cartons were wet. You noted this on the CMR, the driver signed, and you took photos. Write a short report for the client, Ms. Dilnoza Yusupova.',
         ru: 'Вы начальник смены на складе Oriental Logistics в Сергели, Ташкент. 5 марта в 10:30 фура из Стамбула (CMR № 58817) доставила пуговицы и молнии для Fergana Textile. Пломба была целой и совпадала с CMR. Вы насчитали 46 коробок вместо 48, 2 коробки были мокрыми. Вы отметили это в CMR, водитель расписался, вы сделали фотографии. Напишите короткий отчёт для клиента, г-жи Дилнозы Юсуповой.',
-        uz: 'Siz Toshkentning Sergeli tumanidagi Oriental Logistics omborida smena boshlig‘isiz. 5 mart kuni soat 10:30 da Istanbuldan kelgan yuk mashinasi (CMR № 58817) Fergana Textile uchun tugma va zamoklar olib keldi. Plomba butun va CMRga mos edi. Siz 48 o‘rniga 46 ta karton sanadingiz, 2 ta karton ho‘l edi. Buni CMRga yozdingiz, haydovchi imzo qo‘ydi, suratga ham oldingiz. Mijoz — Dilnoza Yusupova xonim uchun qisqa hisobot yozing.',
+        uz: 'Siz Toshkentning Sergeli tumanidagi Oriental Logistics omborida smena boshlig‘isiz. 5 mart kuni soat 10:30 da Istanbuldan kelgan yuk mashinasi (CMR № 58817) Fergana Textile uchun tugma va molniyalar olib keldi. Plomba butun va CMRga mos edi. Siz 48 o‘rniga 46 ta karton sanadingiz, 2 ta karton ho‘l edi. Buni CMRga yozdingiz, haydovchi imzo qo‘ydi, suratga ham oldingiz. Mijoz — Dilnoza Yusupova xonim uchun qisqa hisobot yozing.',
       },
       starter: 'Receiving report\n\nClient: Fergana Textile\nDate and time of arrival: \nCMR number: \n\nCondition of the seal: \nQuantity received: \nDamage: \n\nAction taken: \n\nPrepared by: ',
       checklist: [
@@ -226,10 +226,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'You want to know the type of goods. You ask:', options: ['What are you shipping?', 'Where are you shipping?', 'When are you shipping?'], answer: 0 },
-            { q: 'A client needs to send fresh cherries from Fergana in summer. You offer:', options: ['a tent truck', 'a container ship', 'a refrigerated truck'], answer: 2 },
-            { q: 'The company that receives the goods is the …', options: ['shipper', 'consignee', 'driver'], answer: 1 },
-            { q: 'A client wants the cheapest option and is not in a hurry. You suggest:', options: ['rail', 'air freight', 'an express courier'], answer: 0 },
+            { q: 'You want to know the type of goods. You ask:', options: ['Where are you shipping?', 'When are you shipping?', 'What are you shipping?'], answer: 2 },
+            { q: 'A client needs to send fresh cherries from Fergana in summer. You offer:', options: ['a refrigerated truck', 'an ordinary tent truck', 'a slow container train'], answer: 0 },
+            { q: 'The company that receives the goods is the …', options: ['shipper', 'consignee', 'broker'], answer: 1 },
+            { q: 'A client wants the cheapest option and is not in a hurry. You suggest:', options: ['air freight', 'an express truck', 'rail'], answer: 2 },
           ],
         },
         {
@@ -356,10 +356,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'ETA means …', options: ['estimated time of arrival', 'export transport agreement', 'early truck arrival'], answer: 0 },
-            { q: 'The client asks: "Is the truck on schedule?" It is late. You say:', options: ['Yes, it is on schedule.', 'There is a delay of about one day.', 'The truck is cheaper.'], answer: 1 },
-            { q: 'Which sentence is about rail transport?', options: ['The driver is waiting at the border.', 'The truck left this morning.', 'The wagon arrived at the station yesterday.'], answer: 2 },
-            { q: 'You finish the call politely. You say:', options: ["I'll keep you updated.", 'It is not my problem.', 'Call the driver yourself.'], answer: 0 },
+            { q: 'ETA means …', options: ['estimated time of arrival', 'exact time of arrival', 'estimated time of loading'], answer: 0 },
+            { q: 'The client asks: "Is the truck on schedule?" It is late. You say:', options: ['It left Tashkent one day ago.', 'There is a delay of about one day.', 'It will be a little early tomorrow.'], answer: 1 },
+            { q: 'Which sentence is about rail transport?', options: ['The wagon arrived at the station yesterday.', 'The driver is waiting at the border today.', 'The ferry leaves the port on Thursday.'], answer: 0 },
+            { q: 'You finish the call politely. You say:', options: ["I'll keep updated you.", "I'll keep you updated.", 'Please check it yourself next time.'], answer: 1 },
           ],
         },
         {
@@ -510,10 +510,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'A buyer in Turkey needs proof that the towels were made in Uzbekistan. You send:', options: ['a packing list', 'a certificate of origin', 'a quote'], answer: 1 },
-            { q: 'Which document shows the value of the goods?', options: ['the commercial invoice', 'the CMR', 'the tracking report'], answer: 0 },
-            { q: 'You found a mistake in the documents. You write:', options: ['Everything is perfect, thank you.', 'Please book a refrigerated truck.', 'The consignee name is different on the CMR and the invoice.'], answer: 2 },
-            { q: 'Customs use this number to classify goods:', options: ['the truck number', 'the HS code', 'the invoice date'], answer: 1 },
+            { q: 'A buyer in Turkey needs proof that the towels were made in Uzbekistan. You send:', options: ['a packing list', 'a quality certificate', 'a certificate of origin'], answer: 2 },
+            { q: 'Which document shows the value of the goods?', options: ['the packing list', 'the commercial invoice', 'the certificate of origin'], answer: 1 },
+            { q: 'You found a mistake in the documents. You write:', options: ['The consignee name is different on the CMR and the invoice.', 'The CMR and the invoice were both sent to the consignee today.', 'You always make mistakes in the names, so check them.'], answer: 0 },
+            { q: 'Customs use this number to classify goods:', options: ['the CMR number', 'the seal number', 'the HS code'], answer: 2 },
           ],
         },
         {
@@ -591,7 +591,7 @@ export const track: Track = {
         setting: {
           en: 'A truck from Istanbul arrives at the Oriental Logistics warehouse in Sergeli, Tashkent, with buttons and zips for a textile factory. Sardor, the warehouse supervisor, meets the driver.',
           ru: 'Фура из Стамбула прибывает на склад Oriental Logistics в Сергели, Ташкент, с пуговицами и молниями для текстильной фабрики. Начальник склада Сардор встречает водителя.',
-          uz: 'Istanbuldan kelgan yuk mashinasi to‘qimachilik fabrikasi uchun tugma va zamoklar bilan Toshkentning Sergeli tumanidagi Oriental Logistics omboriga keladi. Ombor boshlig‘i Sardor haydovchini kutib oladi.',
+          uz: 'Istanbuldan kelgan yuk mashinasi to‘qimachilik fabrikasi uchun tugma va molniyalar bilan Toshkentning Sergeli tumanidagi Oriental Logistics omboriga keladi. Ombor boshlig‘i Sardor haydovchini kutib oladi.',
         },
         lines: [
           { speaker: 'Driver', text: 'Good morning. I have a delivery from Istanbul for Fergana Textile.' },
@@ -614,10 +614,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'Before the doors are opened, you check the …', options: ['invoice price', 'seal', "driver's phone"], answer: 1 },
-            { q: 'The packing list says 48 cartons. You count 46. This is a …', options: ['shortage', 'surplus', 'delay'], answer: 0 },
-            { q: 'Which machine moves pallets in the warehouse?', options: ['a scanner', 'a trailer', 'a forklift'], answer: 2 },
-            { q: 'The items are collected from the shelves and put in boxes. The order is …', options: ['picked and packed', 'sealed and stamped', 'booked and quoted'], answer: 0 },
+            { q: 'Before the doors are opened, you check the …', options: ['pallets', 'seal', 'cartons inside'], answer: 1 },
+            { q: 'The packing list says 48 cartons. You count 46. This is a …', options: ['surplus', 'damage', 'shortage'], answer: 2 },
+            { q: 'Which machine moves pallets in the warehouse?', options: ['a forklift', 'a scanner', 'a conveyor'], answer: 0 },
+            { q: 'The items are collected from the shelves and put in boxes. The order is …', options: ['picked and packed', 'counted and signed', 'loaded and sealed'], answer: 0 },
           ],
         },
         {
@@ -702,15 +702,15 @@ export const track: Track = {
         { en: 'Our customs broker is dealing with it now.', ru: 'Наш таможенный брокер сейчас этим занимается.', uz: 'Bojxona brokerimiz hozir bu masala bilan shug‘ullanyapti.' },
         { en: 'The invoice value is lower than the customs reference price.', ru: 'Стоимость в инвойсе ниже таможенной индикативной цены.', uz: 'Hisob-fakturadagi qiymat bojxona indikativ narxidan past.' },
         { en: 'We need a corrected invoice signed by the seller.', ru: 'Нам нужен исправленный инвойс, подписанный продавцом.', uz: 'Bizga sotuvchi imzolagan tuzatilgan hisob-faktura kerak.' },
-        { en: 'Every extra day at the border means waiting charges.', ru: 'Каждый лишний день на границе — это плата за простой.', uz: 'Chegaradagi har bir ortiqcha kun turib qolish to‘lovini anglatadi.' },
-        { en: 'Once the cargo is released, the truck can continue.', ru: 'Как только груз выпустят, фура сможет продолжить путь.', uz: 'Yuk chiqarib yuborilishi bilanoq mashina yo‘lida davom etadi.' },
+        { en: 'Every extra day at the border means waiting charges.', ru: 'Каждый лишний день на границе — это плата за простой.', uz: 'Chegarada har bir ortiqcha kun uchun turib qolish to‘lovi to‘lanadi.' },
+        { en: 'Once the cargo is released, the truck can continue.', ru: 'Как только груз выпустят, фура сможет продолжить путь.', uz: 'Bojxona yukka ruxsat berishi bilan mashina yo‘lida davom etadi.' },
         { en: "I'll update you as soon as I hear from the broker.", ru: 'Сообщу вам, как только получу ответ от брокера.', uz: 'Brokerdan javob olishim bilan sizga xabar beraman.' },
       ],
       words: [
         { en: 'clearance', ru: 'таможенное оформление', uz: 'bojxona rasmiylashtiruvi', note: 'noun' },
         { en: 'customs broker', ru: 'таможенный брокер', uz: 'bojxona brokeri', note: 'noun' },
         { en: 'inspection', ru: 'досмотр', uz: 'ko‘rik', note: 'noun' },
-        { en: 'release', ru: 'выпуск (товара); выпускать', uz: 'chiqarib yuborish', note: 'noun and verb, allow goods to go' },
+        { en: 'release', ru: 'выпуск (товара); выпускать', uz: 'bojxonadan chiqarishga ruxsat; ruxsat bermoq', note: 'noun and verb, allow goods to go' },
         { en: 'duty', ru: 'пошлина', uz: 'boj', note: 'noun, a tax on imports' },
         { en: 'waiting charges', ru: 'плата за простой', uz: 'turib qolish to‘lovi', note: 'noun, plural' },
         { en: 'phytosanitary certificate', ru: 'фитосанитарный сертификат', uz: 'fitosanitariya sertifikati', note: 'noun, for plants and food' },
@@ -745,10 +745,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'Customs officers want to open the truck and look at the goods. They want to …', options: ['release the cargo', 'inspect the cargo', 'insure the cargo'], answer: 1 },
-            { q: 'Which document is usually needed for dried fruit and other plant products?', options: ['a phytosanitary certificate', 'a driving licence', 'a hotel booking'], answer: 0 },
-            { q: 'The client asks who is solving the problem. The best answer is:', options: ['I do not know, it is customs.', 'Maybe next week.', 'Our customs broker is dealing with it now.'], answer: 2 },
-            { q: 'Customs have finished all checks and the truck can go. The cargo is …', options: ['held', 'released', 'rejected'], answer: 1 },
+            { q: 'Customs officers want to open the truck and look at the goods. They want to …', options: ['insure the cargo', 'inspect the cargo', 'release the cargo'], answer: 1 },
+            { q: 'Which document is usually needed for dried fruit and other plant products?', options: ['a certificate of insurance', 'a damage report', 'a phytosanitary certificate'], answer: 2 },
+            { q: 'The client asks who is solving the problem. The best answer is:', options: ['Customs are slow, so nobody can help us.', 'Our customs broker is dealing with it now.', 'The exporter forgot a document again.'], answer: 1 },
+            { q: 'Customs have finished all checks and the truck can go. The cargo is …', options: ['released', 'rejected', 'held'], answer: 0 },
           ],
         },
         {
@@ -829,22 +829,22 @@ export const track: Track = {
         { en: 'Could you describe the damage, please?', ru: 'Не могли бы вы описать повреждения?', uz: 'Iltimos, shikastni tasvirlab bera olasizmi?' },
         { en: 'Was the damage noted on the CMR at delivery?', ru: 'Повреждения были отмечены в CMR при доставке?', uz: 'Yetkazib berishda shikast CMRda qayd etilganmi?' },
         { en: 'Please send us photos and a copy of the damage report.', ru: 'Пожалуйста, пришлите фотографии и копию акта о повреждении.', uz: 'Iltimos, suratlar va shikast dalolatnomasining nusxasini yuboring.' },
-        { en: "We will file a claim with the carrier's insurer.", ru: 'Мы подадим претензию страховщику перевозчика.', uz: 'Biz tashuvchining sug‘urtachisiga da’vo topshiramiz.' },
+        { en: "We will file a claim with the carrier's insurer.", ru: 'Мы подадим претензию страховщику перевозчика.', uz: 'Biz tashuvchining sug‘urta kompaniyasiga da’vo topshiramiz.' },
         { en: "Under the CMR Convention, the carrier's liability is limited.", ru: 'По Конвенции CMR ответственность перевозчика ограничена.', uz: 'CMR konvensiyasiga ko‘ra tashuvchining javobgarligi cheklangan.' },
         { en: 'The delay was caused by heavy snow on the mountain roads.', ru: 'Задержка произошла из-за сильного снегопада на горных дорогах.', uz: 'Kechikishga tog‘ yo‘llaridagi kuchli qor sabab bo‘ldi.' },
         { en: 'We understand this has caused problems for your business.', ru: 'Мы понимаем, что это создало проблемы для вашего бизнеса.', uz: 'Bu biznesingiz uchun muammo tug‘dirganini tushunamiz.' },
-        { en: 'As a goodwill gesture, we can offer a discount on the next shipment.', ru: 'В качестве жеста доброй воли можем предложить скидку на следующую перевозку.', uz: 'Xayrixohlik belgisi sifatida keyingi jo‘natmaga chegirma taklif qilishimiz mumkin.' },
+        { en: 'As a goodwill gesture, we can offer a discount on the next shipment.', ru: 'В качестве жеста доброй воли можем предложить скидку на следующую перевозку.', uz: 'Uzr o‘rnida keyingi jo‘natmaga chegirma taklif qilishimiz mumkin.' },
         { en: 'We will reply to your claim within ten working days.', ru: 'Мы ответим на вашу претензию в течение десяти рабочих дней.', uz: 'Da’voingizga o‘n ish kuni ichida javob beramiz.' },
       ],
       words: [
         { en: 'claim', ru: 'претензия', uz: 'da’vo', note: 'noun; file a claim' },
         { en: 'liability', ru: 'ответственность', uz: 'javobgarlik', note: 'noun, legal responsibility' },
         { en: 'carrier', ru: 'перевозчик', uz: 'tashuvchi', note: 'noun' },
-        { en: 'insurer', ru: 'страховщик', uz: 'sug‘urtachi', note: 'noun' },
+        { en: 'insurer', ru: 'страховщик', uz: 'sug‘urta kompaniyasi', note: 'noun' },
         { en: 'evidence', ru: 'доказательства', uz: 'dalil', note: 'noun, uncountable' },
         { en: 'compensation', ru: 'компенсация, возмещение', uz: 'kompensatsiya', note: 'noun' },
         { en: 'damage report', ru: 'акт о повреждении', uz: 'shikast dalolatnomasi', note: 'noun' },
-        { en: 'goodwill gesture', ru: 'жест доброй воли', uz: 'xayrixohlik belgisi', note: 'noun phrase' },
+        { en: 'goodwill gesture', ru: 'жест доброй воли', uz: 'uzr o‘rnida beriladigan sovg‘a yoki imtiyoz', note: 'noun phrase' },
         { en: 'crushed', ru: 'раздавленный, смятый', uz: 'ezilgan', note: 'adjective' },
       ],
       dialogue: {
@@ -875,10 +875,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'A client says the goods arrived damaged. Your first reply should …', options: ['explain the CMR Convention in detail', 'show that you are sorry and ask for details', "say it is the driver's fault"], answer: 1 },
-            { q: 'Why is it important that the damage was noted on the CMR?', options: ['It is evidence for the claim.', 'It makes delivery faster.', 'It reduces customs duty.'], answer: 0 },
-            { q: 'The carrier pays only up to a certain amount. Its liability is …', options: ['unlimited', 'cancelled', 'limited'], answer: 2 },
-            { q: 'You give a small discount even though the delay was not your fault. This is …', options: ['a goodwill gesture', 'a penalty', 'a deadline'], answer: 0 },
+            { q: 'A client says the goods arrived damaged. Your first reply should …', options: ['explain that the carrier is responsible for damage', 'offer a discount before you hear the details', 'show that you are sorry and ask for details'], answer: 2 },
+            { q: 'Why is it important that the damage was noted on the CMR?', options: ['It shows who packed the goods.', 'It is evidence for the claim.', 'It means that the client pays less duty.'], answer: 1 },
+            { q: 'The carrier pays only up to a certain amount. Its liability is …', options: ['limited', 'cancelled', 'shared'], answer: 0 },
+            { q: 'You give a small discount even though the delay was not your fault. This is …', options: ['a penalty for delay', 'an insurance payment', 'a goodwill gesture'], answer: 2 },
           ],
         },
         {
@@ -1006,10 +1006,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'You want to know if there are hidden costs. You ask:', options: ['How long is this quote valid?', 'Is that an all-in rate, or are there extra charges?', 'What is your transit time?'], answer: 1 },
-            { q: 'A forwarder adds 120 dollars because fuel prices went up. This is a …', options: ['fuel surcharge', 'volume commitment', 'free time'], answer: 0 },
-            { q: 'Which is the most professional way to reject a price?', options: ['This price is crazy.', 'No. Too expensive. Goodbye.', 'Your rate is higher than the other quotes we have received.'], answer: 2 },
-            { q: 'They ask 4,000 dollars, you offered 3,600. Now you suggest 3,800. You are …', options: ['meeting them halfway', 'accepting their first offer', 'cancelling the tender'], answer: 0 },
+            { q: 'You want to know if there are hidden costs. You ask:', options: ['Is that rate valid until the end of the month?', 'Is that rate for one truck or for four trucks a month?', 'Is that an all-in rate, or are there extra charges?'], answer: 2 },
+            { q: 'A forwarder adds 120 dollars because fuel prices went up. This is a …', options: ['fuel surcharge', 'volume discount', 'road toll'], answer: 0 },
+            { q: 'Which is the most professional way to reject a price?', options: ['Your rate is too high, and I think that you know it very well.', 'Your rate is higher than the other quotes we have received.', "We don't like your rate, so think again and call me tomorrow."], answer: 1 },
+            { q: 'They ask 4,000 dollars, you offered 3,600. Now you suggest 3,800. You are …', options: ['accepting their first offer', 'meeting them halfway', 'asking for free time'], answer: 1 },
           ],
         },
         {
@@ -1135,10 +1135,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct answer.',
           items: [
-            { q: 'Under EXW, who arranges export clearance?', options: ['the seller', 'the buyer', 'the carrier'], answer: 1 },
-            { q: 'Under DAP, who pays the import duties?', options: ['the buyer', 'the seller', 'the carrier'], answer: 0 },
-            { q: 'Under FCA, when does the risk pass to the buyer?', options: ["when the goods arrive at the buyer's warehouse", 'when the contract is signed', "when the goods are handed to the buyer's carrier at the named place"], answer: 2 },
-            { q: 'Under which Incoterm must the seller buy insurance for the buyer?', options: ['CIP', 'FCA', 'EXW'], answer: 0 },
+            { q: 'Under EXW, who arranges export clearance?', options: ['the buyer', 'the seller', 'the carrier'], answer: 0 },
+            { q: 'Under DAP, who pays the import duties?', options: ['the seller', 'the carrier', 'the buyer'], answer: 2 },
+            { q: 'Under FCA, when does the risk pass to the buyer?', options: ["when the goods arrive at the buyer's warehouse in the other country", 'when the buyer signs the contract and pays the first part of the price', "when the goods are handed to the buyer's carrier at the named place"], answer: 2 },
+            { q: 'Under which Incoterm must the seller buy insurance for the buyer?', options: ['FCA', 'CIP', 'EXW'], answer: 1 },
           ],
         },
         {

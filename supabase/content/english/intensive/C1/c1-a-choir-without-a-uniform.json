@@ -2,7 +2,7 @@
   "slug": "c1-a-choir-without-a-uniform",
   "title": "A Choir without a Uniform",
   "level": "C1",
-  "summary": "Develop stage clothing instructions that distinguish listening, visibility and a sense of belonging.\n\nReading: Place the requirements in three groups: what a listener needs, what a singer needs and what the photograph needs. Link each to a line in the circular or response, then build an outfit option that fits two constraints without requiring a purchase.\n\nVocabulary: Put six terms to work in a wardrobe note and two lighting notes. Separate the name of a garment part from the effect of its shape. Replace each vague description with a collocation that gives a singer or technician something to check.",
+  "summary": "The choir has hired a theatre with a dark curtain, and the old black shirts won’t do. Not everybody owns a light one, one singer has to wait outside late in the evening, and nobody should have to go shopping. What can they wear?\n\nReading: Read the circular and the reply. Write down three things that the committee wants and three things that worry the singers. Then choose clothes for one singer who owns no light shirt and doesn’t want to buy one.\n\nVocabulary: Choose six words from the list and describe what you would wear on that stage, from the collar down. Say what each thing does: does it show your face, keep you warm, or let you move?",
   "documents": [
     {
       "title": "Concert committee’s costume circular",
@@ -28,7 +28,7 @@
       "prompt": "What is the original reason for a light area near the face?",
       "options": [
         "The corridor was too cold for dark shirts.",
-        "The outer singers stood too far ahead.",
+        "The outer singers were stepping on loose pieces of fabric.",
         "The group portrait requires everyone in white.",
         "Faces were difficult to see against the backdrop."
       ],
@@ -40,7 +40,7 @@
       "options": [
         "Singers must supply reasons for borrowing one.",
         "Eight jackets can be ordered through the hire fund.",
-        "Loans are available only to the front row.",
+        "Jackets can be ordered at any time before the concert.",
         "The hire fund offers eight complete outfits."
       ],
       "answer": 1,
@@ -84,7 +84,7 @@
       "options": [
         "Give the photograph the same eligibility rules as the performance.",
         "Set practical limits members can test without demanding identical purchases.",
-        "Require new clothes even when a shared stage effect already exists.",
+        "Ask members to buy similar clothes so that the shared stage effect is certain.",
         "Choose a size before testing how singers move."
       ],
       "answer": 1,
@@ -97,7 +97,7 @@
       "options": [
         "Count how many singers brought their own coat.",
         "Find out whether members have ordered jackets.",
-        "Determine how warm Hal is in the foyer.",
+        "Compare how light and dark shirts look from the back row.",
         "Check face visibility during normal page-side movements."
       ],
       "answer": 3,
@@ -106,7 +106,7 @@
     {
       "prompt": "What caused a singer to remain less visible despite compliant clothing?",
       "options": [
-        "She wore a size borrowed the day before.",
+        "Her jacket was darker than the one that the committee had asked for.",
         "The existing light did not illuminate her position as well.",
         "The photographer deleted the left side of the picture.",
         "She sat out the experiment and never moved."
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Contrasting purpose, cause and result",
-    "explanation": "Use so that or in order to for an intended outcome. Because and because of explain a cause; therefore signals a conclusion or effect. Preserve the difference between something done with an aim and something shown to achieve it.",
+    "focus": "Aim, reason or result: so that, because, therefore",
+    "explanation": "“We moved the lamp so that people could see the singers.”\nThis gives the aim: what we wanted. It doesn’t say that it worked.\n\nAim: so that + subject + verb, or to / in order to + verb: “in order to see them”.\nReason: because + subject + verb, or because of + noun: “because of the noise”.\nResult: “The cuff made a noise, so we changed it.” Therefore is more formal and usually starts a new sentence: “The cuff made a noise. Therefore, we changed it.”\n\nUsual mistake: “because of it was noisy”. After because of, use only a noun or an -ing form.\n\nIn Uzbek, uchun can show both an aim and a reason. In English, choose: so that for the aim, because for the reason.",
     "examples": [
       {
         "before": "We added a lamp because that we could see the singers.",
         "after": "We added a lamp so that we could see the singers.",
-        "why": "The clause explains the goal of adding light."
+        "why": "The lamp had an aim, so we need so that. English never says because that."
       },
       {
         "before": "The cuff made a sound because of it caught on the folder.",
         "after": "The cuff made a sound because it caught on the folder.",
-        "why": "Because introduces a full finite clause."
+        "why": "After because we need a subject and a verb: it caught. Because of is for a noun: because of the folder."
       },
       {
         "before": "The collar moved therefore the bass looked down.",
-        "after": "The bass looked down. As a result, the collar moved.",
-        "why": "Separate the clauses and make the direction clear if that is what was observed."
+        "after": "The collar moved. As a result, the bass looked down.",
+        "why": "As a result starts a new sentence, so we need a full stop before it. Therefore works in the same way: “The collar moved. Therefore, the bass looked down.”"
       }
     ],
     "questions": [
       {
-        "prompt": "Choose language giving the aim of a test rather than promising the result.",
+        "prompt": "You wanted to find out whether people at the back could see the scarf. Which sentence gives this aim?",
         "options": [
           "We tried the scarf so that we could check visibility at the back.",
           "We tried the scarf because we had already proved visibility.",
@@ -189,10 +189,10 @@
           "The scarf improved visibility; therefore the test could not be undone."
         ],
         "answer": 0,
-        "explanation": "The so that clause names what the test was designed to learn."
+        "explanation": "So that introduces the aim: what the test was meant to show."
       },
       {
-        "prompt": "The technician aimed to make faces visible. Which is grammatical and accurate?",
+        "prompt": "The technician wanted people to see the singers’ faces. Which sentence says this correctly?",
         "options": [
           "The technician changed the lamp because of make faces visible.",
           "The technician changed the lamp thereby of faces visible.",
@@ -200,10 +200,10 @@
           "The technician changed the lamp in order to make faces visible."
         ],
         "answer": 3,
-        "explanation": "In order to introduces the intended effect with an infinitive."
+        "explanation": "In order to and a plain verb give the aim: in order to make."
       },
       {
-        "prompt": "Which correctly introduces a noun phrase as cause?",
+        "prompt": "The metal clips made the folders rattle. Which sentence is correct?",
         "options": [
           "The folders rattled therefore the metal clips.",
           "The folders rattled because the metal clips.",
@@ -211,10 +211,10 @@
           "The folders rattled so that the metal clips."
         ],
         "answer": 2,
-        "explanation": "Because of can take a noun phrase without a finite verb."
+        "explanation": "Because of is followed by a noun: the metal clips. Because needs a subject and a verb."
       },
       {
-        "prompt": "Which presents the observation as evidence for an action?",
+        "prompt": "The cuff snagged twice, and that is why the choir picked another sleeve. Which sentence says this?",
         "options": [
           "The sleeve was different because of it snagged twice.",
           "The cuff snagged twice in order to choose a different sleeve.",
@@ -222,10 +222,10 @@
           "The cuff snagged twice, so we chose a different sleeve."
         ],
         "answer": 3,
-        "explanation": "So links an observation to the decision it prompted."
+        "explanation": "So comes between the reason and the decision that followed it."
       },
       {
-        "prompt": "Choose a correctly punctuated result.",
+        "prompt": "The volunteers lost the first slot, and this made the fitting late. Which version is written and punctuated correctly?",
         "options": [
           "The volunteers lost the first slot therefore the fitting started later.",
           "The volunteers lost the first slot therefore, and the fitting started later.",
@@ -233,10 +233,10 @@
           "The volunteers lost the first slot, therefore started later they fitted."
         ],
         "answer": 2,
-        "explanation": "A separate sentence allows sentence adverb therefore to connect the reported effect."
+        "explanation": "Therefore can’t join two sentences with no punctuation. Here it starts a new sentence, with a comma after it."
       },
       {
-        "prompt": "Which separates aim from actual outcome?",
+        "prompt": "You had an aim, but you didn’t reach it. Which sentence says both things?",
         "options": [
           "She was visible; therefore the lamp failed to illuminate her.",
           "We added a light to help the outer singer, but her face was still hard to see.",
@@ -244,10 +244,10 @@
           "The outer singer had become visible, so we added the same lamp to achieve that outcome."
         ],
         "answer": 1,
-        "explanation": "The infinitive expresses intention and but introduces the differing result."
+        "explanation": "To help gives the aim, and but introduces what really happened."
       },
       {
-        "prompt": "Which says the space meeting both needs was chosen for two stated purposes?",
+        "prompt": "There were two reasons for choosing the hall: a clear stage and a protected rehearsal. Which sentence says this correctly?",
         "options": [
           "We chose the hall so the stage clear and protect the rehearsal.",
           "We chose the hall to keep the stage clear and to protect the rehearsal.",
@@ -255,10 +255,10 @@
           "We chose the hall because of the stage clear and protect the rehearsal."
         ],
         "answer": 1,
-        "explanation": "Parallel to-infinitives express each of the intended results."
+        "explanation": "To keep … and to protect give the two aims in the same form."
       },
       {
-        "prompt": "Which respects an untested causal relationship?",
+        "prompt": "You changed the jacket and the light on the same day, and then things improved. Which sentence is fair?",
         "options": [
           "The jacket may have helped because its collar was lighter, but we also changed the light.",
           "The light changed so that the jacket was confirmed as the cause.",
@@ -266,10 +266,10 @@
           "The collar was lighter; therefore no other factor could have mattered."
         ],
         "answer": 0,
-        "explanation": "The uncertainty is appropriate when more than one factor changed."
+        "explanation": "Two things changed, so may have is right: we can’t be sure that the jacket was the cause."
       }
     ],
-    "transfer": "Write three short stage directions and a five-line evaluation report. Mark every cause, stated intention and observed result. Replace at least one claim that makes two changes sound like a controlled comparison."
+    "transfer": "Write three short instructions for a stage team and then a report of five lines about what happened. Show each aim, each reason and each result with the right words. Then check: does any sentence say that something worked when you only know that you wanted it to?"
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "Choir members with different mobility needs and budgets",
-    "first": "Lead a five-minute demonstration. Describe one workable outfit and two other ways to achieve the visual and movement goals. Test understanding by asking somebody to describe an option they already own.",
+    "first": "Record a demonstration of about five minutes. Describe one outfit that works and two other ways to look right and move easily. Then open your own wardrobe: put together one outfit that follows your rules, and say aloud why it fits.",
     "change": "A singer needs a warmer layer, while a neighbour asks that a scarf with a long end not be used on the steps.",
-    "second": "Run a second briefing with a garment or paper model. Explain why both requests matter and present an acceptable alternative.",
+    "second": "Give a second briefing with a real piece of clothing or a paper model. Explain why both requests matter, and show something that would suit both people. Record both briefings and listen as the singer who feels cold. Check two things: do you know what you may wear, and do you know why?",
     "checklist": [
       "Separate appearance from conduct and commitment.",
       "Give a fitting route that needs no justification.",

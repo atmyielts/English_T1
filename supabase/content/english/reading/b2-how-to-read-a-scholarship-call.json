@@ -9,17 +9,21 @@
     "theme": "scholarships",
     "tone": "lime",
     "is_hot": false,
-    "metadata": { "genre": "guide", "writing_tone": "practical", "word_count": 426 },
+    "metadata": {
+      "genre": "guide",
+      "writing_tone": "practical",
+      "word_count": 426
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "What is the purpose of this guide?",
         "options": [
-          "To list the best scholarships available this year",
-          "To persuade students not to study abroad",
-          "To help students understand scholarship announcements and avoid common mistakes",
-          "To explain how universities choose their teachers"
+          "To list the scholarships that are easiest for students to win this year",
+          "To persuade students that studying abroad is not worth the paperwork",
+          "To help students read scholarship announcements without making costly mistakes",
+          "To explain how universities decide which of their students deserve funding"
         ],
         "answer_index": 2,
         "explanation": "The writer says many students lose chances because they \"did not read the scholarship announcement carefully enough\" and explains \"how to read one like an expert\"."
@@ -30,9 +34,9 @@
         "prompt": "What usually happens if you do not meet one eligibility condition?",
         "options": [
           "Your application is often rejected without being read.",
-          "You receive a smaller scholarship.",
-          "You are asked to send more documents.",
-          "You can apply again the following week."
+          "You are offered a smaller scholarship that covers only tuition.",
+          "You are asked to send more documents within a few days.",
+          "You have to apply again through your own university."
         ],
         "answer_index": 0,
         "explanation": "\"If you do not meet even one of the conditions, your application will usually be rejected without being read.\""
@@ -55,9 +59,9 @@
         "skill": "reading.vocabulary",
         "prompt": "In section 3, who are \"referees\"?",
         "options": [
-          "Officials who judge sports matches",
-          "Staff at the scholarship office",
-          "Translators of official documents",
+          "Officials who check that your documents are genuine",
+          "Staff who answer questions at the scholarship office",
+          "Translators who prepare official copies of transcripts",
           "People who write recommendation letters for you"
         ],
         "answer_index": 3,
@@ -68,10 +72,10 @@
         "skill": "reading.detail",
         "prompt": "Which of these is described as a warning sign?",
         "options": [
-          "A scholarship that covers only tuition",
-          "A programme with two deadlines",
-          "A request to pay an application fee into a personal account",
-          "A call that asks for a motivation letter"
+          "A scholarship that covers tuition but not living costs",
+          "A programme with one deadline for each of its two stages",
+          "A request to pay a fee into a personal account",
+          "A call that asks teachers to send their letters directly"
         ],
         "answer_index": 2,
         "explanation": "\"Be careful with any offer that demands an 'application fee' through a personal account.\""

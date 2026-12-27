@@ -23,7 +23,7 @@
         "options": [
           "The number of deliveries and the number of orders",
           "How much a frame costs and how heavy it is",
-          "Working out what happened and finding a useful response for the customer",
+          "What caused the damage and what the customer needs",
           "Whether the order was online and where the driver lives"
         ],
         "answer_index": 2,
@@ -49,7 +49,7 @@
         "skill": "reading.inference",
         "prompt": "Why did the shop send a box rather than a frame?",
         "options": [
-          "The customer needed new packaging for a gift; the frame itself was fine.",
+          "The frame was fine, but the gift box looked untidy.",
           "The customer had already ordered a frame from another shop.",
           "The frame would have been too small for the printed picture.",
           "Timo could not look inside the parcel before it left."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage says how much the shop spent to send the replacement box.",
+        "prompt": "It cost the shop five pounds to send the replacement box.",
         "answer": "not_given",
         "explanation": "The article describes what was sent but gives no postage cost."
       },

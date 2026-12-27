@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Few, a few, most, most of",
+    "explanation_text": "Few and little without an article are close to a negative: they say that the number or amount is lower than we would like. “Few people came” means hardly any. A few and a little are positive: “A few people came” means some, enough to mention. Use few with plural nouns and little with uncountable ones. In conversation, bare few and little sound rather formal, so speakers often prefer “not many” and “not much”. After very, so and too, however, they are common everywhere: “too little sleep”, “so few seats”.\n\nMost, some, all, many and few go directly before a noun when you speak generally: “Most students work part-time.” Add of when the noun is definite, that is, when it follows the, my, these or another word of this kind, or when a pronoun follows: “most of the students in my group”, “most of them”. “Most of students” mixes the two patterns. After all, of is optional before a noun: “all my friends” or “all of my friends”. It is needed before a pronoun: “all of them”.\n\nNone of can be used with a plural noun and a singular verb in careful writing or a plural verb in everyday English. The whole goes with a singular countable noun (the whole film), while all the goes with plurals and uncountable nouns (all the films, all the money). With periods of time, English says all night, all day or all week, without the, or the whole night. A great deal of takes an uncountable noun; a number of takes a plural noun; plenty of and a lot of take both. Every is always singular: “every seat is taken”.",
+    "contrast_text": "“She has few friends in this city” sounds lonely. “She has a few friends in this city” sounds hopeful: she can call somebody. “Most doctors work long hours” is about doctors in general, while “most of the doctors here” is about one hospital.",
+    "common_error_pattern": "Uzbek ko‘pchilik talabalar and Russian большинство студентов both lead to “most of students” or “the most students”. Say most students (in general) or most of the students (in a known group). Russian мало / немного is a helpful pair for few / a few.",
+    "tags": [
+      "b2",
+      "quantifiers",
+      "determiners",
+      "of-phrases"
+    ],
+    "examples": [
+      {
+        "bad": "Most of people in my building own a car.",
+        "good": "Most people in my building own a car."
+      },
+      {
+        "bad": "I have few minutes before the lesson, so we can talk.",
+        "good": "I have a few minutes before the lesson, so we can talk."
+      },
+      {
+        "bad": "We received very little replies to our advert.",
+        "good": "We received very few replies to our advert."
+      },
+      {
+        "bad": "It rained all the week, without a single dry day.",
+        "good": "It rained the whole week, without a single dry day."
+      },
+      {
+        "bad": "The course needs a great deal of volunteers.",
+        "good": "The course needs a great number of volunteers."
+      }
+    ],
+    "slug": "b2-few-a-few-most-most-of",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 470,
+    "focus_area": "quantifiers"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Time for tea",
+      "instructions": "Choose “few” or “a few”.",
+      "prompt_text": "We still have ___ minutes before the train leaves, so let’s get some tea.",
+      "accepted_answers": [
+        "a few"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An empty hall",
+      "instructions": "Choose “few” or “a few”.",
+      "prompt_text": "So ___ people bought tickets that the concert was cancelled.",
+      "accepted_answers": [
+        "few"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After the move",
+      "instructions": "Choose “little” or “a little”.",
+      "prompt_text": "There was ___ hope of finding the ring, but my sister refused to give up.",
+      "accepted_answers": [
+        "little"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Phones in general",
+      "instructions": "Choose “Most” or “Most of”.",
+      "prompt_text": "___ phones today can take a decent photograph in poor light.",
+      "accepted_answers": [
+        "most"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One particular group",
+      "instructions": "Choose “most” or “most of”.",
+      "prompt_text": "By nine o’clock, ___ my classmates had already handed in the test.",
+      "accepted_answers": [
+        "most of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A survey of neighbours",
+      "instructions": "Correct the quantity expression by removing one word. The sentence is about teenagers in general.",
+      "prompt_text": "Most of teenagers sleep less than they need.",
+      "accepted_answers": [
+        "Most teenagers sleep less than they need."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Flour on the shelf",
+      "instructions": "One word does not fit the noun. Correct it and keep the other words.",
+      "prompt_text": "There is only a few flour left in the jar.",
+      "accepted_answers": [
+        "There is only a little flour left in the jar.",
+        "There’s only a little flour left in the jar."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Every page",
+      "instructions": "One word is in the wrong form. Correct it and keep “every”.",
+      "prompt_text": "Every pages in this passport has a stamp.",
+      "accepted_answers": [
+        "Every page in this passport has a stamp."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Not as many as we hoped",
+      "instructions": "Rewrite the sentence with “very few” in place of “not many” and make the verb positive. Begin with “Very few”.",
+      "prompt_text": "Not many shops were open on the first day of Navruz.",
+      "accepted_answers": [
+        "Very few shops were open on the first day of Navruz."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From all doctors to these doctors",
+      "instructions": "Rewrite the sentence so that it is about the known group “the nurses on this floor” in place of “nurses”. Change only what the grammar requires.",
+      "prompt_text": "Most nurses speak two languages.",
+      "accepted_answers": [
+        "Most of the nurses on this floor speak two languages."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A day of football",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "watching / We / the whole / football / spent / afternoon",
+      "accepted_answers": [
+        "We spent the whole afternoon watching football."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A report on a school trip",
+      "instructions": "Rewrite the whole passage, choosing the correct words from the brackets. Change nothing else.",
+      "prompt_text": "(Most / Most of) the pupils enjoyed the museum. (Few / A few) even asked to go back. Unfortunately, there was very (little / few) time for the garden.",
+      "accepted_answers": [
+        "Most of the pupils enjoyed the museum. A few even asked to go back. Unfortunately, there was very little time for the garden."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A review of a bakery",
+      "instructions": "Three quantity expressions are wrong. Rewrite the whole passage, correcting only those expressions. The first sentence is about bakeries in general. Use “all night” and “a great number of”.",
+      "prompt_text": "Most of bakeries close early on Sundays. This one stays open all the night, and it has a lot of space but a great deal of customers, so arrive early.",
+      "accepted_answers": [
+        "Most bakeries close early on Sundays. This one stays open all night, and it has a lot of space but a great number of customers, so arrive early."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.quantifiers"
+    }
+  ]
+}

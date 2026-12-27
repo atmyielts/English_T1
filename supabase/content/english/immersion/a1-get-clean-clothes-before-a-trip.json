@@ -1,140 +1,214 @@
 {
   "item": {
     "slug": "a1-get-clean-clothes-before-a-trip",
-    "title": "Get clean clothes before a trip",
+    "title": "Somebody else’s clothes",
     "level": "A1",
     "mission_type": "service",
-    "context_text": "You need to wash and dry clothes today. You have a bank card and no coins.",
-    "objective_text": "Choose machines you can pay for and explain your plan.",
+    "context_text": "It is four o’clock. Your train goes at seven, and you have no clean clothes. You are in the laundry room of your student house. One machine has stopped, but the clothes in it are not yours. Nobody is there.",
+    "objective_text": "Follow the rules, leave a friendly note and stay calm when the owner comes.",
     "target_vocabulary": [
-      "wash",
-      "dry",
-      "coins",
-      "card",
-      "basket"
+      "washing machine",
+      "basket",
+      "wet",
+      "to wait",
+      "sock",
+      "rule"
     ],
     "success_conditions": [
-      "Choose machines you can pay for and explain your plan.",
-      "Explain the wait",
-      "Include both cycles",
-      "Mention card payment"
-    ]
+      "Find the rule",
+      "Write a friendly note",
+      "Explain what you did and why",
+      "Answer a kind message"
+    ],
+    "cultural_note": "When you touch another person’s things, a short note is polite. Write what you did, why you did it and your name."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the signs by the machines",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Washers one to three take only coins. Washer four takes cards. Each wash takes thirty minutes. All dryers take cards. A dry takes twenty minutes.",
-      "estimated_minutes": 3,
+      "title": "Read the rules on the wall",
+      "instructions": "Can you take out the clothes? Read the rules and find the answer.",
+      "estimated_minutes": 2,
+      "prompt_text": "LAUNDRY ROOM: PLEASE READ!\n\nOne wash: 40 minutes\nOne dry: 30 minutes\n\nIs your wash ready? Please take your clothes out.\nThe machine has stopped, and nobody comes? Wait ten minutes. Then you can take the clothes out. Put them in a clean basket. The baskets are under the window.\n\nNever put wet clothes on the floor or on the table!\n\nThe room closes at six.",
       "questions": [
         {
-          "prompt": "Which washer can you use?",
+          "prompt": "The machine stopped at four. When can you take the clothes out?",
           "options": [
-            "Washer three",
-            "Washer one",
-            "Washer four"
+            "At ten past four",
+            "At once",
+            "At half past four"
           ],
-          "answer_index": 2,
-          "explanation": "Only washer four accepts cards."
+          "answer_index": 0,
+          "explanation": "“Wait ten minutes. Then you can take the clothes out.”"
         },
         {
-          "prompt": "How long does drying take?",
+          "prompt": "Where do you put them?",
           "options": [
-            "Thirty minutes",
-            "Ten minutes",
-            "Twenty minutes"
+            "On the table",
+            "In a clean basket",
+            "Under the window"
+          ],
+          "answer_index": 1,
+          "explanation": "“Put them in a clean basket.” The baskets are under the window, not the clothes."
+        },
+        {
+          "prompt": "How long do you need for one wash and one dry?",
+          "options": [
+            "40 minutes",
+            "60 minutes",
+            "70 minutes"
           ],
           "answer_index": 2,
-          "explanation": "The sign gives a twenty-minute drying time."
+          "explanation": "40 minutes and 30 minutes are 70 minutes."
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear the attendant",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Washer four is in use. It will be free in ten minutes. The shop next door can give change, but it is closed today. You can leave your basket here while you wait.",
-      "estimated_minutes": 3,
-      "questions": [
+      "kind": "reply",
+      "title": "Write a note",
+      "instructions": "You waited ten minutes. Then you put the clothes in a clean basket. Write a note to the owner: say where the clothes are, say why you did it, and finish in a friendly way.",
+      "prompt_text": "There is a pen and some paper on the table. Write your note here:",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "The owner finds the clothes and is not angry.",
+      "model_answer": "Hello! Your clothes are in the basket under the window. I waited ten minutes, but nobody came. I need the machine because my train goes at seven. Sorry! Aziza, room 12",
+      "points": [
         {
-          "prompt": "When will washer four be free?",
-          "options": [
-            "In ten minutes",
-            "In thirty minutes",
-            "Tomorrow"
-          ],
-          "answer_index": 0,
-          "explanation": "The attendant says it will be free in ten minutes."
+          "label": "Say where the clothes are",
+          "any": [
+            "basket",
+            "under the window",
+            "near the window",
+            "window"
+          ]
         },
         {
-          "prompt": "Can the shop give you change today?",
-          "options": [
-            "No, it is closed",
-            "Yes, in ten minutes",
-            "Yes, only with a card"
-          ],
-          "answer_index": 0,
-          "explanation": "The shop next door is closed today."
+          "label": "Say why you did it",
+          "any": [
+            "because",
+            "train",
+            "waited",
+            "ten minutes",
+            "10 minutes",
+            "nobody",
+            "no one",
+            "seven",
+            "at 7",
+            "need the",
+            "i need",
+            "trip",
+            "no time",
+            "hurry",
+            "ready",
+            "stopped",
+            "finished"
+          ]
+        },
+        {
+          "label": "Finish in a friendly way",
+          "any": [
+            "sorry",
+            "thank*",
+            "have a",
+            "please",
+            "hope",
+            "best",
+            "see you",
+            "bye",
+            "love"
+          ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Tell the attendant your plan",
-      "prompt_text": "The attendant asks if you want to look for another shop or wait.",
-      "instructions": "Say which machine you need and ask where you can leave the basket.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "I will wait for washer four because I have a card. Can I leave my basket by this chair for ten minutes?",
+      "title": "Talk to the owner",
+      "instructions": "A young man comes in. He sees his clothes, but he doesn’t see your note. Stay calm. Say sorry, say how long you waited and tell him about your train.",
+      "prompt_text": "Young man: Hey! These are my things! Who took them out?",
+      "estimated_minutes": 3,
+      "min_words": 12,
+      "goal": "The young man understands that you followed the rules, and he is calm again.",
+      "model_answer": "I’m sorry, it was me. The machine stopped at four, and I waited ten minutes. My train is at seven, so I need the machine now.",
       "points": [
         {
-          "label": "Pick the right washer",
+          "label": "Say sorry",
           "any": [
-            "washer four",
-            "washer 4"
+            "sorry",
+            "excuse me",
+            "don’t worry",
+            "don’t be angry",
+            "do not worry",
+            "do not be angry"
           ]
         },
         {
-          "label": "Ask about the basket",
+          "label": "Say that you waited",
           "any": [
-            "leave my basket",
-            "put my basket"
+            "wait*",
+            "ten minutes",
+            "10 minutes",
+            "nobody",
+            "no one",
+            "you were not",
+            "you weren’t",
+            "rule*",
+            "stopped",
+            "finished",
+            "note",
+            "the sign",
+            "on the wall"
+          ]
+        },
+        {
+          "label": "Say why you need the machine",
+          "any": [
+            "train",
+            "seven",
+            "at 7",
+            "trip",
+            "hurry",
+            "no time",
+            "my clothes",
+            "clean clothes",
+            "need"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Explain the wait to your friend",
-      "prompt_text": "Your friend thinks you will be ready in thirty minutes. Tell them why you need an hour.",
-      "instructions": "Include the wait, wash and dry times. Say how you will pay.",
-      "goal": "Choose machines you can pay for and explain your plan.",
-      "estimated_minutes": 10,
-      "min_words": 35,
-      "model_answer": "I need about one hour. I have to wait ten minutes for washer four. The wash takes thirty minutes and the dryer takes twenty minutes. I will pay by card. I can meet you outside after that.",
+      "title": "Answer Ben",
+      "instructions": "It is half past six, and you are at the station. Ben lives ten minutes away. Thank him and choose: he comes to the station now, or he keeps the sock until you are back on Sunday.",
+      "prompt_text": "Ben: Hi, it’s Ben from the laundry room! I read your note. You were very kind. But now I have one of your socks! It is blue. What can we do?",
+      "estimated_minutes": 4,
+      "min_words": 14,
+      "goal": "Ben knows what to do with the sock.",
+      "model_answer": "Hi Ben! Thank you for your message. My train goes in thirty minutes. Please keep the sock. I am back on Sunday and I can come to your room.",
       "points": [
         {
-          "label": "Explain the wait",
+          "label": "Say thank you",
           "any": [
-            "wait ten minutes",
-            "ten-minute wait"
+            "thank*",
+            "so nice",
+            "nice of you",
+            "great"
           ]
         },
         {
-          "label": "Include both cycles",
+          "label": "Choose what to do",
           "any": [
-            "thirty minutes and the dryer takes twenty",
-            "thirty minutes and twenty minutes",
-            "30 minutes to wash and 20 to dry"
-          ]
-        },
-        {
-          "label": "Mention card payment",
-          "any": [
-            "pay by card",
-            "use my card"
+            "keep",
+            "sunday",
+            "station",
+            "come",
+            "bring",
+            "now",
+            "back",
+            "wait",
+            "later",
+            "meet",
+            "give it to",
+            "leave it",
+            "put it"
           ]
         }
       ]

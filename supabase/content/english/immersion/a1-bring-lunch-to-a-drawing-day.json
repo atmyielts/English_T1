@@ -14,17 +14,18 @@
       "lunch"
     ],
     "success_conditions": [
-      "Plan a safe lunch and tell a friend what to bring.",
-      "Name a safe lunch",
+      "Name a lunch or snack that is safe",
+      "Say that peanuts stay at home",
       "Mention a water bottle",
-      "Tell them where to refill"
+      "Say where to get more water",
+      "Ask for cheese sandwiches"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the class note",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "Read the note from your teacher. What do you need on Saturday? What is not OK?",
       "prompt_text": "Drawing day is on Saturday. Bring a water bottle and your own lunch. Please do not bring peanuts. There is a tap by the classroom.",
       "estimated_minutes": 3,
       "questions": [
@@ -41,11 +42,11 @@
         {
           "prompt": "What should stay at home?",
           "options": [
-            "Peanuts",
+            "Lunch",
             "Water",
-            "Lunch"
+            "Peanuts"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The note asks people to leave peanuts at home."
         }
       ]
@@ -53,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear a friend at the shop",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Your friend is at the shop. Listen. What can your friend buy?",
       "prompt_text": "I can buy cheese sandwiches or peanut sandwiches. The cheese ones are next to the fruit. I already have a bottle. Would you like an apple as well?",
       "estimated_minutes": 3,
       "questions": [
@@ -70,11 +71,11 @@
         {
           "prompt": "What does your friend already have?",
           "options": [
-            "An apple",
             "A bottle",
+            "An apple",
             "Two sandwiches"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The friend says they already have a bottle."
         }
       ]
@@ -82,60 +83,95 @@
     {
       "kind": "speak",
       "title": "Make a short request",
-      "prompt_text": "Your friend is still at the shop. Ask for lunch and say why.",
-      "instructions": "Say what you want. Then make the peanut rule clear without blaming anyone.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Your friend: Hi! I’m at the shop now. What do you want for lunch on Saturday?",
+      "instructions": "The shop has cheese sandwiches and peanut sandwiches. Say which ones you want. Then say why the other ones are no good for the class.",
+      "goal": "Your friend knows which sandwiches to buy and why the peanut ones are no good.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 12,
       "model_answer": "Please buy two cheese sandwiches and two apples. We cannot bring peanuts to the classroom. I already have a bottle for water.",
       "points": [
         {
           "label": "Ask for cheese sandwiches",
           "any": [
-            "cheese sandwiches",
-            "cheese sandwich"
+            "cheese"
           ]
         },
         {
-          "label": "Mention the peanut rule",
+          "label": "Say that peanuts are not allowed",
           "any": [
-            "cannot bring peanuts",
-            "no peanuts",
-            "without peanuts"
+            "no peanut*",
+            "without peanut*",
+            "not peanut*",
+            "can't",
+            "cannot",
+            "can not",
+            "don't",
+            "do not",
+            "not allowed",
+            "aren't allowed",
+            "allerg*",
+            "the rule*",
+            "peanuts are not",
+            "isn’t allowed",
+            "not ok",
+            "not okay",
+            "must not",
+            "mustn’t",
+            "no nuts",
+            "peanuts aren’t"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a note for Saturday",
-      "prompt_text": "Your friend is sharing your message with another classmate who did not see the class note.",
-      "instructions": "List what to bring and what to leave at home. Say where to get more water. Check your note can be read quickly.",
-      "goal": "Plan a safe lunch and tell a friend what to bring.",
+      "title": "Write to a classmate",
+      "prompt_text": "Classmate: Hi! I wasn’t at school when we got the note. What do I need on Saturday?",
+      "instructions": "Your classmate did not read the note. Say what to bring and what to leave at home. Say where the water is. A short message is best.",
+      "goal": "A classmate who has not seen the class note knows what to bring, what to leave at home and where to get more water.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "Hi! Bring a cheese sandwich or another lunch without peanuts on Saturday. Please take your water bottle and some fruit. There is a tap by the classroom if you need more water. See you there!",
       "points": [
         {
-          "label": "Name a safe lunch",
+          "label": "Name a lunch or snack that is safe",
           "any": [
-            "without peanuts",
-            "no peanuts",
-            "cheese sandwich"
+            "cheese",
+            "fruit",
+            "apple*",
+            "banana*",
+            "salad",
+            "rice",
+            "egg*",
+            "chicken",
+            "vegetable*",
+            "bread",
+            "soup",
+            "sandwich*",
+            "plov",
+            "somsa",
+            "your own lunch",
+            "your lunch",
+            "some food"
+          ]
+        },
+        {
+          "label": "Say that peanuts stay at home",
+          "any": [
+            "peanut*",
+            "nuts"
           ]
         },
         {
           "label": "Mention a water bottle",
           "any": [
-            "water bottle",
-            "bottle of water"
+            "bottle*"
           ]
         },
         {
-          "label": "Tell them where to refill",
+          "label": "Say where to get more water",
           "any": [
-            "tap by the classroom",
-            "tap near the classroom"
+            "tap"
           ]
         }
       ]

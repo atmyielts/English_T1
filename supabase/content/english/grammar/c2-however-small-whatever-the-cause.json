@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "However small, whatever the cause, whether or not",
+    "explanation_text": "English has a compact way of saying “it makes no difference”. However + adjective or adverb opens a clause meaning “no matter how”: “However hard he tried, the door would not open.” Whatever + noun does the same for things: “Whatever problems arise, call me first.” The words stay together: say “However expensive it is”, never “However it is expensive”.\n\nIn formal style, the verb be can disappear: “However small the risk (is), we must report it.” “Whatever the cause (was), the damage was real.” This works only when the subject is a full noun phrase, not a pronoun: “However small it is” must keep is. Subject and verb can also go together: “any gift, however small”. May is another formal choice: “Whatever the cause may be”.\n\nNo matter how / what / who has the same meaning, is neutral in tone and can lose be in the same way. Regardless of is a preposition and takes a noun: “regardless of the cost”.\n\nWhether … or lists the alternatives: “Whether you win or lose, you will learn.” “Whether or not you agree, the vote stands.” In literary style, be + subject can replace whether: “All guests, be they rich or poor, were given the same soup.”\n\nThese clauses do not take a future form: “Whatever happens tomorrow”, not “will happen”. The main clause has no but.",
+    "contrast_text": "“However cold it was, they swam” means “no matter how cold”. “However, it was cold” means “but it was cold”. “Whatever he said was true” makes the clause the subject of the sentence, while “Whatever he said, nobody listened” is a concession and needs a comma.",
+    "common_error_pattern": "Russian как бы … ни and Uzbek qanchalik … bo‘lmasin contain a negative-looking particle, so learners write “However hard he didn’t try”. The English verb stays positive. The second transfer error is adding but to the main clause: “However late it is, but call me.”",
+    "tags": [
+      "c2",
+      "concession",
+      "wh-ever-clauses",
+      "ellipsis"
+    ],
+    "examples": [
+      {
+        "bad": "However it is expensive, we need a new roof.",
+        "good": "However expensive it is, we need a new roof."
+      },
+      {
+        "bad": "Whatever will happen tomorrow, keep calm.",
+        "good": "Whatever happens tomorrow, keep calm."
+      },
+      {
+        "bad": "However hard he didn’t push, the car did not move.",
+        "good": "However hard he pushed, the car did not move."
+      },
+      {
+        "bad": "Regardless of it was late, they kept singing.",
+        "good": "However late it was, they kept singing."
+      }
+    ],
+    "slug": "c2-however-small-whatever-the-cause",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 510,
+    "focus_area": "universal-concession"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A heavy door",
+      "instructions": "Complete the sentence with two words. The second is formed from “hard”.",
+      "prompt_text": "___ we pushed, the old gate would not move an inch.",
+      "accepted_answers": [
+        "however hard",
+        "no matter how hard"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Any reason at all",
+      "instructions": "Choose “whatever” or “however”.",
+      "prompt_text": "___ your reasons for leaving, please tell the landlord in writing.",
+      "accepted_answers": [
+        "whatever"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Any size at all",
+      "instructions": "Choose “whatever” or “however”.",
+      "prompt_text": "Every donation, ___ small, will be listed on the wall of the new library.",
+      "accepted_answers": [
+        "however"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A preposition instead",
+      "instructions": "Write one word that comes before “of” and means “without paying attention to”.",
+      "prompt_text": "The café serves the same breakfast to everyone, ___ of the hour.",
+      "accepted_answers": [
+        "regardless",
+        "irrespective"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two alternatives",
+      "instructions": "Complete the sentence with one word.",
+      "prompt_text": "___ you travel by coach or by train, the journey takes about four hours.",
+      "accepted_answers": [
+        "whether"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Words that must stay together",
+      "instructions": "Correct the word order in the first clause. Keep all the words.",
+      "prompt_text": "However the instructions are clear, someone will misread them.",
+      "accepted_answers": [
+        "However clear the instructions are, someone will misread them."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A future that is not needed",
+      "instructions": "One verb form in the first clause is wrong. Correct it.",
+      "prompt_text": "Whatever the jury will decide tonight, both singers will be famous tomorrow.",
+      "accepted_answers": [
+        "Whatever the jury decides tonight, both singers will be famous tomorrow.",
+        "Whatever the jury decide tonight, both singers will be famous tomorrow."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Shorter and more formal",
+      "instructions": "Rewrite the sentence, leaving out one word from the first clause.",
+      "prompt_text": "However short the visit is, please sign the book.",
+      "accepted_answers": [
+        "However short the visit, please sign the book."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From no matter to however",
+      "instructions": "Rewrite the sentence with “However” in place of “No matter how”.",
+      "prompt_text": "No matter how carefully Jamshid measured the wood, the shelf came out crooked.",
+      "accepted_answers": [
+        "However carefully Jamshid measured the wood, the shelf came out crooked."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A cause without a verb",
+      "instructions": "Rewrite the sentence with “Whatever” and no verb in the first clause. Use the noun “cause”. Keep the main clause.",
+      "prompt_text": "It does not matter what the cause of the delay was; the passengers deserve an apology.",
+      "accepted_answers": [
+        "Whatever the cause of the delay, the passengers deserve an apology."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Agreement not needed",
+      "instructions": "Make one sentence from all the tiles. Begin with “Whether or not”.",
+      "prompt_text": "Whether or not / will be / the neighbours approve, / painted yellow / the fence",
+      "accepted_answers": [
+        "Whether or not the neighbours approve, the fence will be painted yellow."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A coach’s farewell",
+      "instructions": "Rewrite the passage. Replace each “It doesn’t matter” expression: use “However” in the first sentence and “Whatever” in the second, and keep the order of the clauses.",
+      "prompt_text": "It doesn’t matter how tired you are, finish the last lap. It doesn’t matter what the result is, shake hands with the other team.",
+      "accepted_answers": [
+        "However tired you are, finish the last lap. Whatever the result is, shake hands with the other team.",
+        "However tired you are, finish the last lap. Whatever the result may be, shake hands with the other team.",
+        "However tired you are, finish the last lap. Whatever the result , shake hands with the other team."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A safety policy",
+      "instructions": "Rewrite the whole passage in a more formal style. Leave out the verb “is” from both concessive clauses and replace “no matter what” with “whatever”.",
+      "prompt_text": "However minor the injury is, it must be recorded. No matter what the hour is, the duty officer must be informed.",
+      "accepted_answers": [
+        "However minor the injury, it must be recorded. Whatever the hour, the duty officer must be informed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.universal-concession"
+    }
+  ]
+}

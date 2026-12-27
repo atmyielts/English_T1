@@ -9,7 +9,11 @@
     "theme": "gig economy",
     "tone": "sky",
     "is_hot": false,
-    "metadata": { "genre": "explainer", "writing_tone": "balanced", "word_count": 482 },
+    "metadata": {
+      "genre": "explainer",
+      "writing_tone": "balanced",
+      "word_count": 482
+    },
     "questions": [
       {
         "id": "q1",
@@ -29,10 +33,10 @@
         "skill": "reading.detail",
         "prompt": "According to the article, how did the apps help small businesses?",
         "options": [
-          "They gave them free advertising on television.",
-          "They allowed them to deliver across the city without hiring their own delivery staff.",
-          "They lowered the cost of ingredients.",
-          "They paid their rent during quiet months."
+          "They gave them free advertising to customers in other districts.",
+          "They let them reach more customers without hiring delivery staff.",
+          "They lowered the price of the ingredients that restaurants buy.",
+          "They paid part of their rent during the quieter months of the year."
         ],
         "answer_index": 1,
         "explanation": "\"A family café that could never have afforded its own delivery staff can suddenly reach customers across the city.\""
@@ -55,10 +59,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer raise the question \"who is really in charge\"?",
         "options": [
-          "To show that riders have complete freedom once they log in",
-          "To suggest that restaurants control the riders",
-          "To point out that riders are, in practice, directed and judged by an algorithm",
-          "To argue that riders should manage the apps themselves"
+          "To show that riders have complete freedom from the moment they log in",
+          "To suggest that restaurants secretly control what riders may do",
+          "To point out that riders are in practice directed and judged by software",
+          "To argue that riders should be allowed to manage the apps themselves"
         ],
         "answer_index": 2,
         "explanation": "\"Once they do, an algorithm decides which orders they are offered, how their performance is rated and ... whether they can keep using the platform.\""
@@ -68,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "What does the final paragraph suggest?",
         "options": [
-          "Customers should stop ordering food.",
-          "The convenience for customers and the effort and risk for riders both deserve to be recognised.",
-          "Governments have already solved the problem.",
-          "Riders earn more than most employees."
+          "Customers should think about giving up meals delivered to the door.",
+          "The customer’s convenience and the rider’s burden are both real.",
+          "Governments have now agreed on how to classify this kind of work.",
+          "Riders take risks because they earn more than most employees do."
         ],
         "answer_index": 1,
         "explanation": "\"The convenience of a meal at the door is real. So is the effort, and the risk, of the person who carries it there.\""

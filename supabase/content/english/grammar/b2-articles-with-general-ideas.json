@@ -1,0 +1,184 @@
+{
+  "item": {
+    "title": "The or no article with general ideas",
+    "explanation_text": "When you talk about something in general, English uses no article with uncountable nouns and plural nouns: “Patience is useful”, “Children learn by copying”, “I’m interested in history.” The word the means that the listener can tell which one you mean. That can come from the situation, from an earlier mention or from the words after the noun: “the patience you showed yesterday”, “the history of our street”.\n\nAn of-phrase or a relative clause often limits the noun and makes the natural: “life” is everything living beings experience, while “the life of a nurse” is one kind of life. An adjective alone does not have this effect. “Modern architecture”, “Uzbek music” and “physical exercise” are still general, so they take no article. Compare “the music they played at the wedding”.\n\nA clause after the noun does not force the if the idea is still general: “I admire people who keep their promises” means any people of that kind. “I thanked the people who helped us” means a definite group. A few general nouns do keep the, because we treat them as one shared thing: the environment, the weather, the economy, the past, the future. “Nature” and “space” (beyond the Earth) take no article.",
+    "contrast_text": "“Coffee keeps me awake” is about coffee in general. “The coffee is cold” is about the cup or pot in front of us. “The coffee grown on this hill is mild” is limited by the words that follow the noun.",
+    "common_error_pattern": "Uzbek and Russian have no articles, so learners either leave the out everywhere or add it to every important idea: “The happiness depends on the health.” Ask whether you mean the idea in general or an identifiable case. A capital letter or an adjective in front of the noun is no reason to add the.",
+    "tags": [
+      "b2",
+      "articles",
+      "zero-article",
+      "abstract-nouns"
+    ],
+    "examples": [
+      {
+        "bad": "The honesty is important in any team.",
+        "good": "Honesty is important in any team."
+      },
+      {
+        "bad": "We were impressed by honesty of the taxi driver who returned the camera.",
+        "good": "We were impressed by the honesty of the taxi driver who returned the camera."
+      },
+      {
+        "bad": "She studied the modern architecture in Prague.",
+        "good": "She studied modern architecture in Prague."
+      },
+      {
+        "bad": "Plastic bags are bad for environment.",
+        "good": "Plastic bags are bad for the environment."
+      }
+    ],
+    "slug": "b2-articles-with-general-ideas",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 440,
+    "focus_area": "articles-general-reference"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Advice from a chess coach",
+      "instructions": "Choose “patience” or “the patience”.",
+      "prompt_text": "In chess, ___ often matters more than speed.",
+      "accepted_answers": [
+        "patience"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A thank-you card",
+      "instructions": "Choose “kindness” or “the kindness”.",
+      "prompt_text": "I will never forget ___ your neighbours showed us on that first evening.",
+      "accepted_answers": [
+        "the kindness"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A course description",
+      "instructions": "Choose “medieval history” or “the medieval history”.",
+      "prompt_text": "This term I’m taking a course in ___ and another in statistics.",
+      "accepted_answers": [
+        "medieval history"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A ranger’s talk",
+      "instructions": "Choose “environment” or “the environment”.",
+      "prompt_text": "The ranger explained how old batteries can harm ___.",
+      "accepted_answers": [
+        "the environment"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "What keeps a phone alive",
+      "instructions": "Choose “batteries” or “the batteries”. The sentence is a general fact.",
+      "prompt_text": "___ lose their charge faster in very cold weather.",
+      "accepted_answers": [
+        "batteries"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A slogan on a gym wall",
+      "instructions": "The slogan is about two general ideas. Remove the words that make it unnatural and keep the rest.",
+      "prompt_text": "The success comes from the regular practice.",
+      "accepted_answers": [
+        "Success comes from regular practice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Notes about a village",
+      "instructions": "One article is missing. Rewrite the sentence with the article in the right place.",
+      "prompt_text": "The film shows life of a shepherd who works alone all summer.",
+      "accepted_answers": [
+        "The film shows the life of a shepherd who works alone all summer."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An interest in stars",
+      "instructions": "One article should not be there. Rewrite the sentence without it.",
+      "prompt_text": "My niece reads everything she can find about the space and the planets.",
+      "accepted_answers": [
+        "My niece reads everything she can find about space and the planets."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From one kitchen to all kitchens",
+      "instructions": "Rewrite the sentence as a general statement about all fresh herbs and all soups. Leave out both “the” and “in this pot”, and use the plural “soups”. Keep the verb “improve”.",
+      "prompt_text": "The fresh herbs improve the soup in this pot.",
+      "accepted_answers": [
+        "Fresh herbs improve soups."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Make it particular",
+      "instructions": "Rewrite the sentence so that it is about one identifiable event. Replace “at weddings” with “at my cousin’s wedding”, put “was” instead of “is”, and make any change the noun “music” now needs. Keep the other words.",
+      "prompt_text": "Music at weddings is often too loud to talk over.",
+      "accepted_answers": [
+        "The music at my cousin’s wedding was often too loud to talk over."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A gardener’s opinion",
+      "instructions": "Make a general statement from all the tiles.",
+      "prompt_text": "tired soil / than / better / is / Good compost / for / expensive fertiliser",
+      "accepted_answers": [
+        "Good compost is better for tired soil than expensive fertiliser.",
+        "Good compost is better than expensive fertiliser for tired soil.",
+        "For tired soil, good compost is better than expensive fertiliser."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An essay opening",
+      "instructions": "Rewrite the whole passage. Remove “the” where the noun is general and keep it where the noun is identifiable. Three of the five should go. Change nothing else.",
+      "prompt_text": "The friendship changes with the age. The friends I made at school live in three countries, and the distance between us is measured in the time zones now.",
+      "accepted_answers": [
+        "Friendship changes with age. The friends I made at school live in three countries, and the distance between us is measured in time zones now."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A guide’s introduction",
+      "instructions": "Rewrite the whole passage, adding “the” in the two places where it is needed. Change nothing else.",
+      "prompt_text": "Silk needs clean water and patience. Silk on this table came from Margilan, and patience of its makers shows in every thread.",
+      "accepted_answers": [
+        "Silk needs clean water and patience. The silk on this table came from Margilan, and the patience of its makers shows in every thread."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.articles-general-reference"
+    }
+  ]
+}

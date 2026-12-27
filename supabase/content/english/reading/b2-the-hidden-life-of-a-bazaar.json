@@ -20,10 +20,10 @@
         "skill": "reading.main_idea",
         "prompt": "What is the writer's main point about the bazaar?",
         "options": [
-          "It is too chaotic for visitors to enjoy.",
-          "It will soon be replaced by supermarkets.",
-          "It is a community built on relationships and trust, not only on buying and selling.",
-          "It is mainly a place for tourists."
+          "It is a confusing place where foreign visitors are often cheated.",
+          "It is losing its customers to supermarkets with fixed prices.",
+          "It is a community held together by relationships and trust.",
+          "It survives mainly because tourists enjoy bargaining with sellers."
         ],
         "answer_index": 2,
         "explanation": "The writer calls it \"a carefully balanced community with its own rules\" and stresses regulars, trust and \"the feeling of being known\"."
@@ -46,10 +46,10 @@
         "skill": "reading.inference",
         "prompt": "How does Gulnora feel when a customer pays the first price without bargaining?",
         "options": [
-          "Pleased, because she earns more money",
+          "Pleased, because she has earned more than she expected to",
           "Slightly disappointed, because there was no real contact",
-          "Angry, because it is against the rules",
-          "Worried that the customer is a thief"
+          "Offended, because the customer has broken a rule of the market",
+          "Worried, because the customer may not come back to her stall"
         ],
         "answer_index": 1,
         "explanation": "She says: \"If someone just pays the first price without saying anything, I feel we haven't really met.\""
@@ -59,10 +59,10 @@
         "skill": "reading.detail",
         "prompt": "Which of these is NOT mentioned as something regulars may receive?",
         "options": [
-          "The best quality",
+          "The best quality she has",
           "A small extra handful",
           "Free home delivery every week",
-          "The chance to pay later"
+          "The chance to pay later when short of cash"
         ],
         "answer_index": 2,
         "explanation": "Regulars get \"the best quality, a small extra handful, or the chance to pay later\". Delivery is mentioned only as something some sellers offer."
@@ -72,10 +72,10 @@
         "skill": "reading.vocabulary",
         "prompt": "\"The story will travel along the aisles faster than any advertisement.\" What does this suggest?",
         "options": [
-          "Sellers advertise by walking around the market.",
-          "News about a dishonest seller spreads quickly among people at the bazaar.",
-          "The bazaar has very long aisles.",
-          "Customers prefer stories to advertisements."
+          "Sellers at the bazaar advertise by walking around the aisles.",
+          "People at the bazaar quickly hear about a seller who has been dishonest.",
+          "Stories about the bazaar attract more visitors than advertising.",
+          "Customers trust a good story more than the quality of the fruit."
         ],
         "answer_index": 1,
         "explanation": "The sentence follows the example of a seller who hides bad fruit: word of dishonesty spreads fast and damages trust."

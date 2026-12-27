@@ -1,0 +1,202 @@
+{
+  "item": {
+    "slug": "a1-adverbs-of-frequency",
+    "title": "Always, usually, sometimes, never: how often?",
+    "level": "A1",
+    "focus_area": "adverbs-of-frequency",
+    "explanation_text": "These words say how often something happens: always (100%), usually, often, sometimes, never (0%).\n\nPut the word before the main verb: “I always walk to school.” “She never eats meat.” Put it after am, is and are: “I am usually at home.” “The bus is often late.” Usually and sometimes can also go at the start: “Sometimes we cook together.”\n\nLonger time phrases such as every day, twice a week and on Mondays go at the end or at the start, not in the middle: “I run every day.” To ask, say “How often do you run?”\n\nNever already means “not”. Do not add don't. In Russian and Uzbek you say “never” and also make the verb negative (никогда не ем; hech qachon yemayman), so learners say “I never don't eat fish.” In English, one “no” is enough: “I never eat fish.”\n\nWord order is the other problem. “I every day go to work” follows Russian and Uzbek order. In English, say “I go to work every day.”",
+    "contrast_text": "“She is always late” has the word after is. “She always comes late” has the word before comes.",
+    "common_error_pattern": "Using two negatives (“I never don't eat fish”) or putting every day in the middle (“I every day drink tea”). Both come from Russian and Uzbek order. Use never with a positive verb, and put every day at the end or at the start.",
+    "tags": [
+      "A1",
+      "adverbs of frequency",
+      "word order",
+      "routines"
+    ],
+    "examples": [
+      {
+        "bad": "I never don't drink cola.",
+        "good": "I never drink cola."
+      },
+      {
+        "bad": "He goes often to the gym.",
+        "good": "He often goes to the gym."
+      },
+      {
+        "bad": "We every day speak English.",
+        "good": "We speak English every day."
+      },
+      {
+        "bad": "She always is busy.",
+        "good": "She is always busy."
+      }
+    ],
+    "status": "published",
+    "sort_order": 440
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Tea with breakfast",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Lola has tea with every breakfast. She ___ drinks tea in the morning. (always / sometimes / never)",
+      "accepted_answers": [
+        "always"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Not for Rustam",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Rustam hates fish. He ___ orders it in a restaurant. (always / usually / never)",
+      "accepted_answers": [
+        "never"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The morning train",
+      "instructions": "Choose the right word.",
+      "prompt_text": "My train is late one or two days a month. It is ___ late. (sometimes / always / never)",
+      "accepted_answers": [
+        "sometimes"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Asking about family visits",
+      "instructions": "Complete the question with two words.",
+      "prompt_text": "A: ___ do you visit your grandparents? B: Twice a month.",
+      "accepted_answers": [
+        "How often"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After class",
+      "instructions": "Write the two words in brackets in the right order.",
+      "prompt_text": "Aziz and his friends ___ football after class. (play / often)",
+      "accepted_answers": [
+        "often play"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "No breakfast",
+      "instructions": "Correct the sentence. Keep the word never.",
+      "prompt_text": "I never don't eat breakfast.",
+      "accepted_answers": [
+        "I never eat breakfast."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Going to work",
+      "instructions": "One word is in the wrong place. Write the whole sentence correctly.",
+      "prompt_text": "She goes always to work by metro.",
+      "accepted_answers": [
+        "She always goes to work by metro."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "English lessons",
+      "instructions": "The words every day are in the wrong place. Write the whole sentence correctly.",
+      "prompt_text": "We every day speak English in class.",
+      "accepted_answers": [
+        "We speak English in class every day.",
+        "Every day we speak English in class.",
+        "We speak English every day in class.",
+        "In class we speak English every day."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A good example",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "late / our teacher / never / is",
+      "accepted_answers": [
+        "Our teacher is never late."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Lost again",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "sometimes / his keys / my brother / forgets",
+      "accepted_answers": [
+        "My brother sometimes forgets his keys.",
+        "Sometimes my brother forgets his keys.",
+        "My brother forgets his keys sometimes."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Sunday in the park",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "is / on Sunday mornings / usually / the park / empty",
+      "accepted_answers": [
+        "The park is usually empty on Sunday mornings.",
+        "On Sunday mornings the park is usually empty.",
+        "Usually the park is empty on Sunday mornings.",
+        "Usually, on Sunday mornings the park is empty."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Shops in my street",
+      "instructions": "Add the word in brackets in the middle of the sentence.",
+      "prompt_text": "The shops here are open on Sundays. (often)",
+      "accepted_answers": [
+        "The shops here are often open on Sundays."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Only water",
+      "instructions": "Say the same thing in one sentence with never. Start with I.",
+      "prompt_text": "I don't drink cola: not at home, not in a café, not at parties.",
+      "accepted_answers": [
+        "I never drink cola."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Who cooks?",
+      "instructions": "Write the question for this answer. Start with How often. Use you.",
+      "prompt_text": "I cook dinner three times a week.",
+      "accepted_answers": [
+        "How often do you cook?",
+        "How often do you cook dinner?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.adverbs-of-frequency"
+    }
+  ]
+}

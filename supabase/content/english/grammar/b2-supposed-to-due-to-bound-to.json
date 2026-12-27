@@ -1,0 +1,195 @@
+{
+  "item": {
+    "title": "Supposed to, due to, bound to, had better",
+    "explanation_text": "English has several expressions that work like modal verbs but give a more exact meaning. All of them are followed by a base verb.\n\nBe supposed to describes what a rule, a plan or people in general expect: “Shoes are supposed to stay outside.” In the past it usually suggests that things went differently: “The parcel was supposed to arrive on Monday” (and it did not). It can also report what people say: “This tea is supposed to be good for you.”\n\nBe due to belongs to timetables and schedules: “The train is due to leave at 7.10.” As a comment on probability, be bound to says that you feel certain about the future or about a present fact: “With that engine, the car is bound to break down.” Be likely to is weaker, and be unlikely to is its negative. Likely and unlikely never describe a duty. Bound to can, mainly in legal or formal language: “Tenants are legally bound to pay on time.” The context shows which meaning is intended.\n\nHad better gives strong advice about one particular situation, often with a hint of trouble if it is ignored: “You’d better call home; your mother is worried.” The form is always had, even for the present or the future; there is no to before the verb, and the negative is had better not. Do not use it for general advice, where should fits: “People should drink enough water.” To somebody senior, it can sound like a threat.",
+    "contrast_text": "“He should be here at six” gives an expectation or advice. “He is due to be here at six” refers to a schedule. “He was supposed to be here at six” suggests that he was not. “He is bound to be here by six” says that the speaker has no doubt.",
+    "common_error_pattern": "Typical errors are to after better (“You had better to go”), would instead of had when expanding ’d better, and supposed without d or without be: “I suppose to work tomorrow.” Note that due to + noun (“due to rain”) is a different expression that gives a cause.",
+    "tags": [
+      "b2",
+      "semi-modals",
+      "expectation",
+      "certainty"
+    ],
+    "examples": [
+      {
+        "bad": "We had better to take a taxi; it’s late.",
+        "good": "We had better take a taxi; it’s late."
+      },
+      {
+        "bad": "I suppose to finish this by Friday.",
+        "good": "I’m supposed to finish this by Friday."
+      },
+      {
+        "bad": "You had not better touch that wire.",
+        "good": "You had better not touch that wire."
+      },
+      {
+        "bad": "With all this traffic we are bound arriving late.",
+        "good": "With all this traffic we are bound to arrive late."
+      }
+    ],
+    "slug": "b2-supposed-to-due-to-bound-to",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 510,
+    "focus_area": "semi-modals"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A missing parcel",
+      "instructions": "Choose “bound” or “supposed”.",
+      "prompt_text": "The books were ___ to arrive on Monday, but it is Thursday and there is still no sign of them.",
+      "accepted_answers": [
+        "supposed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the departures board",
+      "instructions": "Choose “due” or “bound”. The sentence gives a time from the schedule.",
+      "prompt_text": "Flight 214 is ___ to land at 18.40.",
+      "accepted_answers": [
+        "due"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No doubt about it",
+      "instructions": "Choose “bound” or “supposed”. The speaker feels certain.",
+      "prompt_text": "Leave a cake alone with my brothers and it is ___ to disappear.",
+      "accepted_answers": [
+        "bound"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Ice on the steps",
+      "instructions": "Complete the advice with the correct form of the verb in brackets.",
+      "prompt_text": "The steps are icy, so you’d better ___ the handrail. (hold)",
+      "accepted_answers": [
+        "hold"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The museum rule",
+      "instructions": "Write the correct present form of be and the word that completes the expression. The sentence is about a rule. Write three words.",
+      "prompt_text": "In this museum, visitors ___ to use a flash. (not / suppose)",
+      "accepted_answers": [
+        "are not supposed",
+        "aren’t supposed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Time to go",
+      "instructions": "One word should not be there. Rewrite the sentence without it.",
+      "prompt_text": "It’s nearly midnight, so we’d better to go home.",
+      "accepted_answers": [
+        "It’s nearly midnight, so we’d better go home.",
+        "It’s nearly midnight, so we had better go home.",
+        "It is nearly midnight, so we’d better go home.",
+        "It is nearly midnight, so we had better go home."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A sleeping dog",
+      "instructions": "The words of the negative are in the wrong order. Correct the sentence.",
+      "prompt_text": "You had not better wake that dog.",
+      "accepted_answers": [
+        "You had better not wake that dog.",
+        "You’d better not wake that dog."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Weekend work",
+      "instructions": "The first verb phrase is wrong. Correct it so that the sentence is about a duty.",
+      "prompt_text": "I suppose to open the shop tomorrow, but I’ve lost the key.",
+      "accepted_answers": [
+        "I am supposed to open the shop tomorrow, but I’ve lost the key.",
+        "I’m supposed to open the shop tomorrow, but I’ve lost the key.",
+        "I am supposed to open the shop tomorrow, but I have lost the key.",
+        "I’m supposed to open the shop tomorrow, but I have lost the key."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A plan that failed",
+      "instructions": "Rewrite the sentence with “supposed to”. Begin with “The barber”. Keep “at nine”, and add nothing about what really happened.",
+      "prompt_text": "According to the plan, the barber would open at nine.",
+      "accepted_answers": [
+        "The barber was supposed to open at nine."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Feeling certain",
+      "instructions": "Rewrite the sentence with “bound to”. Begin with “They”.",
+      "prompt_text": "I’m sure they will notice the scratch on the door.",
+      "accepted_answers": [
+        "They are bound to notice the scratch on the door.",
+        "They’re bound to notice the scratch on the door."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Exam news",
+      "instructions": "Make one sentence from all the tiles. Begin with “The results”.",
+      "prompt_text": "to be / on Friday / are / The results / due / published",
+      "accepted_answers": [
+        "The results are due to be published on Friday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A message to a flatmate",
+      "instructions": "Rewrite the whole message. Replace the words in brackets with “had better”, “is due to” or “is bound to”, using each once and changing nothing else.",
+      "prompt_text": "The plumber (has an appointment to) come at ten. You (are strongly advised to) move your bicycle, because he (will certainly) trip over it.",
+      "accepted_answers": [
+        "The plumber is due to come at ten. You had better move your bicycle, because he is bound to trip over it.",
+        "The plumber is due to come at ten. You had better move your bicycle, because he’s bound to trip over it.",
+        "The plumber is due to come at ten. You’d better move your bicycle, because he is bound to trip over it.",
+        "The plumber is due to come at ten. You’d better move your bicycle, because he’s bound to trip over it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Notes from a trainee",
+      "instructions": "Three verb phrases contain a mistake. Rewrite the whole passage, correcting only those phrases.",
+      "prompt_text": "New staff are suppose to wear a badge. I left mine at home, so the manager is bound notice. I had better to borrow one.",
+      "accepted_answers": [
+        "New staff are supposed to wear a badge. I left mine at home, so the manager is bound to notice. I had better borrow one.",
+        "New staff are supposed to wear a badge. I left mine at home, so the manager is bound to notice. I’d better borrow one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.semi-modals"
+    }
+  ]
+}

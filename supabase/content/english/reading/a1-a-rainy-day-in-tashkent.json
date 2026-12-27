@@ -19,7 +19,7 @@
           "Jasur buys a new jacket.",
           "Jasur is late for school.",
           "A woman helps Jasur on a rainy day.",
-          "Jasur loses his bag on the bus."
+          "Jasur waits for a bus that does not come."
         ],
         "answer_index": 2,
         "explanation": "It rains, Jasur has no umbrella, and a woman says \"Come here… My umbrella is very big.\""
@@ -68,10 +68,10 @@
         "skill": "reading.vocabulary",
         "prompt": "\"His jacket is wet\" means his jacket is…",
         "options": [
-          "new",
-          "warm",
+          "new and very clean",
+          "not warm enough for October",
           "full of water from the rain",
-          "too small"
+          "too small for him now"
         ],
         "answer_index": 2,
         "explanation": "\"Then the rain starts… Jasur's jacket is wet.\" The rain makes it wet."

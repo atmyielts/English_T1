@@ -1,0 +1,191 @@
+{
+  "item": {
+    "title": "End weight: putting the long and the new last",
+    "explanation_text": "Two sentences can be equally correct and still differ greatly in how easily they are read. Two habits of English explain most of the difference.\n\nThe first is given before new. Readers expect a sentence to start from something they already know and to finish with the news. “The hall was built in 1902. It was designed by a schoolteacher” flows well, because the second sentence starts from the hall. An active second sentence, “A schoolteacher designed it”, starts from a stranger. This is a good reason for choosing the passive.\n\nThe second is end weight: long and complicated parts go last. A clause as subject is usually moved to the end and replaced by it: “It surprised us that nobody had complained.” A long object can move past a short phrase: “She explained to the children every rule that the old game had ever had.” The same movement with a short object is wrong: “She explained to the children it.” With give, send and similar verbs, choose the order that leaves the longer or newer element until last: “He gave the museum a sword that had belonged to his grandfather.” Phrasal verbs behave in the same way: a long object follows the particle.\n\nThese are preferences of style, apart from the rule about short objects, and an unusual order can create emphasis. But when a sentence feels heavy at the front, try moving the weight to the back.",
+    "contrast_text": "“He sent a parcel to his aunt” answers “What did he do?” with the aunt as the final news. “He sent his aunt a parcel” makes the parcel the news. Both are correct; the previous sentence decides which is better.",
+    "common_error_pattern": "Russian and Uzbek show new information by changing the order of words freely. In English the subject must normally stay before the verb, so the tools are the passive, there, it and a different verb pattern. Learners who only move words write “To the museum gave he a sword”.",
+    "tags": [
+      "c2",
+      "information-structure",
+      "end-weight",
+      "cohesion"
+    ],
+    "examples": [
+      {
+        "bad": "That nobody had fed the animals for two days was a shame.",
+        "good": "It was a shame that nobody had fed the animals for two days."
+      },
+      {
+        "bad": "She explained to us it.",
+        "good": "She explained it to us."
+      },
+      {
+        "bad": "He put the letter that he had been writing since breakfast down.",
+        "good": "He put down the letter that he had been writing since breakfast."
+      },
+      {
+        "bad": "The bridge is famous. A blind engineer designed it.",
+        "good": "The bridge is famous. It was designed by a blind engineer."
+      }
+    ],
+    "slug": "c2-end-weight-and-information-flow",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 460,
+    "focus_area": "information-flow"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Start from what we know",
+      "instructions": "Choose “It was painted by” or “A sailor painted”. Keep the topic of the first sentence at the start of the second.",
+      "prompt_text": "This is my favourite picture in the gallery. ___ a sailor during a long winter in port.",
+      "accepted_answers": [
+        "it was painted by"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Something heavy at the end",
+      "instructions": "Write the one word that makes it possible to move the long clause to the end.",
+      "prompt_text": "___ astonished the referee that both teams had arrived in green.",
+      "accepted_answers": [
+        "it"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A short object",
+      "instructions": "Choose “up it” or “it up”.",
+      "prompt_text": "There was a coin on the step, so I picked ___.",
+      "accepted_answers": [
+        "it up"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A long object",
+      "instructions": "Choose “off the meeting” or “the meeting off”. Look at how long the object is.",
+      "prompt_text": "They called ___ that everybody had been dreading since the start of the month.",
+      "accepted_answers": [
+        "off the meeting"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Pronoun out of place",
+      "instructions": "Correct the word order and keep all the words.",
+      "prompt_text": "The dentist explained to me it twice.",
+      "accepted_answers": [
+        "The dentist explained it to me twice.",
+        "The dentist explained it twice to me.",
+        "The dentist twice explained it to me."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A stranded particle",
+      "instructions": "The particle stands too far from its verb. Move it next to the verb.",
+      "prompt_text": "She threw every postcard that her brother had sent from his travels away.",
+      "accepted_answers": [
+        "She threw away every postcard that her brother had sent from his travels."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A lighter beginning",
+      "instructions": "Rewrite the sentence. Begin with “It”.",
+      "prompt_text": "That the oldest runner finished first delighted the crowd.",
+      "accepted_answers": [
+        "It delighted the crowd that the oldest runner finished first."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The same topic twice",
+      "instructions": "Rewrite the second sentence so that it starts from the clock. Begin with “It” and use the passive. Write only the second sentence.",
+      "prompt_text": "The clock above the station stopped in 1987. A retired watchmaker has repaired it.",
+      "accepted_answers": [
+        "It has been repaired by a retired watchmaker.",
+        "It’s been repaired by a retired watchmaker."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "News last",
+      "instructions": "Rewrite the sentence with the order “gave + person + thing”, so that the thing comes last.",
+      "prompt_text": "The old captain gave a compass that had crossed the Pacific twice to his niece.",
+      "accepted_answers": [
+        "The old captain gave his niece a compass that had crossed the Pacific twice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Shift the heavy object",
+      "instructions": "Rewrite the sentence. Move the phrase “with great care” so that it stands directly after the verb.",
+      "prompt_text": "She folded the paper crane that her students had made for the exhibition with great care.",
+      "accepted_answers": [
+        "She folded with great care the paper crane that her students had made for the exhibition."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A long subject waits",
+      "instructions": "Make one sentence from all the tiles. Begin with “It”.",
+      "prompt_text": "that / the answer / never occurred to me / in my pocket / was / It",
+      "accepted_answers": [
+        "It never occurred to me that the answer was in my pocket."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A paragraph about a bridge",
+      "instructions": "Rewrite the passage so that the second and third sentences both begin with “It” and refer to the bridge. Use the passive in both, and do not change the first sentence.",
+      "prompt_text": "The wooden bridge crosses the river near the mill. Two brothers built it in 1931. A flood carried it away last spring.",
+      "accepted_answers": [
+        "The wooden bridge crosses the river near the mill. It was built by two brothers in 1931. It was carried away by a flood last spring.",
+        "The wooden bridge crosses the river near the mill. It was built in 1931 by two brothers. It was carried away by a flood last spring.",
+        "The wooden bridge crosses the river near the mill. It was built in 1931 by two brothers. It was carried away last spring by a flood.",
+        "The wooden bridge crosses the river near the mill. It was built by two brothers in 1931. It was carried away last spring by a flood."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An editor at work",
+      "instructions": "Rewrite the passage as two sentences that are lighter at the front. Begin the first with “It is a pity that” and the second with “It is easy to see why”.",
+      "prompt_text": "That so few people visit the glass museum is a pity. Why the ones who do go there return every year is easy to see.",
+      "accepted_answers": [
+        "It is a pity that so few people visit the glass museum. It is easy to see why the ones who do go there return every year.",
+        "It’s a pity that so few people visit the glass museum. It’s easy to see why the ones who do go there return every year.",
+        "It is a pity that so few people visit the glass museum. It’s easy to see why the ones who do go there return every year.",
+        "It’s a pity that so few people visit the glass museum. It is easy to see why the ones who do go there return every year."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.information-flow"
+    }
+  ]
+}

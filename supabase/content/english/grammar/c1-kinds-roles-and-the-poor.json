@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "The snow leopard, a teacher, the unemployed: articles for kinds and roles",
+    "explanation_text": "English has three ways to talk about a whole kind. The bare plural is the everyday one: “Snow leopards live alone.” The + singular treats the kind as a type and suits animals, plants, inventions and instruments in descriptive or scientific writing: “The snow leopard is a solitary hunter”, “Who invented the bicycle?” A/an + singular picks any example as typical: “A bicycle needs air in its tyres.” The last form cannot be used for what is true only of the kind as a whole. You can say “The snow leopard is rare” or “Snow leopards are rare”, but “A snow leopard is rare” is wrong in this sense.\n\nFor jobs and roles, use a/an after be and become when many people can have the role: “She became a judge.” When only one person holds the position, the article is often dropped: “She was elected president”, “as head of the department”, “He was appointed captain.” The is also possible: “She is the captain.”\n\nThe + adjective names a group of people: the poor, the elderly, the unemployed, the injured. The phrase is plural without -s, so it takes a plural verb, and it means the group and never one person. For one person or a part of the group, add a noun: “an unemployed man”, “two injured players”. Many writers now prefer older people or people without work, which sound more respectful.\n\nMany nationality adjectives ending in -ese, -ch or -sh follow the same pattern: the Japanese, the French, the British. Others have a separate noun with -s: the Turks, the Poles, the Danes, the Czechs.",
+    "contrast_text": "“The wheel changed transport” is about an invention. “The wheel is broken” is about one wheel. “Wheels are round” is a general fact. Only the first two use the, and only the context shows whether the kind or a particular object is meant.",
+    "common_error_pattern": "Without articles in Uzbek or Russian, learners drop a/an with professions (“My mother is doctor”) and add -s or a singular verb to the group form (“The poors needs help”). Uzbek kambag‘allar and Russian бедные are plural words; English the poor has no plural ending.",
+    "tags": [
+      "c1",
+      "articles",
+      "generic-reference",
+      "nominal-adjectives"
+    ],
+    "examples": [
+      {
+        "bad": "My mother is engineer.",
+        "good": "My mother is an engineer."
+      },
+      {
+        "bad": "The unemployed was invited to the training.",
+        "good": "The unemployed were invited to the training."
+      },
+      {
+        "bad": "A tiger is in danger of extinction.",
+        "good": "The tiger is in danger of extinction."
+      },
+      {
+        "bad": "She was elected a chairwoman of the committee.",
+        "good": "She was elected chairwoman of the committee."
+      },
+      {
+        "bad": "I met a homeless near the station.",
+        "good": "I met a homeless man near the station."
+      }
+    ],
+    "slug": "c1-kinds-roles-and-the-poor",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 550,
+    "focus_area": "generic-articles"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A line in an encyclopedia",
+      "instructions": "Choose “a”, “the” or “most”. The sentence is about the whole kind.",
+      "prompt_text": "___ snow leopard is found in the high mountains of Central and South Asia.",
+      "accepted_answers": [
+        "the"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new job",
+      "instructions": "Write the missing article.",
+      "prompt_text": "After ten years as ___ nurse, she opened a bakery.",
+      "accepted_answers": [
+        "a"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One post, one person",
+      "instructions": "Choose “captain” or “a captain”. Each team has only one.",
+      "prompt_text": "Ravshan was appointed ___ of the national team at twenty-two.",
+      "accepted_answers": [
+        "captain"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Help after the accident",
+      "instructions": "Choose “injured” or “the injured”. The phrase is about a group of people.",
+      "prompt_text": "Local drivers took ___ to hospital before the ambulances arrived.",
+      "accepted_answers": [
+        "the injured"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Agreement",
+      "instructions": "Choose “has” or “have”.",
+      "prompt_text": "The elderly ___ the most to gain from a bench at every bus stop.",
+      "accepted_answers": [
+        "have"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Form of a group noun",
+      "instructions": "One word is in the wrong form. Correct it.",
+      "prompt_text": "The charity collects warm clothes for the homelesses.",
+      "accepted_answers": [
+        "The charity collects warm clothes for the homeless."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A father’s profession",
+      "instructions": "One word is missing. Rewrite the sentence with it.",
+      "prompt_text": "Her father is architect who restores old bridges.",
+      "accepted_answers": [
+        "Her father is an architect who restores old bridges."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "True of the whole kind",
+      "instructions": "The first article is wrong, because the fact is about the species and not about one animal. Correct it and keep the singular noun.",
+      "prompt_text": "A dodo has been extinct since the seventeenth century.",
+      "accepted_answers": [
+        "The dodo has been extinct since the seventeenth century."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From plural to type",
+      "instructions": "Rewrite the sentence in the style of an encyclopedia. Begin with “The” and use the singular of the first noun.",
+      "prompt_text": "Hedgehogs sleep through the winter.",
+      "accepted_answers": [
+        "The hedgehog sleeps through the winter."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One member of the group",
+      "instructions": "Rewrite the sentence so that it is about one man. Replace “the unemployed” with a three-word phrase that ends in “man”.",
+      "prompt_text": "The course gave the unemployed a reason to get up early.",
+      "accepted_answers": [
+        "The course gave an unemployed man a reason to get up early.",
+        "The course gave one unemployed man a reason to get up early."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A vote at the club",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "elected / of the chess club / was / Malika / president",
+      "accepted_answers": [
+        "Malika was elected president of the chess club."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A paragraph about an instrument",
+      "instructions": "Rewrite the whole passage. Change the bare plural in the first sentence to “the” + singular, and make every other word agree. Change nothing in the second sentence.",
+      "prompt_text": "Violins have four strings and are played with a bow. A violin in a museum may sound wonderful, but nobody hears it.",
+      "accepted_answers": [
+        "The violin has four strings and is played with a bow. A violin in a museum may sound wonderful, but nobody hears it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A volunteer’s profile",
+      "instructions": "Four articles are missing. Rewrite the whole passage with them, using “a”, “an” or “the”, and change nothing else.",
+      "prompt_text": "Nargiza is accountant, but on Saturdays she works as guide at Museum of Arts. Last winter she started free tours for blind.",
+      "accepted_answers": [
+        "Nargiza is an accountant, but on Saturdays she works as a guide at the Museum of Arts. Last winter she started free tours for the blind."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.generic-articles"
+    }
+  ]
+}

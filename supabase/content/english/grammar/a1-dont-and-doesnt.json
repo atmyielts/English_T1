@@ -1,0 +1,207 @@
+{
+  "item": {
+    "slug": "a1-dont-and-doesnt",
+    "title": "I don't, she doesn't: negatives in the present",
+    "level": "A1",
+    "focus_area": "present-simple-negatives",
+    "explanation_text": "To say that something is not true or does not happen, put don't or doesn't before the verb. Use don't with I, you, we and they: “I don't eat fish.” “They don't live here.” Use doesn't with he, she, it and one person or thing: “He doesn't eat fish.” “This lift doesn't work.”\n\nAfter doesn't, the verb has no -s: “She likes tea” becomes “She doesn't like tea.” The full forms are do not and does not. We use them more in writing.\n\nDo not use don't with the verb be. Say “I'm not hungry” and “She isn't here.” With can, say can't.\n\nIn Russian, one small word (не) goes before the verb. In Uzbek, a small part (-ma-) goes inside the verb. So learners often say “I not understand” or “She not works.” In English, not alone is not enough. It needs do or does: “I don't understand.” “She doesn't work.”",
+    "contrast_text": "“I'm not a student” is about who I am, so it uses be. “I don't study” is about what I do, so it uses don't.",
+    "common_error_pattern": "Putting not or no straight before the verb (“I not know”), or keeping the -s after doesn't (“He doesn't knows”). In Uzbek and Russian the verb still changes with the person in a negative. In English, does already shows it.",
+    "tags": [
+      "A1",
+      "present simple",
+      "negatives"
+    ],
+    "examples": [
+      {
+        "bad": "I not understand the question.",
+        "good": "I don't understand the question."
+      },
+      {
+        "bad": "My father doesn't drinks coffee.",
+        "good": "My father doesn't drink coffee."
+      },
+      {
+        "bad": "She don't have a car.",
+        "good": "She doesn't have a car."
+      },
+      {
+        "bad": "I don't tired.",
+        "good": "I'm not tired."
+      }
+    ],
+    "status": "published",
+    "sort_order": 430
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "An old phone",
+      "instructions": "Choose the right form.",
+      "prompt_text": "My grandfather ___ a smartphone. He has an old phone with buttons. (doesn't have / don't have)",
+      "accepted_answers": [
+        "doesn't have"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A free day",
+      "instructions": "Choose the right form.",
+      "prompt_text": "We ___ lessons on Sundays. (doesn't have / don't have)",
+      "accepted_answers": [
+        "don't have"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the bus",
+      "instructions": "Choose the right form of the verb.",
+      "prompt_text": "This bus doesn't ___ at the museum. (stop / stops)",
+      "accepted_answers": [
+        "stop"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a big lunch",
+      "instructions": "Choose the right words.",
+      "prompt_text": "I ___ hungry, thank you. (don't / am not)",
+      "accepted_answers": [
+        "am not",
+        "'m not"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No meat, please",
+      "instructions": "Write the negative form of the verb in brackets.",
+      "prompt_text": "Nodir is a vegetarian. He ___ meat. (eat)",
+      "accepted_answers": [
+        "doesn't eat",
+        "does not eat"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new address",
+      "instructions": "Write the negative form of the verb in brackets.",
+      "prompt_text": "My parents ___ in the city now. Their new house is in a village. (live)",
+      "accepted_answers": [
+        "don't live",
+        "do not live"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In class",
+      "instructions": "Write the negative form of the verb in brackets.",
+      "prompt_text": "Sorry, I ___ the answer. (know)",
+      "accepted_answers": [
+        "don't know",
+        "do not know"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A difficult word",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I not understand this word.",
+      "accepted_answers": [
+        "I don't understand this word.",
+        "I do not understand this word."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Computer problems",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "My laptop doesn't works today.",
+      "accepted_answers": [
+        "My laptop doesn't work today.",
+        "My laptop does not work today.",
+        "My laptop isn't working today.",
+        "My laptop is not working today."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too loud",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "She don't like loud music.",
+      "accepted_answers": [
+        "She doesn't like loud music.",
+        "She does not like loud music."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Closed today",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "doesn't / on Mondays / open / the museum",
+      "accepted_answers": [
+        "The museum doesn't open on Mondays.",
+        "On Mondays the museum doesn't open."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No coffee at night",
+      "instructions": "Make this sentence negative.",
+      "prompt_text": "Malika drinks coffee in the evening.",
+      "accepted_answers": [
+        "Malika doesn't drink coffee in the evening.",
+        "Malika does not drink coffee in the evening."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A quiet morning",
+      "instructions": "Make this sentence negative.",
+      "prompt_text": "The children watch TV before school.",
+      "accepted_answers": [
+        "The children don't watch TV before school.",
+        "The children do not watch TV before school."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One sport only",
+      "instructions": "Write one negative sentence with the words in brackets. Do not use never.",
+      "prompt_text": "Timur loves football, but he hates tennis. (he / play / tennis)",
+      "accepted_answers": [
+        "He doesn't play tennis.",
+        "He does not play tennis.",
+        "Timur doesn't play tennis.",
+        "Timur does not play tennis."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-simple-negatives"
+    }
+  ]
+}

@@ -25,8 +25,8 @@
   "children": [
     {
       "title": "Read the internal fact sheet",
-      "instructions": "Read the internal fact sheet prepared before the briefing. Then answer the questions.",
-      "prompt_text": "INTERNAL: not for distribution\n• Capacity of the main area: 8,000. Peak attendance last night: approximately 9,500. The gate scanners failed to count people re-entering.\n• The area was closed from 20:10 to 22:05 on the advice of the police and our safety officer. No serious injuries; two people were treated for heat exhaustion.\n• About 1,200 ticket holders were refused entry during the closure.\n• Agreed remedy: a full refund or free entry on another day for anyone refused entry. Scanner software patched overnight; extra staff on all gates.\n• Do NOT speculate about the scanner supplier's liability: a legal review is under way.",
+      "instructions": "In an hour you’ll be standing in front of the press. Go through the fact sheet and sort it: what can you say, what should you say first, and what must stay in this room?",
+      "prompt_text": "INTERNAL: not for distribution\n• Capacity of the main area: 8,000. Peak attendance last night: approximately 9,500. Evening tickets sold: 7,800. Visitors with day tickets are let back in only while there is room, but the gate scanners failed to count people re-entering.\n• The area was closed from 20:10 to 22:05 on the advice of the police and our safety officer. No serious injuries; two people were treated for heat exhaustion.\n• About 1,200 ticket holders were refused entry during the closure.\n• Agreed remedy: a full refund or free entry on another day for anyone refused entry. Scanner software patched overnight; extra staff on all gates.\n• Do NOT speculate about the scanner supplier's liability: a legal review is under way.",
       "estimated_minutes": 6,
       "target_skill_key": "reading.detail",
       "kind": "read",
@@ -35,29 +35,29 @@
         {
           "prompt": "Why did attendance exceed capacity?",
           "options": [
-            "More tickets were sold than planned",
-            "The gate scanners didn't count re-entries",
-            "Security let people in without tickets"
+            "More tickets had been sold than the area could hold",
+            "Some visitors were let in without showing a ticket",
+            "People coming back in were not counted"
           ],
-          "answer_index": 1,
-          "explanation": "\"The gate scanners failed to count people re-entering.\""
+          "answer_index": 2,
+          "explanation": "With 7,800 evening tickets for 8,000 places, the evening was not oversold. But visitors with day tickets came back in, and “the gate scanners failed to count people re-entering”."
         },
         {
           "prompt": "What must you avoid saying in public?",
           "options": [
-            "The details of the refund offer",
-            "Anything about the scanner supplier's responsibility",
-            "When the area was closed"
+            "Who may be to blame for the scanners",
+            "How many ticket holders were refused entry",
+            "What the police advised that evening"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Do NOT speculate about the scanner supplier's liability.\""
         },
         {
           "prompt": "What is offered to people who were refused entry?",
           "options": [
-            "A partial refund",
-            "A full refund or free entry on another day",
-            "Free food vouchers"
+            "Part of the price back and a voucher for food",
+            "Their money back or entry on another day",
+            "A free ticket for next year’s festival"
           ],
           "answer_index": 1,
           "explanation": "\"A full refund or free entry on another day for anyone refused entry.\""
@@ -80,11 +80,11 @@
         {
           "prompt": "What is the journalist's central accusation?",
           "options": [
-            "The festival deliberately oversold tickets and endangered people",
-            "The food was unsafe",
-            "The police closed the event for no reason"
+            "The organisers hid the number of injured people",
+            "The police closed the area without a good reason",
+            "The festival sold too many tickets for profit"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Isn't the truth that you simply oversold the event to make money, and put people's safety at risk?\""
         },
         {
@@ -105,7 +105,7 @@
     },
     {
       "title": "Answer on the record",
-      "instructions": "Answer the journalist on the record. Acknowledge people's experience, correct the inaccurate claim without being combative, state what happened and what has changed, and stay within what you are allowed to say.",
+      "instructions": "Answer the journalist on the record. Begin with the people who were turned away. Then correct the claim about the tickets without sounding aggressive, state what happened, and say what you are offering and what has changed. Say nothing about who may be to blame for the scanners.",
       "prompt_text": "Journalist: So isn't the truth that you oversold the event and put people at risk?",
       "estimated_minutes": 5,
       "target_skill_key": "speaking.task_completion",
@@ -115,18 +115,7 @@
       "goal": "Give a composed, accurate answer that corrects the record and sets out the remedy.",
       "points": [
         {
-          "label": "acknowledge people's experience",
-          "any": [
-            "apolog*",
-            "sorry",
-            "regret",
-            "frustrat*",
-            "disappoint*",
-            "understand"
-          ]
-        },
-        {
-          "label": "correct the claim calmly",
+          "label": "correct the claim that you oversold the event",
           "any": [
             "not the case",
             "wasn't",
@@ -137,7 +126,23 @@
             "re enter*",
             "re entry",
             "re entries",
-            "count*"
+            "count*",
+            "7 800",
+            "7800",
+            "fewer tickets",
+            "eight thousand",
+            "8 000",
+            "not oversell",
+            "not oversold",
+            "isn’t true",
+            "not true",
+            "not correct",
+            "incorrect",
+            "not accurate",
+            "came back in",
+            "coming back",
+            "day tickets",
+            "scan*"
           ]
         },
         {
@@ -146,11 +151,16 @@
             "safety",
             "police",
             "precaution*",
-            "closed",
             "closure",
             "heat",
             "treated",
-            "no serious"
+            "no serious",
+            "close*",
+            "safe",
+            "hospital",
+            "injur*",
+            "two hours",
+            "medical"
           ]
         },
         {
@@ -162,7 +172,18 @@
             "patched",
             "fixed",
             "extra staff",
-            "additional staff"
+            "additional staff",
+            "money back",
+            "their money",
+            "another evening",
+            "other day",
+            "new software",
+            "repaired",
+            "more staff",
+            "more people",
+            "update*",
+            "tonight",
+            "compensat*"
           ]
         }
       ],
@@ -226,7 +247,13 @@
             "extra staff",
             "additional staff",
             "fixed",
-            "measures"
+            "measures",
+            "updated",
+            "more staff",
+            "repaired",
+            "corrected",
+            "staff at every",
+            "new procedure*"
           ]
         }
       ],

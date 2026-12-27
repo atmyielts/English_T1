@@ -7,7 +7,7 @@ export const track: Track = {
   summary: {
     en: 'Workplace English for receptionists, nurses, doctors and international patient coordinators at private clinics: register patients, ask about symptoms, give clear instructions, explain services and prices, take a patient history, explain a diagnosis, hand over patients and support medical tourists and their families.',
     ru: 'Профессиональный английский для администраторов, медсестёр, врачей и координаторов иностранных пациентов в частных клиниках: регистрация пациентов, расспрос о симптомах, понятные инструкции, услуги и цены, сбор анамнеза, объяснение диагноза, передача смены и сопровождение медицинских туристов и их родственников.',
-    uz: 'Xususiy klinikalardagi administratorlar, hamshiralar, shifokorlar va xorijiy bemorlar koordinatorlari uchun ish joyidagi ingliz tili: bemorlarni ro‘yxatga olish, alomatlar haqida so‘rash, aniq ko‘rsatmalar berish, xizmatlar va narxlarni tushuntirish, anamnez yig‘ish, tashxisni tushuntirish, navbat topshirish hamda tibbiy sayyohlar va ularning oilalariga yordam berish.',
+    uz: 'Xususiy klinikalardagi administratorlar, hamshiralar, shifokorlar va xorijiy bemorlar koordinatorlari uchun ingliz tili: bemorlarni ro‘yxatga olish, alomatlar haqida so‘rash, aniq ko‘rsatmalar berish, xizmatlar va narxlarni tushuntirish, anamnez yig‘ish, tashxisni tushuntirish, smena topshirish hamda tibbiy sayyohlar va ularning oilalariga yordam berish.',
   },
 
   scenarios: [
@@ -20,7 +20,7 @@ export const track: Track = {
       goal: {
         en: 'Greet Mr. Moore, register him, find a suitable appointment today and explain where to go and what to bring.',
         ru: 'Поприветствуйте г-на Мура, зарегистрируйте его, найдите удобное время приёма на сегодня и объясните, куда пройти и что взять с собой.',
-        uz: 'Mur janoblari bilan salomlashing, uni ro‘yxatga oling, bugun uchun qulay qabul vaqtini toping va qayerga borish hamda nima olib kelish kerakligini tushuntiring.',
+        uz: 'Janob Mur bilan salomlashing, uni ro‘yxatga oling, bugun uchun qulay qabul vaqtini toping va qayerga borish hamda nima olib kelish kerakligini tushuntiring.',
       },
       difficulty: 'easy',
       opening: "Hello, good afternoon. I don't have an appointment, but I'd really like to see a skin doctor today. Is that possible?",
@@ -60,7 +60,7 @@ export const track: Track = {
       goal: {
         en: 'Explain the diagnosis in plain words, describe the three parts of the treatment plan, respond kindly to his worries and check that he understands.',
         ru: 'Объясните диагноз простыми словами, опишите три части плана лечения, бережно ответьте на его опасения и убедитесь, что он всё понял.',
-        uz: 'Tashxisni oddiy so‘zlar bilan tushuntiring, davolash rejasining uch qismini tasvirlang, xavotirlariga mehr bilan javob bering va tushunganini tekshiring.',
+        uz: 'Tashxisni oddiy so‘zlar bilan tushuntiring, davolash rejasining uch qismini aytib bering, xavotirlariga mehr bilan javob bering va tushunganini tekshiring.',
       },
       difficulty: 'medium',
       opening: 'Doctor, my daughter said the results are ready. Please tell me the truth. Is it very bad?',
@@ -80,7 +80,7 @@ export const track: Track = {
       goal: {
         en: 'Calm Mr. Abenov, explain the reason for the delay, leave medical details to the surgeon and agree on a clear plan for updates.',
         ru: 'Успокойте г-на Абенова, объясните причину задержки, оставьте медицинские подробности хирургу и договоритесь о чётком порядке информирования.',
-        uz: 'Abenov janoblarini tinchlantiring, kechikish sababini tushuntiring, tibbiy tafsilotlarni jarrohga qoldiring va xabar berib turish bo‘yicha aniq rejani kelishib oling.',
+        uz: 'Janob Abenovni tinchlantiring, kechikish sababini tushuntiring, tibbiy tafsilotlarni jarrohga qoldiring va xabar berib turish bo‘yicha aniq rejani kelishib oling.',
       },
       difficulty: 'hard',
       opening: "Are you in charge here? My mother's operation was at nine o'clock and nobody has told me anything! What is going on?",
@@ -118,7 +118,7 @@ export const track: Track = {
       situation: {
         en: 'Mr. Sergei Lebedev from Yekaterinburg has emailed Navbahor Medical Centre to ask about a full health check-up during his business trip to Tashkent next month. Reply: the full check-up package takes about three hours and includes a consultation with a therapist, blood tests, an ECG and an abdominal ultrasound. The price is 1,200,000 so‘m, payable in cash or by card. You will give him an invoice and a medical report in English or Russian for his insurer, but he should check with his insurer whether the check-up is covered. Offer two possible dates.',
         ru: 'Сергей Лебедев из Екатеринбурга написал в Navbahor Medical Centre: он хочет пройти полное обследование во время командировки в Ташкент в следующем месяце. Ответьте: полный пакет занимает около трёх часов и включает консультацию терапевта, анализы крови, ЭКГ и УЗИ брюшной полости. Стоимость — 1 200 000 сумов, оплата наличными или картой. Вы выдадите счёт и медицинское заключение на английском или русском для страховой компании, но ему стоит уточнить у страховщика, покрывается ли обследование. Предложите две возможные даты.',
-        uz: 'Yekaterinburglik Sergey Lebedev Navbahor Medical Centre’ga xat yozib, kelasi oy Toshkentga xizmat safari chog‘ida to‘liq tibbiy ko‘rikdan o‘tish haqida so‘ragan. Javob yozing: to‘liq ko‘rik paketi taxminan uch soat davom etadi va terapevt konsultatsiyasi, qon tahlillari, EKG va qorin bo‘shlig‘i UTTsini o‘z ichiga oladi. Narxi — 1 200 000 so‘m, naqd yoki karta orqali to‘lanadi. Sug‘urta kompaniyasi uchun ingliz yoki rus tilida hisob-faktura va tibbiy xulosa berasiz, lekin ko‘rik sug‘urta bilan qoplanishini u sug‘urtachisidan aniqlashi kerak. Ikkita mumkin bo‘lgan sanani taklif qiling.',
+        uz: 'Yekaterinburglik Sergey Lebedev Navbahor Medical Centre’ga xat yozib, kelasi oy Toshkentga xizmat safari chog‘ida to‘liq tibbiy ko‘rikdan o‘tish haqida so‘ragan. Javob yozing: to‘liq ko‘rik paketi taxminan uch soat davom etadi va terapevt konsultatsiyasi, qon tahlillari, EKG va qorin bo‘shlig‘i UTTsini o‘z ichiga oladi. Narxi — 1 200 000 so‘m, naqd yoki karta orqali to‘lanadi. Sug‘urta kompaniyasi uchun ingliz yoki rus tilida hisob-faktura va tibbiy xulosa berasiz, lekin sug‘urta bu ko‘rikni qoplaydimi-yo‘qmi, buni u sug‘urta kompaniyasidan o‘zi aniqlashi kerak. Kelishi mumkin bo‘lgan ikkita sanani taklif qiling.',
       },
       starter: 'Subject: Your enquiry about a health check-up\n\nDear Mr. Lebedev,\n\nThank you for your email and your interest in our clinic.\n\nOur full check-up package …\n\nPrice and payment: …\n\nInsurance: …\n\nWe can offer the following dates: …\n\nKind regards,\n',
       checklist: [
@@ -134,8 +134,8 @@ export const track: Track = {
       kind: 'report',
       situation: {
         en: 'A cardiologist from a partner clinic in Istanbul will review a patient by video call tomorrow. Write a short history summary in English. Patient: Mr. Igor Volkov, 56, from Novosibirsk. Main complaint: shortness of breath on stairs and short episodes of chest pressure for one month, better with rest. Past history: high blood pressure for eight years; appendix removed 15 years ago. Medication: one blood pressure tablet every morning. No known allergies. Family history: his father had a heart attack at 60. Social history: office manager; stopped smoking last year after 20 years.',
-        ru: 'Завтра кардиолог из клиники-партнёра в Стамбуле проконсультирует пациента по видеосвязи. Напишите на английском краткий анамнез. Пациент: Игорь Волков, 56 лет, Новосибирск. Основная жалоба: в течение месяца одышка при подъёме по лестнице и короткие эпизоды давящей боли в груди, проходящие в покое. Анамнез: гипертония восемь лет; 15 лет назад удалён аппендикс. Лекарства: одна таблетка от давления каждое утро. Аллергии не известны. Семейный анамнез: у отца в 60 лет был инфаркт. Социальный анамнез: офис-менеджер; бросил курить в прошлом году после 20 лет курения.',
-        uz: 'Ertaga Istanbuldagi hamkor klinikaning kardiologi bemorni video qo‘ng‘iroq orqali ko‘rib chiqadi. Ingliz tilida qisqa anamnez yozing. Bemor: Igor Volkov, 56 yosh, Novosibirsk. Asosiy shikoyat: bir oydan beri zinadan chiqqanda nafas qisishi va dam olganda o‘tib ketadigan qisqa muddatli ko‘krak siqilishi. O‘tgan kasalliklar: sakkiz yildan beri yuqori qon bosimi; 15 yil oldin appenditsit olib tashlangan. Dorilar: har kuni ertalab qon bosimi uchun bitta tabletka. Ma’lum allergiyasi yo‘q. Oilaviy anamnez: otasi 60 yoshida infarkt bo‘lgan. Ijtimoiy anamnez: ofis menejeri; 20 yil chekkanidan keyin o‘tgan yili tashlagan.',
+        ru: 'Завтра кардиолог из клиники-партнёра в Стамбуле проконсультирует пациента по видеосвязи. Напишите на английском краткий анамнез. Пациент: Игорь Волков, 56 лет, Новосибирск. Основная жалоба: в течение месяца одышка при подъёме по лестнице и короткие эпизоды давящей боли в груди, проходящие в покое. Анамнез: гипертония восемь лет; 15 лет назад удалён аппендикс. Лекарства: одна таблетка от давления каждое утро. Аллергии не выявлено. Семейный анамнез: у отца в 60 лет был инфаркт. Социальный анамнез: офис-менеджер; бросил курить в прошлом году после 20 лет курения.',
+        uz: 'Ertaga Istanbuldagi hamkor klinikaning kardiologi bemorni video qo‘ng‘iroq orqali ko‘rib chiqadi. Ingliz tilida qisqa anamnez yozing. Bemor: Igor Volkov, 56 yosh, Novosibirsk. Asosiy shikoyat: bir oydan beri zinadan chiqqanda nafas qisishi va dam olganda o‘tib ketadigan qisqa muddatli ko‘krak siqilishi. O‘tgan kasalliklar: sakkiz yildan beri yuqori qon bosimi; 15 yil oldin ko‘richagi olib tashlangan. Dorilar: har kuni ertalab qon bosimi uchun bitta tabletka. Ma’lum allergiyasi yo‘q. Oilaviy anamnez: otasi 60 yoshida infarkt bo‘lgan. Ijtimoiy anamnez: ofis menejeri; 20 yil chekkanidan keyin o‘tgan yili tashlagan.',
       },
       starter: 'Patient history summary\n\nPatient: \nDate: \nFor: \n\nPresenting complaint:\n\nHistory of presenting complaint:\n\nPast medical history:\n\nMedication and allergies:\n\nFamily history:\n\nSocial history:\n\nQuestion for the specialist:\n',
       checklist: [
@@ -151,8 +151,8 @@ export const track: Track = {
       kind: 'email',
       situation: {
         en: 'You are Doctor Yusupov at a private hospital in Samarkand. Write a referral email to Doctor Azimova, a cardiologist at a partner clinic in Tashkent. Patient: Mr. Rustam Akbarov, 60, admitted on 14 October with pneumonia, now stable and improving. Yesterday his ECG showed an irregular heartbeat, which he has never had before. Ask her to see him within a week after discharge for a second opinion. Attach the ECG and the blood results. Mention that the patient speaks Uzbek and Russian.',
-        ru: 'Вы доктор Юсупов из частной больницы в Самарканде. Напишите письмо-направление доктору Азимовой, кардиологу клиники-партнёра в Ташкенте. Пациент: Рустам Акбаров, 60 лет, поступил 14 октября с пневмонией, сейчас состояние стабильное, идёт на поправку. Вчера ЭКГ показала нарушение ритма, которого раньше не было. Попросите принять его в течение недели после выписки для второго мнения. Приложите ЭКГ и анализы крови. Укажите, что пациент говорит по-узбекски и по-русски.',
-        uz: 'Siz Samarqanddagi xususiy shifoxonaning shifokori Yusupovsiz. Toshkentdagi hamkor klinikaning kardiologi doktor Azimovaga yo‘llanma xati yozing. Bemor: Rustam Akbarov, 60 yosh, 14-oktabrda zotiljam bilan yotqizilgan, hozir ahvoli barqaror va tuzalib bormoqda. Kecha EKG yurak ritmi buzilganini ko‘rsatdi, ilgari bunday bo‘lmagan. Uni kasalxonadan chiqqanidan keyin bir hafta ichida ikkinchi fikr uchun ko‘rishini so‘rang. EKG va qon tahlili natijalarini ilova qiling. Bemor o‘zbek va rus tillarida gaplashishini qayd eting.',
+        ru: 'Вы доктор Юсупов из частной больницы в Самарканде. Напишите письмо-направление доктору Азимовой, кардиологу клиники-партнёра в Ташкенте. Пациент: Рустам Акбаров, 60 лет, поступил 14 октября с пневмонией, сейчас состояние стабильное, идёт на поправку. Вчера ЭКГ показала нарушение ритма, которого раньше не было. Попросите принять его в течение недели после выписки, чтобы получить второе мнение. Приложите ЭКГ и анализы крови. Укажите, что пациент говорит по-узбекски и по-русски.',
+        uz: 'Siz Samarqanddagi xususiy shifoxonaning shifokori Yusupovsiz. Toshkentdagi hamkor klinikaning kardiologi doktor Azimovaga yo‘llanma xati yozing. Bemor: Rustam Akbarov, 60 yosh, 14-oktabrda zotiljam bilan yotqizilgan, hozir ahvoli barqaror va tuzalib bormoqda. Kecha EKG yurak ritmi buzilganini ko‘rsatdi, ilgari bunday bo‘lmagan. Uni kasalxonadan chiqqanidan keyin bir hafta ichida ko‘rib, o‘z xulosasini aytishini so‘rang. EKG va qon tahlili natijalarini ilova qiling. Bemor o‘zbek va rus tillarida gaplashishini qayd eting.',
       },
       starter: 'Subject: Referral: Mr. Rustam Akbarov, 60\n\nDear Doctor Azimova,\n\nI am writing to refer …\n\nBackground: …\n\nReason for referral: …\n\nI would be grateful if you could …\n\nAttached: …\n\nKind regards,\nDoctor Yusupov',
       checklist: [
@@ -226,10 +226,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'A patient arrives. What do you say first?', options: ['Good morning. How can I help you?', 'What do you want?', 'Wait there.'], answer: 0 },
-            { q: "You need the patient's ID. You say:", options: ['Give passport.', 'Could I see your passport, please?', 'Passport now.'], answer: 1 },
-            { q: 'The patient wants a different day. You ask:', options: ['Why are you late?', 'Are you ill?', 'Would you like to change your appointment?'], answer: 2 },
-            { q: "'The doctor is available' means the doctor…", options: ['is on holiday', 'is free to see you', 'is very busy'], answer: 1 },
+            { q: 'A patient arrives. What do you say first?', options: ['Good morning. What is wrong with you?', 'Good morning. How can I help you?', 'Good morning. Who sent you here?'], answer: 1 },
+            { q: "You need the patient's ID. You say:", options: ['Could you see my passport, please?', 'I need to look your passport, please.', 'Could I see your passport, please?'], answer: 2 },
+            { q: 'The patient wants a different day. You ask:', options: ['Would you like to change your appointment?', 'Would you like to cancel your visit?', "Why didn't you choose a better day?"], answer: 0 },
+            { q: "'The doctor is available' means the doctor…", options: ['is free to see you', 'is on the second floor', 'is with another patient'], answer: 0 },
           ],
         },
         {
@@ -311,7 +311,7 @@ export const track: Track = {
         { en: 'When did it start?', ru: 'Когда это началось?', uz: 'Bu qachon boshlandi?' },
         { en: 'How long have you had this pain?', ru: 'Как давно у вас эта боль?', uz: 'Bu og‘riq qachondan beri bor?' },
         { en: 'On a scale of one to ten, how bad is the pain?', ru: 'По шкале от одного до десяти, насколько сильная боль?', uz: 'Birdan o‘ngacha baholasangiz, og‘riq qanchalik kuchli?' },
-        { en: 'Do you have a temperature?', ru: 'У вас есть температура?', uz: 'Haroratingiz bormi?' },
+        { en: 'Do you have a temperature?', ru: 'У вас есть температура?', uz: 'Isitmangiz bormi?' },
         { en: 'Is the pain constant, or does it come and go?', ru: 'Боль постоянная или то появляется, то проходит?', uz: 'Og‘riq doimiymi yoki goh paydo bo‘lib, goh o‘tib ketadimi?' },
         { en: 'Does anything make it better or worse?', ru: 'Что-нибудь облегчает или усиливает боль?', uz: 'Biror narsa og‘riqni yengillashtiradimi yoki kuchaytiradimi?' },
         { en: 'Are you taking any medicine at the moment?', ru: 'Вы сейчас принимаете какие-нибудь лекарства?', uz: 'Hozir biror dori ichyapsizmi?' },
@@ -380,10 +380,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'You want to know where the pain is. You ask:', options: ['Where does it hurt?', 'Why does it hurt?', 'Who hurt you?'], answer: 0 },
-            { q: "The patient says, 'It comes and goes.' The pain is…", options: ['constant', 'not constant', 'very strong'], answer: 1 },
-            { q: 'Which question is about time?', options: ['How bad is it?', 'Where is it?', 'How long have you had it?'], answer: 2 },
-            { q: 'Small red spots on the skin are a…', options: ['cough', 'rash', 'fever'], answer: 1 },
+            { q: 'You want to know where the pain is. You ask:', options: ['When does it hurt?', 'Where does it hurt?', 'How much does it hurt?'], answer: 1 },
+            { q: "The patient says, 'It comes and goes.' The pain is…", options: ['getting worse', 'very strong', 'not constant'], answer: 2 },
+            { q: 'Which question is about time?', options: ['How bad is it now?', 'Where do you feel it?', 'How long have you had it?'], answer: 2 },
+            { q: 'Small red spots on the skin are a…', options: ['rash', 'cough', 'fever'], answer: 0 },
           ],
         },
         {
@@ -404,10 +404,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct word.',
           items: [
-            { q: 'It hurts when I swallow. I have a…', options: ['sore throat', 'rash', 'swollen knee'], answer: 0 },
-            { q: 'The room is spinning. I feel…', options: ['swollen', 'dizzy', 'allergic'], answer: 1 },
-            { q: 'After the fall, my ankle is bigger than usual. It is…', options: ['dizzy', 'sore', 'swollen'], answer: 2 },
-            { q: 'My temperature is thirty-nine degrees. I have a…', options: ['fever', 'cough', 'rash'], answer: 0 },
+            { q: 'It hurts when I swallow. I have a…', options: ['stiff neck', 'sore throat', 'bad headache'], answer: 1 },
+            { q: 'The room is spinning. I feel…', options: ['sore', 'dizzy', 'swollen'], answer: 1 },
+            { q: 'After the fall, my ankle is bigger than usual. It is…', options: ['swollen', 'dizzy', 'itchy'], answer: 0 },
+            { q: 'My temperature is thirty-nine degrees. I have a…', options: ['cough', 'rash', 'fever'], answer: 2 },
           ],
         },
       ],
@@ -483,10 +483,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: "'Twice a day' means…", options: ['one time a day', 'two times a day', 'every two days'], answer: 1 },
-            { q: "'On an empty stomach' means…", options: ['before eating anything', 'after a big meal', 'with milk'], answer: 0 },
-            { q: 'You want to check the patient understands. You say:', options: ['Understand?', 'You are not listening.', 'Can you tell me how you will take it?'], answer: 2 },
-            { q: 'Which instruction is the clearest?', options: ['Take some tablets sometimes.', 'Take one tablet three times a day after meals.', 'Tablets, food, OK.'], answer: 1 },
+            { q: "'Twice a day' means…", options: ['every two days', 'two tablets a day', 'two times a day'], answer: 2 },
+            { q: "'On an empty stomach' means…", options: ['before eating anything', 'straight after a meal', 'with a little milk'], answer: 0 },
+            { q: 'You want to check the patient understands. You say:', options: ["You understand everything, don't you?", 'Can you tell me how you will take it?', 'Can you read this at home?'], answer: 1 },
+            { q: 'Which instruction is the clearest?', options: ['Take three tablets a day, or more if you need them.', 'Take one tablet three times a day after meals.', "Take the tablets regularly and don't forget about meals."], answer: 1 },
           ],
         },
         {
@@ -533,10 +533,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct word.',
           items: [
-            { q: 'A paper from the doctor for your medicine:', options: ['prescription', 'pharmacy', 'check-up'], answer: 0 },
-            { q: 'A shop where you buy medicine:', options: ['ultrasound', 'pharmacy', 'dose'], answer: 1 },
-            { q: 'An unwanted effect of a medicine:', options: ['blood test', 'dose', 'side effect'], answer: 2 },
-            { q: 'The amount of medicine you take at one time:', options: ['course', 'dose', 'pharmacy'], answer: 1 },
+            { q: 'A paper from the doctor for your medicine:', options: ['prescription', 'registration', 'report'], answer: 0 },
+            { q: 'A shop where you buy medicine:', options: ['laboratory', 'reception', 'pharmacy'], answer: 2 },
+            { q: 'An unwanted effect of a medicine:', options: ['side effect', 'symptom', 'allergy'], answer: 0 },
+            { q: 'The amount of medicine you take at one time:', options: ['course', 'dose', 'tablet'], answer: 1 },
           ],
         },
       ],
@@ -569,7 +569,7 @@ export const track: Track = {
         { en: 'You can pay in cash or by card.', ru: 'Оплатить можно наличными или картой.', uz: 'Naqd pul yoki karta orqali to‘lashingiz mumkin.' },
         { en: 'Do you have health insurance?', ru: 'У вас есть медицинская страховка?', uz: 'Tibbiy sug‘urtangiz bormi?' },
         { en: 'We will give you an invoice and a medical report for your insurance company.', ru: 'Мы выдадим вам счёт и медицинское заключение для страховой компании.', uz: 'Sug‘urta kompaniyangiz uchun sizga hisob-faktura va tibbiy xulosa beramiz.' },
-        { en: 'Please check with your insurer if this is covered.', ru: 'Уточните, пожалуйста, у своей страховой, покрывается ли это.', uz: 'Iltimos, bu sug‘urta bilan qoplanishini sug‘urtachingizdan aniqlang.' },
+        { en: 'Please check with your insurer if this is covered.', ru: 'Уточните, пожалуйста, у своей страховой, покрывается ли это.', uz: 'Iltimos, sug‘urta bu xarajatni qoplaydimi, sug‘urta kompaniyangizdan aniqlang.' },
         { en: 'We have doctors who speak English and Russian.', ru: 'У нас есть врачи, которые говорят по-английски и по-русски.', uz: 'Bizda ingliz va rus tillarida gaplashadigan shifokorlar bor.' },
         { en: 'Here is our price list.', ru: 'Вот наш прайс-лист.', uz: 'Mana bizning narxlar ro‘yxatimiz.' },
         { en: 'The full check-up package takes about three hours.', ru: 'Полное обследование по пакету занимает около трёх часов.', uz: 'To‘liq tibbiy ko‘rik paketi taxminan uch soat davom etadi.' },
@@ -612,10 +612,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: "A patient asks, 'Is the check-up covered?' This question is about…", options: ['insurance', "the doctor's language", 'parking'], answer: 0 },
-            { q: "'The price includes the test' means…", options: ['the test costs extra', 'the test is part of the price', 'there is no test'], answer: 1 },
-            { q: 'The patient wants a paper to show they paid. You give them a…', options: ['prescription', 'referral', 'receipt'], answer: 2 },
-            { q: 'Which answer is the most helpful?', options: ['It is expensive.', 'A consultation costs 300,000 so‘m and includes one test.', 'Ask the cashier.'], answer: 1 },
+            { q: "A patient asks, 'Is the check-up covered?' This question is about…", options: ['the test results', 'the price list', 'insurance'], answer: 2 },
+            { q: "'The price includes the test' means…", options: ['the test is part of the price', 'the test costs extra', 'the test is cheaper this week'], answer: 0 },
+            { q: 'The patient wants a paper to show they paid. You give them a…', options: ['referral', 'prescription', 'receipt'], answer: 2 },
+            { q: 'Which answer is the most helpful?', options: ["A consultation isn't expensive for most patients.", 'A consultation costs 300,000 so‘m and includes one test.', 'The price is different every time, so ask the doctor.'], answer: 1 },
           ],
         },
         {
@@ -765,10 +765,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'Which open question is best for starting?', options: ['Is it your stomach?', 'What brings you here today?', 'You have pain, yes?'], answer: 1 },
-            { q: 'An illness that lasts for a long time is…', options: ['acute', 'hereditary', 'chronic'], answer: 2 },
-            { q: 'A patient who feels breathless…', options: ['cannot breathe easily', 'cannot sleep', 'cannot eat'], answer: 0 },
-            { q: 'Which question is about social history?', options: ['Where is the pain?', 'When did it start?', 'What do you do for a living?'], answer: 2 },
+            { q: 'Which open question is best for starting?', options: ['Is the pain in your chest?', 'What brings you here today?', 'Do you have a heart problem?'], answer: 1 },
+            { q: 'An illness that lasts for a long time is…', options: ['chronic', 'acute', 'hereditary'], answer: 0 },
+            { q: 'A patient who feels breathless…', options: ['cannot sleep well', 'cannot climb the stairs because of pain', 'cannot breathe easily'], answer: 2 },
+            { q: 'Which question is about social history?', options: ['When did the pain start?', 'Have you ever had an operation?', 'What do you do for a living?'], answer: 2 },
           ],
         },
         {
@@ -818,7 +818,7 @@ export const track: Track = {
       goal: {
         en: 'By the end you can explain a diagnosis in plain language, describe the treatment plan, check understanding and respond to worries with empathy.',
         ru: 'В конце урока вы сможете объяснить диагноз простым языком, описать план лечения, проверить понимание и с сочувствием ответить на опасения пациента.',
-        uz: 'Dars oxirida tashxisni oddiy tilda tushuntirib, davolash rejasini tasvirlab, tushunganini tekshirib, xavotirlarga hamdardlik bilan javob bera olasiz.',
+        uz: 'Dars oxirida tashxisni oddiy tilda tushuntirib, davolash rejasini aytib berib, tushunganini tekshirib, xavotirlarga hamdardlik bilan javob bera olasiz.',
       },
       phrases: [
         { en: "I have the results of your tests, and I'd like to go through them with you.", ru: 'Ваши результаты готовы, и я хотел бы обсудить их с вами.', uz: 'Tahlillaringiz natijalari tayyor, ularni siz bilan birga ko‘rib chiqmoqchiman.' },
@@ -882,10 +882,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'Which explanation is the clearest for a patient?', options: ['You have stenosis of a coronary artery.', 'One of the blood vessels to your heart is a little narrow.', 'Your CAD is significant.'], answer: 1 },
-            { q: 'The patient looks frightened. You say:', options: ["Don't be silly.", 'Many people have worse problems.', 'I can see this is worrying. What worries you most?'], answer: 2 },
-            { q: 'You want to check understanding. You say:', options: ['Could you tell me the plan in your own words?', 'Did you understand everything?', 'Any questions? No? Good.'], answer: 0 },
-            { q: 'Which sentence gives hope without promising too much?', options: ['You will be completely fine.', 'With treatment, this condition can usually be well controlled.', 'There is nothing to worry about at all.'], answer: 1 },
+            { q: 'Which explanation is the clearest for a patient?', options: ['One of the blood vessels to your heart is a little narrow.', 'You have moderate stenosis of a coronary artery.', "There is something in your results that isn't good."], answer: 0 },
+            { q: 'The patient looks frightened. You say:', options: ["I can see you're worried, but other patients have it worse.", 'I can see this is worrying. What worries you most?', "Please don't be afraid. It's nothing."], answer: 1 },
+            { q: 'You want to check understanding. You say:', options: ["Did you understand everything that I've just told you?", 'Shall we finish here, if there are no questions?', 'Could you tell me the plan in your own words?'], answer: 2 },
+            { q: 'Which sentence gives hope without promising too much?', options: ['With treatment, this condition can usually be well controlled.', "With treatment, I promise that you'll be completely healthy in three months.", "There's no need to worry, because it isn't a real illness."], answer: 0 },
           ],
         },
         {
@@ -933,7 +933,7 @@ export const track: Track = {
         brief: {
           en: "Explain test results and a treatment plan to a frightened patient who does not know medical words. Use plain language, describe the plan step by step, respond to his worries and check understanding. Use 'In simple terms…', 'The good news is…', 'What worries you most?' and 'Could you tell me the plan in your own words?'.",
           ru: 'Объясните результаты обследования и план лечения испуганному пациенту, который не знает медицинских терминов. Говорите простым языком, описывайте план по шагам, отвечайте на его опасения и проверяйте понимание. Используйте «In simple terms…», «The good news is…», «What worries you most?» и «Could you tell me the plan in your own words?».',
-          uz: 'Tibbiy atamalarni bilmaydigan, qo‘rqib turgan bemorga tekshiruv natijalari va davolash rejasini tushuntiring. Oddiy tilda gapiring, rejani bosqichma-bosqich tasvirlang, xavotirlariga javob bering va tushunganini tekshiring. «In simple terms…», «The good news is…», «What worries you most?» va «Could you tell me the plan in your own words?» iboralaridan foydalaning.',
+          uz: 'Tibbiy atamalarni bilmaydigan, qo‘rqib turgan bemorga tekshiruv natijalari va davolash rejasini tushuntiring. Oddiy tilda gapiring, rejani bosqichma-bosqich aytib bering, xavotirlariga javob bering va tushunganini tekshiring. «In simple terms…», «The good news is…», «What worries you most?» va «Could you tell me the plan in your own words?» iboralaridan foydalaning.',
         },
       },
     },
@@ -943,11 +943,11 @@ export const track: Track = {
       code: 'healthcare-p3',
       stage: 'professional',
       level: 'b2',
-      title: { en: 'Talking with colleagues: handover and referral', ru: 'Общение с коллегами: передача смены и направление', uz: 'Hamkasblar bilan muloqot: navbat topshirish va yo‘llanma' },
+      title: { en: 'Talking with colleagues: handover and referral', ru: 'Общение с коллегами: передача смены и направление', uz: 'Hamkasblar bilan muloqot: smena topshirish va yo‘llanma' },
       goal: {
         en: 'By the end you can give a clear shift handover, refer a patient to a colleague and ask the right questions about a patient you receive.',
         ru: 'В конце урока вы сможете чётко передать смену, направить пациента к коллеге и задать нужные вопросы о пациенте, которого принимаете.',
-        uz: 'Dars oxirida navbatni aniq topshirib, bemorni hamkasbingizga yo‘naltirib, qabul qilayotgan bemoringiz haqida to‘g‘ri savollar bera olasiz.',
+        uz: 'Dars oxirida smenani aniq topshirib, bemorni hamkasbingizga yo‘naltirib, qabul qilayotgan bemoringiz haqida to‘g‘ri savollar bera olasiz.',
       },
       phrases: [
         { en: 'Let me hand over the patients in ward three.', ru: 'Давайте я передам пациентов третьей палаты.', uz: 'Uchinchi palatadagi bemorlarni topshiray.' },
@@ -956,13 +956,13 @@ export const track: Track = {
         { en: 'Please keep an eye on his temperature overnight.', ru: 'Пожалуйста, следите ночью за его температурой.', uz: 'Iltimos, kechasi uning haroratini kuzatib turing.' },
         { en: 'The blood results are still pending.', ru: 'Результаты анализов крови ещё не готовы.', uz: 'Qon tahlili natijalari hali chiqmagan.' },
         { en: 'If his breathing gets worse, call the doctor on duty.', ru: 'Если дыхание ухудшится, вызывайте дежурного врача.', uz: 'Agar nafas olishi yomonlashsa, navbatchi shifokorni chaqiring.' },
-        { en: "I'm referring this patient to you for a second opinion.", ru: 'Направляю к вам этого пациента для второго мнения.', uz: 'Ushbu bemorni ikkinchi fikr uchun sizga yo‘naltiryapman.' },
+        { en: "I'm referring this patient to you for a second opinion.", ru: 'Направляю к вам этого пациента, чтобы получить второе мнение.', uz: 'Yana bir mutaxassis xulosasi kerak, shuning uchun bu bemorni sizga yo‘naltiryapman.' },
         { en: "Could you see her this week? It's fairly urgent.", ru: 'Не могли бы вы принять её на этой неделе? Это довольно срочно.', uz: 'Uni shu hafta ko‘ra olasizmi? Ancha shoshilinch.' },
         { en: 'What is the main question you want me to answer?', ru: 'На какой главный вопрос мне нужно ответить?', uz: 'Men qaysi asosiy savolga javob berishim kerak?' },
         { en: 'Is there anything else I need to know?', ru: 'Есть ещё что-нибудь, что мне нужно знать?', uz: 'Yana bilishim kerak bo‘lgan biror narsa bormi?' },
       ],
       words: [
-        { en: 'handover', ru: 'передача смены', uz: 'navbat topshirish', note: 'noun; verb: hand over' },
+        { en: 'handover', ru: 'передача смены', uz: 'smena topshirish', note: 'noun; verb: hand over' },
         { en: 'referral', ru: 'направление', uz: 'yo‘llanma', note: 'noun; verb: refer someone to' },
         { en: 'ward', ru: 'палата, отделение', uz: 'palata, bo‘lim', note: 'noun' },
         { en: 'on duty', ru: 'дежурный, на смене', uz: 'navbatchi', note: 'phrase: the doctor on duty' },
@@ -970,13 +970,13 @@ export const track: Track = {
         { en: 'discharge', ru: 'выписать; выписка', uz: 'kasalxonadan chiqarmoq', note: 'verb and noun' },
         { en: 'pending', ru: 'в ожидании', uz: 'kutilayotgan', note: 'adjective: results are pending' },
         { en: 'vital signs', ru: 'жизненные показатели', uz: 'hayotiy ko‘rsatkichlar', note: 'plural noun' },
-        { en: 'second opinion', ru: 'второе мнение', uz: 'ikkinchi fikr', note: 'noun' },
+        { en: 'second opinion', ru: 'второе мнение', uz: 'boshqa mutaxassis xulosasi', note: 'noun' },
       ],
       dialogue: {
         setting: {
           en: 'A day-shift nurse hands over patients to the night-shift nurse at a private hospital in Samarkand.',
           ru: 'В частной больнице в Самарканде медсестра дневной смены передаёт пациентов медсестре ночной смены.',
-          uz: 'Samarqanddagi xususiy shifoxonada kunduzgi navbat hamshirasi bemorlarni tungi navbat hamshirasiga topshiradi.',
+          uz: 'Samarqanddagi xususiy shifoxonada kunduzgi smena hamshirasi bemorlarni tungi smena hamshirasiga topshiradi.',
         },
         lines: [
           { speaker: 'Day Nurse', text: 'Hi Olga. Let me hand over the patients in ward three. There are four, but two need attention.' },
@@ -1013,10 +1013,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: "'The results are pending' means…", options: ['the results are normal', 'we are still waiting for the results', 'the results are lost'], answer: 1 },
-            { q: 'Which handover sentence is the clearest?', options: ['Bed two is fine, I think.', 'Bed two had a normal day, more or less.', 'Bed two, Mrs. Azimova, after surgery this morning, stable, pain under control.'], answer: 2 },
-            { q: 'You receive a referral. A good first question is:', options: ['What is the main question you want me to answer?', 'Why me?', 'Can it wait until next month?'], answer: 0 },
-            { q: 'A patient is allowed to go home from hospital. He is…', options: ['admitted', 'discharged', 'referred'], answer: 1 },
+            { q: "'The results are pending' means…", options: ['the results are not normal', 'we are still waiting for the results', 'the results have been sent to the ward'], answer: 1 },
+            { q: 'Which handover sentence is the clearest?', options: ['Bed two, Mrs. Azimova, after surgery this morning, stable, pain under control.', 'Bed two had a normal day, more or less, and I think that the pain is a bit better now.', 'Bed two, the lady from this morning, please check her when you have time.'], answer: 0 },
+            { q: 'You receive a referral. A good first question is:', options: ["Why didn't you ask another specialist?", 'What is the main question you want me to answer?', 'When will the patient go home?'], answer: 1 },
+            { q: 'A patient is allowed to go home from hospital. He is…', options: ['admitted', 'referred', 'discharged'], answer: 2 },
           ],
         },
         {
@@ -1062,7 +1062,7 @@ export const track: Track = {
         brief: {
           en: "Write a referral email to a cardiologist at a partner clinic. Say who the patient is, give a short background, explain the reason for referral and make a polite request with a time frame. Use 'I am writing to refer…', 'He was admitted with…', 'His condition is stable' and 'I would be grateful if you could…'.",
           ru: 'Напишите письмо-направление кардиологу клиники-партнёра. Укажите, кто пациент, кратко опишите историю, объясните причину направления и вежливо попросите принять его в определённый срок. Используйте «I am writing to refer…», «He was admitted with…», «His condition is stable» и «I would be grateful if you could…».',
-          uz: 'Hamkor klinikadagi kardiologga yo‘llanma xati yozing. Bemor kimligini ayting, qisqacha tarixini bering, yo‘naltirish sababini tushuntiring va aniq muddat bilan muloyim iltimos qiling. «I am writing to refer…», «He was admitted with…», «His condition is stable» va «I would be grateful if you could…» iboralaridan foydalaning.',
+          uz: 'Hamkor klinikadagi kardiologga yo‘llanma xati yozing. Bemor kimligini ayting, kasallik tarixini qisqacha yozing, yo‘naltirish sababini tushuntiring va aniq muddat bilan muloyim iltimos qiling. «I am writing to refer…», «He was admitted with…», «His condition is stable» va «I would be grateful if you could…» iboralaridan foydalaning.',
         },
       },
     },
@@ -1079,11 +1079,11 @@ export const track: Track = {
         uz: 'Dars oxirida tibbiy sayyohning tashrifini tashkil qilib, aniq chegaralarni saqlagan holda xavotirdagi yoki jahli chiqqan qarindoshni tinchlantira olasiz.',
       },
       phrases: [
-        { en: "I'm the international patient coordinator. I'll be your main contact during your stay.", ru: 'Я координатор по работе с иностранными пациентами и буду вашим основным контактом на время пребывания.', uz: 'Men xorijiy bemorlar koordinatoriman, bu yerda bo‘lganingizda asosiy aloqa shaxsingiz bo‘laman.' },
+        { en: "I'm the international patient coordinator. I'll be your main contact during your stay.", ru: 'Я координатор по работе с иностранными пациентами. Пока вы здесь, по всем вопросам обращайтесь ко мне.', uz: 'Men xorijiy bemorlar koordinatoriman. Bu yerda bo‘lganingizda barcha savollar bilan menga murojaat qiling.' },
         { en: "We'll arrange the airport transfer and the hotel for you.", ru: 'Мы организуем для вас трансфер из аэропорта и гостиницу.', uz: 'Aeroportdan kutib olish va mehmonxonani o‘zimiz tashkil qilamiz.' },
         { en: 'I completely understand why you are upset.', ru: 'Я прекрасно понимаю, почему вы расстроены.', uz: 'Nega xafa bo‘lganingizni to‘liq tushunaman.' },
         { en: "I'm sorry for the delay, and I'll find out what is happening right now.", ru: 'Прошу прощения за задержку. Сейчас же выясню, что происходит.', uz: 'Kechikish uchun uzr so‘rayman, hozirning o‘zida nima bo‘layotganini aniqlayman.' },
-        { en: 'Your mother is safe, and the team is with her.', ru: 'Ваша мама в безопасности, с ней вся бригада.', uz: 'Onangiz xavfsiz, jamoa uning yonida.' },
+        { en: 'Your mother is safe, and the team is with her.', ru: 'Вашей маме ничего не угрожает, с ней врачи.', uz: 'Onangizga xavf yo‘q, shifokorlar uning yonida.' },
         { en: 'The surgeon will speak to you as soon as the operation is finished.', ru: 'Хирург поговорит с вами сразу после окончания операции.', uz: 'Operatsiya tugashi bilan jarroh siz bilan gaplashadi.' },
         { en: "I can't give medical details myself, but I can arrange a call with the doctor.", ru: 'Медицинские подробности сообщает врач, но я могу организовать разговор с ним.', uz: 'Tibbiy tafsilotlarni o‘zim ayta olmayman, lekin shifokor bilan suhbatni tashkil qila olaman.' },
         { en: 'Could we sit down for a moment? I really want to help you.', ru: 'Давайте присядем на минутку. Я правда хочу вам помочь.', uz: 'Bir daqiqa o‘tirib gaplashsak bo‘ladimi? Men sizga chindan yordam bermoqchiman.' },
@@ -1093,7 +1093,7 @@ export const track: Track = {
       words: [
         { en: 'coordinator', ru: 'координатор', uz: 'koordinator', note: 'noun' },
         { en: 'transfer', ru: 'трансфер', uz: 'transfer, kutib olib borish', note: 'noun: airport transfer' },
-        { en: 'itinerary', ru: 'программа поездки', uz: 'safar rejasi', note: 'noun' },
+        { en: 'itinerary', ru: 'программа поездки', uz: 'safar dasturi', note: 'noun' },
         { en: 'interpreter', ru: 'переводчик (устный)', uz: 'tarjimon', note: 'noun' },
         { en: 'delay', ru: 'задержка', uz: 'kechikish', note: 'noun and verb' },
         { en: 'frustrated', ru: 'раздражённый, расстроенный', uz: 'asabiylashgan', note: 'adjective' },
@@ -1105,7 +1105,7 @@ export const track: Track = {
         setting: {
           en: "At a private hospital in Tashkent, the son of a patient from Almaty is angry because his mother's operation started two hours late.",
           ru: 'В частной больнице в Ташкенте сын пациентки из Алматы возмущён тем, что операция его матери началась на два часа позже.',
-          uz: 'Toshkentdagi xususiy shifoxonada olmaotalik bemorning o‘g‘li onasining operatsiyasi ikki soat kechikib boshlangani uchun jahli chiqqan.',
+          uz: 'Toshkentdagi xususiy shifoxonada olmaotalik bemorning o‘g‘li onasining operatsiyasi ikki soat kechikib boshlanganidan g‘azablangan.',
         },
         lines: [
           { speaker: 'Relative', text: "Excuse me! Nobody is telling me anything. My mother's operation was at nine, and now it's eleven!" },
@@ -1128,10 +1128,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'An angry relative is shouting. Your first step is to…', options: ['shout back', 'acknowledge their feelings', 'call security immediately'], answer: 1 },
-            { q: 'A relative asks you for test results by phone. You say:', options: ["I can't give medical details by phone, but I can arrange a call with the doctor.", 'Sure, here are all the results.', "That's secret. Goodbye."], answer: 0 },
-            { q: 'Which sentence is a clear promise you can keep?', options: ['Everything will be perfect.', "Don't worry about anything.", "I'll call you back within thirty minutes with an update."], answer: 2 },
-            { q: "An 'itinerary' is…", options: ['a medical report', 'a plan of the trip with dates and times', 'a hotel bill'], answer: 1 },
+            { q: 'An angry relative is shouting. Your first step is to…', options: ['explain why they are wrong', 'tell them to lower their voice', 'acknowledge their feelings'], answer: 2 },
+            { q: 'A relative asks you for test results by phone. You say:', options: ["I can read you the results, but please don't tell anybody else.", "I can't give details by phone, but I can arrange a call with the doctor.", "I can't tell you anything, so please don't call us again."], answer: 1 },
+            { q: 'Which sentence is a clear promise you can keep?', options: ["I'll call you back within thirty minutes with an update.", "I'm sure that the operation will finish without any problems.", "I'll make sure that there are never any delays here again."], answer: 0 },
+            { q: "An 'itinerary' is…", options: ['a list of the documents for the insurer', "a report about the patient's operation", 'a plan of the trip with dates and times'], answer: 2 },
           ],
         },
         {
