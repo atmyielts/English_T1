@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { TapScope, TapWords } from '../../components/WordLookup';
-import { useT } from '../../i18n';
+import { useI18n } from '../../i18n';
 import { useElapsedSeconds, useResource } from '../../lib/useResource';
 import { Panel, useErrorMessage } from '../../ui/kit';
 import { ActivityFrame, ResultPanel } from '../ActivityKit';
 import { getUnit, submitLesson, type GrammarSubmitResponse } from './api';
 import { MasteryLine, MistakeLinks, orderedSentence, WordOrderInput } from './Depth';
+import './handbook.css';
 
 export const GrammarLesson = () => {
-  const t = useT();
+  const { t, locale } = useI18n();
   const errorText = useErrorMessage();
   const { slug = '' } = useParams();
   const { state } = useLocation();
@@ -29,6 +30,7 @@ export const GrammarLesson = () => {
   const responseFor = (drill: { id: string; drill_type: string; prompt_text: string }) =>
     drill.drill_type === 'word_order' ? orderedSentence(drill.prompt_text, orders[drill.id] ?? []) : answers[drill.id] ?? '';
   const answered = drills.filter((drill) => responseFor(drill).trim()).length;
+  const local = locale === 'en' ? null : unit?.metadata?.[`explanation_${locale}`];
   const mastery = result?.mastery ?? lesson.data?.mastery ?? null;
 
   const check = async () => {
@@ -96,6 +98,12 @@ export const GrammarLesson = () => {
         title={t('grammar.rule.title')}
         aside={unit ? <Link to={`/grammar/handbook#${encodeURIComponent(unit.slug)}`}>{t('handbook.openLesson')}</Link> : null}
       >
+        {typeof local === 'string' && local.trim() ? (
+          <details className="gr-local" open={['A1', 'A2', 'B1'].includes(unit?.level ?? '')}>
+            <summary>{t('grammar.rule.inYourLanguage')}</summary>
+            <p className="en-passage" lang={locale} style={{ fontSize: '1rem', whiteSpace: 'pre-line' }}>{local.trim()}</p>
+          </details>
+        ) : null}
         {unit?.explanation_text ? <p className="en-passage" style={{ fontSize: '1rem', whiteSpace: 'pre-line' }}>{unit.explanation_text}</p> : null}
         {unit?.contrast_text ? <p className="en-explain" style={{ whiteSpace: 'pre-line' }}>{unit.contrast_text}</p> : null}
         {examples.length ? (

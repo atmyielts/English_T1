@@ -1,0 +1,36 @@
+-- Corrects a sentence in each of seven published grammar rules: two overstated the rule, one hid a common
+-- alternative, one gave a wrong reason for a mistake, one example was odd English, one named the wrong Uzbek ending, and the A1 rule on whose left out "his".
+-- Each change is made only while the old sentence is still there, so running it twice changes nothing.
+-- UNDO:
+--   update public.grammar_units set explanation_text = replace(explanation_text, 'If you are not sure, change it: that is the safe choice in a story or an exam.', 'But the change is never wrong, so it is the safe choice in a story or an exam.')
+--     where slug = 'b1-reporting-statements' and position('If you are not sure, change it: that is the safe choice in a story or an exam.' in explanation_text) > 0;
+--   update public.grammar_units set explanation_text = replace(explanation_text, 'Office, bank, cinema and shop do not work this way: say at the office, to the bank.', 'Office, bank, cinema and shop always need an article.')
+--     where slug = 'b2-articles-with-institutions-and-place-names' and position('Office, bank, cinema and shop do not work this way: say at the office, to the bank.' in explanation_text) > 0;
+--   update public.grammar_units set explanation_text = replace(explanation_text, '“The curator inviting us” reverses the roles. Keep the full clause, or use the past participle with by: “the curator invited by us.”', '“The curator inviting us” reverses the roles, so keep the full relative clause if the notice needs to state who issued the invitation.')
+--     where slug = 'b2-reduced-relatives-in-event-notices' and position('“The curator inviting us” reverses the roles. Keep the full clause, or use the past participle with by: “the curator invited by us.”' in explanation_text) > 0;
+--   update public.grammar_units set common_error_pattern = replace(common_error_pattern, 'Russian большинство студентов leads to “most of students”, and some learners add the: “the most students”.', 'Uzbek ko‘pchilik talabalar and Russian большинство студентов both lead to “most of students” or “the most students”.')
+--     where slug = 'b2-few-a-few-most-most-of' and position('Russian большинство студентов leads to “most of students”, and some learners add the: “the most students”.' in common_error_pattern) > 0;
+--   update public.grammar_units set explanation_text = replace(explanation_text, 'Use mine, yours, hers, ours and theirs when the noun is already clear. His does not change: “It’s his bag”, “It’s his.”', 'Use mine, yours, hers, ours and theirs when the noun is already clear.')
+--     where slug = 'a1-whose-and-possessive-pronouns' and position('Use mine, yours, hers, ours and theirs when the noun is already clear. His does not change: “It’s his bag”, “It’s his.”' in explanation_text) > 0;
+--   update public.grammar_units set contrast_text = replace(contrast_text, '‘The candidate appears to have withdrawn’ presents the withdrawal as an inference.', '‘The candidate appears to withdraw’ presents withdrawal as an inference.')
+--     where slug = 'c2-raising-and-control-in-infinitive-clauses' and position('‘The candidate appears to have withdrawn’ presents the withdrawal as an inference.' in contrast_text) > 0;
+--   update public.grammar_units set explanation_text = replace(explanation_text, 'just like -di in the Uzbek word ishladim.', 'just like the Uzbek ending -dim in ishladim.')
+--     where slug = 'a1-regular-past-verbs' and position('just like -di in the Uzbek word ishladim.' in explanation_text) > 0;
+--   update public.grammar_units set common_error_pattern = replace(common_error_pattern, 'as -di does in Uzbek', 'as -dim does in Uzbek')
+--     where slug = 'a1-regular-past-verbs' and position('as -di does in Uzbek' in common_error_pattern) > 0;
+update public.grammar_units set explanation_text = replace(explanation_text, 'But the change is never wrong, so it is the safe choice in a story or an exam.', 'If you are not sure, change it: that is the safe choice in a story or an exam.')
+  where slug = 'b1-reporting-statements' and position('But the change is never wrong, so it is the safe choice in a story or an exam.' in explanation_text) > 0;
+update public.grammar_units set explanation_text = replace(explanation_text, 'Office, bank, cinema and shop always need an article.', 'Office, bank, cinema and shop do not work this way: say at the office, to the bank.')
+  where slug = 'b2-articles-with-institutions-and-place-names' and position('Office, bank, cinema and shop always need an article.' in explanation_text) > 0;
+update public.grammar_units set explanation_text = replace(explanation_text, '“The curator inviting us” reverses the roles, so keep the full relative clause if the notice needs to state who issued the invitation.', '“The curator inviting us” reverses the roles. Keep the full clause, or use the past participle with by: “the curator invited by us.”')
+  where slug = 'b2-reduced-relatives-in-event-notices' and position('“The curator inviting us” reverses the roles, so keep the full relative clause if the notice needs to state who issued the invitation.' in explanation_text) > 0;
+update public.grammar_units set common_error_pattern = replace(common_error_pattern, 'Uzbek ko‘pchilik talabalar and Russian большинство студентов both lead to “most of students” or “the most students”.', 'Russian большинство студентов leads to “most of students”, and some learners add the: “the most students”.')
+  where slug = 'b2-few-a-few-most-most-of' and position('Uzbek ko‘pchilik talabalar and Russian большинство студентов both lead to “most of students” or “the most students”.' in common_error_pattern) > 0;
+update public.grammar_units set explanation_text = replace(explanation_text, 'Use mine, yours, hers, ours and theirs when the noun is already clear.', 'Use mine, yours, hers, ours and theirs when the noun is already clear. His does not change: “It’s his bag”, “It’s his.”')
+  where slug = 'a1-whose-and-possessive-pronouns' and position('Use mine, yours, hers, ours and theirs when the noun is already clear.' in explanation_text) > 0 and position('Use mine, yours, hers, ours and theirs when the noun is already clear. His does not change: “It’s his bag”, “It’s his.”' in explanation_text) = 0;
+update public.grammar_units set contrast_text = replace(contrast_text, '‘The candidate appears to withdraw’ presents withdrawal as an inference.', '‘The candidate appears to have withdrawn’ presents the withdrawal as an inference.')
+  where slug = 'c2-raising-and-control-in-infinitive-clauses' and position('‘The candidate appears to withdraw’ presents withdrawal as an inference.' in contrast_text) > 0;
+update public.grammar_units set explanation_text = replace(explanation_text, 'just like the Uzbek ending -dim in ishladim.', 'just like -di in the Uzbek word ishladim.')
+  where slug = 'a1-regular-past-verbs' and position('just like the Uzbek ending -dim in ishladim.' in explanation_text) > 0;
+update public.grammar_units set common_error_pattern = replace(common_error_pattern, 'as -dim does in Uzbek', 'as -di does in Uzbek')
+  where slug = 'a1-regular-past-verbs' and position('as -dim does in Uzbek' in common_error_pattern) > 0;

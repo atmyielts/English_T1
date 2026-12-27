@@ -21,3 +21,8 @@
 .en-tools .hb-english > summary::before { content: '▸ '; }
 .en-tools .hb-english[open] > summary::before { content: '▾ '; }
 .en-tools .hb-english > p { margin-top: .5rem; }
+
+/* The rule explained in Uzbek or Russian, above the English text on the lesson page. */
+.gr-local { border-left: 3px solid var(--accent-strong); padding-left: 1rem; margin: 0 0 1rem; }
+.gr-local > summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--accent-strong); }
+.gr-local > p { margin: .5rem 0 0; }
